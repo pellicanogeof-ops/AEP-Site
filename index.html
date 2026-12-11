@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AEP · Associação de Escalada do Planalto Central</title>
+<meta name="description" content="Associação de Escalada do Planalto Central: picos, croquis, orientações de acesso e área do associado.">
+<link rel="icon" href="assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-root="./" data-page="home">
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <div class="kicker">Brasília · Goiás · Planalto Central</div>
+      <h1>Escalada no Planalto Central,<br>organizada pela comunidade.</h1>
+      <p>A AEP reúne escaladores do DF e entorno para cuidar dos picos, manter croquis atualizados e defender o acesso responsável à rocha.</p>
+      <div class="row" style="margin-top:26px">
+        <a class="btn light" href="picos/index.html">Explorar os picos</a>
+        <a class="btn outline-light" href="associado/index.html">Seja associado</a>
+      </div>
+    </div>
+    <svg class="ridge" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90 L0 62 L120 40 L210 58 L330 18 L430 50 L520 34 L640 64 L760 22 L860 46 L960 10 L1070 52 L1180 30 L1300 60 L1440 36 L1440 90 Z" fill="#fbfaf7"/></svg>
+  </section>
+
+  <section class="section"><div class="wrap">
+    <h2>Picos</h2>
+    <p class="mute">Orientações e acesso e croquis de cada área de escalada.</p>
+    <div class="grid" id="picos" style="margin-top:18px"></div>
+  </div></section>
+
+  <section class="section" style="background:var(--earth)"><div class="wrap grid two">
+    <div>
+      <h2>Croquis digitais</h2>
+      <p>Cada croqui da AEP tem o PDF original, para baixar e imprimir, e uma versão digital em que cada associado marca cadenas e pegões, acompanha o progresso por faixa de grau e alimenta as análises do pico.</p>
+      <div class="legend" style="margin:10px 0 18px" id="grades"></div>
+      <div class="row"><a class="btn" href="picos/index.html">Abrir croquis</a><a class="btn ghost" href="conta/login.html">Entrar</a></div>
+    </div>
+    <div class="card">
+      <h3>Quem acessa o quê</h3>
+      <table class="t">
+        <thead><tr><th>Conteúdo</th><th>Sem login</th><th>E-mail</th><th>Associado AEP</th></tr></thead>
+        <tbody>
+          <tr><td>AEP, Associado, Orientações e Acesso, Análises gerais</td><td>✓</td><td>✓</td><td>✓</td></tr>
+          <tr><td>Croquis em PDF</td><td>–</td><td>✓</td><td>✓</td></tr>
+          <tr><td>Croquis digitais (cadena / pegão)</td><td>–</td><td>–</td><td>✓</td></tr>
+          <tr><td>Minhas análises</td><td>–</td><td>–</td><td>✓</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div></section>
+
+  <section class="section"><div class="wrap grid">
+    <a class="card link" href="aep/index.html"><span class="tag">AEP</span><h3 style="margin-top:10px">Conheça a AEP</h3><p class="mute">Quem somos, missão e diretoria.</p></a>
+    <a class="card link" href="aep/codigo-de-etica.html"><span class="tag">AEP</span><h3 style="margin-top:10px">Código de Ética</h3><p class="mute">Mínimo impacto e boa convivência nos picos.</p></a>
+    <a class="card link" href="associado/taxas.html"><span class="tag">Associado</span><h3 style="margin-top:10px">Taxas</h3><p class="mute">Anuidade e benefícios de ser associado.</p></a>
+    <a class="card link" href="picos/analises/index.html"><span class="tag">Picos</span><h3 style="margin-top:10px">Análises</h3><p class="mute">Associados, cadenas e atividade por pico.</p></a>
+  </div></section>
+</main>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/site.js"></script>
+<script>
+{const D=AEP_DATA,e=AEP_UTIL.esc;
+document.getElementById('picos').innerHTML=AEP_AREAS.list.map(p=>{const n=AEP_AREAS.secsOf(p).length;
+  return `<a class="card link pico-card" href="picos/acesso/${p.id}.html"><div class="ph" style="background-image:url('${p.foto}')"><span class="tag dark">${e(p.aba)}</span>${n?`<span class="tag cnt">${n} croqui${n>1?'s':''}</span>`:'<span class="tag warn cnt">em preparação</span>'}</div><div class="bd"><h3 style="margin:0">${e(p.parent?p.parent.nome+' · '+p.nome:p.nome)}</h3><p class="small mute" style="margin:4px 0 0">${e(p.local)}</p></div></a>`}).join('');
+document.getElementById('grades').innerHTML=D.grades.map(g=>`<span><span class="sw" style="background:${g.c}"></span>${g.l}</span>`).join('');}
+</script>
+</body>
+</html>
