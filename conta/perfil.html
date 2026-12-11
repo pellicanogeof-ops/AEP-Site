@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Perfil · AEP</title>
+<link rel="icon" href="../assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-root="../" data-page="conta">
+<main id="main"></main>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/site.js"></script>
+<script src="../assets/js/charts.js"></script>
+<script>
+(async function(){
+const A=AEP_AUTH, {esc}=AEP_UTIL, C=AEP_CHARTS, K=AEP_CONTA, m=document.getElementById('main');
+const u=A.current();
+if(!u){ location.replace('login.html?next=conta/perfil.html'); return }
+const mem=A.isMember(u);
+const st = mem ? await C.userStats(u) : null;
+const an = mem ? await K.anuidade(u.aep, u) : null;
+const fmtD = d => d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit',year:'numeric'});
+const venc = !mem ? '' : !an
+  ? `<div class="venc"><div><b>Vencimento da anuidade</b><div class="small mute">Data não encontrada para o nº ${esc(u.aep)}. Fale com a secretaria.</div></div></div>`
+  : an.mensal
+  ? `<div class="venc ok"><span class="d">✓</span><div><b>Plano mensal ativo</b><div class="small">A cobrança é renovada todo mês.</div></div></div>`
+  : an.dias < 0
+  ? `<div class="venc late"><span class="d">${-an.dias}</span><div><b>Anuidade vencida há ${-an.dias} dia${an.dias===-1?'':'s'}</b><div class="small">Venceu em ${fmtD(an.data)}. <a href="../associado/taxas.html">Renovar</a></div></div></div>`
+  : `<div class="venc ${an.dias<=30?'soon':'ok'}"><span class="d">${an.dias}</span><div><b>${an.dias===0?'Vence hoje':'dia'+(an.dias===1?'':'s')+' para o vencimento'}</b><div class="small">Vencimento da anuidade: ${fmtD(an.data)}${an.dias<=30?' · <a href="../associado/taxas.html">Renovar</a>':''}</div></div></div>`;
+/* quem não está em dia entra só com os PDFs: mostra a situação da anuidade e o link para renovar */
+const renov='<a href="https://docs.google.com/forms/d/e/1FAIpQLSd4h1lokAIYbH77uzdewSRfDnBc67HDL4qIfmXUzHtwbqYYGQ/viewform" target="_blank" rel="noopener">Renovar a anuidade</a>';
+const fv=s=>{const x=String(s||'').match(/^(\d{4})-(\d{2})-(\d{2})$/); return x?x[3]+'/'+x[2]+'/'+x[1]:''};
+const naoMem = u.status==='vencendo'
+  ? `<div class="venc soon"><span class="d">!</span><div><b>Anuidade vencendo${u.venc?' em '+fv(u.venc):''}</b><div class="small">Por enquanto você baixa os croquis em PDF; os croquis digitais voltam com a renovação. ${renov}</div></div></div>`
+  : u.status==='vencido'
+  ? `<div class="venc late"><span class="d">!</span><div><b>Anuidade vencida${u.venc?' desde '+fv(u.venc):''}</b><div class="small">Por enquanto você baixa os croquis em PDF. Renove para voltar a usar os croquis digitais. ${renov}</div></div></div>`
+  : `<p>Você pode navegar e baixar os croquis em PDF. O croqui digital e as análises são exclusivos de associados com a anuidade em dia. Veja <a href="../associado/index.html">como se associar</a>.</p>`;
+m.innerHTML=`<section class="page-h"><div class="wrap"><div class="crumbs">Conta › Perfil</div>
+  <div class="row" style="gap:18px;align-items:center">
+    <div class="foto-ed">${K.avatarHtml(u,84)}<button type="button" class="pen" id="pen" aria-label="Alterar foto" aria-expanded="false" title="Alterar foto"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M3 17.25V21h3.75L17.8 9.94l-3.75-3.75L3 17.25zm17.7-10.2a1 1 0 0 0 0-1.42l-2.33-2.33a1 1 0 0 0-1.42 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/></svg></button>
+      <div class="pen-m" id="penm" hidden><label>Trocar foto<input type="file" id="foto" accept="image/*" hidden></label>${u.foto?'<button type="button" id="semfoto">Remover foto</button>':''}</div></div>
+    <div><h1 style="margin:0">${esc(u.nome)}</h1>${mem?`<div class="small mute" style="margin-top:4px">Associado AEP nº ${esc(u.aep)}</div>`:''}</div>
+    <button class="btn ghost" type="button" id="sair" style="margin-left:auto">Sair</button></div></div></section>
+<div class="section"><div class="wrap grid two">
+  <div class="card"><h3>Anuidade</h3>${mem?venc:naoMem}
+    ${u.desde?`<p class="small mute" style="margin-top:14px">Membro desde ${esc(u.desde)}.</p>`:`<p class="small mute" style="margin-top:14px">${esc(u.email)}</p>`}</div>
+  <div class="card"><h3>Resumo</h3>${mem?`<div class="grid" style="grid-template-columns:1fr 1fr">
+      <div><div class="stat" style="color:var(--cad)">${st.cad}</div><div class="stat-l">cadenas</div></div>
+      <div><div class="stat" style="color:#b08a00">${st.peg}</div><div class="stat-l">pegões</div></div></div>
+      <div style="margin-top:20px">${C.gradeBars(st.faixa,{of:st.total, max:Math.max(1,...st.faixa.map(f=>f.a+f.b))})}</div>
+      <div class="row" style="margin-top:20px"><a class="btn" href="analises.html">Ver minhas análises</a><a class="btn ghost" href="../picos/index.html">Abrir croquis</a></div>`
+    :`<p>As análises pessoais são exclusivas de associados, porque são alimentadas pelas marcações no croqui digital.</p><div class="row"><a class="btn" href="../associado/index.html">Como ser associado</a><a class="btn ghost" href="../picos/index.html">Croquis em PDF</a></div>`}</div>
+</div></div>`;
+const pen=document.getElementById('pen'), penm=document.getElementById('penm');
+pen.onclick=e=>{e.stopPropagation(); penm.hidden=!penm.hidden; pen.setAttribute('aria-expanded',!penm.hidden)};
+document.addEventListener('click',e=>{ if(!e.target.closest('.foto-ed')){ penm.hidden=true; pen.setAttribute('aria-expanded','false') } });
+document.getElementById('foto').addEventListener('change',e=>{const file=e.target.files[0]; if(!file) return;
+  const img=new Image(); img.onload=()=>{const S=256, s=Math.min(img.width,img.height), cv=document.createElement('canvas'); cv.width=cv.height=S;
+    cv.getContext('2d').drawImage(img,(img.width-s)/2,(img.height-s)/2,s,s,0,0,S,S); URL.revokeObjectURL(img.src);
+    try{ A.update({foto:cv.toDataURL('image/jpeg',.85)}); location.reload() }catch(err){ alert('Não foi possível salvar a foto neste navegador.') } };
+  img.onerror=()=>alert('Arquivo de imagem inválido.'); img.src=URL.createObjectURL(file)});
+const sf=document.getElementById('semfoto'); if(sf) sf.onclick=()=>{A.update({foto:''}); location.reload()};
+document.getElementById('sair').onclick=()=>{A.logout(); location.href='../index.html'};
+})();
+</script>
+</body>
+</html>

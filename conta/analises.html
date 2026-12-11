@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Minhas análises · AEP</title>
+<link rel="icon" href="../assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-root="../" data-page="conta">
+<main id="main"></main>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/site.js"></script>
+<script src="../assets/js/charts.js"></script>
+<script>
+(async function(){
+const A=AEP_AUTH, D=AEP_DATA, {esc}=AEP_UTIL, C=AEP_CHARTS, m=document.getElementById('main');
+const u=A.current();
+if(!u){ location.replace('login.html?next=conta/analises.html'); return }
+const head=`<section class="page-h"><div class="wrap"><div class="crumbs"><a href="perfil.html">Perfil</a> › Minhas análises</div><h1>Minhas análises</h1>
+  <p class="mute" style="margin:0">${esc(u.nome)}${A.isMember(u)?' · Associado AEP nº '+esc(u.aep):''}</p></div></section>`;
+if(!A.isMember(u)){ m.innerHTML=head+`<div class="section"><div class="wrap"><div class="notice">As análises pessoais são exclusivas de associados AEP. <a href="perfil.html">Informe seu número AEP</a> ou <a href="../associado/index.html">veja como se associar</a>.</div></div></div>`; return }
+const st=await C.userStats(u), tot=st.total.reduce((a,b)=>a+b,0), env=st.cad+st.peg;
+const picoOf=id=>D.picos.find(p=>p.id===id);
+const porPico=D.picos.map(p=>{const ss=st.setores.filter(x=>x.s.pico===p.id);return {p,c:ss.reduce((a,x)=>a+x.c,0),g:ss.reduce((a,x)=>a+x.p,0),n:ss.reduce((a,x)=>a+x.n,0)}}).filter(x=>x.n);
+m.innerHTML=head+`<div class="section"><div class="wrap">
+${env?'':`<div class="notice">Você ainda não marcou nenhuma linha. Abra um <a href="../picos/acesso/pep-boulders.html#croquis">croqui digital</a> e toque em <b>C</b> (cadena) ou <b>P</b> (pegão) nas linhas que enviou.</div>`}
+<div class="grid" style="margin-bottom:22px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
+  <div class="card"><div class="stat" style="color:var(--cad)">${st.cad}</div><div class="stat-l">cadenas</div></div>
+  <div class="card"><div class="stat" style="color:#b08a00">${st.peg}</div><div class="stat-l">pegões</div></div>
+  <div class="card"><div class="stat">${C.pct(env,tot)}%</div><div class="stat-l">das ${C.fmt(tot)} linhas com croqui</div></div>
+  <div class="card"><div class="stat">${st.setores.filter(x=>x.c+x.p).length}</div><div class="stat-l">setores com envios</div></div></div>
+<div class="grid two">
+  <div class="card"><h3>Por faixa de grau</h3><div class="legend" style="margin:6px 0 14px"><span><span class="sw" style="background:var(--cad)"></span>Cadena</span><span><span class="sw" style="background:var(--peg)"></span>Pegão</span><span class="mute">número = enviadas / total da faixa</span></div>
+    ${C.gradeBars(st.faixa,{of:st.total, max:Math.max(...st.total,1)})}</div>
+  <div class="card"><h3>Por pico</h3><table class="t"><thead><tr><th>Pico</th><th class="n">Cadenas</th><th class="n">Pegões</th><th class="n">Progresso</th></tr></thead><tbody>
+    ${porPico.map(x=>`<tr><td>${esc(x.p.sigla)}</td><td class="n">${x.c}</td><td class="n">${x.g}</td><td class="n">${C.pct(x.c+x.g,x.n)}%</td></tr>`).join('')}</tbody></table></div>
+  <div class="card"><h3>Por setor</h3><table class="t"><thead><tr><th>Setor</th><th class="n">Cad.</th><th class="n">Peg.</th><th class="n">Linhas</th></tr></thead><tbody>
+    ${st.setores.map(x=>`<tr><td><a href="../croquis/${x.s.id}/live.html">${esc(x.s.nome)}</a> <span class="small mute">${esc(picoOf(x.s.pico).sigla)}</span></td><td class="n">${x.c}</td><td class="n">${x.p}</td><td class="n">${x.n}</td></tr>`).join('')}</tbody></table></div>
+</div></div></div>`;
+})();
+</script>
+</body>
+</html>
