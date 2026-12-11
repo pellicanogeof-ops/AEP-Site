@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Análises · Picos · AEP</title>
+<link rel="icon" href="../../assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body data-root="../../" data-page="picos-analises">
+<main id="main">
+<section class="page-h"><div class="wrap"><div class="crumbs"><a href="../index.html">Picos</a> › Análises</div>
+  <h1>Análises</h1><p class="mute" style="margin:0;max-width:720px">Usuários do site e cadenas registradas pelos associados nos croquis digitais.</p></div></section>
+<div class="section"><div class="wrap">
+  <div class="notice warn" id="aviso"><b>Pré-visualização.</b> Os números somam <b>dados de exemplo</b> com os registros feitos neste navegador. Com um servidor, mostrarão os dados reais de todos os usuários.
+    <label style="display:flex;gap:8px;align-items:center;margin-top:8px;font-weight:600"><input type="checkbox" id="ex" checked style="width:20px;height:20px"> Incluir dados de exemplo</label></div>
+
+  <h2 id="usuarios">Número de associados x não associados</h2>
+  <div class="grid two" style="margin-top:14px">
+    <div class="card"><div class="grid" style="grid-template-columns:1fr 1fr 1fr">
+      <div><div class="stat" id="nA">0</div><div class="stat-l"><span class="sw" style="background:var(--brand)"></span>Associados</div></div>
+      <div><div class="stat" id="nN">0</div><div class="stat-l"><span class="sw" style="background:#9aa59e"></span>Não associados</div></div>
+      <div><div class="stat" id="nP">0%</div><div class="stat-l">são associados</div></div></div>
+      <div class="bar" id="uBar" style="height:22px;margin-top:22px"></div>
+      <p class="small mute" style="margin:10px 0 0">Não associado = entrou só com e-mail.</p></div>
+    <div class="card"><h3>Detalhe</h3><table class="t"><thead><tr><th>Origem</th><th class="n">Associados</th><th class="n">Não assoc.</th></tr></thead><tbody id="uTab"></tbody></table></div>
+  </div>
+
+  <h2 id="cadenas" style="margin-top:48px">Registro de cadenas por pico</h2>
+  <nav class="tabs" id="ptabs" aria-label="Escolher pico" style="margin-top:14px"></nav>
+  <div id="pico"></div>
+</div></div>
+</main>
+<script src="../../assets/js/data.js"></script>
+<script src="../../assets/js/site.js"></script>
+<script src="../../assets/js/charts.js"></script>
+<script>
+(async function(){
+const D=AEP_DATA, A=AEP_AUTH, C=AEP_CHARTS, {esc,band}=AEP_UTIL;
+let cur = (location.hash.match(/pico=(\w+)/)||[])[1] || 'pep';
+const users = Object.values(A.users());
+const locA = users.filter(u=>A.isMember(u)).length, locN = users.length-locA;
+
+/* cadenas reais deste navegador, por pico */
+const local = {};
+for(const p of D.picos) local[p.id]={ total:0, peg:0, porFaixa:D.grades.map(()=>0), escaladores:0, meses:{} };
+for(const u of users.filter(u=>A.isMember(u))){
+  const seen=new Set();
+  for(const s of D.sectors){
+    const S=AEP_SENDS.forUser(u,s); if(!Object.keys(S).length) continue;
+    let cq; try{cq=await AEP_SENDS.croqui(s)}catch(e){continue}
+    for(const [id,v] of Object.entries(S)){const pr=cq.byId[id]; if(!pr) continue; const L=local[s.pico];
+      if(v.s==='cadena'){L.total++; const B=band(pr.grade); if(B) L.porFaixa[B.k]++; const m=(v.at||'').slice(5,7); if(m) L.meses[+m]=(L.meses[+m]||0)+1} else L.peg++;
+      seen.add(s.pico)}
+  }
+  seen.forEach(p=>local[p].escaladores++);
+}
+const MES=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+
+function draw(){
+  const ex=document.getElementById('ex').checked, E=D.exemplo;
+  const a=(ex?E.usuarios.associados:0)+locA, n=(ex?E.usuarios.naoAssociados:0)+locN;
+  document.getElementById('nA').textContent=C.fmt(a); document.getElementById('nN').textContent=C.fmt(n);
+  document.getElementById('nP').textContent=C.pct(a,a+n)+'%';
+  document.getElementById('uBar').innerHTML=a+n?`<i style="width:${a/(a+n)*100}%;background:var(--brand)" data-tip="Associados: ${C.fmt(a)}"></i><i style="width:${n/(a+n)*100}%;background:#9aa59e" data-tip="Não associados: ${C.fmt(n)}"></i>`:'';
+  document.getElementById('uTab').innerHTML=(ex?`<tr><td>Dados de exemplo</td><td class="n">${E.usuarios.associados}</td><td class="n">${E.usuarios.naoAssociados}</td></tr>`:'')+
+    `<tr><td>Cadastros neste navegador</td><td class="n">${locA}</td><td class="n">${locN}</td></tr><tr><th>Total</th><th class="n">${a}</th><th class="n">${n}</th></tr>`;
+
+  document.getElementById('ptabs').innerHTML=D.picos.map(p=>`<button aria-pressed="${p.id===cur}" data-p="${p.id}">${esc(p.sigla)}</button>`).join('');
+  const p=D.picos.find(x=>x.id===cur), L=local[cur], S=ex?E.cadenasPorPico[cur]:null;
+  const total=(S?S.total:0)+L.total, esc_=(S?S.escaladores:0)+L.escaladores;
+  const faixa=D.grades.map((g,i)=>({a:(S?S.porFaixa[i]:0)+L.porFaixa[i]}));
+  const hasSectors=D.sectors.some(s=>s.pico===cur);
+  if(!total){
+    document.getElementById('pico').innerHTML=`<div class="placeholder" style="min-height:220px;display:grid;place-items:center;text-align:center"><div><h3>Sem registros em ${esc(p.nome)}</h3><p>${hasSectors?'Nenhuma cadena marcada ainda. Associados registram cadenas no croqui digital.':'O croqui digital deste pico está em preparação; os registros começam quando ele for publicado.'}</p></div></div>`;
+    return;
+  }
+  const mesesIdx=[6,7,8,9,10,11];
+  const mens=mesesIdx.map((m,i)=>((ex&&E.mensal[cur])?E.mensal[cur][i]:0)+(L.meses[m+1]||0));
+  document.getElementById('pico').innerHTML=`<div class="grid two">
+    <div class="card"><h3>${esc(p.nome)}</h3><div class="grid" style="grid-template-columns:1fr 1fr 1fr;margin:8px 0 20px">
+      <div><div class="stat">${C.fmt(total)}</div><div class="stat-l">cadenas</div></div>
+      <div><div class="stat">${C.fmt(esc_)}</div><div class="stat-l">escaladores</div></div>
+      <div><div class="stat">${C.fmt(L.peg)}</div><div class="stat-l">pegões (navegador)</div></div></div>
+      <h4 class="mute" style="font-size:14px;text-transform:uppercase;letter-spacing:.05em">Cadenas por faixa de grau</h4>
+      ${C.gradeBars(faixa,{solid:true})}</div>
+    <div class="card"><h3>Cadenas por mês</h3><p class="small mute">Últimos 6 meses</p>${C.columns(mesesIdx.map(m=>MES[m]),mens,'var(--brand)',' cadenas')}
+      <table class="t" style="margin-top:18px"><thead><tr><th>Faixa</th><th class="n">Cadenas</th><th class="n">%</th></tr></thead><tbody>
+      ${D.grades.map((g,i)=>`<tr><td><span class="sw" style="background:${g.c}"></span>${g.l}</td><td class="n">${C.fmt(faixa[i].a)}</td><td class="n">${C.pct(faixa[i].a,total)}%</td></tr>`).join('')}</tbody></table></div></div>`;
+}
+document.getElementById('ex').addEventListener('change',draw);
+document.getElementById('ptabs').addEventListener('click',e=>{const b=e.target.closest('button[data-p]'); if(!b) return; cur=b.dataset.p; history.replaceState(null,'','#cadenas&pico='+cur); draw()});
+draw();
+if(location.hash.startsWith('#cadenas')) document.getElementById('cadenas').scrollIntoView();
+})();
+</script>
+</body>
+</html>

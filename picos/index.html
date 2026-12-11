@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Picos · AEP</title>
+<link rel="icon" href="../assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-root="../" data-page="picos">
+<main id="main">
+<section class="page-h"><div class="wrap"><div class="crumbs">Picos</div><h1>Picos</h1><p class="mute" style="margin:0;max-width:720px">Escolha um pico: na mesma página estão as orientações e o acesso (com o mapa) e, logo abaixo, os croquis.</p></div></section>
+<div class="section"><div class="wrap" id="lista"></div></div>
+</main>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/site.js"></script>
+<script>
+{const D=AEP_DATA,e=AEP_UTIL.esc,A=AEP_AREAS;
+const card=a=>{const ss=A.secsOf(a);
+  return `<div class="card sector"><div class="thumb" style="background-image:url('../${a.foto}')"></div>
+  <div><span class="tag dark">${e(a.aba)}</span><h3 style="margin-top:10px">${e(a.parent?a.parent.nome+' · '+a.nome:a.nome)}</h3><p class="small mute">${e(a.resumo)}</p></div>
+  <div class="acts"><a class="btn" href="acesso/${a.id}.html">Abrir pico</a><a class="btn ghost" href="acesso/${a.id}.html#croquis">Croquis${ss.length?' ('+ss.length+')':''}</a></div></div>`};
+/* agrupado por região (Marcelo, 11/12/2026): Cocalzinho, Chapada dos Veadeiros, Brasília, Unaí */
+document.getElementById('lista').innerHTML=D.regioes.map(r=>`<h2 style="margin:${r===D.regioes[0]?0:36}px 0 14px">${e(r.nome)}</h2><div class="grid">${r.areas.map(id=>A.list.find(a=>a.id===id)).filter(Boolean).map(card).join('')}</div>`).join('');}
+</script>
+</body>
+</html>
