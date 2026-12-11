@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Croqui Morro do Macaco</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* Croqui ao vivo, modelo único para escalada esportiva e boulder.
+   Botões de setor (ou bloco) no topo, foto/mapa à esquerda, lista à direita.
+   Tocar numa via destaca a via na foto; tocar na foto leva até a via na lista. */
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#111412);--card:light-dark(#fff,#1a1e1b);--ink:light-dark(#18211b,#e8ebe6);--mute:light-dark(#5b6660,#9aa59e);--line:light-dark(#e2e1db,#2c322e);--trail:light-dark(#2c6e8f,#6cb2d4);--earth:light-dark(#efe9dc,#1d211e);--hi:light-dark(#e8f2f7,#1b2a31);
+--g0:#f2c518;--g1:#2f9e4f;--g2:#2477c9;--g3:#d62828;--g4:#111;--g5:#8a8f8c;--cad:#2f9e4f;--peg:#f2c518;--top:0px}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,5vw,46px);font-weight:800}h2{font-size:clamp(22px,3vw,30px);font-weight:800}h3{font-size:18px;font-weight:700}
+.wrap{max-width:1320px;margin:0 auto}.mute{color:var(--mute)}.small{font-size:14px}
+a{color:var(--trail)}
+header.hd{padding:22px max(4vw,16px) 14px}
+.sub{margin:6px 0 0;color:var(--mute);font-size:17px}
+.prog{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-top:14px}
+.big{font:800 34px/1 Archivo,sans-serif}.big small{font-size:.5em}
+.bar{display:flex;height:12px;border-radius:6px;overflow:hidden;background:var(--line);flex:1 1 220px;max-width:420px}
+.bar i{display:block;height:100%;transition:width .4s}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;align-items:center}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:5px}
+details.bands{margin-top:8px;font-size:15px}details.bands summary{cursor:pointer;color:var(--trail);font-weight:600;min-height:32px}
+.rows{display:grid;gap:8px;max-width:620px;margin-top:6px}.row{display:grid;grid-template-columns:6.8em minmax(0,1fr) 4.2em;gap:10px;align-items:center}
+.row .n{text-align:right;font-variant-numeric:tabular-nums}
+.chip{display:inline-flex;align-items:center;justify-content:center;border-radius:6px;padding:1px 7px;font:700 13px Archivo,sans-serif;white-space:nowrap}
+.tools{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(4vw,16px) 6px}
+.tools .wrap{display:grid;gap:8px}
+.l1{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+input[type=search]{font:inherit;font-size:16px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);flex:1 1 220px;min-height:42px}
+.secs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:thin;padding-bottom:4px;scroll-snap-type:x proximity}
+.sb{flex:none;scroll-snap-align:start;font:600 15px "Source Sans 3",sans-serif;min-height:42px;padding:0 14px;border-radius:21px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.sb .c{font:700 12px Archivo,sans-serif;background:var(--earth);color:var(--mute);border-radius:10px;padding:1px 7px}
+.sb[aria-current=true]{background:#22481a;border-color:#22481a;color:#fff}.sb[aria-current=true] .c{background:rgba(255,255,255,.2);color:#fff}
+.sb.none{opacity:.4}
+.f{font:600 14px "Source Sans 3",sans-serif;min-height:36px;padding:0 12px;border-radius:18px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.f[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.fl{display:flex;flex-wrap:wrap;gap:6px}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--trail);outline-offset:2px}
+main{padding:18px max(4vw,16px) 40px}
+.split{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:26px;align-items:start}
+.mapcol{position:sticky;top:calc(var(--top) + 12px)}
+.ftabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:thin;padding-bottom:6px}
+.ft{flex:none;font:600 14px "Source Sans 3",sans-serif;min-height:34px;padding:0 12px;border-radius:17px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;white-space:nowrap}
+.ft[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ft .c{font-size:12px;opacity:.75;margin-left:4px}
+.mapbox{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;position:relative}
+.mapbox svg{display:block;width:100%;height:auto;max-height:calc(100vh - var(--top) - 130px)}
+.zb{position:absolute;right:8px;bottom:8px;min-width:40px;min-height:40px;border-radius:20px;border:0;background:rgba(24,33,27,.82);color:#fff;font:700 18px Archivo,sans-serif;cursor:zoom-in}
+.maphint{font-size:14px;color:var(--mute);margin:8px 2px 0}
+.mk{cursor:pointer;transition:opacity .2s}.mk .hit{fill:transparent}
+.mk:hover .hit{fill:rgba(44,110,143,.18)}
+.ln{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.hp{fill:none;stroke:transparent;pointer-events:stroke}
+svg.act .mk:not(.on){opacity:.28}
+.lb text{font:800 15px Archivo,sans-serif;text-anchor:middle}
+.dim{fill:rgba(255,255,255,.62);pointer-events:none}
+.ring{fill:none;pointer-events:none}
+.pulse{animation:pl 1.3s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pl{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(1.9)}}
+@media(prefers-reduced-motion:reduce){.pulse{animation:none;opacity:0}.bar i{transition:none}}
+.where{margin-top:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 10px}
+.where h3{font-size:14px;color:var(--mute);font-weight:600;margin:0 0 4px}
+.where svg{display:block;width:100%;height:auto;max-height:200px}
+.extra{margin-top:14px;display:grid;gap:12px}
+.extra figure,.ov figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.extra img{display:block;width:100%;height:auto}.extra figcaption,.ov figcaption{padding:8px 12px;font-size:14px;color:var(--mute)}
+.sech{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+.secnote{margin:6px 0 14px;color:var(--mute);max-width:70ch}
+ul.pr{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.p{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:9px 14px;border-top:1px solid var(--line);cursor:pointer;scroll-margin-top:calc(var(--top) + 20px);transition:background .2s}
+.p:first-child{border-top:0}.p:hover{background:var(--hi)}
+.p.on{background:var(--hi);box-shadow:inset 4px 0 0 var(--trail)}
+.p.flash{animation:fl 1.2s}@keyframes fl{0%,40%{background:#cfe6f1}}
+.dot{min-width:30px;height:30px;padding:0 6px;border-radius:15px;display:grid;place-items:center;font:800 14px Archivo,sans-serif}
+.dot.off{background:transparent!important;color:var(--ink)!important}
+.p .nm{font-weight:600;line-height:1.25}
+.p .nt{font-size:13px;color:var(--mute);font-weight:400;display:block;line-height:1.35;margin-top:2px}
+.p .nomap{font-size:12px;color:var(--mute);font-style:italic;display:block}
+.tagx{display:inline-block;font-size:12px;font-weight:600;border:1px solid var(--line);border-radius:6px;padding:0 6px;margin-left:4px;color:var(--mute)}
+.ck{width:44px;height:44px;border-radius:50%;border:2.5px solid var(--mute);background:transparent;color:var(--ink);font:800 16px Archivo,sans-serif;cursor:pointer;padding:0;flex:none;display:grid;place-items:center}
+.ck[data-s=cadena]{background:var(--cad);border-color:var(--cad);color:#fff}
+.ck[data-s=pegao]{background:var(--peg);border-color:var(--peg);color:#1b1b00}
+.empty{padding:26px;text-align:center;color:var(--mute);background:var(--card);border:1px dashed var(--line);border-radius:14px}
+.ov{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px;align-items:start}
+.ov.one{grid-template-columns:minmax(0,1fr)}
+.ovl{position:sticky;top:calc(var(--top) + 12px);display:grid;gap:12px}
+.ov figure img{display:block;width:100%;height:auto;max-height:calc(100vh - var(--top) - 80px);object-fit:contain;background:#fff}
+.ov figure svg{display:block;width:100%;height:auto}
+.ovx{display:grid;grid-template-columns:1fr 1fr;gap:10px}.ovx img{max-height:none!important}
+.ovm{cursor:pointer}.ovm text{font:800 17px Archivo,sans-serif;fill:var(--ink)}
+.ovm.cur .b{fill:#22481a;stroke:#22481a}.ovm.cur text{fill:#fff}
+.ovm:hover .b{stroke:var(--trail)}
+.cards{display:grid;gap:10px}
+.ov.one .cards{grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
+.sc{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;text-align:left;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font:inherit;align-content:start}
+.sc:hover{border-color:var(--trail)}.sc h3{font-size:17px}.sc .mini{grid-column:1/-1;display:flex;height:8px;border-radius:4px;overflow:hidden;background:var(--line)}
+.sc .mini i{display:block;height:100%}
+.sc .nt{grid-column:1/-1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.res h3{margin:18px 0 8px}
+section.info{background:var(--earth);padding:28px max(4vw,16px)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:26px}
+.notes li{margin:6px 0}
+dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh}
+dialog::backdrop{background:rgba(0,0,0,.85)}
+#dlgi img,#dlgi svg{max-width:96vw;max-height:88vh;width:auto;height:auto;display:block;margin:auto;background:#fff}
+#dlgi svg{width:96vw;height:88vh}
+dialog button{position:fixed;top:12px;right:12px;min-width:44px;min-height:44px;border-radius:22px;border:0;font:700 20px Archivo,sans-serif;cursor:pointer}
+@media(max-width:860px){
+  .split,.ov{grid-template-columns:minmax(0,1fr)}
+  .mapcol{top:var(--top);z-index:10;background:var(--bg);padding-bottom:6px}
+  .mapbox svg{max-height:38vh}
+  .where,.extra{display:none}
+  .l1{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.l1::-webkit-scrollbar{display:none}
+  input[type=search]{flex:0 0 min(62vw,240px)}.fl{flex-wrap:nowrap;flex:none}.f{white-space:nowrap;flex:none}
+  header.hd{padding-top:14px}
+  .ovl{position:static}
+  .maphint{display:none}
+}
+@media print{.tools,.mapcol,.ovl{position:static}.ck{border-color:#000}}
+</style>
+</head>
+<body>
+<script src="../../assets/js/croqui-guard.js" data-mode="live" data-setor="macaco"></script>
+<header class="hd"><div class="wrap">
+  <h1 id="ttl">Morro do Macaco</h1>
+  <p class="sub"><span id="subt">Escalada esportiva entre Cocalzinho de Goiás e Pirenópolis (GO).</span> <span id="count">Carregando o croqui…</span></p>
+  <div class="prog" id="prog">
+    <div class="big"><span id="pct">0</span><small>%</small></div>
+    <div class="bar" id="allbar" role="img" aria-label="Progresso geral"></div>
+    <div class="legend"><span><span class="sw" style="background:var(--cad)"></span>Cadena (C)</span><span><span class="sw" style="background:var(--peg)"></span>Pegão (P)</span><span class="small mute" id="tot"></span></div>
+  </div>
+  <details class="bands"><summary>Progresso por faixa de grau</summary><div class="rows" id="bands"></div></details>
+</div></header>
+<div class="tools" id="tools"><div class="wrap">
+  <div class="l1"><input type="search" id="q" placeholder="Buscar" aria-label="Buscar" autocomplete="off"><div class="fl" id="fl"></div></div>
+  <nav class="secs" id="secs" aria-label="Setores"></nav>
+</div></div>
+<main id="view" class="wrap"></main>
+<section class="info"><div class="wrap cols" id="info"><div>
+    <h2 style="font-size:26px">Como chegar</h2>
+    <ul class="notes">
+      <li>O acesso é pela casa do Seu Erino e da Dona Antônia (-15.777736, -48.939351), na estrada de terra entre Cocalzinho (uns 16 km pela BR-070, sem entrar no Parque dos Pireneus, cruzando três rios) e Pirenópolis (saída para Goianésia, 12 km, depois as placas da Fazenda Portal do Lázaro). Estacione em frente à casa sem trancar a entrada.</li>
+      <li>Trilha de uns 1500 m (cerca de 50 min), marcada com totens e fitas: primeiro colchete (30 m), primeiro córrego (200 m), segundo colchete (430 m), segundo córrego com pocinho (500 m), terceiro colchete com sombra (920 m), pântano (1020 m), bifurcações em 1200 m (esquerda), 1300 m (direita) e 1500 m: em frente para o Primeiro Andar, à direita para o Terceiro.</li>
+      <li>O proprietário do terreno de cima não quer escaladores por perto: use só o acesso indicado. Chegue cedo, nunca depois do pôr do sol, deixe os colchetes como encontrou e combine antes de pernoitar.</li>
+      <li>Acidente: Hospital Estadual Ernestina Lopes Jaime, Rua Pirineus, Setor Central, Pirenópolis, (62) 3331-3635.</li>
+    </ul>
+    <h2 style="font-size:26px;margin-top:22px">Cuidados</h2>
+    <ul class="notes">
+      <li>Quartzito com muitas pedras soltas: use capacete. Há vias com mais de 30 m e parada só no topo, que não dá para descer com corda de 60 m.</li>
+      <li>Muitas vias pedem costuras longas para o arraste. Atenção às quedas perto de platôs e a abelhas e marimbondos nas fendas.</li>
+      <li>Não escale vias com ninhos. Equipamentos deixados nas vias não estão abandonados: não retire.</li>
+      <li>Fique nas trilhas, leve todo o lixo e enterre as fezes longe das trilhas e rios.</li>
+    </ul>
+  </div>
+  <div>
+    <h2 style="font-size:26px">Notas da compilação</h2>
+    <ul class="notes">
+      <li>Fonte: <i>Guia de Escalada Esportiva Morro do Macaco</i>, 2ª edição (2018), da AEP. Só vias esportivas com proteção fixa; o Macaco também tem vias em móvel que o guia não cobre.</li>
+      <li>São vias esportivas com graduação brasileira, não boulders. Escala de cores usada aqui: 5 a 6+ amarelo, 7a a 7c verde, 8a a 8c azul, 9a a 9c vermelho, 10a ou mais preto, projeto cinza.</li>
+      <li>As linhas foram copiadas do traçado do próprio guia e redesenhadas na cor do grau da linha completa. O número na base é o do índice de cada andar.</li>
+      <li>Vias com partes (primeira parte, segunda parte, finais) têm uma linha na foto e uma entrada por parte na lista, cada uma com seu grau e seu círculo.</li>
+      <li>No Segundo Andar, as páginas de detalhe do guia numeram as vias de 07 em diante um número abaixo do índice (ex.: Forasteiro xamã aparece como 07, mas é a 08 no índice e no panorama). Aqui vale a numeração do índice.</li>
+      <li>Proteções "10 + 2" = 10 chapas mais parada dupla; "+ 1" = parada simples.</li>
+    </ul>
+  </div></div></section>
+<dialog id="dlg"><button id="dlgx" aria-label="Fechar">×</button><div id="dlgi"></div></dialog>
+
+<script>
+{
+const CFG={"lk":"croqui-macaco-sends-v1"};
+const LIVE=true;
+const SPORT=[{k:0,lo:0,hi:69,hex:'#f2c518',fg:'#1b1b00',l:'até 6+'},{k:1,lo:70,hi:79,hex:'#2f9e4f',fg:'#fff',l:'7a–7c'},{k:2,lo:80,hi:89,hex:'#2477c9',fg:'#fff',l:'8a–8c'},{k:3,lo:90,hi:99,hex:'#d62828',fg:'#fff',l:'9a–9c'},{k:4,lo:100,hi:998,hex:'#111111',fg:'#fff',l:'10a+'},{k:5,lo:999,hi:999,hex:'#8a8f8c',fg:'#fff',l:'Projeto / s.i.'}];
+const BOULD=[{k:0,lo:0,hi:2,hex:'#f2c518',fg:'#1b1b00',l:'V0–V2'},{k:1,lo:3,hi:5,hex:'#2f9e4f',fg:'#fff',l:'V3–V5'},{k:2,lo:6,hi:8,hex:'#2477c9',fg:'#fff',l:'V6–V8'},{k:3,lo:9,hi:11,hex:'#d62828',fg:'#fff',l:'V9–V11'},{k:4,lo:12,hi:99,hex:'#111111',fg:'#fff',l:'V12+'}];
+[...SPORT,...BOULD].forEach(B=>B.c=`var(--g${B.k})`);SPORT[5].c='var(--g5)';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s??'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const gk=g=>{g=String(g??'').trim();if(/proj/i.test(g))return 999;const m=g.split(/[\/\s]/)[0].match(/^(\d+)([abc]?)(\+?)$/i);if(!m)return 999;return +m[1]*10+({'':0,a:1,b:2,c:3}[m[2].toLowerCase()])+(m[3]?5:0)};
+let KIND='s',BANDS=SPORT;
+const band=g=>{if(KIND==='b'){const n=parseInt(String(g).replace(/^V/i,''),10)||0;return BANDS.find(b=>n>=b.lo&&n<=b.hi)||BANDS[0]}const n=gk(g);return BANDS.find(b=>n>=b.lo&&n<=b.hi)||BANDS[5]};
+const LK=(window.AEP_LK_PREFIX||'')+CFG.lk;
+let RAW=null,M=null,SECS=[],S={},cur='',face=0,act=null,filt=new Set(),todo=false,q='';
+try{S=JSON.parse(localStorage.getItem(LK)||'{}')||{}}catch(e){S={}}
+const saveLocal=()=>{try{localStorage.setItem(LK,JSON.stringify(S))}catch(e){}};
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const $=id=>document.getElementById(id);
+const UNIT=()=>KIND==='b'?'linhas':'vias';
+const allP=()=>SECS.flatMap(s=>s.routes);
+const sec=id=>SECS.find(s=>s.id===id);
+const route=(s,id)=>s&&s.routes.find(p=>p.id===id);
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth';
+
+/* Junta os dois formatos de croqui.json (esportiva por setor e boulder por bloco) num só: setores com fotos e vias marcadas */
+function build(d,m){
+  if(d.blocks){KIND='b';BANDS=BOULD;
+    const out=d.blocks.map(b=>({id:b.id,num:b.number,name:b.name,label:new RegExp('^(bloco|pedra|setor)\\s*'+b.number+'\\b','i').test(b.name)?b.name:`${b.number} · ${b.name}`,note:b.note||'',pos:b.map||null,
+      faces:b.faces.map((f,i)=>({image:f.image,w:f.w,h:f.h,vb:f.vb||[0,0,f.w,f.h],cap:b.faces.length>1?`Foto ${i+1}`:'Foto',page:f.sourcePage})),
+      routes:b.problems.map(p=>({...p,marks:(p.lines||[]).map(L=>({face:L.face||0,d:L.d,fill:L.fill,start:L.start}))}))}));
+    (d.groups||[]).forEach(g=>out.push({id:g.id,name:g.name,label:'? · '+g.name,note:g.desc||'',group:true,faces:[],routes:g.problems.map(p=>({...p,marks:[]}))}));
+    return out}
+  KIND='s';BANDS=SPORT;
+  return d.sectors.map(s=>{const faces=[],idx={};
+    const add=(f,cap)=>{if(!f||!f.image)return -1;if(idx[f.image]==null){idx[f.image]=faces.length;faces.push({image:f.image,w:f.w,h:f.h,vb:f.vb||[0,0,f.w,f.h],cap,page:f.sourcePage})}return idx[f.image]};
+    if(s.panorama)add(s.panorama,'Mapa do setor');
+    const mp=(m&&m.sectors&&m.sectors[s.id])||{},pts=mp.pts||{},paths=mp.paths||{},pl=(s.panorama&&s.panorama.lines)||{};
+    const routes=[];let fc=0;
+    s.blocks.forEach(b=>{const fi=b.faces.map(f=>{const had=idx[f.image]!=null;const i=add(f,'');if(!had)faces[i].cap='Foto '+(++fc);return i});
+      b.problems.forEach(p=>{const n=String(p.n),mk=[];
+        if(pts[n])mk.push({face:0,pt:pts[n]});
+        if(paths[n])mk.push({face:0,d:paths[n]});
+        if(pl[n]&&pl[n].d)mk.push({face:0,d:pl[n].d,start:pl[n].start});
+        (p.lines||[]).forEach(L=>{const g=fi[L.face||0];if(g!=null&&g>=0&&L.d)mk.push({face:g,d:L.d,start:L.start,fill:L.fill})});
+        routes.push({...p,marks:mk})})});
+    /* marcas em outras fotos do setor: mapa.json sectors[id].img[arquivo].pts / paths */
+    Object.entries(mp.img||{}).forEach(([im,o])=>{const fi=idx[im];if(fi==null)return;
+      routes.forEach(p=>{const n=String(p.n);if(o.pts&&o.pts[n])p.marks.push({face:fi,pt:o.pts[n]});if(o.paths&&o.paths[n])p.marks.push({face:fi,d:o.paths[n]})})});
+    return {id:s.id,name:s.name,label:s.name,note:s.note||'',faces,routes}});
+}
+/* busca: nome, número, grau, conquistador, descrição (sem acento); número puro = número exato da via */
+const match=(p,s)=>{const B=band(p.grade);
+  if(filt.size&&!filt.has(String(B.k)))return false;
+  if(todo&&S[p.id])return false;
+  if(!q)return true;
+  if(/^\d+$/.test(q))return String(p.n)===q;
+  return norm([p.name,p.part,p.grade,p.gl,p.fa,p.note,p.bolts,p.desc,(p.aka||[]).join(' '),s.name].join(' ')).includes(q)};
+const visible=s=>s.routes.filter(p=>match(p,s));
+const filtering=()=>!!(q||filt.size||todo);
+
+function drawStats(){
+  const ps=allP(),n=ps.length,c=ps.filter(p=>S[p.id]?.s==='cadena').length,y=ps.filter(p=>S[p.id]?.s==='pegao').length;
+  $('pct').textContent=n?Math.round((c+y)/n*100):0;
+  $('tot').textContent=`${c+y} de ${n} ${UNIT()}: ${c} cadena, ${y} pegão`;
+  $('allbar').innerHTML=`<i style="width:${c/n*100}%;background:var(--cad)"></i><i style="width:${y/n*100}%;background:var(--peg)"></i>`;
+  $('bands').innerHTML=BANDS.map(B=>{const bp=ps.filter(p=>band(p.grade)===B),t=bp.length;if(!t)return '';
+    const bc=bp.filter(p=>S[p.id]?.s==='cadena').length,by=bp.filter(p=>S[p.id]?.s==='pegao').length;
+    return `<div class="row"><span class="chip" style="background:${B.c};color:${B.fg}">${B.l}</span><div class="bar"><i style="width:${bc/t*100}%;background:var(--cad)"></i><i style="width:${by/t*100}%;background:var(--peg)"></i></div><span class="n">${bc+by}/${t}</span></div>`}).join('');
+}
+function drawSecs(){
+  const f=filtering();
+  $('secs').innerHTML=`<button class="sb" data-s="" aria-current="${cur===''}">${KIND==='b'?'Mapa geral':'Mapa geral'}</button>`+SECS.map(s=>{const v=visible(s).length,t=s.routes.length;
+    return `<button class="sb${f&&!v?' none':''}" data-s="${esc(s.id)}" aria-current="${cur===s.id}">${esc(s.label)} <span class="c">${f?v:t}</span></button>`}).join('');
+  $('secs').querySelector('[aria-current=true]')?.scrollIntoView({block:'nearest',inline:'nearest'});
+}
+const LBL={'':'não marcada',cadena:'cadena',pegao:'pegão'};
+function row(s,p){const B=band(p.grade),st=S[p.id]?.s||'',has=p.marks.length>0;
+  const bolts=p.bolts?(/^\d|^[x?]\+/i.test(p.bolts)?'Proteções: ':'')+p.bolts:'';
+  const info=[p.height,bolts,p.fa].filter(Boolean).map(esc).join(' · ');
+  const tags=[p.sds?'SDS':'',p.variant?'variante':'',p.unsure?'info incerta':''].filter(Boolean).map(t=>`<span class="tagx">${t}</span>`).join('');
+  return `<li class="p" data-p="${esc(p.id)}" data-s="${esc(s.id)}" tabindex="0">
+  <span class="dot${has?'':' off'}" style="background:${B.c};color:${B.fg};${has?'':`box-shadow:inset 0 0 0 2.5px ${B.hex}`}">${esc(p.n??'')}</span>
+  <span class="nm">${esc(p.name)}${p.part?` <span class="mute">· ${esc(p.part)}</span>`:''} <span class="chip" style="background:${B.c};color:${B.fg}">${esc(p.gl||p.grade)}</span>${tags}${info?`<span class="nt">${info}</span>`:''}${p.aka&&p.aka.length?`<span class="nt">Também chamada: ${esc(p.aka.join(', '))}</span>`:''}${p.desc?`<span class="nt">${esc(p.desc)}</span>`:''}${p.note?`<span class="nt">${esc(p.note)}</span>`:''}${p.video&&/^https:\/\//.test(p.video)?`<a class="nt" href="${esc(p.video)}" target="_blank" rel="noopener">Ver vídeo</a>`:''}${has||!s.faces.length?'':`<span class="nomap">sem marca na foto</span>`}</span>
+  ${LIVE?`<button class="ck" data-s="${st}" aria-label="${esc(p.name)}: ${LBL[st]}. Toque para mudar." title="Toque: cadena (C), pegão (P), limpar">${st==='cadena'?'C':st==='pegao'?'P':''}</button>`:''}</li>`}
+/* foto ou mapa com as vias marcadas */
+const kOf=f=>{const [,,W,H]=f.vb;return KIND==='b'?Math.max(W,H)/520:W/1100};
+function faceSvg(s,fi){const f=s.faces[fi];if(!f)return '';const [x0,y0,W,H]=f.vb,k=kOf(f);
+  const g=s.routes.flatMap(p=>p.marks.filter(m=>m.face===fi).map(m=>{const B=band(p.grade),o=B.k===4&&KIND==='b'?'#fff':'#000';let h='';
+    if(m.fill)h+=`<path d="${esc(m.fill)}" style="fill:${B.hex};fill-opacity:.4;stroke:${o};stroke-width:${k}"/>`;
+    if(m.d)h+=`<path class="ln" d="${esc(m.d)}" style="stroke:${o};stroke-width:${10*k};opacity:.5"/><path class="ln" d="${esc(m.d)}" style="stroke:${B.hex};stroke-width:${6*k}"/><path class="hp" d="${esc(m.d)}" style="stroke-width:${34*k}"/>`;
+    if(m.d&&m.start){const lab=KIND==='b'?`${p.n}`:`${p.n}`,wd=KIND==='b'?32+String(p.grade).length*8.5:26+String(p.n).length*7;
+      h+=`<g class="lb" transform="translate(${m.start[0]},${m.start[1]}) scale(${k})"><rect x="-13" y="-13" height="26" rx="13" width="${wd}" style="fill:${B.hex};stroke:${o};stroke-width:1.5"/><text x="${KIND==='b'?0:wd/2-13}" dy="5" style="fill:${B.fg}">${esc(lab)}</text>${KIND==='b'?`<text x="12" dy="5" style="fill:${B.fg};text-anchor:start;font-size:13px">${esc(p.grade)}</text>`:''}</g>`}
+    if(m.pt)h+=`<circle class="hit" cx="${m.pt[0]}" cy="${m.pt[1]}" r="${30*k}"/>`;
+    return `<g class="mk" data-p="${esc(p.id)}">${h}</g>`})).join('');
+  return `<svg id="msvg" viewBox="${f.vb.join(' ')}" role="img" aria-label="${esc(s.name)}: ${esc(f.cap||'foto')}, com as ${UNIT()} marcadas"><image href="${esc(f.image)}" x="${x0}" y="${y0}" width="${W}" height="${H}" preserveAspectRatio="none"/><g id="dim"></g>${g}<g id="hl"></g></svg>`}
+function drawHl(){const svg=$('msvg'),g=$('hl'),dm=$('dim');if(!g)return;const s=sec(cur),p=route(s,act),f=s&&s.faces[face];
+  svg.classList.toggle('act',!!p);svg.querySelectorAll('.mk').forEach(e=>e.classList.toggle('on',!!p&&e.dataset.p===p.id));
+  const ms=p?p.marks.filter(m=>m.face===face):[];if(!ms.length){g.innerHTML='';dm.innerHTML='';svg.classList.remove('act');return}
+  const [x0,y0,W,H]=f.vb,k=kOf(f),B=band(p.grade),col=B.hex,px=W/((svg.getBoundingClientRect().width)||W);
+  dm.innerHTML=`<defs><mask id="mh"><rect x="${x0}" y="${y0}" width="${W}" height="${H}" fill="#fff"/>${ms.map(m=>m.pt?`<circle cx="${m.pt[0]}" cy="${m.pt[1]}" r="${36*k}" fill="#000"/>`:(m.fill?`<path d="${m.fill}" fill="#000"/>`:'')+(m.d?`<path d="${m.d}" stroke="#000" stroke-width="${44*k}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`:'')).join('')}</mask></defs><rect class="dim" x="${x0}" y="${y0}" width="${W}" height="${H}" mask="url(#mh)"/>`;
+  let h='';let ax=null,ay=null;
+  ms.forEach(m=>{if(m.pt){const [x,y]=m.pt;ax=ax??x;ay=ay??y;
+      h+=`<circle class="ring pulse" cx="${x}" cy="${y}" r="${32*k}" style="stroke:${col};stroke-width:${Math.max(6*k,3*px)}"/><circle class="ring" cx="${x}" cy="${y}" r="${33*k}" style="stroke:#fff;stroke-width:${Math.max(11*k,6*px)}"/><circle class="ring" cx="${x}" cy="${y}" r="${33*k}" style="stroke:${col};stroke-width:${Math.max(7*k,3.5*px)}"/>`}
+    if(m.d){h+=`<path class="ln" d="${m.d}" style="stroke:#fff;stroke-width:${Math.max(15*k,7*px)}"/><path class="ln" d="${m.d}" style="stroke:${col};stroke-width:${Math.max(9*k,4*px)}"/>`;if(m.start&&ax==null){ax=m.start[0];ay=m.start[1]}}});
+  h+=[...svg.querySelectorAll(`.mk[data-p="${CSS.escape(p.id)}"] .lb`)].filter(e=>e.closest('svg')===svg&&!e.closest('#hl')).map(e=>e.outerHTML).join('');
+  if(ax!=null){const lab=`${p.n!=null?p.n+'. ':''}${p.name} · ${p.gl||p.grade}`,fs=15*px,tw=Math.min(lab.length*fs*.56+fs*1.4,W*.9),th=fs*1.9;
+    let tx=ax+42*k,ty=ay-th/2;if(tx+tw>x0+W-6)tx=ax-42*k-tw;if(tx<x0+6){tx=Math.max(x0+6,Math.min(x0+W-tw-6,ax-tw/2));ty=ay-th-44*k;if(ty<y0+6)ty=ay+44*k}ty=Math.max(y0+6,Math.min(y0+H-th-6,ty));
+    h+=`<g transform="translate(${tx},${ty})" style="pointer-events:none"><rect width="${tw}" height="${th}" rx="${fs*.45}" fill="#18211b" opacity=".92"/><text x="${fs*.7}" y="${th/2+fs*.36}" fill="#fff" style="font:700 ${fs}px Archivo,sans-serif">${esc(lab)}</text></g>`}
+  g.innerHTML=h;
+}
+function drawFace(){const s=sec(cur);if(!s||!s.faces.length)return;
+  $('ftabs')&&($('ftabs').innerHTML=s.faces.length>1?s.faces.map((f,i)=>{const n=s.routes.filter(p=>p.marks.some(m=>m.face===i)).length;return `<button class="ft" data-f="${i}" aria-pressed="${i===face}">${esc(f.cap||'Foto '+(i+1))}${n?`<span class="c">${n}</span>`:''}</button>`}).join(''):'');
+  $('mbox').innerHTML=faceSvg(s,face)+`<button class="zb" id="zb" aria-label="Ampliar a foto" title="Ampliar">⤢</button>`;
+  const f=s.faces[face];$('fcap').textContent=(f.page?`Guia, p. ${f.page}. `:'')+'Toque numa via da lista para ver onde ela fica, ou na foto para achar a via.';
+  $('ftabs')?.querySelector('[aria-pressed=true]')?.scrollIntoView({block:'nearest',inline:'nearest'});
+  drawHl()}
+function setAct(id,from){const s=sec(cur),p=route(s,id);act=p?p.id:null;
+  if(p&&p.marks.length&&!p.marks.some(m=>m.face===face)){face=p.marks[0].face;drawFace()}else drawHl();
+  document.querySelectorAll('.p').forEach(li=>li.classList.toggle('on',!!p&&li.dataset.p===p.id));
+  if(p){const want='#'+cur+(p.n!=null?'-'+p.n:'');if(location.hash!==want)history.replaceState(null,'',want)}
+  if(from==='map'&&p){const li=document.querySelector(`.p[data-p="${CSS.escape(p.id)}"]`);if(li){li.scrollIntoView({block:'center',behavior:RM});li.classList.remove('flash');void li.offsetWidth;li.classList.add('flash')}}
+}
+/* mapa esquemático (boulder): blocos no mapa com o progresso em anel */
+function ovSvg(here){const O=CFG.ov;if(!O)return '';const R=O.r||17,C=2*Math.PI*R;
+  return `<svg viewBox="${O.vb}" role="img" aria-label="${esc(O.label||'Mapa esquemático')}">${O.decor||''}${SECS.filter(s=>s.pos).map(s=>{const ps=s.routes,done=ps.filter(p=>S[p.id]).length,f=ps.length?done/ps.length:0;
+    return `<g class="ovm${s.id===here?' cur':''}" data-s="${esc(s.id)}" transform="translate(${s.pos.x},${s.pos.y})" role="link" tabindex="0" aria-label="${esc(s.name)}, ${done} de ${ps.length} enviadas"><circle class="b" r="${R}" fill="var(--card)" stroke="var(--line)" stroke-width="5"/><circle r="${R}" fill="none" stroke="var(--cad)" stroke-width="5" stroke-dasharray="${(f*C).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90)"/><text text-anchor="middle" dy="${R*.33}" style="font-size:${R*1.05}px">${esc(s.num)}</text></g>`}).join('')}${O.foot||''}</svg>`}
+function cardsHtml(){return SECS.map(s=>{const ps=s.routes,t=ps.length,c=ps.filter(p=>S[p.id]?.s==='cadena').length,y=ps.filter(p=>S[p.id]?.s==='pegao').length;
+  const gs=BANDS.map(B=>[B,ps.filter(p=>band(p.grade)===B).length]).filter(([,x])=>x);
+  return `<button class="sc" data-s="${esc(s.id)}"><h3>${esc(s.label)}</h3><span class="mute small">${t} ${UNIT()}${c+y?` · ${c+y} enviadas`:''}</span>${s.note?`<span class="small mute nt">${esc(s.note)}</span>`:''}<span class="mini" aria-label="${UNIT()} por faixa de grau">${gs.map(([B,x])=>`<i style="width:${x/t*100}%;background:${B.c}" title="${B.l}: ${x}"></i>`).join('')}</span></button>`}).join('')}
+function drawView(){
+  const v=$('view');
+  if(!cur){
+    if(filtering()){const groups=SECS.map(s=>[s,visible(s)]).filter(([,l])=>l.length);
+      v.innerHTML=`<div class="res"><h2>${groups.reduce((a,[,l])=>a+l.length,0)} ${UNIT()} encontradas</h2><p class="mute">Toque numa ${KIND==='b'?'linha':'via'} para abrir o ${KIND==='b'?'bloco':'setor'} e ver onde ela fica.</p>${groups.map(([s,l])=>`<h3>${esc(s.label)}</h3><ul class="pr">${l.map(p=>row(s,p)).join('')}</ul>`).join('')||'<div class="empty">Nada com esse filtro.</div>'}</div>`;return}
+    const o=M&&M.overview;let fig='';
+    if(KIND==='b'&&CFG.ov)fig=`<figure>${ovSvg('')}<figcaption>${esc(CFG.ov.note||'Toque num número para abrir o bloco.')}</figcaption></figure>`;
+    else if(o)fig=`<figure><button class="zoom" data-img="${esc(o.image)}" style="all:unset;cursor:zoom-in;display:block"><img src="${esc(o.image)}" alt="${esc(o.caption)}"></button><figcaption>${esc(o.caption)}</figcaption></figure>`+(o.extra&&o.extra.length?`<div class="ovx">${o.extra.map(e=>`<figure><button class="zoom" data-img="${esc(e.image)}" style="all:unset;cursor:zoom-in;display:block"><img src="${esc(e.image)}" alt="${esc(e.caption)}" loading="lazy"></button><figcaption>${esc(e.caption)}</figcaption></figure>`).join('')}</div>`:'');
+    const what=KIND==='b'?'Blocos':'Setores';
+    v.innerHTML=`<div class="ov${fig?'':' one'}">${fig?`<div class="ovl">${fig}</div>`:''}<div><h2>${what}</h2><p class="mute" style="margin:4px 0 12px">Escolha um ${KIND==='b'?'bloco':'setor'} para ver a foto e a lista. Toque numa ${KIND==='b'?'linha':'via'} para destacá-la na foto.</p><div class="cards">${cardsHtml()}</div></div></div>`;return}
+  const s=sec(cur),l=visible(s);if(face>=s.faces.length)face=0;
+  const list=`<div><div class="sech"><h2>${esc(s.label)}</h2><span class="mute">${s.routes.length} ${UNIT()}</span></div>${s.note?`<p class="secnote">${esc(s.note)}</p>`:'<div style="height:12px"></div>'}
+    ${l.length?`<ul class="pr">${l.map(p=>row(s,p)).join('')}</ul>`:'<div class="empty">Nada deste '+(KIND==='b'?'bloco':'setor')+' com esse filtro.</div>'}</div>`;
+  if(!s.faces.length){v.innerHTML=`<div>${list}${s.group?'<p class="mute small" style="margin-top:10px">Estas linhas ainda não têm foto nem posição no mapa. Dá para marcar cadena e pegão nelas também.</p>':''}</div>`;return}
+  v.innerHTML=`<div class="split"><div class="mapcol"><div class="ftabs" id="ftabs"></div><div class="mapbox" id="mbox"></div><p class="maphint" id="fcap"></p>
+    ${KIND==='b'&&CFG.ov&&s.pos?`<div class="where"><h3>Onde fica</h3>${ovSvg(s.id)}</div>`:''}</div>${list}</div>`;
+  drawFace();
+}
+function open(id,n){cur=id||'';act=null;const s1=sec(cur);face=0;if(s1&&s1.faces.length){const fm=s1.faces.findIndex((f,i)=>s1.routes.some(p=>p.marks.some(m=>m.face===i)));face=fm<0?0:fm}drawSecs();drawView();
+  if(location.hash!==(cur?'#'+cur:''))history.replaceState(null,'',cur?'#'+cur:location.pathname+location.search);
+  scrollTo({top:Math.min(scrollY,$('tools').offsetTop),behavior:'auto'});
+  if(n!=null){const s=sec(cur),p=s&&(s.routes.find(x=>x.id===n)||s.routes.find(x=>String(x.n)===String(n)));if(p)setTimeout(()=>setAct(p.id,'map'),60)}}
+function refresh(){drawStats();document.querySelectorAll('.p').forEach(li=>{const b=li.querySelector('.ck');if(!b)return;const st=S[li.dataset.p]?.s||'';b.dataset.s=st;b.textContent=st==='cadena'?'C':st==='pegao'?'P':'';b.setAttribute('aria-label',b.getAttribute('aria-label').replace(/: [^:]*\. Toque/,`: ${LBL[st]}. Toque`))});
+  document.querySelectorAll('.where').forEach(w=>{w.innerHTML='<h3>Onde fica</h3>'+ovSvg(cur)});
+  if(todo||!cur){drawSecs();drawView()}}
+function cycle(id){const prev=S[id]?.s||'',nx=prev===''?'cadena':prev==='cadena'?'pegao':'';
+  if(nx)S[id]={s:nx,at:today()};else delete S[id];saveLocal();refresh()}
+function applyFilter(){
+  q=norm($('q').value.trim());
+  if(cur&&filtering()&&(q||!visible(sec(cur)).length))cur='';
+  drawSecs();drawView()}
+function drawTools(){
+  $('q').placeholder=KIND==='b'?'Buscar linha, bloco, número ou grau':'Buscar via, número, grau ou conquistador';$('q').setAttribute('aria-label',$('q').placeholder);
+  $('secs').setAttribute('aria-label',KIND==='b'?'Blocos':'Setores');
+  $('fl').innerHTML=BANDS.filter(B=>allP().some(p=>band(p.grade)===B)).map(B=>`<button class="f" data-f="${B.k}" aria-pressed="false"><span class="sw" style="background:${B.c};margin:0"></span>${B.l}</button>`).join('')+(LIVE?`<button class="f" id="todo" aria-pressed="false">Só não enviadas</button>`:'')}
+const top=()=>{const b=document.querySelector('.aep-bar');const t=$('tools');document.documentElement.style.setProperty('--top',((b?b.offsetHeight:0)+t.offsetHeight)+'px');t.style.top=(b?b.offsetHeight:0)+'px'};
+document.addEventListener('click',e=>{
+  const t=e.target.closest('.ck');if(t){e.stopPropagation();cycle(t.closest('.p').dataset.p);return}
+  const sb=e.target.closest('.sb,.sc,.ovm');if(sb){open(sb.dataset.s);return}
+  const ft=e.target.closest('.ft');if(ft){face=+ft.dataset.f;drawFace();return}
+  const f=e.target.closest('.f');if(f){if(f.id==='todo'){todo=!todo;f.setAttribute('aria-pressed',todo)}else{const k=f.dataset.f;filt.has(k)?filt.delete(k):filt.add(k);f.setAttribute('aria-pressed',filt.has(k))}applyFilter();return}
+  if(e.target.closest('#zb')){const c=$('msvg').cloneNode(true);c.removeAttribute('id');c.querySelectorAll('[id]').forEach(x=>x.removeAttribute('id'));$('dlgi').replaceChildren(c);$('dlg').showModal();return}
+  const mk=e.target.closest('#msvg .mk');if(mk){setAct(act===mk.dataset.p?null:mk.dataset.p,'map');return}
+  const li=e.target.closest('.p');if(li&&!e.target.closest('a')){if(li.dataset.s!==cur){open(li.dataset.s,li.dataset.p);return}setAct(act===li.dataset.p?null:li.dataset.p,'list');return}
+  const z=e.target.closest('.zoom');if(z){const im=document.createElement('img');im.src=z.dataset.img;im.alt='';$('dlgi').replaceChildren(im);$('dlg').showModal();return}
+  if(e.target.id==='dlgx'||e.target.id==='dlg')$('dlg').close();
+});
+document.addEventListener('keydown',e=>{const li=e.target.closest?.('.p,.ovm');if(li&&(e.key==='Enter'||e.key===' ')&&!e.target.closest('.ck')){e.preventDefault();li.dispatchEvent(new MouseEvent('click',{bubbles:true}))}});
+if(matchMedia('(hover:hover)').matches){
+  document.addEventListener('pointerover',e=>{const li=e.target.closest?.('.p');if(li&&li.dataset.s===cur&&$('msvg')){const s=sec(cur),p=route(s,li.dataset.p);if(p&&p.marks.some(m=>m.face===face)){const keep=act;act=p.id;drawHl();act=keep;li._h=1}}});
+  document.addEventListener('pointerout',e=>{const li=e.target.closest?.('.p');if(li&&li._h&&!li.contains(e.relatedTarget)){li._h=0;drawHl()}});
+}
+$('q').addEventListener('input',applyFilter);
+addEventListener('resize',()=>{top();drawHl()});
+addEventListener('hashchange',()=>{const h=decodeURIComponent(location.hash.slice(1));if(h&&h!==cur&&!h.startsWith(cur+'-'))go(h)});
+function go(h){const mm=h.match(/^(.*?)(?:-(\d+))?$/),s0=SECS.find(s=>s.id===h)||SECS.find(s=>s.id===mm[1]);open(s0?s0.id:'',s0&&s0.id!==h?mm[2]:null)}
+const getJ=(w,u,opt)=>window[w]?Promise.resolve(window[w]):fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(e=>{if(opt)return null;throw e});
+Promise.all([getJ('__CROQUI','croqui.json'),getJ('__MAPA','mapa.json',true)]).then(([d,m])=>{RAW=d;M=m;SECS=build(d,m);
+  const n=allP().length;
+  if(!$('subt').textContent.trim())$('subt').textContent=(d.area&&d.area.sub)||'';
+  if(!$('info').innerHTML.trim()){const I=(d.area&&d.area.info)||{};const L=(h,a)=>a&&a.length?`<h2 style="font-size:24px;margin-top:18px">${esc(h)}</h2><ul class="notes">${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'';
+    $('info').innerHTML=`<div>${L('Como chegar',I.acesso)}${L('Cuidados',I.cuidados)}</div><div>${L('Notas da compilação',I.notas)}</div>`}
+  if(d.conflicts&&d.conflicts.length&&$('cnotes')){const li=document.createElement('li');li.textContent='Graus diferentes entre croqui e planilha: '+d.conflicts.map(c=>`${c.name} (croqui ${c.croqui}, planilha ${c.planilha})`).join('; ')+'.';$('cnotes').appendChild(li)}
+  if(KIND==='b'){const nb=SECS.filter(s=>!s.group).length,ng=SECS.length-nb;$('count').textContent=`${nb} blocos com foto${ng?`, mais ${ng} grupos sem foto`:''}: ${n} linhas.`}
+  else $('count').textContent=`${n} vias em ${SECS.length} setores.`;
+  drawTools();drawStats();top();go(decodeURIComponent(location.hash.slice(1)));setTimeout(top,400);
+}).catch(()=>{$('count').textContent='Não foi possível carregar os dados do croqui.'});
+}
+</script>
+</body>
+</html>
