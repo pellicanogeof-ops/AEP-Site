@@ -1,0 +1,7539 @@
+{
+ "schema": 1,
+ "area": {
+  "id": "cocalcinhas",
+  "name": "Cocalcinhas"
+ },
+ "sector": {
+  "id": "cinematografico",
+  "name": "Cinematográfico"
+ },
+ "blocks": [
+  {
+   "id": "cn-formiguinhas",
+   "key": "formiguinhas",
+   "number": 1,
+   "letter": "F",
+   "name": "Bloco F (Formiguinhas / Scooby Doo)",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/b01-p18.jpg",
+     "w": 1200,
+     "h": 900,
+     "vb": [
+      0,
+      0,
+      1200,
+      900
+     ],
+     "sourcePage": 18,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "cn-formiguinhas-esqueceram-de-mim",
+     "name": "Esqueceram de mim",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M355.0 800.0 L354.5 775.0 L338.5 723.0 L335.5 702.2 L336.5 695.0 L343.0 683.0 L355.0 671.5 L400.8 639.2 L407.5 630.0 L417.2 607.0 L424.0 578.0 L456.0 398.0 L464.0 380.0 L464.5 361.0 L470.8 345.0 L474.0 314.0 L488.5 251.0 L496.2 232.0 L500.0 216.0",
+       "fill": "",
+       "start": [
+        355,
+        800
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V1"
+      },
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "Sai da extrema esquerda lá em baixo e sobe pelos agarões da aresta",
+     "n": 1
+    },
+    {
+     "id": "cn-formiguinhas-vida-de-inseto",
+     "name": "Vida de Inseto",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M355.0 800.0 L354.5 775.0 L338.5 723.0 L335.5 702.2 L336.5 695.0 L343.0 683.0 L355.0 671.5 L386.0 651.0 L391.2 651.2 L400.8 659.2 L409.2 662.0 L488.0 662.0 L536.0 659.0 L650.0 659.5 L692.0 664.5 L708.0 670.0 L741.0 673.5 L783.2 685.2 L782.5 671.0 L792.0 635.0 L792.0 569.0 L789.2 561.0 L783.5 553.0 L783.2 547.5 L793.0 536.5 L801.0 520.0 L845.8 459.0 L865.2 438.0 L873.0 422.0 L906.0 390.0 L911.0 380.0 L903.8 363.8 L900.0 346.0 L882.5 293.0 L876.0 264.0 L869.8 251.0 L868.0 235.0 L865.0 230.0",
+       "fill": "",
+       "start": [
+        355,
+        800
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I-III",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V4"
+      },
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Extensão do Formiguinhas, saindo da extrema esquerda lá em baixo",
+     "video": "https://www.youtube.com/watch?v=7FZ8tM9h9Aw",
+     "n": 2
+    },
+    {
+     "id": "cn-formiguinhas-scooby-doo",
+     "name": "Scooby Doo",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M355.0 800.0 L354.5 775.0 L338.5 723.0 L335.5 702.2 L336.5 695.0 L343.0 683.0 L355.0 671.5 L386.0 651.0 L391.2 651.2 L400.8 659.2 L409.2 662.0 L488.0 662.0 L536.0 659.0 L650.0 659.5 L692.0 664.5 L708.0 670.0 L741.0 673.5 L783.2 685.2 L782.5 671.0 L792.0 635.0 L791.2 572.2 L781.5 551.0 L714.0 480.0 L705.8 463.8 L698.2 408.0 L695.0 395.8 L689.5 289.0 L684.0 272.0 L684.0 214.0 L680.0 205.0",
+       "fill": "",
+       "start": [
+        355,
+        800
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I-II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V7"
+      },
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Extensão do Scooby saindo da extrema esquerda",
+     "video": "https://www.youtube.com/watch?v=PLP2Bm0BXHE",
+     "n": 3
+    },
+    {
+     "id": "cn-formiguinhas-formiguinhas",
+     "name": "Formiguinhas",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "O croqui não diz o final; a planilha diz que termina pelo agarrão da direita, como na linha desenhada.",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M785.0 688.0 L782.0 678.0 L782.5 671.0 L792.0 635.0 L792.0 569.0 L789.2 561.0 L783.5 553.0 L783.2 547.5 L793.0 536.5 L801.0 520.0 L845.8 459.0 L865.2 438.0 L873.0 422.0 L906.0 390.0 L911.0 380.0 L903.8 363.8 L900.0 346.0 L882.5 293.0 L876.0 264.0 L869.8 251.0 L868.0 235.0 L865.0 230.0",
+       "fill": "",
+       "start": [
+        785,
+        688
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V2"
+      },
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Sai de baixo do mini teto no meio da pedra, já vai agarrão central, e termina pelo agarrão da direita",
+     "video": "https://www.youtube.com/watch?v=B0EbLAz5v5c",
+     "n": 4
+    },
+    {
+     "id": "cn-formiguinhas-scooby",
+     "name": "Scooby",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M785.0 688.0 L782.0 678.0 L782.5 671.0 L792.0 635.0 L791.2 572.2 L781.5 551.0 L714.0 480.0 L705.8 463.8 L698.2 408.0 L695.0 395.8 L689.5 289.0 L684.0 272.0 L684.0 214.0 L680.0 205.0",
+       "fill": "",
+       "start": [
+        785,
+        688
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "II-II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V6"
+      },
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Mesma saída do Formiguinhas mas subindo reto/esquerdinha pelos regletes",
+     "video": "https://www.youtube.com/watch?v=zfSH9sDV6Dw",
+     "n": 5
+    },
+    {
+     "id": "cn-formiguinhas-scooby-doo-cade-voce-meu-filho",
+     "name": "Scooby doo cadê você meu filho",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M785.0 688.0 L782.0 678.0 L782.5 671.0 L792.0 635.0 L792.0 577.0 L787.2 561.0 L781.5 551.0 L714.0 480.0 L699.5 455.0 L694.5 452.5 L670.0 451.2 L638.0 444.8 L585.0 437.5 L569.0 433.0 L483.0 433.0 L457.5 425.2 L456.0 403.0 L464.8 359.0 L470.8 345.0 L474.0 314.0 L488.5 251.0 L496.2 232.0 L500.0 216.0",
+       "fill": "",
+       "start": [
+        785,
+        688
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "II-I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V8"
+      },
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Saída igual o Formiguinhas e vai para aresta esquerda da pedra pelos regletes mais altos",
+     "n": 6
+    },
+    {
+     "id": "cn-formiguinhas-scooby-loo",
+     "name": "Scooby Loo",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "Extensão do Scooby doo cadê você, saindo do início I.",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M355.0 800.0 L354.5 775.0 L338.5 723.0 L335.5 702.2 L336.5 695.0 L343.0 683.0 L355.0 671.5 L386.0 651.0 L391.2 651.2 L400.8 659.2 L409.2 662.0 L651.0 660.0 L701.0 666.0 L751.0 675.5 L763.2 680.5 L783.5 684.8 L782.5 671.0 L792.0 635.0 L792.0 577.0 L787.2 561.0 L781.5 551.0 L714.0 480.0 L699.5 455.0 L694.5 452.5 L670.0 451.2 L638.0 444.8 L585.0 437.5 L569.0 433.0 L483.0 433.0 L457.5 425.2 L456.0 403.0 L464.8 359.0 L470.8 345.0 L474.0 314.0 L488.5 251.0 L496.2 232.0 L500.0 216.0",
+       "fill": "",
+       "start": [
+        355,
+        800
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I-II-I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V9"
+      },
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Extensão do Scooby doo cadê você",
+     "n": 7
+    },
+    {
+     "id": "cn-formiguinhas-formiguinha-z",
+     "name": "Formiguinha Z",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M1010.0 520.0 L1005.5 505.0 L988.5 477.0 L973.8 458.0 L937.8 421.2 L927.8 400.0 L905.5 367.5 L882.5 293.0 L876.0 264.0 L869.8 251.0 L868.0 235.0 L865.0 230.0",
+       "fill": "",
+       "start": [
+        1010,
+        520
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "III",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V0"
+      },
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "n": 8
+    },
+    {
+     "id": "cn-formiguinhas-garfield",
+     "name": "Garfield",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M1010.0 520.0 L1027.8 483.0 L1042.5 440.0 L1047.0 401.5 L1043.5 368.0 L1029.5 341.0 L945.0 249.0",
+       "fill": "",
+       "start": [
+        1010,
+        520
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "III-IV",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V0"
+      },
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "n": 9
+    },
+    {
+     "id": "cn-formiguinhas-vida-de-carangueijo",
+     "name": "Vida de carangueijo",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Travessia do vida de inseto no garrão, mais um muv dinâmico lateral / por baixo tudo?",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 10
+    }
+   ],
+   "map": {
+    "x": 115,
+    "y": 450
+   }
+  },
+  {
+   "id": "cn-armagedon",
+   "key": "armagedon",
+   "number": 2,
+   "letter": "Arm",
+   "name": "Armagedon / Casa de Cera",
+   "note": "No mapa do croqui, Armagedon e Casa de Cera aparecem como duas pedras vizinhas; a foto e a planilha tratam como um só setor.",
+   "faces": [
+    {
+     "image": "img/b02-p20.jpg",
+     "w": 1200,
+     "h": 899,
+     "vb": [
+      0,
+      0,
+      1200,
+      899
+     ],
+     "sourcePage": 20,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "cn-armagedon-rintintin",
+     "name": "RinTinTin",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M306.0 538.0 L312.0 523.0 L345.5 463.0 L353.2 443.0 L357.0 422.2 L352.5 390.0 L340.2 368.0 L339.2 329.0 L329.5 315.0 L314.0 283.0",
+       "fill": "",
+       "start": [
+        306,
+        538
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V0"
+      },
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "Saída a esquerda de um batente horizontal, vai pra borda e sobe reto no positivo",
+     "n": 1
+    },
+    {
+     "id": "cn-armagedon-casa-de-cera",
+     "name": "Casa de Cera",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M492.0 520.0 L506.0 517.5 L512.0 514.5 L532.0 493.2 L535.0 485.8 L535.0 460.0 L531.5 441.0 L523.0 414.0 L514.2 395.0 L487.0 279.0 L487.0 207.0",
+       "fill": "",
+       "start": [
+        492,
+        520
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V1"
+      },
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "Sai a direita do RinTinTin e sobe reto entre a mancha preta e os musgos",
+     "n": 2
+    },
+    {
+     "id": "cn-armagedon-ta-dando-onda",
+     "name": "Tá dando onda",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M595.0 590.0 L625.5 542.0 L640.5 508.0 L644.8 477.8 L640.2 453.0 L631.0 440.0 L606.5 416.0 L590.0 407.2 L557.0 381.0 L530.0 364.0 L512.0 350.0",
+       "fill": "",
+       "start": [
+        595,
+        590
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "III",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V4"
+      },
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Aresta, terminando no Casa de Cera",
+     "n": 3
+    },
+    {
+     "id": "cn-armagedon-ta-dando-onda-sentado",
+     "name": "Tá dando onda sentado",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "Croqui: \"Tá Dando Onda Sds\".",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M595.0 590.0 L625.5 542.0 L640.5 508.0 L644.8 477.8 L640.2 453.0 L631.0 440.0 L606.5 416.0 L590.0 407.2 L557.0 381.0 L530.0 364.0 L512.0 350.0",
+       "fill": "",
+       "start": [
+        595,
+        590
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "III",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V5"
+      },
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Saída sentada",
+     "video": "https://www.youtube.com/watch?v=fmWZ-QZTcV0",
+     "n": 4
+    },
+    {
+     "id": "cn-armagedon-armagedon",
+     "name": "Armagedon",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M673.0 438.0 L696.0 434.5 L702.0 431.5 L735.5 395.5 L751.8 316.0 L758.5 289.0 L764.2 277.0 L767.0 262.0 L782.8 226.0 L795.0 207.0",
+       "fill": "",
+       "start": [
+        673,
+        438
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "IV",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V5"
+      },
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sai da face exposta e vira na face direita pelo vertical",
+     "n": 5
+    },
+    {
+     "id": "cn-armagedon-joao-e-o-pe-de-feijao",
+     "name": "João e o pé de feijão",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "Mesmo início do Armagedon, mas termina na outra face (highball); o croqui não desenha o final.",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M672 440 L672.5 440",
+       "fill": "",
+       "start": [
+        672,
+        440
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "IV*",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V3"
+      },
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Mesma saída do Armagedon mas terminando na face highball",
+     "n": 6
+    },
+    {
+     "id": "cn-armagedon-carmagedon",
+     "name": "Carmagedon",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M765.0 520.0 L730.0 520.0 L720.0 515.0 L708.8 501.8 L688.5 463.0 L677.0 448.2 L675.2 443.2 L679.0 439.8 L693.0 436.2 L702.0 431.5 L735.0 396.5 L737.8 390.0 L751.8 316.0 L758.5 289.0 L764.2 277.0 L767.0 262.0 L782.8 226.0 L795.0 207.0",
+       "fill": "",
+       "start": [
+        765,
+        520
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "V",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V8"
+      },
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Saindo debaixo do teto",
+     "n": 7
+    },
+    {
+     "id": "cn-armagedon-click",
+     "name": "Click",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M918.0 485.0 L935.2 465.0 L945.0 444.0 L950.0 415.8 L950.0 378.0 L942.2 342.0 L935.0 320.0 L924.5 304.0 L920.0 287.0 L912.0 278.0",
+       "fill": "",
+       "start": [
+        918,
+        485
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "VI",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V3"
+      },
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "n": 8
+    },
+    {
+     "id": "cn-armagedon-easy-rider",
+     "name": "Easy rider",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Depois do \"Tá dando onda\" descendo para esquerda. Boulder saindo de cima terminando na esquerda!",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 9
+    },
+    {
+     "id": "cn-armagedon-curtindo-a-vida-adoidado",
+     "name": "Curtindo a vida adoidado",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Depois do \"Tá dando onda\" descendo para esquerda. Sds do \"Easy rider\",",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 10
+    },
+    {
+     "id": "cn-armagedon-os-deuses-devem-estar-loucos",
+     "name": "Os Deuses devem estar loucos",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Depois do \"Tá dando onda\" descendo para esquerda. Sds do \"Easy rider\" terminando para direita.",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 11
+    },
+    {
+     "id": "cn-armagedon-ace-ventura",
+     "name": "Ace Ventura",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Na ponta esquerda da pedra do Ta Dando Onda. Sai de uma invertida dentro do buraco, da o tapa num reglete e termina no Rin-Tin-Tin.",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 12
+    },
+    {
+     "id": "cn-armagedon-click-sds",
+     "name": "Click SDS",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "sai praticamente deitado de duas invertidas",
+     "video": "https://www.youtube.com/watch?v=3kluCxKiJCU",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 13
+    },
+    {
+     "id": "cn-armagedon-o-show-de-truman",
+     "name": "O Show de Truman",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Click SDS e termina pra esquerda.",
+     "video": "https://www.youtube.com/shorts/n1Lt2EXzfRo",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 14
+    }
+   ],
+   "map": {
+    "x": 45,
+    "y": 512
+   }
+  },
+  {
+   "id": "cn-invasores",
+   "key": "invasores",
+   "number": 3,
+   "letter": "G/H",
+   "name": "Blocos G e H (Invasores)",
+   "note": "No mapa do croqui, G é o Infiltrados e H é o Encurralados; a foto mostra as duas linhas juntas.",
+   "faces": [
+    {
+     "image": "img/b03-p22.jpg",
+     "w": 1200,
+     "h": 900,
+     "vb": [
+      0,
+      0,
+      1200,
+      900
+     ],
+     "sourcePage": 22,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "cn-invasores-encurralados",
+     "name": "Encurralados",
+     "grade": "V1/2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M256.0 684.0 L254.5 656.0 L230.2 587.0 L203.5 500.0 L195.8 485.8 L191.0 455.0 L173.8 382.0 L168.0 368.0 L167.8 343.0 L163.8 309.0 L160.0 295.8 L160.0 266.0 L154.5 203.0 L149.0 172.0 L146.0 139.0 L143.2 126.0 L140.0 120.0",
+       "fill": "",
+       "start": [
+        256,
+        684
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V1"
+      },
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "n": 1
+    },
+    {
+     "id": "cn-invasores-invasores",
+     "name": "Invasores",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M422.0 535.0 L422.0 476.0 L418.5 422.0 L412.0 405.0 L412.0 374.0 L408.5 354.0 L395.5 316.0 L384.5 295.0 L366.5 268.0 L337.0 238.0 L323.0 220.5 L313.5 204.0 L265.2 145.0 L250.0 129.0",
+       "fill": "",
+       "start": [
+        422,
+        535
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V2"
+      },
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "n": 2
+    },
+    {
+     "id": "cn-invasores-os-infiltrados",
+     "name": "Os infiltrados",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M548.0 385.0 L557.0 383.2 L560.5 380.2 L562.8 372.0 L575.5 349.2 L577.2 339.0 L573.2 322.0 L552.5 289.0 L536.5 256.0 L522.5 216.0 L510.5 166.0 L503.0 88.0",
+       "fill": "",
+       "start": [
+        548,
+        385
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "III",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V3"
+      },
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Teto",
+     "n": 3
+    },
+    {
+     "id": "cn-invasores-os-infiltrados-2",
+     "name": "Os infiltrados 2",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M530.0 462.0 L530.5 430.0 L539.0 402.0 L545.5 390.0 L560.5 380.8 L562.8 372.0 L575.5 349.2 L577.5 340.8 L573.2 322.0 L552.5 289.0 L536.5 256.0 L522.5 216.0 L514.5 181.0 L507.8 168.0 L507.0 134.0 L503.0 88.0",
+       "fill": "",
+       "start": [
+        530,
+        462
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "IV",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V4"
+      },
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Infiltrados vindo da laca!",
+     "n": 4
+    }
+   ],
+   "map": {
+    "x": 215,
+    "y": 488
+   }
+  },
+  {
+   "id": "cn-colecionador",
+   "key": "colecionador",
+   "number": 4,
+   "letter": "I",
+   "name": "Bloco I (Grande e Colecionador)",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/b04-p24.jpg",
+     "w": 1200,
+     "h": 900,
+     "vb": [
+      0,
+      0,
+      1200,
+      900
+     ],
+     "sourcePage": 24,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "cn-colecionador-querida-estiquei-o-bebe",
+     "name": "Querida estiquei o bebê",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M398.0 611.0 L388.0 524.0 L387.0 456.0 L401.5 384.0 L406.0 335.0 L405.0 260.0",
+       "fill": "",
+       "start": [
+        398,
+        611
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V5"
+      },
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Mato?",
+     "n": 1
+    },
+    {
+     "id": "cn-colecionador-grande-mas-nao-e-dois",
+     "name": "Grande mas não é dois",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M535.0 668.0 L546.0 610.0 L546.0 566.0 L541.5 531.0 L530.0 486.0 L515.0 444.0 L509.5 421.0 L503.0 406.8 L477.2 305.0 L472.0 291.0 L465.5 221.0 L462.0 205.0",
+       "fill": "",
+       "start": [
+        535,
+        668
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V1"
+      },
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "Highball puxando pra aresta",
+     "video": "https://www.youtube.com/watch?v=t7dRi6YDRTs",
+     "n": 2
+    },
+    {
+     "id": "cn-colecionador-south-park",
+     "name": "South Park",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M712.0 600.0 L755.0 493.0 L771.0 435.8 L775.0 395.0 L774.0 325.0 L769.0 310.0 L768.5 273.0 L764.5 238.0 L762.0 230.0",
+       "fill": "",
+       "start": [
+        712,
+        600
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "III",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V0"
+      },
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "Highball",
+     "n": 3
+    },
+    {
+     "id": "cn-colecionador-colecionador-de-ossos",
+     "name": "Colecionador de ossos",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M976.0 628.0 L979.0 512.0 L972.5 484.0 L954.2 445.0 L933.8 410.0 L921.8 395.0 L917.0 386.0",
+       "fill": "",
+       "start": [
+        976,
+        628
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "IV",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V7"
+      },
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Na aresta direita do bloco, m.e. regletim alto e m.d. pincinha safada embaixo.",
+     "video": "https://www.youtube.com/shorts/2rh90Y3NV80",
+     "n": 4
+    }
+   ],
+   "map": {
+    "x": 315,
+    "y": 440
+   }
+  },
+  {
+   "id": "cn-panteras",
+   "key": "panteras",
+   "number": 5,
+   "letter": "J",
+   "name": "Bloco J (Panteras)",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/b05-p26.jpg",
+     "w": 1200,
+     "h": 899,
+     "vb": [
+      0,
+      0,
+      1200,
+      899
+     ],
+     "sourcePage": 26,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "cn-panteras-mulher-gato",
+     "name": "Mulher Gato",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M425.0 475.0 L425.5 452.0 L431.5 428.0 L460.2 365.0 L484.5 304.0 L491.5 292.0 L493.0 285.0",
+       "fill": "",
+       "start": [
+        425,
+        475
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V0"
+      },
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "Aresta esquerda do bloco do panteras",
+     "video": "https://www.youtube.com/watch?v=cfzEaJHlJlI",
+     "n": 1
+    },
+    {
+     "id": "cn-panteras-tarzan",
+     "name": "Tarzan",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M425.0 475.0 L428.5 468.5 L439.0 467.0 L487.0 468.5 L504.2 472.0 L632.0 472.0 L685.0 478.5 L766.0 482.0 L866.2 469.5 L870.2 463.0 L876.5 434.0 L880.0 405.8 L879.5 376.0 L864.5 315.0 L830.5 202.0 L822.8 186.0 L820.0 172.0",
+       "fill": "",
+       "start": [
+        425,
+        475
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I-II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V6"
+      },
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Sai da aresta esquerda e cruza para direita terminando no Pantera",
+     "n": 2
+    },
+    {
+     "id": "cn-panteras-as-panteras",
+     "name": "As panteras",
+     "grade": "V2/4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M789.0 698.0 L792.5 680.0 L822.5 599.0 L831.2 585.0 L834.0 568.0 L847.0 532.0 L856.2 515.8 L874.0 448.0 L880.0 405.8 L879.8 378.0 L872.5 344.0 L830.5 202.0 L822.8 186.0 L820.0 172.0",
+       "fill": "",
+       "start": [
+        789,
+        698
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V2"
+      },
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Extensão do Pantera saindo da face de trás",
+     "n": 3
+    },
+    {
+     "id": "cn-panteras-pantera-cor-de-rosa",
+     "name": "Pantera cor de rosa",
+     "grade": "V3/4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "O croqui marca o início III só com uma seta, \"à direita da saída II\".",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M850.0 685.0 L829.0 681.2 L822.0 677.0 L807.8 662.0 L805.0 650.0 L812.2 634.8 L817.0 613.0 L845.2 537.0 L856.8 514.0 L875.0 443.0 L880.0 405.8 L880.0 381.0 L877.2 363.0 L864.5 315.0 L830.5 202.0 L822.8 186.0 L820.0 172.0",
+       "fill": "",
+       "start": [
+        850,
+        685
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "III-II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V4"
+      },
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai sentado de braços levemente abertos m.e. reglete vertical de fora m.d. reglete baixo dentro e sobe reto na aresta",
+     "video": "https://www.youtube.com/watch?v=xUq2KRrIacY",
+     "n": 4
+    },
+    {
+     "id": "cn-panteras-o-tigre-e-o-dragao",
+     "name": "O Tigre e o Dragão",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M850.0 685.0 L829.0 681.2 L822.0 677.0 L807.8 662.0 L805.0 650.0 L812.2 634.8 L817.0 613.0 L851.2 525.0 L866.2 477.0 L864.2 471.8 L850.8 468.5 L735.8 482.0 L676.0 482.0 L631.0 476.0 L617.8 472.0 L464.0 471.5 L447.2 469.0 L429.5 461.5 L428.0 444.0 L431.5 428.0 L460.2 365.0 L484.5 304.0 L491.5 292.0 L493.0 285.0",
+       "fill": "",
+       "start": [
+        850,
+        685
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "III-I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V6"
+      },
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Sai do Pantera e vira no Mulher Gato",
+     "n": 5
+    },
+    {
+     "id": "cn-panteras-o-cla-das-adagas-voadoras",
+     "name": "O Clã das Adagas Voadoras",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Tarzan virando lá na direita/atrás da pedra.",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 6
+    },
+    {
+     "id": "cn-panteras-o-tigre-e-o-dragao-extensao",
+     "name": "O Tigre e o Dragão Extensão",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "O tigre e o Dragão saindo do As Panteras.",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 7
+    },
+    {
+     "id": "cn-panteras-o-livro-de-eli",
+     "name": "O livro de Eli",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "de frente p panteras.. saída sds na direita total..",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 8
+    },
+    {
+     "id": "cn-panteras-na-natureza-selvagem",
+     "name": "Na natureza selvagem",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Em cima do Pantera, saindo de 02 invertidas e subindo pela aresta/direita",
+     "video": "https://www.youtube.com/watch?v=7sA9pedJLCQ",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 9
+    }
+   ],
+   "map": {
+    "x": 370,
+    "y": 478
+   }
+  },
+  {
+   "id": "cn-poderoso",
+   "key": "poderoso",
+   "number": 6,
+   "letter": "K",
+   "name": "Bloco K (Salão do Poderoso Chefão)",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/b06-p28.jpg",
+     "w": 1200,
+     "h": 899,
+     "vb": [
+      0,
+      0,
+      1200,
+      899
+     ],
+     "sourcePage": 28,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "cn-poderoso-o-poderoso-chefao",
+     "name": "O poderoso chefão",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M590.0 712.0 L562.0 706.2 L543.0 689.5 L532.5 660.0 L524.5 618.0 L518.0 545.8 L515.0 180.0",
+       "fill": "",
+       "start": [
+        590,
+        712
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V10"
+      },
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Saindo do regletão batente asa delta e sobe reto",
+     "video": "https://www.youtube.com/watch?v=XF31esSMUGI",
+     "n": 1
+    },
+    {
+     "id": "cn-poderoso-bastardos-inglorios",
+     "name": "Bastardos inglórios",
+     "grade": "V10/11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M590.0 712.0 L596.0 716.2 L612.0 718.5 L627.8 732.2 L634.2 735.0 L683.0 735.0 L700.0 733.0 L719.0 728.0 L733.0 722.0 L748.0 710.5 L762.0 706.2 L774.0 696.5 L779.0 695.5 L784.2 698.5 L772.0 693.0 L762.0 685.0 L737.2 660.2 L712.5 627.0 L691.5 587.0 L684.0 560.0 L678.0 546.0 L672.5 509.0 L667.0 438.0 L666.0 315.0 L675.8 219.0 L681.0 204.0 L681.0 187.0 L685.0 178.0",
+       "fill": "",
+       "start": [
+        590,
+        712
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I-II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V10/V11"
+      },
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Sai do Poderoso e vai pro Pulp Fiction",
+     "n": 2
+    },
+    {
+     "id": "cn-poderoso-scarface",
+     "name": "Scarface",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M590.0 712.0 L596.0 716.2 L612.0 718.5 L627.8 732.2 L634.2 735.0 L690.0 734.5 L712.0 730.2 L728.0 724.5 L748.0 710.5 L762.0 706.2 L774.0 696.5 L779.0 695.5 L792.0 699.8 L816.0 686.8 L863.2 639.0 L874.5 623.0 L888.0 598.0 L910.5 575.0 L911.8 568.0 L906.5 544.5 L909.5 519.0 L926.5 485.0 L935.0 460.0",
+       "fill": "",
+       "start": [
+        590,
+        712
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I-III",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V11"
+      },
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Sai do Poderoso e finaliza no 400 contra 1",
+     "n": 3
+    },
+    {
+     "id": "cn-poderoso-pulp-fiction",
+     "name": "Pulp Fiction",
+     "grade": "V8/9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M790.0 700.0 L772.0 692.5 L723.2 642.8 L707.0 618.0 L691.5 587.0 L677.5 536.0 L672.5 509.0 L667.0 438.0 L666.0 315.0 L675.8 219.0 L681.0 204.0 L681.0 187.0 L685.0 178.0",
+       "fill": "",
+       "start": [
+        790,
+        700
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V8/V9"
+      },
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Sai do regletão diagonal e sobe pelo tetinho, finalizando no agarrão do Poderoso",
+     "n": 4
+    },
+    {
+     "id": "cn-poderoso-400-contra-1",
+     "name": "400 contra 1",
+     "grade": "V8/9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M790.0 700.0 L796.0 698.5 L819.0 684.5 L848.0 656.0 L869.2 631.0 L890.2 595.0 L910.5 575.0 L911.8 568.0 L906.5 544.5 L909.5 519.0 L926.5 485.0 L935.0 460.0",
+       "fill": "",
+       "start": [
+        790,
+        700
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "II-III",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V9"
+      },
+      {
+       "src": "planilha",
+       "g": "V8/9"
+      }
+     ],
+     "desc": "Sai do regletão diagonal e finaliza no Robin",
+     "video": "https://www.youtube.com/shorts/851OZ69AOUo",
+     "n": 5
+    },
+    {
+     "id": "cn-poderoso-robin",
+     "name": "Robin",
+     "grade": "V5/6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M889.0 668.0 L898.0 662.8 L901.5 658.0 L904.0 648.0 L911.2 635.0 L915.0 614.0 L920.0 600.8 L919.2 579.0 L908.2 556.0 L907.2 524.2 L910.8 514.0 L926.5 485.0 L935.0 460.0",
+       "fill": "",
+       "start": [
+        889,
+        668
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "III",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V5"
+      },
+      {
+       "src": "planilha",
+       "g": "V5/6"
+      }
+     ],
+     "desc": "Sai sentado da fenda de dentro do teto e no final usa a pedra caída encaixada",
+     "video": "https://www.youtube.com/watch?v=BdN8C5YEpQo",
+     "n": 6
+    },
+    {
+     "id": "cn-poderoso-iron-man",
+     "name": "Iron man",
+     "grade": "V12",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai do Poderoso e finaliza no Robin Hood",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V12"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 7
+    },
+    {
+     "id": "cn-poderoso-kill-bill",
+     "name": "Kill Bill",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Mesma saída do Pulp Fiction, tocando reto no Highball. 10m de boulder. mega técnico, pés bem pequenos.",
+     "video": "https://www.instagram.com/p/CpgLx07Ds0_/",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 8
+    },
+    {
+     "id": "cn-poderoso-a-prova-de-morte",
+     "name": "À prova de morte",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "video": "https://www.youtube.com/watch?v=0yBUN8j4rPE",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 9
+    },
+    {
+     "id": "cn-poderoso-os-300-de-esparta",
+     "name": "Os 300 de esparta",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "400 contra 1 finalinalizando no Robin Hood",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 10
+    },
+    {
+     "id": "cn-poderoso-robin-hood",
+     "name": "Robin Hood",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Robin terminando na face da direita",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 11
+    },
+    {
+     "id": "cn-poderoso-harley-quinn",
+     "name": "Harley Quinn",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Faz o Robin e vai pro Kill Bill.",
+     "video": "https://www.instagram.com/p/Cqc0k7bju4o/",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 12
+    },
+    {
+     "id": "cn-poderoso-joker",
+     "name": "Joker",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai do Robin e faz a travessia pra esquerda até o agarrão do Poderoso Chefão. Mesmo domínio do Poderoso.",
+     "video": "https://www.instagram.com/p/Cqat-BrjRFD/",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 13
+    }
+   ],
+   "map": {
+    "x": 392,
+    "y": 362
+   }
+  },
+  {
+   "id": "cn-exorcista",
+   "key": "exorcista",
+   "number": 7,
+   "letter": "K",
+   "name": "Bloco K (Exorcista e Pesadelo)",
+   "note": "Mesmo bloco do Poderoso Chefão, do outro lado (planilha).",
+   "faces": [
+    {
+     "image": "img/b07-p30.jpg",
+     "w": 1200,
+     "h": 902,
+     "vb": [
+      0,
+      0,
+      1200,
+      902
+     ],
+     "sourcePage": 30,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "cn-exorcista-o-exorcista",
+     "name": "O Exorcista",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M575.0 748.0 L558.5 648.0 L551.0 625.0 L550.5 600.0 L541.5 546.0 L533.8 457.0 L529.0 434.0 L527.0 285.0 L522.0 270.0 L522.0 237.0 L517.2 203.0 L511.0 182.0",
+       "fill": "",
+       "start": [
+        575,
+        748
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V4"
+      },
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Highball linha da esquerda",
+     "n": 1
+    },
+    {
+     "id": "cn-exorcista-a-hora-do-pesadelo",
+     "name": "A hora do pesadelo",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "Croqui: \"A hora do pesadelo 6\".",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M575.0 748.0 L558.5 648.0 L551.0 625.0 L550.5 600.0 L541.5 546.0 L535.5 473.0 L530.0 432.0 L530.8 403.5 L535.0 400.2 L549.2 398.0 L588.0 398.0 L630.0 393.5 L653.2 384.8 L678.0 379.5 L703.0 367.5 L725.0 354.0 L752.0 331.8 L781.5 313.5 L785.0 307.0 L783.2 291.0 L776.5 276.0 L765.2 263.2 L757.8 258.0 L735.0 249.8 L714.0 245.0 L655.0 239.5 L642.0 234.8 L631.0 233.2 L625.0 229.2 L613.8 207.0 L609.5 193.0 L600.2 123.0 L597.0 113.0",
+       "fill": "",
+       "start": [
+        575,
+        748
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I-II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V6"
+      },
+      {
+       "src": "planilha",
+       "g": "V6?"
+      }
+     ],
+     "desc": "Começa na esquerda (Exorcista) e termina na direita (Todo mundo)",
+     "n": 2
+    },
+    {
+     "id": "cn-exorcista-todo-mundo-em-panico",
+     "name": "Todo mundo em pânico",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M782.0 705.0 L787.5 596.0 L792.0 575.0 L792.0 508.0 L795.0 495.8 L795.0 382.0 L792.0 369.0 L792.0 329.0 L785.2 296.0 L776.5 276.0 L765.2 263.2 L757.8 258.0 L718.0 245.8 L655.0 239.5 L626.5 230.8 L613.8 207.0 L609.5 193.0 L600.2 123.0 L597.0 113.0",
+       "fill": "",
+       "start": [
+        782,
+        705
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V3"
+      },
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Highball linha da direita",
+     "n": 3
+    },
+    {
+     "id": "cn-exorcista-o-ultimo-americano-virgem",
+     "name": "O último americano virgem",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "caroline henley e batata",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 4
+    },
+    {
+     "id": "cn-exorcista-o-ultimo-americano-virgem-sds",
+     "name": "O último americano virgem sds",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Ao lado do todo mundo em pânico.",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 5
+    }
+   ],
+   "map": {
+    "x": 442,
+    "y": 362
+   }
+  },
+  {
+   "id": "cn-ghost",
+   "key": "ghost",
+   "number": 8,
+   "letter": "K",
+   "name": "Bloco K (Ghost)",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/b08-p32.jpg",
+     "w": 1200,
+     "h": 901,
+     "vb": [
+      0,
+      0,
+      1200,
+      901
+     ],
+     "sourcePage": 32,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "cn-ghost-ghost",
+     "name": "Ghost",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M767.0 591.0 L776.5 583.0 L780.2 576.0 L786.0 552.0 L790.8 518.0 L792.0 452.0 L787.0 417.0 L780.5 391.0 L773.8 378.0 L771.2 360.0 L746.2 298.0 L720.5 246.0 L709.5 229.0 L704.5 215.0 L680.5 166.0 L667.0 130.0 L662.0 105.0 L660.5 81.5 L665.5 61.0 L682.0 43.0 L710.0 18.0",
+       "fill": "",
+       "start": [
+        767,
+        591
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V4"
+      },
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Highball saindo em pé",
+     "n": 1
+    },
+    {
+     "id": "cn-ghost-gasparzinho",
+     "name": "Gasparzinho",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M323.0 580.0 L444.0 580.0 L456.0 578.0 L573.0 578.0 L594.0 576.5 L629.0 568.5 L696.0 541.5 L711.0 533.5 L764.2 515.8 L785.0 516.2 L790.2 513.5 L791.5 445.0 L787.0 417.0 L776.0 375.0 L764.2 341.0 L746.2 298.0 L720.5 246.0 L709.5 229.0 L704.5 215.0 L675.8 155.0 L665.5 125.0 L662.5 109.0 L660.5 81.5 L665.5 61.0 L682.0 43.0 L710.0 18.0",
+       "fill": "",
+       "start": [
+        323,
+        580
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V5"
+      },
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Saindo da esquerda",
+     "n": 2
+    },
+    {
+     "id": "cn-ghost-ghost-do-outro-lado-da-vida",
+     "name": "Ghost do outro lado da vida",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M758.0 815.0 L761.2 769.0 L778.0 636.0 L781.5 578.5 L790.8 518.0 L792.0 452.0 L787.0 417.0 L780.5 391.0 L773.8 378.0 L771.2 360.0 L746.2 298.0 L720.5 246.0 L709.5 229.0 L704.5 215.0 L680.5 166.0 L664.8 122.0 L660.5 82.2 L664.5 63.0 L682.0 43.0 L710.0 18.0",
+       "fill": "",
+       "start": [
+        758,
+        815
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "III-I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V5"
+      },
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Saindo mais baixo",
+     "n": 3
+    }
+   ],
+   "map": {
+    "x": 418,
+    "y": 408
+   }
+  },
+  {
+   "id": "cn-planeta",
+   "key": "planeta",
+   "number": 9,
+   "letter": "L",
+   "name": "Bloco L (Planeta dos Macacos)",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/b09-p34.jpg",
+     "w": 1200,
+     "h": 900,
+     "vb": [
+      0,
+      0,
+      1200,
+      900
+     ],
+     "sourcePage": 34,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "cn-planeta-king-kong",
+     "name": "King Kong",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M411.0 715.0 L411.2 682.0 L397.0 622.0 L390.2 575.0 L371.5 356.0 L364.0 324.0 L363.8 306.0 L358.5 274.0 L353.0 254.0",
+       "fill": "",
+       "start": [
+        411,
+        715
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V3"
+      },
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai da fenda e sobe geladeirando à esquerda do Planeta",
+     "n": 1
+    },
+    {
+     "id": "cn-planeta-planeta-dos-macacos",
+     "name": "Planeta dos macacos",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M514.0 697.0 L512.5 678.0 L502.8 664.0 L494.5 645.8 L492.0 617.0 L492.0 536.0 L496.0 517.0 L496.0 491.0 L508.0 345.8 L508.0 276.0 L504.2 246.0 L497.0 222.0 L496.5 211.0 L489.8 190.0 L484.0 180.0",
+       "fill": "",
+       "start": [
+        514,
+        697
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V2"
+      },
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Sai dos agarrões baixos, sobe em diagonal e vai pro agarrão na direita",
+     "video": "https://www.youtube.com/watch?v=uR2f9CXee2s",
+     "n": 2
+    },
+    {
+     "id": "cn-planeta-carga-pesada",
+     "name": "Carga Pesada",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M674.0 632.0 L675.5 595.0 L683.0 536.0 L687.0 480.0 L687.0 426.0 L682.5 389.0 L676.5 369.0 L660.5 338.0 L606.0 281.0",
+       "fill": "",
+       "start": [
+        674,
+        632
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "III",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V1"
+      },
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "Linha reta saindo do agarrão baixo",
+     "video": "https://www.youtube.com/shorts/u60RrDC-nxg",
+     "n": 3
+    },
+    {
+     "id": "cn-planeta-viagem-ao-centro-da-terra",
+     "name": "Viagem ao centro da terra",
+     "grade": "V3/4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "Croqui: \"Viajem ao centro da Terra\".",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M805.0 625.0 L811.0 530.0 L812.0 424.0 L810.5 419.5 L804.0 416.0 L785.8 417.2 L761.0 400.5 L745.0 394.5 L701.8 389.8 L686.2 390.2 L682.0 388.2 L674.0 362.0 L658.5 335.0 L606.0 281.0",
+       "fill": "",
+       "start": [
+        805,
+        625
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "IV-III",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V3/V4"
+      },
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai dos chifres no pé da árvore e termina no Carga Pesada",
+     "n": 4
+    },
+    {
+     "id": "cn-planeta-limite-vertical",
+     "name": "Limite Vertical",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M805.0 625.0 L809.0 578.0 L812.0 480.0 L812.0 414.0 L809.0 393.0 L799.5 360.0 L794.0 346.0 L786.5 334.0 L782.8 321.0 L776.2 308.0 L729.5 231.0 L720.0 219.0",
+       "fill": "",
+       "start": [
+        805,
+        625
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "IV",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V6"
+      },
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Mesma saída do Viagem e sobe reto/direita no highball",
+     "n": 5
+    }
+   ],
+   "map": {
+    "x": 492,
+    "y": 248
+   }
+  },
+  {
+   "id": "cn-karate",
+   "key": "karate",
+   "number": 10,
+   "letter": "L",
+   "name": "Bloco L (Karatê Kid)",
+   "note": "O croqui avisa: atenção, marimbondos na pedra da esquerda.",
+   "faces": [
+    {
+     "image": "img/b10-p36.jpg",
+     "w": 1200,
+     "h": 900,
+     "vb": [
+      0,
+      0,
+      1200,
+      900
+     ],
+     "sourcePage": 36,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "cn-karate-white-dragon",
+     "name": "White Dragon",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M565.0 630.0 L587.5 596.0 L594.5 582.0 L602.5 561.0 L615.0 517.0 L615.0 356.0 L609.5 295.0 L604.0 272.0 L602.5 229.0 L596.2 179.0 L593.0 170.0",
+       "fill": "",
+       "start": [
+        565,
+        630
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V3"
+      },
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai em pé do agarrão da esquerda e sobe a fenda gigante. HIGHBALL",
+     "n": 1
+    },
+    {
+     "id": "cn-karate-o-grande-dragao-branco",
+     "name": "O grande dragão branco",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "A planilha diz \"saída não encontrada\".",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M544.0 770.0 L543.0 760.0 L544.8 754.0 L559.5 731.0 L568.5 708.0 L569.5 685.8 L563.0 632.0 L574.5 615.0 L593.5 594.0 L596.5 577.0 L607.5 544.0 L615.0 495.8 L615.0 356.0 L609.5 295.0 L604.0 272.0 L602.5 229.0 L596.2 179.0 L593.0 170.0",
+       "fill": "",
+       "start": [
+        544,
+        770
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "II-I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V7"
+      },
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "saída não encontrada",
+     "n": 2
+    },
+    {
+     "id": "cn-karate-clube-da-luta",
+     "name": "Clube da luta",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "O croqui diz que sai do início II; a planilha diz que é o Dança com Lobos (início III) terminando no Karatê Kid.",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M544.0 770.0 L543.0 760.0 L544.8 754.0 L559.5 731.0 L568.5 708.0 L569.5 685.8 L563.0 632.0 L574.5 615.0 L592.2 596.0 L597.8 585.0 L607.0 580.0 L619.5 580.0 L656.0 591.5 L675.0 592.0 L688.0 587.8 L713.0 571.2 L730.8 568.5 L736.0 564.2 L775.2 515.0 L800.8 478.2 L825.5 432.0 L841.2 380.5 L842.8 337.0 L840.0 326.0 L834.0 316.0",
+       "fill": "",
+       "start": [
+        544,
+        770
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "II-IV",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V10"
+      },
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Dança terminando no Karatê",
+     "video": "https://www.youtube.com/watch?v=SxCTi-qaOYY",
+     "n": 3
+    },
+    {
+     "id": "cn-karate-danca-com-lobos",
+     "name": "Dança com lobos",
+     "grade": "V6/7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M634.0 806.0 L634.5 768.0 L627.2 737.0 L620.2 718.0 L603.5 694.8 L597.5 679.0 L565.8 645.2 L562.5 637.8 L563.0 632.0 L566.8 625.0 L594.2 592.0 L596.5 577.0 L607.5 544.0 L615.0 495.8 L615.0 356.0 L609.5 295.0 L604.0 272.0 L602.5 229.0 L596.2 179.0 L593.0 170.0",
+       "fill": "",
+       "start": [
+        634,
+        806
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "III-I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V7"
+      },
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Saída mais baixa do White, m.e. reglete cristal mais alto, m.d. regletinho baixo na linha do batentão.",
+     "n": 4
+    },
+    {
+     "id": "cn-karate-karate-kid",
+     "name": "Karatê Kid",
+     "grade": "V8/9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M735.0 569.0 L739.8 559.0 L773.5 517.0 L800.8 478.2 L827.5 427.0 L841.2 380.5 L843.0 363.0 L842.5 335.0 L840.0 326.0 L834.0 316.0",
+       "fill": "",
+       "start": [
+        735,
+        569
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "IV",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V9"
+      },
+      {
+       "src": "planilha",
+       "g": "V8/9"
+      }
+     ],
+     "desc": "Linha da direita, saindo de duas invertidas e tocando pelo verticalzão na direita. Cuidado da seg!!!",
+     "n": 5
+    }
+   ],
+   "map": {
+    "x": 540,
+    "y": 248
+   }
+  },
+  {
+   "id": "cn-chuparanger",
+   "key": "chuparanger",
+   "number": 11,
+   "letter": "M",
+   "name": "Bloco M (Paixão de Cristo / Chupa Ranger)",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/b11-p38.jpg",
+     "w": 1200,
+     "h": 899,
+     "vb": [
+      0,
+      0,
+      1200,
+      899
+     ],
+     "sourcePage": 38,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "cn-chuparanger-sem-nome-inicio-i",
+     "name": "Sem nome (início I)",
+     "grade": "V3/4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "No croqui a linha não tem nome (\"----\").",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M244.0 582.0 L226.0 574.5 L193.0 542.0 L181.8 528.0 L175.2 516.0 L170.5 499.5 L170.0 465.0 L177.8 441.0 L193.2 412.0 L252.8 318.0 L265.2 303.0 L270.0 292.0",
+       "fill": "",
+       "start": [
+        244,
+        582
+       ]
+      }
+     ],
+     "sources": [
+      "croqui"
+     ],
+     "label": "I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V3/V4"
+      }
+     ],
+     "n": 1
+    },
+    {
+     "id": "cn-chuparanger-paixao-de-cristo",
+     "name": "Paixão de Cristo",
+     "grade": "V9/10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "A planilha dá \"v9/5\", provável erro de digitação; usei V9 da planilha. A planilha também diz que uma agarra original quebrou.",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M480.0 572.0 L403.0 584.5 L367.0 585.0 L348.2 578.8 L339.5 565.0 L334.0 553.0 L330.5 539.0 L330.0 468.0 L340.0 370.0 L340.0 319.0 L336.5 300.0 L329.5 278.0 L321.2 260.0 L314.0 250.0",
+       "fill": "",
+       "start": [
+        480,
+        572
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V9/V10"
+      },
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Chupa ranger saindo da aresta. Agarra original quebrou",
+     "n": 2
+    },
+    {
+     "id": "cn-chuparanger-chupa-ranger",
+     "name": "Chupa Ranger",
+     "grade": "V4/6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "Croqui: \"saída em pé\" da mesma linha do Paixão de Cristo.",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M480.0 572.0 L403.0 584.5 L367.0 585.0 L348.2 578.8 L339.5 565.0 L334.0 553.0 L330.5 539.0 L330.0 468.0 L340.0 370.0 L340.0 319.0 L336.5 300.0 L329.5 278.0 L321.2 260.0 L314.0 250.0",
+       "fill": "",
+       "start": [
+        480,
+        572
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "II*",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V6"
+      },
+      {
+       "src": "planilha",
+       "g": "V4/5"
+      }
+     ],
+     "desc": "Sai de duas invertidas, m.d. grande lacona m.e. outra mais aberta",
+     "n": 3
+    },
+    {
+     "id": "cn-chuparanger-sem-nome-inicio-iii",
+     "name": "Sem nome (início III)",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "No croqui a linha não tem nome (\"-----\").",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M583.0 547.0 L582.2 525.0 L566.0 441.0 L559.2 422.2 L557.5 394.0 L546.5 342.0 L538.5 320.0 L528.5 304.0 L521.5 286.0 L499.8 246.0 L493.0 237.0",
+       "fill": "",
+       "start": [
+        583,
+        547
+       ]
+      }
+     ],
+     "sources": [
+      "croqui"
+     ],
+     "label": "III",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V0"
+      }
+     ],
+     "n": 4
+    },
+    {
+     "id": "cn-chuparanger-strike",
+     "name": "Strike",
+     "grade": "V0/2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M645.0 565.0 L645.0 545.0 L647.8 530.0 L655.2 503.0 L666.8 473.0 L674.0 459.0 L685.0 445.2 L691.0 443.5 L697.2 447.8 L690.8 439.0 L691.5 427.0 L731.2 369.0 L745.0 343.0 L749.5 325.8 L746.2 301.0 L740.0 292.0",
+       "fill": "",
+       "start": [
+        645,
+        565
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "IV",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V0"
+      },
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Boulder de agarrões mais pra direita",
+     "n": 5
+    },
+    {
+     "id": "cn-chuparanger-sem-nome-inicio-v",
+     "name": "Sem nome (início V)",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "No croqui a linha não tem nome (\"-----\"). Fica na pedra da direita.",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M1183.0 592.0 L1191.5 580.0 L1192.0 570.0 L1137.0 489.0 L1096.5 419.8 L1054.5 331.0 L1044.5 317.0 L1041.2 301.0 L995.2 192.0 L985.0 175.0",
+       "fill": "",
+       "start": [
+        1183,
+        592
+       ]
+      }
+     ],
+     "sources": [
+      "croqui"
+     ],
+     "label": "V",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V0"
+      }
+     ],
+     "n": 6
+    },
+    {
+     "id": "cn-chuparanger-pequena-loja-de-horrores",
+     "name": "Pequena Loja de Horrores",
+     "grade": "V6/7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Saindo do regletão diagonal baixo na mancha preta e sobe reto pela fenda",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6/7"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 7
+    },
+    {
+     "id": "cn-chuparanger-v2-do-chupa-rangers",
+     "name": "V2 do Chupa Rangers",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai da aresta de 02 laterais baixas",
+     "video": "https://www.youtube.com/shorts/HAPKgOXxfSo",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 8
+    },
+    {
+     "id": "cn-chuparanger-dragonzord",
+     "name": "Dragonzord",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Mesma saída do V2 do Chupa Rangers mas cruza pra direita pelos abaulados do tetinho. Conhecido também como V4 clássico",
+     "aka": [
+      "V4 do chupa rangers"
+     ],
+     "video": "https://www.youtube.com/watch?v=JAsnaJC0jEc",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 9
+    },
+    {
+     "id": "cn-chuparanger-chupa-rangers-sds",
+     "name": "Chupa Rangers SDS",
+     "grade": "V5/8",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "saindo da invertida d mao junta indo p esquerda.\"O SDS é mais fácil! kkkk\"",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5/8"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 10
+    }
+   ],
+   "map": {
+    "x": 573,
+    "y": 345
+   }
+  },
+  {
+   "id": "cn-yabadabadoo",
+   "key": "yabadabadoo",
+   "number": 12,
+   "letter": "Yaba",
+   "name": "Bloco Yabadabadoo",
+   "note": "O croqui também lista \"Efeito Dominó V10\" (início II) nesta pedra, mas o Efeito Dominó é do Bloco O. Provável erro de cópia, então ficou só no Bloco O.",
+   "faces": [
+    {
+     "image": "img/b12-p40.jpg",
+     "w": 1200,
+     "h": 899,
+     "vb": [
+      0,
+      0,
+      1200,
+      899
+     ],
+     "sourcePage": 40,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "cn-yabadabadoo-yabadabadoo",
+     "name": "Yabadabadoo",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M455.0 853.0 L483.0 848.5 L544.0 829.8 L594.0 807.2 L623.0 788.2 L645.0 766.5 L665.5 734.0 L680.0 708.0 L694.8 672.0 L702.5 660.0 L710.5 626.0 L711.5 609.0 L724.5 534.0 L731.0 517.0 L731.5 477.0 L747.5 302.2 L755.0 186.0 L759.0 172.0 L762.2 72.0 L765.0 65.0",
+       "fill": "",
+       "start": [
+        455,
+        853
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I-II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V9"
+      },
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Sai dos agarrões debaixo do tetinho e sobe a linha reta de arestas opostas",
+     "n": 1
+    },
+    {
+     "id": "cn-yabadabadoo-bam-bam",
+     "name": "Bam Bam",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M423.0 836.0 L405.0 835.8 L389.0 833.0 L345.0 819.5 L326.0 808.8 L297.2 781.2 L292.2 772.0 L285.5 739.0 L286.5 684.0 L289.8 669.0 L296.2 656.0 L299.0 640.0 L342.8 532.0 L353.5 517.0 L358.5 496.0 L402.0 396.8 L435.5 304.0 L445.2 289.0 L447.5 270.0 L471.5 194.0 L487.5 134.0 L514.0 10.0",
+       "fill": "",
+       "start": [
+        423,
+        836
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V2"
+      },
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Sai de baixo do teto e vai pela aresta na esquerda da pedra",
+     "n": 2
+    },
+    {
+     "id": "cn-yabadabadoo-barney",
+     "name": "Barney",
+     "grade": "V2/3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M886.0 488.0 L894.5 462.0 L926.8 397.0 L937.5 382.0 L939.8 360.0 L945.0 345.8 L945.0 237.0 L939.0 219.0 L939.0 188.0 L936.0 180.0",
+       "fill": "",
+       "start": [
+        886,
+        488
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "III",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V2"
+      },
+      {
+       "src": "planilha",
+       "g": "V2/3"
+      }
+     ],
+     "desc": "Sai de do frizo / reglete brancos lado a lado e sobe reto/esquerda",
+     "n": 3
+    },
+    {
+     "id": "cn-yabadabadoo-bety",
+     "name": "Bety",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M886.0 488.0 L894.5 462.0 L926.8 397.0 L937.5 382.0 L942.5 370.8 L947.8 369.0 L967.0 370.0 L1036.0 356.5 L1046.0 351.5 L1063.5 334.5 L1065.0 315.0 L1063.2 305.0 L1045.8 267.0 L1039.0 258.0",
+       "fill": "",
+       "start": [
+        886,
+        488
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "III-IV",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V2"
+      },
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Sai de do frizo / reglete brancos lado a lado e vai tudo pra direita",
+     "n": 4
+    },
+    {
+     "id": "cn-yabadabadoo-fred",
+     "name": "Fred",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "O croqui não marca o início V; pela planilha é o Barney saindo mais baixo, como na seta da foto.",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M850.0 655.0 L852.0 644.0 L852.5 615.0 L878.5 507.0 L877.0 493.5 L887.0 484.8 L891.5 469.0 L926.8 397.0 L937.5 382.0 L939.8 360.0 L945.0 345.8 L945.0 237.0 L939.0 219.0 L939.0 188.0 L936.0 180.0",
+       "fill": "",
+       "start": [
+        850,
+        655
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "V-III",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V4"
+      },
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Barney mais baixo (quais agarras??)",
+     "n": 5
+    },
+    {
+     "id": "cn-yabadabadoo-wilma",
+     "name": "Wilma",
+     "grade": "V2/4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "Pela planilha é o Bety saindo mais baixo. A planilha dá V2 e o croqui V4.",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M850.0 655.0 L852.0 644.0 L852.5 615.0 L878.5 507.0 L877.0 493.5 L887.0 484.8 L894.5 462.0 L926.8 397.0 L937.5 382.0 L940.5 373.0 L945.8 369.2 L974.0 369.2 L1036.0 356.5 L1046.0 351.5 L1064.2 333.0 L1065.0 315.0 L1062.2 302.0 L1045.8 267.0 L1039.0 258.0",
+       "fill": "",
+       "start": [
+        850,
+        655
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "V-IV",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V4"
+      },
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Bety mais baixo (quais agarras??)",
+     "n": 6
+    },
+    {
+     "id": "cn-yabadabadoo-se-a-canoa-nao-virar",
+     "name": "Se a Canoa Não Virar",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "No bloco do Yabadabadoo, começa no mesmo lugar do Yaba, mas depois do batente lateral, vai pra reglete da aresta e domina por ela.",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 7
+    }
+   ],
+   "map": {
+    "x": 470,
+    "y": 478
+   }
+  },
+  {
+   "id": "cn-primeiravez",
+   "key": "primeiravez",
+   "number": 13,
+   "letter": "N",
+   "name": "Bloco N (Como se fosse a primeira vez)",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/b13-p42.jpg",
+     "w": 1200,
+     "h": 900,
+     "vb": [
+      0,
+      0,
+      1200,
+      900
+     ],
+     "sourcePage": 42,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "cn-primeiravez-como-se-fosse-a-primeira-vez",
+     "name": "Como se fosse a primeira vez",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M261.0 739.0 L276.0 734.5 L286.0 727.0 L314.2 698.0 L323.2 684.2 L326.5 674.0 L326.5 636.0 L302.0 563.0 L295.8 519.0 L293.0 475.8 L293.0 439.0 L302.5 391.0 L307.5 374.0 L315.2 360.0 L316.5 347.0 L321.5 332.0 L344.5 278.0 L377.8 214.0 L390.5 197.0 L402.0 173.0 L411.0 162.0",
+       "fill": "",
+       "start": [
+        261,
+        739
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V1"
+      },
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "Pela esquerda",
+     "n": 1
+    },
+    {
+     "id": "cn-primeiravez-dennis-o-pimentinha",
+     "name": "Dennis o Pimentinha",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M261.0 739.0 L276.0 734.5 L286.0 727.0 L314.2 698.0 L323.2 684.2 L326.2 675.8 L326.5 636.0 L301.0 559.0 L295.0 510.0 L297.0 505.5 L501.0 496.0 L542.0 501.5 L600.5 514.2 L605.2 513.8 L607.2 511.5 L606.0 329.0 L608.0 295.8 L608.0 207.0 L606.2 186.0 L600.0 167.0",
+       "fill": "",
+       "start": [
+        261,
+        739
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I-II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V3"
+      },
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Começa na esquerda e termina no meio",
+     "video": "https://www.youtube.com/watch?v=Fgm80k41t7M",
+     "n": 2
+    },
+    {
+     "id": "cn-primeiravez-lobisomem",
+     "name": "Lobisomem",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "O croqui escreve \"Lobisomem 2\", sem grau, e diz que termina no final I; a planilha diz V0, subindo reto. Ficou a linha reta da planilha.",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M612.0 560.0 L613.0 532.0 L611.0 520.0 L606.0 417.0 L608.0 207.0 L606.2 186.0 L600.0 167.0",
+       "fill": "",
+       "start": [
+        612,
+        560
+       ]
+      }
+     ],
+     "sources": [
+      "planilha"
+     ],
+     "label": "II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "Começa no meio e sobe reto",
+     "n": 3
+    },
+    {
+     "id": "cn-primeiravez-procurando-nemo",
+     "name": "Procurando Nemo",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M815.0 560.0 L815.0 465.0 L810.5 417.0 L807.0 401.0 L789.2 347.0 L782.8 333.0 L781.0 311.0 L770.0 262.0",
+       "fill": "",
+       "start": [
+        815,
+        560
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "III",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V0"
+      },
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "Pela direita",
+     "n": 4
+    },
+    {
+     "id": "cn-primeiravez-toy-story",
+     "name": "Toy Story",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M815.0 560.0 L815.0 546.0 L813.5 541.5 L810.0 538.8 L786.5 536.5 L730.0 519.5 L682.0 510.5 L664.0 504.0 L648.0 503.2 L629.5 496.2 L617.0 495.0 L611.5 492.2 L605.0 395.8 L607.0 196.0 L605.5 181.0 L600.0 167.0",
+       "fill": "",
+       "start": [
+        815,
+        560
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "III-II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V1"
+      },
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "Começa na direita e termina no meio",
+     "n": 5
+    }
+   ],
+   "map": {
+    "x": 450,
+    "y": 205
+   }
+  },
+  {
+   "id": "cn-domino",
+   "key": "domino",
+   "number": 14,
+   "letter": "O",
+   "name": "Bloco O (Efeito Dominó)",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/b14-p44.jpg",
+     "w": 1200,
+     "h": 902,
+     "vb": [
+      0,
+      0,
+      1200,
+      902
+     ],
+     "sourcePage": 44,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "cn-domino-efeito-borboleta",
+     "name": "Efeito Borboleta",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M661.0 635.0 L670.0 629.8 L752.0 551.8 L766.0 546.0 L796.5 526.8 L824.0 528.0 L830.0 526.5 L858.0 505.0 L919.0 444.2 L921.5 435.8 L917.0 419.0 L903.5 405.0 L856.0 376.0 L809.0 355.5 L793.8 346.8 L771.0 343.2 L732.0 333.8 L689.0 327.2 L674.0 323.0 L550.0 320.0 L487.0 326.8 L472.0 331.0 L460.0 332.0 L455.0 335.0",
+       "fill": "",
+       "start": [
+        661,
+        635
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V11"
+      },
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Saída sentada do Dominó de m.e. reglete de ombro mais baixo m.d. reglete na rampa um pouco mais alto",
+     "video": "https://www.youtube.com/watch?v=vJzRyAsMpDo",
+     "n": 1
+    },
+    {
+     "id": "cn-domino-efeito-domino",
+     "name": "Efeito Dominó",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "Sai em pé, mais alto, na mesma linha do Efeito Borboleta.",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M712.0 597.0 L714.0 591.0 L749.0 558.8 L776.0 539.0 L796.5 526.8 L824.0 528.0 L830.0 526.5 L858.0 505.0 L919.0 444.2 L921.5 438.5 L919.0 423.0 L914.0 415.0 L903.5 405.0 L856.0 376.0 L809.0 355.5 L793.8 346.8 L771.0 343.2 L732.0 333.8 L689.0 327.2 L674.0 323.0 L550.0 320.0 L487.0 326.8 L472.0 331.0 L460.0 332.0 L455.0 335.0",
+       "fill": "",
+       "start": [
+        712,
+        597
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V10"
+      },
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Sai em pé m.e. de são carlos num abaulado m.d. na agarrona curvada",
+     "video": "https://www.youtube.com/shorts/FQM5hxIZzEg",
+     "n": 2
+    },
+    {
+     "id": "cn-domino-cinematografico",
+     "name": "Cinematográfico",
+     "grade": "V11/12",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M338.0 540.0 L326.5 450.0 L324.0 361.0 L325.8 344.0 L337.5 294.0 L346.0 275.0 L346.8 258.0 L357.0 195.8 L357.0 86.0 L351.0 69.0 L351.0 38.0 L348.0 28.0",
+       "fill": "",
+       "start": [
+        338,
+        540
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "III",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V11"
+      },
+      {
+       "src": "planilha",
+       "g": "V11/12"
+      }
+     ],
+     "desc": "Sai em pé m.e. rampa m.d. regletinho de ombro e vai pra um regletão pra fora",
+     "video": "https://www.youtube.com/watch?v=39aqOa2zk9s",
+     "n": 3
+    },
+    {
+     "id": "cn-domino-encravada",
+     "name": "Encravada",
+     "grade": "V7/8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M193.0 490.0 L184.5 443.0 L182.5 420.0 L182.5 361.0 L194.5 306.0 L204.2 280.0 L206.8 262.0 L231.0 177.0 L239.0 164.0",
+       "fill": "",
+       "start": [
+        193,
+        490
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "IV",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V7/V8"
+      },
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Sai de duas invertidas (m.e. do encravada é a m.d. do compressor) e sobe pela face da frente",
+     "video": "https://www.youtube.com/shorts/jFfjlW37I48",
+     "n": 4
+    },
+    {
+     "id": "cn-domino-compressor",
+     "name": "Compressor",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "O croqui escreve \"Início V • Compressor: Boulder IV\"; pela foto e pela planilha, é a linha V.",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M170.0 505.0 L154.0 502.5 L146.0 499.2 L127.2 481.2 L122.8 473.8 L109.2 414.0 L102.5 371.0 L96.0 354.0 L95.5 322.0 L89.0 282.0",
+       "fill": "",
+       "start": [
+        170,
+        505
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "V",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V10"
+      },
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Sai bem na esquerda de 02 invertidas e sobe pela face esquerda",
+     "n": 5
+    },
+    {
+     "id": "cn-domino-caju",
+     "name": "Caju",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Mini pedra a esquerda do Encravada. m.d. invertida m.e. garrão quadrado",
+     "video": "https://www.youtube.com/shorts/Lv_riR8dXbM",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 6
+    },
+    {
+     "id": "cn-domino-cine-paradiso",
+     "name": "Cine Paradiso",
+     "grade": "V14",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Saída sentada do Cinematográfico, m.d. pinça m.e. reglete diagonal",
+     "video": "https://www.youtube.com/watch?v=hEwmsjK3C1M",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V14"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 7
+    },
+    {
+     "id": "cn-domino-sob-efeito",
+     "name": "Sob efeito",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai sentado igual o E.Borboleta e sobe reto/esquerda",
+     "video": "https://www.instagram.com/thiago_fvaz/reel/DJUVu9zu7Zh/",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 8
+    },
+    {
+     "id": "cn-domino-esqueletico",
+     "name": "Esquelético",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Highball na face à direita do Efeito Dominó. Saída SDS entre duas árvores, domina o platô um pouco pra esquerda e vai reto no Highball. Mesma saída do O Abraço do Esqueleto.",
+     "video": "https://www.instagram.com/p/CtyW4vDrJAq/",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 9
+    }
+   ],
+   "map": {
+    "x": 683,
+    "y": 215
+   }
+  },
+  {
+   "id": "cn-vingadores",
+   "key": "vingadores",
+   "number": 15,
+   "letter": "P",
+   "name": "Bloco P (Vingadores)",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/b15-p46.jpg",
+     "w": 1200,
+     "h": 899,
+     "vb": [
+      0,
+      0,
+      1200,
+      899
+     ],
+     "sourcePage": 46,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "cn-vingadores-vingadores",
+     "name": "Vingadores",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M889.0 464.0 L888.0 403.0 L883.5 330.0 L874.5 279.0 L862.2 245.0 L855.5 234.0 L850.2 217.0 L820.0 150.8 L759.0 5.0",
+       "fill": "",
+       "start": [
+        889,
+        464
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V4"
+      },
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Linha da direita, saindo baixo",
+     "video": "https://www.youtube.com/watch?v=uE72Q-p9yEQ",
+     "n": 1
+    },
+    {
+     "id": "cn-vingadores-thor",
+     "name": "Thor",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M889.0 464.0 L865.0 466.0 L828.0 459.5 L785.0 448.5 L749.0 435.8 L716.0 420.5 L628.0 368.5 L585.5 346.0 L583.2 329.0 L573.5 311.0 L566.5 272.0 L566.0 206.0 L562.5 153.0 L550.5 94.0 L543.8 78.0 L540.0 60.0",
+       "fill": "",
+       "start": [
+        889,
+        464
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I-II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V4"
+      },
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai do Vingadores e termina no Mulher Maravilha (direita pra esquerda)",
+     "video": "https://www.youtube.com/watch?v=r9-FMcD5srI",
+     "n": 2
+    },
+    {
+     "id": "cn-vingadores-mulher-maravilha",
+     "name": "Mulher Maravilha",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M577.0 328.0 L566.0 266.0 L565.0 177.0 L562.5 153.0 L550.5 94.0 L543.8 78.0 L540.0 60.0",
+       "fill": "",
+       "start": [
+        577,
+        328
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V1"
+      },
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "Sai em pé na agarrona central e sobe reto",
+     "video": "https://www.youtube.com/shorts/2_cSmw0CUiU",
+     "n": 3
+    },
+    {
+     "id": "cn-vingadores-liga-da-justica",
+     "name": "Liga da justiça",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M484.0 655.0 L462.5 598.0 L443.0 539.0 L439.0 515.8 L438.5 458.0 L443.5 440.0 L452.5 424.0 L474.0 401.0 L488.0 388.5 L510.0 373.2 L538.0 357.0 L564.8 344.2 L571.8 336.8 L575.2 329.0 L575.5 318.0 L566.0 266.0 L566.0 206.0 L562.5 153.0 L550.5 94.0 L543.8 78.0 L540.0 60.0",
+       "fill": "",
+       "start": [
+        484,
+        655
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "III-II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V4"
+      },
+      {
+       "src": "planilha",
+       "g": "V4*"
+      }
+     ],
+     "desc": "Saída sentada à esquerda do Mulher maravilha, porém com polêmica quanto ao beta e linha, podendo ir pela aresta ou pelo meio da pedra",
+     "video": "https://www.youtube.com/shorts/m3IGb7ZyueU",
+     "n": 4
+    },
+    {
+     "id": "cn-vingadores-incrivel-hulk",
+     "name": "Incrível Hulk",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "Croqui: \"O incrível Hulk\".",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M484.0 655.0 L462.5 598.0 L443.0 539.0 L438.0 497.0 L439.5 453.0 L443.5 440.0 L452.5 424.0 L474.0 401.0 L488.0 388.5 L510.0 373.2 L547.0 352.5 L569.2 343.0 L586.0 344.5 L629.0 364.5 L702.2 410.5 L751.0 433.5 L815.0 455.0 L877.5 465.5 L883.0 465.0 L887.2 461.5 L888.0 403.0 L882.2 319.0 L874.5 279.0 L862.2 245.0 L855.5 234.0 L850.2 217.0 L820.0 150.8 L759.0 5.0",
+       "fill": "",
+       "start": [
+        484,
+        655
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "III-I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V5"
+      },
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sai do Liga e termina no Vingadores (esquerda pra direita)",
+     "video": "https://www.youtube.com/watch?v=Sis0tg6MtcA",
+     "n": 5
+    }
+   ],
+   "map": {
+    "x": 812,
+    "y": 245
+   }
+  },
+  {
+   "id": "cn-spiderman",
+   "key": "spiderman",
+   "number": 16,
+   "letter": "P",
+   "name": "Bloco P (Spider Man)",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/b16-p48.jpg",
+     "w": 1200,
+     "h": 899,
+     "vb": [
+      0,
+      0,
+      1200,
+      899
+     ],
+     "sourcePage": 48,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "cn-spiderman-spider-man",
+     "name": "Spider Man",
+     "grade": "V4/7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M556.0 536.0 L563.5 529.0 L593.0 410.0 L599.0 395.8 L599.2 380.0 L607.2 310.0 L611.0 295.8 L610.0 200.0 L608.8 184.0 L604.0 170.0 L604.0 122.0 L595.8 34.0 L593.0 26.0",
+       "fill": "",
+       "start": [
+        556,
+        536
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V7"
+      },
+      {
+       "src": "planilha",
+       "g": "V4/7"
+      }
+     ],
+     "desc": "Sei em pé m.d. regelte de lado/invertida m.e. reglete na face da esquerda",
+     "video": "https://www.youtube.com/watch?v=nptN-3c6VDs",
+     "n": 1
+    },
+    {
+     "id": "cn-spiderman-de-volta-para-o-futuro",
+     "name": "De volta para o futuro",
+     "grade": "V9/11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M579.0 798.0 L578.2 776.0 L557.8 680.0 L554.0 645.8 L554.0 600.0 L560.5 554.0 L556.8 538.5 L563.5 529.0 L593.0 410.0 L599.0 395.8 L599.2 380.0 L607.2 310.0 L611.0 295.8 L610.0 200.0 L608.8 184.0 L604.0 170.0 L604.0 122.0 L595.8 34.0 L593.0 26.0",
+       "fill": "",
+       "start": [
+        579,
+        798
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "II-I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V11"
+      },
+      {
+       "src": "planilha",
+       "g": "V9/10"
+      }
+     ],
+     "desc": "Saída sentada do Spider de 2 regletes verticais, um em cada lado. m.e. no quinadinho",
+     "video": "https://www.youtube.com/shorts/XcH6SnUk9KQ",
+     "n": 2
+    }
+   ],
+   "map": {
+    "x": 860,
+    "y": 245
+   }
+  },
+  {
+   "id": "cn-patagonia",
+   "key": "patagonia",
+   "number": 17,
+   "letter": "Q",
+   "name": "Bloco Q (Lembranças da Patagônia / Jumanji)",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/b17-p50.jpg",
+     "w": 1200,
+     "h": 902,
+     "vb": [
+      0,
+      0,
+      1200,
+      902
+     ],
+     "sourcePage": 50,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "cn-patagonia-lembrancas-da-patagonia",
+     "name": "Lembranças da Patagônia",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M411.0 605.0 L424.0 598.0 L440.0 584.2 L499.0 527.0 L515.0 516.5 L596.0 443.0 L738.0 302.0 L775.2 261.0 L803.2 225.0 L817.5 199.0 L826.0 172.0 L827.0 146.5 L823.5 125.0 L815.2 106.0 L787.2 61.0 L773.8 46.0 L765.0 31.0",
+       "fill": "",
+       "start": [
+        411,
+        605
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V4"
+      },
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Fendona completa saindo sentado m.e. na aresta mais baixa, m.d. reglete no 'teto diagonal'",
+     "video": "https://www.youtube.com/shorts/JVWbSe9zTxo",
+     "n": 1
+    },
+    {
+     "id": "cn-patagonia-lembrete",
+     "name": "Lembrete",
+     "grade": "V1/2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M411.0 605.0 L418.0 602.2 L432.0 591.2 L499.0 527.0 L515.0 516.5 L589.0 449.0 L639.2 398.0 L635.8 392.0 L635.5 381.8 L630.2 376.5 L603.0 361.2 L523.0 308.5 L481.0 267.0 L468.8 252.0 L456.0 228.8 L446.5 181.0 L443.2 115.0 L445.0 108.0",
+       "fill": "",
+       "start": [
+        411,
+        605
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I-III",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V1"
+      },
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Lembranças mas terminando pra esquerda quando chega no meio",
+     "n": 2
+    },
+    {
+     "id": "cn-patagonia-jumanji",
+     "name": "Jumanji",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M785.0 549.0 L776.0 547.0 L760.0 554.5 L746.0 555.2 L737.2 549.2 L725.5 534.0 L713.5 514.0 L702.2 490.0 L686.5 447.0 L675.2 395.2 L667.8 382.0 L669.2 376.2 L703.0 343.2 L711.0 342.5 L717.8 347.2 L709.8 336.0 L711.8 329.0 L761.5 277.0 L797.0 234.2 L813.5 207.0 L824.2 180.0 L827.0 163.0 L827.0 146.5 L822.0 120.0 L792.2 68.0 L773.8 46.0 L765.0 31.0",
+       "fill": "",
+       "start": [
+        785,
+        549
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "II-I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V8"
+      },
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Saída sentada a direita terminando no Lembranças",
+     "n": 3
+    },
+    {
+     "id": "cn-patagonia-sem-nome-inicio-iii",
+     "name": "Sem nome (início III)",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "No croqui a linha não tem nome (\"---\").",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M625.0 388.0 L632.8 387.2 L635.8 383.8 L634.2 379.0 L629.0 373.0 L605.0 362.5 L523.0 308.5 L481.0 267.0 L468.8 252.0 L456.0 228.8 L446.5 181.0 L443.2 115.0 L445.0 108.0",
+       "fill": "",
+       "start": [
+        625,
+        388
+       ]
+      }
+     ],
+     "sources": [
+      "croqui"
+     ],
+     "label": "III",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V0"
+      }
+     ],
+     "n": 4
+    },
+    {
+     "id": "cn-patagonia-jurassic-park",
+     "name": "Jurassic Park",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "A direita do Jumanji / Jumanji pra direita?",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 5
+    }
+   ],
+   "map": {
+    "x": 935,
+    "y": 485
+   }
+  },
+  {
+   "id": "cn-avatar",
+   "key": "avatar",
+   "number": 18,
+   "letter": "Q",
+   "name": "Bloco Q (Avatar)",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/b18-p52.jpg",
+     "w": 1200,
+     "h": 899,
+     "vb": [
+      0,
+      0,
+      1200,
+      899
+     ],
+     "sourcePage": 52,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "cn-avatar-atokirina",
+     "name": "Atokirina",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M630.0 406.0 L635.2 401.5 L638.0 395.0 L637.0 216.0 L641.0 164.0 L650.8 113.0 L665.8 76.0 L692.0 48.8 L725.2 27.0 L784.0 13.0 L832.0 8.5 L846.0 5.0 L889.0 3.0",
+       "fill": "",
+       "start": [
+        630,
+        406
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V3"
+      },
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Saída em pé do Avatar, m.e. abaulado do meio m.d. regletinho na mesma altura",
+     "n": 1
+    },
+    {
+     "id": "cn-avatar-avatar",
+     "name": "Avatar",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "Na planilha: \"Projeto Avatar\".",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M660.0 610.0 L633.5 556.0 L622.0 515.8 L622.5 473.0 L629.5 426.0 L630.0 410.2 L638.0 395.0 L637.0 216.0 L638.5 190.0 L645.0 139.0 L653.2 105.0 L661.8 83.0 L672.0 68.0 L696.0 45.5 L725.2 27.0 L784.0 13.0 L832.0 8.5 L846.0 5.0 L889.0 3.0",
+       "fill": "",
+       "start": [
+        660,
+        610
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "II-I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V11"
+      },
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Saída sentada de braços abertos m.e. abaulado baixo aberto m.d. regletim fenda diagonal",
+     "video": "https://www.youtube.com/shorts/uBGSR92DIxA",
+     "aka": [
+      "Projeto Avatar"
+     ],
+     "n": 2
+    }
+   ],
+   "map": {
+    "x": 962,
+    "y": 530
+   }
+  },
+  {
+   "id": "cn-eradogelo",
+   "key": "eradogelo",
+   "number": 19,
+   "letter": "Era",
+   "name": "Era do Gelo",
+   "note": "O mapa do croqui não mostra esta pedra. Pela planilha, fica debaixo do teto que faz a descida.",
+   "faces": [
+    {
+     "image": "img/b19-p54.jpg",
+     "w": 1200,
+     "h": 900,
+     "vb": [
+      0,
+      0,
+      1200,
+      900
+     ],
+     "sourcePage": 54,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "cn-eradogelo-a-era-do-gelo",
+     "name": "A era do gelo",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M436.0 626.0 L491.0 632.0 L510.8 631.5 L515.2 627.5 L517.0 620.0 L516.5 604.0 L504.8 561.0 L497.0 495.8 L497.5 460.0 L504.0 421.0 L514.5 381.0 L541.8 309.0 L553.5 291.0 L573.5 247.0 L584.8 227.0 L636.5 147.0 L665.5 107.0 L688.0 81.0",
+       "fill": "",
+       "start": [
+        436,
+        626
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V4"
+      },
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "De baixo do teto que faz a descida",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "cn-mentebrilhante",
+   "key": "mentebrilhante",
+   "number": 20,
+   "letter": "R",
+   "name": "Bloco R (Loucademia / Mente Brilhante)",
+   "note": "A foto mostra duas pedras: à esquerda a da fenda (Loucademia, Velozes, Pokémon) e à direita a do Mente Brilhante. O mapa do croqui também tem dois \"R\".",
+   "faces": [
+    {
+     "image": "img/b20-p55.jpg",
+     "w": 1200,
+     "h": 900,
+     "vb": [
+      0,
+      0,
+      1200,
+      900
+     ],
+     "sourcePage": 55,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "cn-mentebrilhante-loucademia-de-policia",
+     "name": "Loucademia de polícia",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M382.0 604.0 L385.0 593.0 L403.2 571.0 L412.2 556.0 L418.0 538.0 L420.0 515.8 L419.5 482.0 L401.0 395.0 L398.0 353.0 L397.5 302.2 L401.0 264.0 L417.5 203.0 L426.5 185.0 L430.2 171.0 L451.5 126.0 L475.5 85.0 L478.0 77.0",
+       "fill": "",
+       "start": [
+        382,
+        604
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V2"
+      },
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Foge da fenda",
+     "n": 1
+    },
+    {
+     "id": "cn-mentebrilhante-fenda-do-biquini",
+     "name": "Fenda do biquíni",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M382.0 604.0 L383.8 595.0 L403.2 571.0 L413.5 553.0 L418.5 535.0 L420.0 502.0 L422.8 495.8 L449.0 483.5 L496.0 457.2 L507.0 449.5 L528.2 429.5 L529.0 419.0 L544.5 384.0 L558.0 333.0 L565.0 317.0 L565.0 299.5 L580.5 191.0 L585.0 177.0 L585.0 150.0 L588.8 121.0 L588.0 115.0",
+       "fill": "",
+       "start": [
+        382,
+        604
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I-II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V1"
+      },
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "Sai baixo na fenda embaixo do 'módulo' e faz ela completa",
+     "video": "https://www.youtube.com/shorts/zm467sjrb0g",
+     "n": 2
+    },
+    {
+     "id": "cn-mentebrilhante-velozes-e-furiosos",
+     "name": "Velozes e Furiosos",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M592.0 743.0 L586.5 724.0 L568.0 680.0 L557.8 642.0 L551.0 627.0 L549.5 518.0 L545.5 490.0 L539.0 472.0 L538.5 456.0 L528.2 426.0 L530.5 415.0 L545.5 381.0 L557.8 335.0 L565.0 320.0 L565.0 299.5 L580.5 191.0 L585.0 177.0 L585.0 150.0 L588.8 121.0 L588.0 115.0",
+       "fill": "",
+       "start": [
+        592,
+        743
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V4"
+      },
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai sentado m.e. invertida perto do pé m.d. reglete vertical aberto",
+     "video": "https://www.youtube.com/shorts/T149GKumuW8",
+     "n": 3
+    },
+    {
+     "id": "cn-mentebrilhante-pokemon",
+     "name": "Pokémon",
+     "grade": "V0/2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M794.0 575.0 L795.0 423.0 L784.5 370.0 L775.5 345.0 L759.2 312.0 L743.5 292.0 L739.5 279.5 L686.5 192.0 L678.0 181.0",
+       "fill": "",
+       "start": [
+        794,
+        575
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "III",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V0"
+      },
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "n": 4
+    },
+    {
+     "id": "cn-mentebrilhante-mente-brilhante",
+     "name": "Mente brilhante",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M923.0 435.0 L929.5 423.0 L956.5 395.0 L973.5 372.0 L981.2 351.5 L982.0 334.0 L980.5 327.0 L972.5 313.0 L954.2 294.2 L936.0 284.5 L912.0 265.2 L864.2 219.2 L822.8 163.0 L805.2 130.0 L793.8 113.0 L792.8 98.0 L784.0 51.0 L782.0 14.0 L778.0 5.0",
+       "fill": "",
+       "start": [
+        923,
+        435
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "IV",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V6"
+      },
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Sai sentado à esquerda da pedra do garrão fundo",
+     "video": "https://www.youtube.com/watch?v=EUFhK_kLLNs",
+     "n": 5
+    },
+    {
+     "id": "cn-mentebrilhante-sexto-sentido",
+     "name": "Sexto sentido",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M923.0 435.0 L929.5 423.0 L956.5 395.0 L969.0 379.0 L977.8 363.0 L982.0 345.8 L981.8 332.0 L978.8 323.0 L952.2 294.2 L948.8 287.8 L946.0 257.0 L935.0 208.0 L930.0 195.8 L930.5 154.0 L951.5 92.0 L957.8 80.2 L964.0 76.8 L979.0 81.0 L997.0 80.0",
+       "fill": "",
+       "start": [
+        923,
+        435
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "IV-V",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V6"
+      },
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Começa no Mente Brilhante e termina no Cops",
+     "n": 6
+    },
+    {
+     "id": "cn-mentebrilhante-cops",
+     "name": "Cops",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "O croqui não marca o início V na foto; a planilha diz que fica na direita da pedra.",
+     "lines": [],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "V",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V2"
+      },
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Direita da pedra, subidinha meio exposta saindo do garrão triangular baixo",
+     "n": 7
+    },
+    {
+     "id": "cn-mentebrilhante-a-praia",
+     "name": "A Praia",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Fenda do biquini terminando no pokemon",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 8
+    },
+    {
+     "id": "cn-mentebrilhante-speed-racer",
+     "name": "Speed racer",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Velozes e furiosos terminando no pokemón",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 9
+    },
+    {
+     "id": "cn-mentebrilhante-quase-famosos",
+     "name": "Quase Famosos",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai atrás do tetinho e termina no cops",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 10
+    },
+    {
+     "id": "cn-mentebrilhante-brilhante-mente",
+     "name": "Brilhante Mente",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai de trás do tetinho e termina no Mente Brilhante",
+     "video": "https://www.youtube.com/watch?v=_lbMtLMeoo8",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 11
+    }
+   ],
+   "map": {
+    "x": 950,
+    "y": 300
+   }
+  },
+  {
+   "id": "cn-matrix",
+   "key": "matrix",
+   "number": 21,
+   "letter": "S",
+   "name": "Bloco S (Matrix)",
+   "note": "A linha V da foto, na aresta da direita, é um projeto no croqui (sem grau), por isso não foi desenhada.",
+   "faces": [
+    {
+     "image": "img/b21-p57.jpg",
+     "w": 1200,
+     "h": 899,
+     "vb": [
+      0,
+      0,
+      1200,
+      899
+     ],
+     "sourcePage": 57,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "cn-matrix-brilho-eterno-de-uma-mente-sem-lembranca",
+     "name": "Brilho eterno de uma mente sem lembrança",
+     "grade": "V6/7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M616.0 398.0 L624.0 384.0 L628.8 339.0 L632.0 325.8 L632.0 301.0 L621.5 218.0 L617.0 204.0 L614.5 173.0 L604.2 109.0 L600.0 95.8 L599.5 80.0 L586.0 5.0",
+       "fill": "",
+       "start": [
+        616,
+        398
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V6/V7"
+      },
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Saindo alto no batentão e subindo reto/aresta no highball",
+     "n": 1
+    },
+    {
+     "id": "cn-matrix-matrix",
+     "name": "Matrix",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M636.0 769.0 L632.5 752.0 L599.5 687.0 L581.5 663.0 L576.5 649.0 L559.5 622.0 L551.8 605.0 L548.0 590.8 L548.5 566.0 L558.0 539.0 L571.0 516.8 L575.8 501.0 L612.5 426.0 L623.0 410.2 L616.5 398.0 L624.0 384.0 L628.8 339.0 L632.0 325.8 L632.0 301.0 L621.5 218.0 L617.0 204.0 L614.5 173.0 L604.2 109.0 L600.0 95.8 L599.5 80.0 L586.0 5.0",
+       "fill": "",
+       "start": [
+        636,
+        769
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "II-I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V8"
+      },
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Extensão do Brilho saindo na direita em baixo",
+     "video": "https://www.youtube.com/watch?v=fy_TN3NdFM4",
+     "n": 2
+    },
+    {
+     "id": "cn-matrix-matrix-reloaded",
+     "name": "Matrix Reloaded",
+     "grade": "V8/10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M400.0 604.0 L458.5 603.5 L478.0 598.2 L505.0 586.5 L545.0 572.5 L559.8 535.0 L571.0 516.8 L581.8 488.0 L612.5 426.0 L623.0 410.2 L616.5 398.0 L624.0 384.0 L628.8 339.0 L632.0 325.8 L631.5 295.0 L621.5 218.0 L617.0 204.0 L614.5 173.0 L604.2 109.0 L600.0 95.8 L599.5 80.0 L586.0 5.0",
+       "fill": "",
+       "start": [
+        400,
+        604
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "III-I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V10"
+      },
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Extensão do Brilho saindo na esquerda em pé",
+     "video": "https://www.youtube.com/watch?v=zrTL-4nKEAw",
+     "n": 3
+    },
+    {
+     "id": "cn-matrix-a-origem",
+     "name": "A Origem",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M348.0 672.0 L351.5 648.0 L357.5 632.0 L365.5 623.0 L395.8 605.5 L458.5 603.5 L478.0 598.2 L505.0 586.5 L545.0 572.5 L559.8 535.0 L571.0 516.8 L581.8 488.0 L612.5 426.0 L622.8 411.0 L622.8 408.0 L616.5 398.0 L624.0 384.0 L628.8 339.0 L632.0 325.8 L631.5 295.0 L621.5 218.0 L617.0 204.0 L614.5 173.0 L604.2 109.0 L600.0 95.8 L599.5 80.0 L586.0 5.0",
+       "fill": "",
+       "start": [
+        348,
+        672
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "IV-I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V11"
+      },
+      {
+       "src": "planilha",
+       "g": "V11?"
+      }
+     ],
+     "desc": "Mini extensão do Matrix reloaded",
+     "n": 4
+    }
+   ],
+   "map": {
+    "x": 1003,
+    "y": 185
+   }
+  },
+  {
+   "id": "cn-historia",
+   "key": "historia",
+   "number": 22,
+   "letter": "S",
+   "name": "Bloco S (História sem fim)",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/b22-p59.jpg",
+     "w": 1200,
+     "h": 899,
+     "vb": [
+      0,
+      0,
+      1200,
+      899
+     ],
+     "sourcePage": 59,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "cn-historia-historia-sem-fim",
+     "name": "História sem fim",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M522.0 639.0 L514.0 600.5 L517.5 580.0 L522.0 573.0 L543.0 551.5 L551.8 536.0 L598.5 476.8 L603.0 460.0 L616.2 430.0 L638.0 367.0 L641.2 347.2 L655.8 334.2 L665.2 321.0 L686.2 298.0 L704.0 270.5 L708.0 249.0 L708.0 214.0 L703.0 190.0",
+       "fill": "",
+       "start": [
+        522,
+        639
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V3"
+      },
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Saída em pé e teriminando pela face direita",
+     "n": 1
+    },
+    {
+     "id": "cn-historia-o-amanha-nunca-morre",
+     "name": "O Amanhã nunca morre",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M345.0 678.0 L369.0 674.5 L383.0 668.8 L406.0 665.2 L423.2 654.8 L471.0 641.5 L497.5 640.0 L510.0 642.8 L517.5 638.0 L519.0 629.0 L514.0 597.5 L518.5 578.0 L543.0 551.5 L551.8 536.0 L598.5 476.8 L603.0 460.0 L616.2 430.0 L638.0 367.0 L641.2 347.2 L655.8 334.2 L665.2 321.0 L686.2 298.0 L704.0 270.5 L708.0 249.0 L708.0 214.0 L703.0 190.0",
+       "fill": "",
+       "start": [
+        345,
+        678
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "II-I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V7"
+      },
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Extensão do História sem fim saindo em pé na esquerda",
+     "n": 2
+    },
+    {
+     "id": "cn-historia-007",
+     "name": "007",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M587.0 720.0 L499.0 722.0 L492.0 719.0 L489.8 715.8 L488.5 701.0 L498.5 680.0 L518.8 657.0 L523.5 647.0 L523.5 636.0 L516.5 617.0 L514.0 600.5 L518.5 578.0 L543.0 551.5 L551.8 536.0 L598.5 476.8 L603.0 460.0 L616.2 430.0 L638.0 367.0 L641.2 347.2 L655.8 334.2 L665.2 321.0 L686.2 298.0 L704.0 270.5 L708.0 249.0 L708.0 214.0 L703.0 190.0",
+       "fill": "",
+       "start": [
+        587,
+        720
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "III-I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V7"
+      },
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "História sem fim saindo sentado embaixo do teto",
+     "n": 3
+    },
+    {
+     "id": "cn-historia-cassino-royale",
+     "name": "Cassino Royale",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Mesma saída sentada do 007, mas tocando reto no highball",
+     "video": "https://www.instagram.com/p/CqFnFyYDVLe/",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 4
+    },
+    {
+     "id": "cn-historia-nunca-mais-outra-vez",
+     "name": "Nunca mais outra vez",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Mesma saída em pé do \"Amanhã nunca morre\", mas vai reto no Highball.",
+     "video": "https://www.instagram.com/p/CwJoiaUsIjY/",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 5
+    },
+    {
+     "id": "cn-historia-diamantes-sao-eternos",
+     "name": "Diamantes são Eternos",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Faz o Amanhã nunca morre, e vai reto no highball.",
+     "video": "https://www.instagram.com/p/CqFnFyYDVLe/",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 6
+    }
+   ],
+   "map": {
+    "x": 1010,
+    "y": 232
+   }
+  },
+  {
+   "id": "cn-jogosmortais",
+   "key": "jogosmortais",
+   "number": 23,
+   "letter": "T",
+   "name": "Bloco T (Jogos Mortais)",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/b23-p61.jpg",
+     "w": 1200,
+     "h": 899,
+     "vb": [
+      0,
+      0,
+      1200,
+      899
+     ],
+     "sourcePage": 61,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "cn-jogosmortais-jogos-mortais",
+     "name": "Jogos Mortais",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M448.0 555.0 L443.5 533.0 L415.5 455.0 L408.8 442.0 L389.8 356.0 L384.0 296.0 L385.0 160.0",
+       "fill": "",
+       "start": [
+        448,
+        555
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V9"
+      },
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "n": 1
+    },
+    {
+     "id": "cn-jogosmortais-a-espera-de-um-milagre",
+     "name": "À espera de um milagre",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M765.0 794.0 L765.0 725.0 L767.5 679.0 L772.0 664.0 L772.0 587.0 L775.0 516.0 L778.0 495.8 L778.0 335.0 L771.2 291.0 L760.0 254.0 L746.2 223.0 L736.5 209.0 L734.0 200.0 L727.0 190.0",
+       "fill": "",
+       "start": [
+        765,
+        794
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V3"
+      },
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Saída sentada na aresta direita e sobe o highballzinho virando bem no topo",
+     "n": 2
+    }
+   ],
+   "map": {
+    "x": 1055,
+    "y": 108
+   }
+  },
+  {
+   "id": "cn-bebe",
+   "key": "bebe",
+   "number": 24,
+   "letter": "U",
+   "name": "Bloco U (Ninguém segura esse bebê)",
+   "note": "O mapa do croqui chama o U de \"Querida encolhi…\".",
+   "faces": [
+    {
+     "image": "img/b24-p63.jpg",
+     "w": 1200,
+     "h": 900,
+     "vb": [
+      0,
+      0,
+      1200,
+      900
+     ],
+     "sourcePage": 63,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "cn-bebe-ninguem-segura-esse-bebe",
+     "name": "Ninguém segura esse bebê",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M480.0 561.0 L511.0 534.0 L543.2 518.0 L617.0 505.0 L640.0 497.5 L647.0 492.2 L657.8 471.0 L661.0 452.0 L660.5 429.5 L655.2 401.0 L631.2 341.0 L617.5 321.0 L614.2 307.0 L572.2 228.0 L553.0 195.0 L538.5 178.0 L533.2 161.0 L517.2 135.0 L509.0 125.0",
+       "fill": "",
+       "start": [
+        480,
+        561
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V6"
+      },
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "video": "https://www.youtube.com/watch?v=O58aWoQh0Ro",
+     "n": 1
+    },
+    {
+     "id": "cn-bebe-tela-class",
+     "name": "Tela Class",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Extensão do Ninguém segura esse Bebê, saindo do último agarrão mais ao fundo.",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 2
+    }
+   ],
+   "map": {
+    "x": 1005,
+    "y": 125
+   }
+  },
+  {
+   "id": "cn-netuno",
+   "key": "netuno",
+   "number": 25,
+   "letter": "V",
+   "name": "Bloco V (Netuno)",
+   "note": "A descida para a Expedição Segredo é pela canaleta ao lado deste bloco (atenção na descida).",
+   "faces": [
+    {
+     "image": "img/b25-p64.jpg",
+     "w": 1200,
+     "h": 899,
+     "vb": [
+      0,
+      0,
+      1200,
+      899
+     ],
+     "sourcePage": 64,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "cn-netuno-netuno",
+     "name": "Netuno",
+     "grade": "V8/9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M683.0 539.0 L677.5 548.2 L668.0 547.2 L641.0 530.5 L624.2 514.2 L608.0 502.0 L534.0 426.0 L479.5 347.8 L472.5 331.0 L426.8 243.0 L425.0 233.0 L406.2 181.0 L386.5 116.0 L378.5 74.0 L371.0 51.0 L363.5 37.0 L342.0 15.0",
+       "fill": "",
+       "start": [
+        683,
+        539
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V8/V9"
+      },
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Sai em pé m.e. reglete baixo m.d. regletão na aresta e sobe até a ponta esquerda no L invertido",
+     "n": 1
+    },
+    {
+     "id": "cn-netuno-edward-maos-de-tesoura",
+     "name": "Edward Mãos de Tesoura",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M960.0 435.0 L960.0 411.0 L957.0 397.0 L928.8 347.8 L909.8 299.0 L897.2 246.0 L892.8 207.0 L890.0 200.0",
+       "fill": "",
+       "start": [
+        960,
+        435
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V2"
+      },
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "video": "https://www.youtube.com/watch?v=1_1vmuJVlgo",
+     "n": 2
+    },
+    {
+     "id": "cn-netuno-netuno-sds-low",
+     "name": "Netuno sds / low",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "Croqui: \"Netuno Low Start\".",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M775.0 607.0 L743.0 602.5 L720.0 595.5 L706.0 587.8 L700.5 580.8 L694.5 567.0 L677.8 557.8 L677.2 553.0 L681.5 541.8 L677.5 548.2 L670.0 548.0 L641.0 530.5 L624.2 514.2 L608.0 502.0 L531.8 423.0 L525.0 411.0 L479.5 347.8 L472.5 331.0 L427.5 245.0 L425.0 233.0 L406.2 181.0 L386.5 116.0 L386.0 107.0 L374.0 59.0 L365.0 39.0 L342.0 15.0",
+       "fill": "",
+       "start": [
+        775,
+        607
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "III-I",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V9"
+      },
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Saída do Netuno com m.d. baixa na aresta",
+     "video": "https://www.youtube.com/shorts/2gzhzgBYsVE",
+     "n": 3
+    },
+    {
+     "id": "cn-netuno-60-segundos",
+     "name": "60 segundos",
+     "grade": "V8/9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M775.0 607.0 L746.0 603.2 L713.0 592.5 L703.0 584.5 L693.0 565.5 L677.8 557.8 L678.2 549.0 L684.5 539.0 L737.0 492.0 L806.0 423.0 L831.0 395.0 L850.5 367.8 L861.5 332.0 L874.5 266.0 L882.0 249.0 L882.5 225.0 L888.0 200.0",
+       "fill": "",
+       "start": [
+        775,
+        607
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "III-II",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V8/V9"
+      },
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Netuno low indo pro Edward",
+     "video": "https://www.youtube.com/watch?v=ty8qZdykODM",
+     "n": 4
+    },
+    {
+     "id": "cn-netuno-peixuxa",
+     "name": "Peixuxa",
+     "grade": "V10/11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai de braços abertos m.e. batentão laca bem na esquerda m.d. reglete do teto e faz o final do Netuno",
+     "video": "https://www.youtube.com/watch?v=j83bQjbyNk8",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10/11"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 5
+    },
+    {
+     "id": "cn-netuno-solaris",
+     "name": "Solaris",
+     "grade": "V10/11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Peixuxa terminando no Interestelar",
+     "video": "https://www.youtube.com/watch?v=wT0eTob9wws",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10/11"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 6
+    },
+    {
+     "id": "cn-netuno-interestelar",
+     "name": "Interestelar",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Netuno low terminando reto no Flashdance",
+     "video": "https://www.youtube.com/watch?v=8XOIF-gm5gI",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 7
+    },
+    {
+     "id": "cn-netuno-flashdance",
+     "name": "Flashdance",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai em pé m.d. saída do netuno m.e. ao lado aberta na borda e sobe reto (final reto do Netuno)",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 8
+    },
+    {
+     "id": "cn-netuno-jamaica-abaixo-de-zero",
+     "name": "Jamaica abaixo de zero",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Mesma saída do Netuno (m.e. num reglete mais perto da direita), só que vai pra direita numa agarra de lado, e sobe nuns regletes.",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 9
+    },
+    {
+     "id": "cn-netuno-netuno-abaixo-de-zero",
+     "name": "Netuno abaixo de Zero",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Começa no Netuno low e termina no Jamaica abaixo de zero",
+     "video": "https://www.youtube.com/watch?v=AsjZnyZ_OIQ",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 10
+    }
+   ],
+   "map": {
+    "x": 952,
+    "y": 128
+   }
+  }
+ ],
+ "groups": [
+  {
+   "id": "cn-jason",
+   "name": "Bloco do Jason",
+   "desc": "Na planilha, seção \"Jason\". Não aparece no croqui de 2012.",
+   "problems": [
+    {
+     "id": "cn-jason-jason",
+     "name": "Jason",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai em pé das invertidas de lado na fenda e vai tudo pra esquerda.",
+     "video": "https://www.youtube.com/watch?v=zTb_XNPWeXs",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "n": 1
+    },
+    {
+     "id": "cn-jason-sexta-feira-13",
+     "name": "Sexta-feira 13",
+     "grade": "V9/10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Jason saindo sentado da invertidona",
+     "video": "https://www.youtube.com/watch?v=5_84tqJ8NLk",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9/10"
+      }
+     ],
+     "n": 2
+    },
+    {
+     "id": "cn-jason-noiva-do-chuck",
+     "name": "Noiva do Chuck",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sexta-feira 13 subindo reto, sem cruzar pra esquerda",
+     "video": "https://www.youtube.com/watch?v=dvW27ca7f2Y",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "n": 3
+    },
+    {
+     "id": "cn-jason-noiva-pra-direita",
+     "name": "Noiva pra direita",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "vaz",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "n": 4
+    },
+    {
+     "id": "cn-jason-chuck-o-boneco-assassino",
+     "name": "Chuck, o boneco assassino",
+     "grade": "V5/7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai em pé dos regletes da esquerda e cruza tudo pra direita",
+     "video": "https://www.youtube.com/watch?v=I01EKbYNIEg",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5/7"
+      }
+     ],
+     "n": 5
+    },
+    {
+     "id": "cn-jason-chuck-norris",
+     "name": "Chuck Norris",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Mini extensão do Chuck saindo de duas invertidas",
+     "video": "https://www.youtube.com/shorts/lzS7V4c9nEo",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "n": 6
+    },
+    {
+     "id": "cn-jason-parto-normal",
+     "name": "Parto Normal",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "A direita do Chuck saindo sentado invertido",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "n": 7
+    },
+    {
+     "id": "cn-jason-yoda",
+     "name": "Yoda",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Saindo logo a esquerda da aresta, um regletão rampa horizontal, subindo reto.",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "n": 8
+    },
+    {
+     "id": "cn-jason-mestre-yoda",
+     "name": "Mestre Yoda",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Saindo a direita da aresta da pinça e orelha, indo pra aresta a esquerda e fazendo o high.",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "n": 9
+    },
+    {
+     "id": "cn-jason-o-imperio-contra-ataca",
+     "name": "O império contra ataca",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Face de tras da noiva de chuck. Saindo de pinça com as mãos juntas , tocando pela aresta uma parte e terminando no final de um v5.",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "n": 10
+    },
+    {
+     "id": "cn-jason-star-wars",
+     "name": "Star Wars",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai sentado da pinça/regletões na face \"caverna\" e vira na parte positiva a direita",
+     "video": "https://www.youtube.com/watch?v=X_v8-ODOTxY",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "n": 11
+    }
+   ]
+  },
+  {
+   "id": "cn-perto-planeta",
+   "name": "Pedrinhas perto do Planeta dos Macacos",
+   "desc": "",
+   "problems": [
+    {
+     "id": "cn-perto-planeta-cubo",
+     "name": "Cubo",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "bouldinho de equilibrio na frente do planeta dos macacos",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "n": 1
+    },
+    {
+     "id": "cn-perto-planeta-dhalsin",
+     "name": "Dhalsin",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "em uma pedrinha de costas pro Planeta dos macacos, sai de direita meio invertida e esquerda aberta numa fenda. Tapao num cristal branco e topo!",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "n": 2
+    }
+   ]
+  },
+  {
+   "id": "cn-spacejam",
+   "name": "Space Jam",
+   "desc": "No mapa do croqui, perto do Projeto, ao norte do Bloco L.",
+   "problems": [
+    {
+     "id": "cn-spacejam-space-jam",
+     "name": "Space Jam",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "rafael passos / Não é high, mas da uma adreninha boooa!",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "n": 1
+    },
+    {
+     "id": "cn-spacejam-senhor-dos-aneis",
+     "name": "Senhor dos Anéis",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "rafael passos",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "n": 2
+    },
+    {
+     "id": "cn-spacejam-tempos-modernos",
+     "name": "Tempos modernos",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "A direita do Senhor dos Aneis! Perto do Space Jam.",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "cn-divinas",
+   "name": "Divinas Tetas",
+   "desc": "No mapa do croqui, na área da Expedição Segredo, perto do V e do U.",
+   "problems": [
+    {
+     "id": "cn-divinas-divinas-tetas",
+     "name": "Divinas tetas",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "M.e. reglete rampa diagonal, m.d. mugrugão de são carlos e vai pra direita e pra cima",
+     "video": "https://www.youtube.com/shorts/-OOYYKcbCUE",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "n": 1
+    },
+    {
+     "id": "cn-divinas-divina-teta-sds",
+     "name": "Divina teta SDS",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "n": 2
+    },
+    {
+     "id": "cn-divinas-divina-teta-pra-esquerda",
+     "name": "Divina Teta pra esquerda",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "n": 3
+    },
+    {
+     "id": "cn-divinas-paranoia-delirante",
+     "name": "Paranóia Delirante",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Direita do divina teta! Boulder maneiro! de repente até v5 fa jun/20212",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "n": 4
+    },
+    {
+     "id": "cn-divinas-tetas",
+     "name": "Tetas",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "do lado direito do divinas tetas fa out/2012",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "n": 5
+    }
+   ]
+  },
+  {
+   "id": "cn-cineasta",
+   "name": "Cineasta e Coquinho",
+   "desc": "No mapa do croqui, em frente às Divinas Tetas.",
+   "problems": [
+    {
+     "id": "cn-cineasta-cineasta",
+     "name": "Cineasta",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Bloco em frente ao Divinas. M.e. num buraco de lado e m.d. invertida.",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "n": 1
+    },
+    {
+     "id": "cn-cineasta-coquinho",
+     "name": "Coquinho",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Atras do cineasta!",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "n": 2
+    }
+   ]
+  },
+  {
+   "id": "cn-hiperativo",
+   "name": "Hiperativo",
+   "desc": "",
+   "problems": [
+    {
+     "id": "cn-hiperativo-hiperativo",
+     "name": "Hiperativo",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "No bloco a esquerda da canaleta da descida para o Sociedade Secreta.",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "cn-milk",
+   "name": "Milk",
+   "desc": "Num corredorzinho no caminho do Bloco R (Mente Brilhante).",
+   "problems": [
+    {
+     "id": "cn-milk-milk",
+     "name": "Milk",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Num corredorzinho estreito no caminho entre o bloco do mente brilhante e do liga da justiça. curtinho. sai de 2 regletes e toca pra cima reto. curtinho.",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "cn-outros",
+   "name": "Outras linhas do setor",
+   "desc": "Linhas da planilha sem pedra identificada.",
+   "problems": [
+    {
+     "id": "cn-outros-a-espada-era-a-lei",
+     "name": "A espada era a Lei",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "belão",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "n": 1
+    },
+    {
+     "id": "cn-outros-amnesia",
+     "name": "Amnesia",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "gabriel vargas",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "n": 2
+    },
+    {
+     "id": "cn-outros-assalto-ao-banco-central",
+     "name": "Assalto ao banco central",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "deco e leite",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "n": 3
+    },
+    {
+     "id": "cn-outros-batman",
+     "name": "Batman",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Dentro de cave! Melhor nome! rafael passos",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "n": 4
+    },
+    {
+     "id": "cn-outros-cameraman",
+     "name": "Cameraman",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "rafael passos",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "n": 5
+    },
+    {
+     "id": "cn-outros-catinga-rasta",
+     "name": "Catinga rasta",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "belão",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "n": 6
+    },
+    {
+     "id": "cn-outros-catinguele",
+     "name": "Catinguele",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "belão",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "n": 7
+    },
+    {
+     "id": "cn-outros-cheiro-de-ralo-sds",
+     "name": "Cheiro de ralo sds",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "deco",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "n": 8
+    },
+    {
+     "id": "cn-outros-chicago-fire",
+     "name": "Chicago Fire",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "paula zambiasi",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "n": 9
+    },
+    {
+     "id": "cn-outros-corra-que-a-policia-vem-ai",
+     "name": "Corra que a policia vem ai",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "boulder de equilibrio / belão e ze rico",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "n": 10
+    },
+    {
+     "id": "cn-outros-e-t",
+     "name": "E.T.",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "belão e mirabel",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "n": 11
+    },
+    {
+     "id": "cn-outros-escoces-goiano",
+     "name": "Escocês Goiano",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "alexandre soares?",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "n": 12
+    },
+    {
+     "id": "cn-outros-escondido",
+     "name": "Escondido",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "belão",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "n": 13
+    },
+    {
+     "id": "cn-outros-fique-rico-ou-morra-tentando",
+     "name": "Fique rico ou morra tentando",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "belão e rafael passos",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "n": 14
+    },
+    {
+     "id": "cn-outros-indiana-jones",
+     "name": "indiana jones",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "belão / nome igual no jurassi",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "n": 15
+    },
+    {
+     "id": "cn-outros-jardim-secreto",
+     "name": "Jardim Secreto",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "belão e rafael passos",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "n": 16
+    },
+    {
+     "id": "cn-outros-laranja-mecanica",
+     "name": "Laranja mecânica",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "belão",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "n": 17
+    },
+    {
+     "id": "cn-outros-medo-e-delirio",
+     "name": "Medo e delirio",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "rafael passos e fukinha",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "n": 18
+    },
+    {
+     "id": "cn-outros-o-orfanato",
+     "name": "O orfanato",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "cesar",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "n": 19
+    },
+    {
+     "id": "cn-outros-resgate-do-soldado-ryan",
+     "name": "Resgate do soldado Ryan",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Novo calangando / rafael passos e gabiras",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "n": 20
+    },
+    {
+     "id": "cn-outros-se-beber-nao-case",
+     "name": "Se beber não case",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "belão",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "n": 21
+    },
+    {
+     "id": "cn-outros-tinhoso",
+     "name": "Tinhoso",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "bianca castro",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "n": 22
+    },
+    {
+     "id": "cn-outros-uma-ideia-brilhante",
+     "name": "Uma ideia brilhante",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "rafael passos e luisa resende",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "n": 23
+    },
+    {
+     "id": "cn-outros-v0-do-cine",
+     "name": "v0 do cine",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "n": 24
+    },
+    {
+     "id": "cn-outros-v0-dos-flinstones",
+     "name": "v0 dos flinstones",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "n": 25
+    },
+    {
+     "id": "cn-outros-v1-do-bloco-do-scooby",
+     "name": "v1 do bloco do scooby",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "n": 26
+    },
+    {
+     "id": "cn-outros-v1-do-cine",
+     "name": "v1 do cine",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "n": 27
+    },
+    {
+     "id": "cn-outros-v2-aresta-do-dragonzord",
+     "name": "V2 aresta do Dragonzord",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "n": 28
+    },
+    {
+     "id": "cn-outros-v2-classico",
+     "name": "V2 Clássico",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "n": 29
+    },
+    {
+     "id": "cn-outros-v2-do-cine",
+     "name": "v2 do cine",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "n": 30
+    },
+    {
+     "id": "cn-outros-v2-do-colecionador-de-ossos",
+     "name": "V2 do Colecionador de Ossos",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "n": 31
+    },
+    {
+     "id": "cn-outros-v2-do-playground",
+     "name": "V2 do playground",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "n": 32
+    },
+    {
+     "id": "cn-outros-v3-do-cinematografico",
+     "name": "V3 do Cinematográfico",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "n": 33
+    },
+    {
+     "id": "cn-outros-v3-do-colecionador-de-ossos",
+     "name": "V3 do Colecionador de Ossos",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "n": 34
+    },
+    {
+     "id": "cn-outros-v3-do-jason",
+     "name": "V3 do Jason",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "n": 35
+    },
+    {
+     "id": "cn-outros-v3-do-lado-do-carga-pesada",
+     "name": "v3 do lado do Carga Pesada",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "n": 36
+    },
+    {
+     "id": "cn-outros-v4-do-chupa-rangers",
+     "name": "V4 do chupa rangers",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "n": 37
+    },
+    {
+     "id": "cn-outros-vapt-vupt",
+     "name": "Vapt-Vupt",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "belão",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "n": 38
+    },
+    {
+     "id": "cn-outros-vertical-do-centro",
+     "name": "Vertical do centro",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "ariana gebrim",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "n": 39
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "name": "Encurralados",
+   "block": "Blocos G e H (Invasores)",
+   "croqui": "V1",
+   "planilha": "V2",
+   "final": "V1/2"
+  },
+  {
+   "name": "As panteras",
+   "block": "Bloco J (Panteras)",
+   "croqui": "V2",
+   "planilha": "V4",
+   "final": "V2/4"
+  },
+  {
+   "name": "Pantera cor de rosa",
+   "block": "Bloco J (Panteras)",
+   "croqui": "V4",
+   "planilha": "V3",
+   "final": "V3/4"
+  },
+  {
+   "name": "Bastardos inglórios",
+   "block": "Bloco K (Salão do Poderoso Chefão)",
+   "croqui": "V10/V11",
+   "planilha": "V10",
+   "final": "V10/11"
+  },
+  {
+   "name": "Pulp Fiction",
+   "block": "Bloco K (Salão do Poderoso Chefão)",
+   "croqui": "V8/V9",
+   "planilha": "V8",
+   "final": "V8/9"
+  },
+  {
+   "name": "400 contra 1",
+   "block": "Bloco K (Salão do Poderoso Chefão)",
+   "croqui": "V9",
+   "planilha": "V8/9",
+   "final": "V8/9"
+  },
+  {
+   "name": "Robin",
+   "block": "Bloco K (Salão do Poderoso Chefão)",
+   "croqui": "V5",
+   "planilha": "V5/6",
+   "final": "V5/6"
+  },
+  {
+   "name": "Viagem ao centro da terra",
+   "block": "Bloco L (Planeta dos Macacos)",
+   "croqui": "V3/V4",
+   "planilha": "V4",
+   "final": "V3/4"
+  },
+  {
+   "name": "Dança com lobos",
+   "block": "Bloco L (Karatê Kid)",
+   "croqui": "V7",
+   "planilha": "V6",
+   "final": "V6/7"
+  },
+  {
+   "name": "Karatê Kid",
+   "block": "Bloco L (Karatê Kid)",
+   "croqui": "V9",
+   "planilha": "V8/9",
+   "final": "V8/9"
+  },
+  {
+   "name": "Paixão de Cristo",
+   "block": "Bloco M (Paixão de Cristo / Chupa Ranger)",
+   "croqui": "V9/V10",
+   "planilha": "V9",
+   "final": "V9/10"
+  },
+  {
+   "name": "Chupa Ranger",
+   "block": "Bloco M (Paixão de Cristo / Chupa Ranger)",
+   "croqui": "V6",
+   "planilha": "V4/5",
+   "final": "V4/6"
+  },
+  {
+   "name": "Strike",
+   "block": "Bloco M (Paixão de Cristo / Chupa Ranger)",
+   "croqui": "V0",
+   "planilha": "V2",
+   "final": "V0/2"
+  },
+  {
+   "name": "Barney",
+   "block": "Bloco Yabadabadoo",
+   "croqui": "V2",
+   "planilha": "V2/3",
+   "final": "V2/3"
+  },
+  {
+   "name": "Wilma",
+   "block": "Bloco Yabadabadoo",
+   "croqui": "V4",
+   "planilha": "V2",
+   "final": "V2/4"
+  },
+  {
+   "name": "Cinematográfico",
+   "block": "Bloco O (Efeito Dominó)",
+   "croqui": "V11",
+   "planilha": "V11/12",
+   "final": "V11/12"
+  },
+  {
+   "name": "Encravada",
+   "block": "Bloco O (Efeito Dominó)",
+   "croqui": "V7/V8",
+   "planilha": "V8",
+   "final": "V7/8"
+  },
+  {
+   "name": "Spider Man",
+   "block": "Bloco P (Spider Man)",
+   "croqui": "V7",
+   "planilha": "V4/7",
+   "final": "V4/7"
+  },
+  {
+   "name": "De volta para o futuro",
+   "block": "Bloco P (Spider Man)",
+   "croqui": "V11",
+   "planilha": "V9/10",
+   "final": "V9/11"
+  },
+  {
+   "name": "Lembrete",
+   "block": "Bloco Q (Lembranças da Patagônia / Jumanji)",
+   "croqui": "V1",
+   "planilha": "V2",
+   "final": "V1/2"
+  },
+  {
+   "name": "Pokémon",
+   "block": "Bloco R (Loucademia / Mente Brilhante)",
+   "croqui": "V0",
+   "planilha": "V2",
+   "final": "V0/2"
+  },
+  {
+   "name": "Brilho eterno de uma mente sem lembrança",
+   "block": "Bloco S (Matrix)",
+   "croqui": "V6/V7",
+   "planilha": "V6",
+   "final": "V6/7"
+  },
+  {
+   "name": "Matrix Reloaded",
+   "block": "Bloco S (Matrix)",
+   "croqui": "V10",
+   "planilha": "V8",
+   "final": "V8/10"
+  },
+  {
+   "name": "Netuno",
+   "block": "Bloco V (Netuno)",
+   "croqui": "V8/V9",
+   "planilha": "V8",
+   "final": "V8/9"
+  },
+  {
+   "name": "60 segundos",
+   "block": "Bloco V (Netuno)",
+   "croqui": "V8/V9",
+   "planilha": "V8",
+   "final": "V8/9"
+  }
+ ]
+}
