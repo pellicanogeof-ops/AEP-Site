@@ -1,0 +1,4791 @@
+{
+ "schema": 1,
+ "area": {
+  "id": "cocalcinhas",
+  "name": "Cocalcinhas"
+ },
+ "sector": {
+  "id": "saci",
+  "name": "Saci (Pista)"
+ },
+ "blocks": [
+  {
+   "id": "sc-pedrao",
+   "key": "pedrao",
+   "number": 1,
+   "name": "Pedrão do Saci",
+   "note": "A planilha lista muitas combinações de saídas e finais nesta pedra. As que não têm linha própria nas fotos estão no fim do cartão.",
+   "faces": [
+    {
+     "image": "img/b01-p5-0.jpg",
+     "w": 986,
+     "h": 712,
+     "vb": [
+      0,
+      0,
+      986,
+      712
+     ],
+     "sourcePage": 5,
+     "note": ""
+    },
+    {
+     "image": "img/b01-p5-1.jpg",
+     "w": 1008,
+     "h": 712,
+     "vb": [
+      0,
+      0,
+      1008,
+      712
+     ],
+     "sourcePage": 5,
+     "note": ""
+    },
+    {
+     "image": "img/b01-p5-2.jpg",
+     "w": 556,
+     "h": 712,
+     "vb": [
+      0,
+      0,
+      556,
+      712
+     ],
+     "sourcePage": 5,
+     "note": ""
+    },
+    {
+     "image": "img/b01-p6-0.jpg",
+     "w": 932,
+     "h": 697,
+     "vb": [
+      0,
+      0,
+      932,
+      697
+     ],
+     "sourcePage": 6,
+     "note": ""
+    },
+    {
+     "image": "img/b01-p6-1.jpg",
+     "w": 530,
+     "h": 705,
+     "vb": [
+      0,
+      0,
+      530,
+      705
+     ],
+     "sourcePage": 6,
+     "note": ""
+    },
+    {
+     "image": "img/b01-p6-2.jpg",
+     "w": 971,
+     "h": 712,
+     "vb": [
+      0,
+      0,
+      971,
+      712
+     ],
+     "sourcePage": 6,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "sc-pedrao-emilia",
+     "name": "Emília",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M420.0 518.0 L419.5 512.5 L417.0 510.5 L381.0 509.8 L375.2 507.5 L371.0 501.8 L360.2 463.0 L357.5 431.0 L349.0 416.8 L349.0 353.0 L345.0 345.0",
+       "fill": "",
+       "start": [
+        420,
+        518
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "1.1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V4"
+      },
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai sentado mãos juntas no agarrão buraco debaixo do teto e termina reto/esquerda",
+     "video": "https://www.youtube.com/watch?v=Y_5e_Ti6BKM",
+     "n": 1
+    },
+    {
+     "id": "sc-pedrao-visconde",
+     "name": "Visconde",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "Croqui: \"Visconde de Sabugosa\".",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M420.0 518.0 L440.0 486.8 L440.0 452.0 L445.0 416.8 L445.0 361.0",
+       "fill": "",
+       "start": [
+        420,
+        518
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "1.2",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V3"
+      },
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai sentado mãos juntas no agarrão buraco debaixo do teto e termina nos regletes da direita",
+     "video": "https://www.youtube.com/watch?v=hJ9hSF75Zjs",
+     "n": 2
+    },
+    {
+     "id": "sc-pedrao-pedrinho",
+     "name": "Pedrinho",
+     "grade": "V2/3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M420.0 518.0 L428.0 513.8 L439.0 503.0 L456.2 490.0 L490.0 473.0 L501.2 465.5 L567.0 465.0 L575.0 463.2 L580.5 459.8 L590.0 446.0 L608.8 429.0 L610.0 426.8 L610.2 344.5 L606.8 336.0 L595.0 322.0",
+       "fill": "",
+       "start": [
+        420,
+        518
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "1.3",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V3"
+      },
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Visconde utilizando os agarrões da direita/aresta",
+     "n": 3
+    },
+    {
+     "id": "sc-pedrao-tolete",
+     "name": "Tolete",
+     "grade": "V1/2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "O croqui diz que o Tolete é o boulder pela fenda.",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M605.0 489.0 L618.8 473.2 L621.8 466.8 L619.0 443.0 L612.0 416.8 L611.8 347.2 L606.8 336.0 L595.0 322.0",
+       "fill": "",
+       "start": [
+        605,
+        489
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "2",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V1/2"
+      },
+      {
+       "src": "planilha",
+       "g": "V1/2"
+      }
+     ],
+     "desc": "Sai em pé com as mãos juntas no agarrão baixo na fenda e sobe reto na canaleta",
+     "video": "https://www.youtube.com/shorts/5sMRv4ezZAk",
+     "n": 4
+    },
+    {
+     "id": "sc-pedrao-cuca",
+     "name": "Cuca",
+     "grade": "V5",
+     "line": null,
+     "face": 1,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 1,
+       "d": "M22.0 648.0 L47.0 648.0 L54.0 646.5 L71.0 638.8 L94.0 622.8 L99.0 616.8 L104.0 603.0 L115.5 589.0 L127.0 571.0 L145.0 536.8 L145.0 488.0 L142.0 458.0 L142.0 423.0 L138.0 411.0 L138.0 284.0 L144.0 270.0 L144.0 204.0 L147.0 185.0 L147.0 138.0 L153.0 115.0",
+       "fill": "",
+       "start": [
+        22,
+        648
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V5"
+      },
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sai em pé mãos juntas na pinça e vai pra direita, terminando no Fenda",
+     "video": "https://www.youtube.com/watch?v=pkfviEDEFxE",
+     "n": 5
+    },
+    {
+     "id": "sc-pedrao-fenda",
+     "name": "Fenda",
+     "grade": "V2",
+     "line": null,
+     "face": 1,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 1,
+       "d": "M515.0 505.0 L467.5 504.8 L463.2 500.0 L461.8 491.0 L456.0 476.0 L453.8 456.0 L448.0 441.0 L447.0 359.0 L459.2 330.0 L461.8 317.0 L462.0 306.0 L465.0 295.0 L464.8 207.0 L460.0 194.0 L444.2 163.0 L439.8 148.0 L428.2 132.0 L426.5 112.0 L410.0 80.0",
+       "fill": "",
+       "start": [
+        515,
+        505
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "2",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V2"
+      },
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Sai em pé mãos juntas no agarrão do meio da pedra e sobe a fenda/canaleta reta",
+     "n": 6
+    },
+    {
+     "id": "sc-pedrao-tia-anastacia",
+     "name": "Tia Anastácia",
+     "grade": "V2/6",
+     "line": null,
+     "face": 1,
+     "sds": false,
+     "note": "A planilha dá \"V6/2\" (o grau depende do beta); com o V5/6 do croqui, a regra dá V2/6.",
+     "lines": [
+      {
+       "face": 1,
+       "d": "M535.0 610.0 L512.0 609.8 L505.0 607.8 L492.5 600.0 L489.0 594.8 L486.0 583.0 L474.0 560.0 L465.0 536.8 L465.0 512.0 L456.0 476.0 L453.8 456.0 L448.0 441.0 L447.0 359.0 L459.2 330.0 L461.8 317.0 L462.0 306.0 L465.0 295.0 L464.8 207.0 L460.0 194.0 L444.2 163.0 L439.8 148.0 L428.2 132.0 L426.5 112.0 L410.0 80.0",
+       "fill": "",
+       "start": [
+        535,
+        610
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "3",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V5/6"
+      },
+      {
+       "src": "planilha",
+       "g": "V6/2"
+      }
+     ],
+     "desc": "Sai em pé de 02 regletes abertos no teto e vai pro Fenda. grau depende do beta",
+     "video": "https://www.youtube.com/shorts/1E5DIEgIvK8",
+     "n": 7
+    },
+    {
+     "id": "sc-pedrao-foco-integral",
+     "name": "Foco Integral",
+     "grade": "V12",
+     "line": null,
+     "face": 1,
+     "sds": false,
+     "note": "O croqui avisa que há várias variações neste bloco.",
+     "lines": [
+      {
+       "face": 1,
+       "d": "M560.0 505.0 L652.0 505.0 L670.0 499.0 L685.0 490.0 L728.0 490.0 L743.0 487.2 L802.0 468.8 L817.0 459.5 L835.0 458.8 L868.0 449.5 L918.0 430.2 L926.0 425.0 L951.8 399.0 L958.0 386.0 L961.0 308.0 L965.0 296.8 L965.0 290.0 L963.0 280.0 L963.0 259.0 L959.8 245.0 L938.2 205.0 L923.5 186.0 L922.0 152.0",
+       "fill": "",
+       "start": [
+        560,
+        505
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "4",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V12"
+      },
+      {
+       "src": "planilha",
+       "g": "V12"
+      }
+     ],
+     "desc": "Sai do Cuca e faz uma travessia para direita terminando nos regletes em frente ao bloco separado",
+     "n": 8
+    },
+    {
+     "id": "sc-pedrao-meio-teto",
+     "name": "Meio Teto",
+     "grade": "V8",
+     "line": null,
+     "face": 2,
+     "sds": false,
+     "note": "Croqui: \"Saci meio teto\". No croqui a linha parece seguir pela do Flauta, mas pela planilha meio teto + Flauta é o Flauta meio teto (V6). Confirmar.",
+     "lines": [
+      {
+       "face": 2,
+       "d": "M22.0 600.0 L38.0 610.0 L63.2 620.0 L112.0 621.0 L118.0 618.5 L122.5 614.2 L125.8 608.0 L123.8 602.0 L113.5 590.5 L113.2 586.0 L115.2 582.0 L140.0 556.0 L146.8 547.0 L153.2 530.0 L164.8 510.0 L168.2 498.0 L183.2 472.0 L197.8 453.0 L208.5 432.0 L222.5 414.0 L230.0 398.0 L245.8 380.0 L248.0 366.0 L258.8 350.5 L264.2 332.0 L292.8 290.0 L306.2 267.0 L322.8 248.0 L324.2 230.0 L334.2 201.0 L353.0 167.0 L386.2 92.0 L395.0 80.0",
+       "fill": "",
+       "start": [
+        22,
+        600
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V8"
+      },
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Sai em pé, M.E. algum reglete da parte esfarelenta e M.D. pinça gorda do teto",
+     "video": "https://www.youtube.com/watch?v=gO-Y0bHvAJA",
+     "aka": [
+      "Saci meio teto"
+     ],
+     "n": 9
+    },
+    {
+     "id": "sc-pedrao-saci",
+     "name": "Saci",
+     "grade": "V5",
+     "line": null,
+     "face": 2,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 2,
+       "d": "M172.0 612.0 L189.0 614.8 L229.0 617.0 L258.8 616.0 L267.0 612.0 L272.8 607.0 L283.8 591.0 L299.8 574.0 L318.5 542.2 L324.8 509.0 L326.0 462.0 L320.0 413.0 L320.0 397.8 L322.8 382.0 L325.2 375.0 L336.0 362.0 L343.0 349.0 L352.2 323.0 L358.2 314.0 L378.2 292.5 L385.0 288.2 L398.0 285.0 L408.0 278.8 L433.0 254.0 L451.0 241.0 L510.0 182.0",
+       "fill": "",
+       "start": [
+        172,
+        612
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "2",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V5"
+      },
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sai em pé M.E. reglete na face de cima M.D. buraco reglete no tetinho",
+     "video": "https://www.youtube.com/shorts/KG6_uHK-1Js",
+     "n": 10
+    },
+    {
+     "id": "sc-pedrao-flauta-encantada",
+     "name": "Flauta Encantada",
+     "grade": "V1/4",
+     "line": null,
+     "face": 2,
+     "sds": false,
+     "note": "Croqui: \"Flauta V1/4\", talvez erro de digitação para V3/4.",
+     "lines": [
+      {
+       "face": 2,
+       "d": "M112.0 590.0 L119.0 577.0 L140.0 556.0 L146.8 547.0 L153.2 530.0 L164.8 510.0 L168.2 498.0 L183.2 472.0 L197.8 453.0 L208.5 432.0 L222.5 414.0 L230.0 398.0 L245.8 380.0 L248.0 366.0 L258.8 350.5 L264.2 332.0 L292.8 290.0 L306.2 267.0 L322.8 248.0 L324.2 230.0 L334.2 201.0 L353.0 167.0 L386.2 92.0 L395.0 80.0",
+       "fill": "",
+       "start": [
+        112,
+        590
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "3",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V1/4"
+      },
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai em pé M.E. bolsão buraco e M.D. reglete do lado e sobe pela face da canaletona",
+     "video": "https://www.youtube.com/shorts/57IILu5Tq-Y",
+     "n": 11
+    },
+    {
+     "id": "sc-pedrao-rasta-chronic",
+     "name": "Rasta Chronic",
+     "grade": "V6/7",
+     "line": null,
+     "face": 3,
+     "sds": false,
+     "note": "Croqui: \"Rasta Cronic\".",
+     "lines": [
+      {
+       "face": 3,
+       "d": "M295.0 530.0 L277.0 526.8 L265.0 521.2 L248.0 505.0 L237.0 497.0 L203.2 463.2 L199.8 456.8 L197.2 445.0 L192.2 435.0 L186.8 416.0 L179.0 397.8 L179.0 371.0 L180.2 366.0 L198.8 334.0 L209.8 308.0 L223.8 291.0 L226.2 262.0 L243.8 221.0 L248.2 207.0 L252.2 186.0 L273.5 136.0 L276.8 124.0 L278.2 107.0 L283.0 100.0",
+       "fill": "",
+       "start": [
+        295,
+        530
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V7"
+      },
+      {
+       "src": "planilha",
+       "g": "V6/7"
+      }
+     ],
+     "desc": "Sai sentado M.E. reglete vertical bom e M.D. reglete frizo horizontal, terminando pra direita numa canaleta",
+     "video": "https://www.youtube.com/shorts/yP-FxLKM64M",
+     "n": 12
+    },
+    {
+     "id": "sc-pedrao-rasta-chronic-sds",
+     "name": "Rasta Chronic SDS",
+     "grade": "V7/8",
+     "line": null,
+     "face": 3,
+     "sds": true,
+     "note": "",
+     "lines": [
+      {
+       "face": 3,
+       "d": "M420.0 614.0 L389.0 609.8 L360.0 596.8 L344.0 587.8 L305.2 550.0 L298.8 542.0 L294.5 531.2 L277.0 526.8 L267.0 522.5 L248.0 505.0 L237.0 497.0 L201.2 460.5 L197.2 445.0 L192.2 435.0 L186.8 416.0 L179.5 399.8 L179.0 371.0 L180.2 366.0 L198.8 334.0 L209.8 308.0 L223.8 291.0 L226.2 262.0 L243.8 221.0 L248.2 207.0 L252.2 186.0 L273.5 136.0 L276.8 124.0 L278.2 107.0 L283.0 100.0",
+       "fill": "",
+       "start": [
+        420,
+        614
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "2",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V8"
+      },
+      {
+       "src": "planilha",
+       "g": "V7/8"
+      }
+     ],
+     "desc": "Saindo sentado do agarrão horizontal que usa de pé do Rasta Chronic.",
+     "video": "https://www.youtube.com/shorts/IKPyRksGWvs",
+     "n": 13
+    },
+    {
+     "id": "sc-pedrao-rasta-chronic-sds-extensao",
+     "name": "Rasta Chronic sds extensão",
+     "grade": "V8/9",
+     "line": null,
+     "face": 3,
+     "sds": true,
+     "note": "Croqui: \"Rasta Cronic Extension\".",
+     "lines": [
+      {
+       "face": 3,
+       "d": "M564.0 608.0 L539.0 613.2 L520.5 626.8 L516.8 628.0 L473.0 627.8 L429.0 620.5 L416.0 613.5 L387.0 609.0 L358.0 595.8 L339.0 584.0 L301.8 546.0 L294.5 531.2 L274.0 525.8 L263.0 519.8 L248.0 505.0 L237.0 497.0 L201.2 460.5 L197.2 445.0 L192.2 435.0 L186.8 416.0 L179.0 397.8 L179.0 371.0 L184.0 358.0 L198.8 334.0 L209.8 308.0 L223.8 291.0 L226.2 262.0 L243.8 221.0 L248.2 207.0 L252.2 186.0 L273.5 136.0 L276.8 124.0 L278.2 107.0 L283.0 100.0",
+       "fill": "",
+       "start": [
+        564,
+        608
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "3",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V9"
+      },
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Sai sentado do agarrão a direita da pedra, mesma saída do Campo de Concentração e termina no Rasta Chronic passando por baixo",
+     "n": 14
+    },
+    {
+     "id": "sc-pedrao-deita-e-rola-ext",
+     "name": "Deita e Rola Ext",
+     "grade": "V7",
+     "line": null,
+     "face": 3,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 3,
+       "d": "M635.0 632.0 L662.0 631.8 L673.0 628.2 L685.0 622.0 L698.8 610.2 L703.0 595.0 L713.2 580.5 L713.0 576.0 L704.0 563.0 L691.2 550.2 L676.0 542.8 L662.0 531.2 L636.8 520.0 L577.0 519.5 L566.8 514.8 L552.0 511.0 L531.2 490.5 L526.0 466.0 L516.8 442.0 L509.0 429.0 L499.8 400.0 L484.2 381.0 L481.8 367.0 L475.8 355.0 L453.5 326.0 L446.8 307.0 L437.2 287.0 L424.2 268.0 L416.0 235.0 L406.5 221.0 L405.8 193.0 L390.0 138.0 L388.0 92.0 L385.0 85.0",
+       "fill": "",
+       "start": [
+        635,
+        632
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "4.2",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V7"
+      },
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Saindo do agarrão abaulado mais baixo na pedra e termina no Deita e Rola",
+     "video": "https://www.youtube.com/watch?v=aTaEZIQmrJs",
+     "n": 15
+    },
+    {
+     "id": "sc-pedrao-campo-de-refugiados",
+     "name": "Campo de Refugiados",
+     "grade": "V5/6",
+     "line": null,
+     "face": 3,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 3,
+       "d": "M635.0 632.0 L662.0 631.8 L673.0 628.2 L685.0 622.0 L698.8 610.2 L705.0 591.0 L716.0 576.8 L722.2 553.0 L731.8 540.5 L733.0 536.8 L735.0 412.0 L732.8 400.0 L717.2 365.0 L714.8 355.0 L674.0 280.0 L663.2 266.0 L661.8 248.0 L659.2 238.0 L636.2 201.0 L632.5 174.0 L625.8 154.0 L615.8 135.0 L613.0 122.0 L605.5 109.0 L605.0 95.0",
+       "fill": "",
+       "start": [
+        635,
+        632
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "4.3",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V5"
+      },
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Saindo do agarrão abaulado mais baixo na pedra e termina no Campo de Concentração",
+     "video": "https://www.youtube.com/shorts/peFE4ySl5HU",
+     "n": 16
+    },
+    {
+     "id": "sc-pedrao-exorcista-extensao",
+     "name": "Exorcista extensão",
+     "grade": "V6/7",
+     "line": null,
+     "face": 3,
+     "sds": false,
+     "note": "Croqui: \"Exorcista SDS\". Na planilha, \"Exorcista SDS\" é outra linha (V10, saída \"sentado\" debaixo do teto).",
+     "lines": [
+      {
+       "face": 3,
+       "d": "M635.0 632.0 L662.0 631.8 L678.0 626.0 L688.0 619.8 L698.8 610.2 L703.0 595.0 L711.8 583.2 L718.2 579.8 L732.0 575.8 L749.0 564.0 L786.8 528.2 L797.0 521.0 L805.0 513.0 L830.0 478.8 L833.0 470.0 L834.2 455.0 L837.8 443.0 L841.0 420.0 L848.0 396.8 L847.8 320.0 L841.5 286.0 L837.0 273.0 L836.0 260.0",
+       "fill": "",
+       "start": [
+        635,
+        632
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "4.4",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V6"
+      },
+      {
+       "src": "planilha",
+       "g": "V6/7"
+      }
+     ],
+     "desc": "Saindo do agarrão abaulado mais baixo na pedra e terminando como o exorcista",
+     "n": 17
+    },
+    {
+     "id": "sc-pedrao-deita-e-rola",
+     "name": "Deita e Rola",
+     "grade": "V5/6",
+     "line": null,
+     "face": 3,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 3,
+       "d": "M715.0 580.0 L707.2 567.0 L691.2 550.2 L676.0 542.8 L662.0 531.2 L636.8 520.0 L577.0 519.5 L566.8 514.8 L552.0 511.0 L531.2 490.5 L526.0 466.0 L516.8 442.0 L509.0 429.0 L499.8 400.0 L484.2 381.0 L481.8 367.0 L475.8 355.0 L453.5 326.0 L446.8 307.0 L437.2 287.0 L424.2 268.0 L416.0 235.0 L406.5 221.0 L405.8 193.0 L390.0 138.0 L388.0 92.0 L385.0 85.0",
+       "fill": "",
+       "start": [
+        715,
+        580
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "5.2",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V6"
+      },
+      {
+       "src": "planilha",
+       "g": "V5/6"
+      }
+     ],
+     "desc": "Sai sentado dos agarrões a direita de pedra e sobe entre o Rasta e o Campo, finalizando na canaleta do Rasta",
+     "video": "https://www.youtube.com/watch?v=XmWCsxTvQCk",
+     "n": 18
+    },
+    {
+     "id": "sc-pedrao-campo-de-concentracao",
+     "name": "Campo de Concentração",
+     "grade": "V4",
+     "line": null,
+     "face": 3,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 3,
+       "d": "M715.0 580.0 L722.2 553.0 L731.8 540.5 L733.0 536.8 L733.0 493.0 L735.0 472.0 L734.2 406.0 L711.8 349.0 L674.0 280.0 L663.2 266.0 L660.0 240.0 L636.2 201.0 L632.5 174.0 L625.8 154.0 L615.8 135.0 L613.0 122.0 L605.5 109.0 L605.0 95.0",
+       "fill": "",
+       "start": [
+        715,
+        580
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "5.3",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V4"
+      },
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Saía dos agarrões n a aresta direita de pedra e sob pelos regletes retos",
+     "video": "https://www.youtube.com/watch?v=P8A-vJ3oXyc",
+     "n": 19
+    },
+    {
+     "id": "sc-pedrao-exorcista",
+     "name": "Exorcista",
+     "grade": "V4/5",
+     "line": null,
+     "face": 3,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 3,
+       "d": "M715.0 580.0 L730.0 576.8 L742.0 569.5 L786.8 528.2 L797.0 521.0 L810.2 507.0 L831.8 475.0 L841.0 420.0 L848.0 396.8 L847.8 320.0 L841.5 286.0 L837.0 273.0 L836.0 260.0",
+       "fill": "",
+       "start": [
+        715,
+        580
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "5.4",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V5"
+      },
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Saindo do Campo mas indo pra direita. Parece que no final geral tem voltado pro Campo também.",
+     "video": "https://www.youtube.com/watch?v=0EeWs3zNTXU",
+     "n": 20
+    },
+    {
+     "id": "sc-pedrao-leishmaniose",
+     "name": "Leishmaniose",
+     "grade": "V4",
+     "line": null,
+     "face": 4,
+     "sds": false,
+     "note": "Croqui: sai com as mãos na fenda e escala para a direita.",
+     "lines": [
+      {
+       "face": 4,
+       "d": "M70.0 442.0 L66.8 464.0 L54.0 511.8 L55.2 515.0 L106.0 514.8 L159.0 505.8 L177.0 497.0 L204.0 497.0 L212.0 495.5 L228.0 485.8 L269.0 445.8 L280.0 438.2 L299.0 428.5 L317.0 413.2 L362.0 405.2 L397.0 393.0 L408.0 387.5 L419.0 384.8 L423.0 382.0 L428.8 375.5 L430.0 371.8 L432.0 300.0",
+       "fill": "",
+       "start": [
+        70,
+        442
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V4"
+      },
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai o Tolete no agarrõa e vai tudo pra direita terminando na aresta",
+     "video": "https://www.youtube.com/shorts/z43B2aRBTZM",
+     "n": 21
+    },
+    {
+     "id": "sc-pedrao-travessia-final-1",
+     "name": "Travessia (final 1)",
+     "grade": "V0",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "Só no croqui, sem nome próprio.",
+     "lines": [
+      {
+       "face": 5,
+       "d": "M17.0 331.0 L73.0 331.0 L93.0 324.8 L100.0 318.8 L112.2 293.0 L116.8 275.0 L118.0 258.0 L122.0 246.8 L122.0 220.0 L115.2 201.0 L95.0 180.0",
+       "fill": "",
+       "start": [
+        17,
+        331
+       ]
+      }
+     ],
+     "sources": [
+      "croqui"
+     ],
+     "label": "1.1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V0"
+      }
+     ],
+     "n": 22
+    },
+    {
+     "id": "sc-pedrao-travessia-final-2",
+     "name": "Travessia (final 2)",
+     "grade": "V2",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "Só no croqui, sem nome próprio.",
+     "lines": [
+      {
+       "face": 5,
+       "d": "M17.0 331.0 L73.0 331.0 L103.2 320.0 L131.0 319.8 L147.0 316.8 L166.0 310.8 L205.0 304.2 L222.0 294.0 L234.0 294.0 L243.2 292.0 L360.0 292.8 L372.2 258.0 L378.0 246.8 L378.0 167.0 L373.8 155.0 L353.2 132.0 L350.0 120.0",
+       "fill": "",
+       "start": [
+        17,
+        331
+       ]
+      }
+     ],
+     "sources": [
+      "croqui"
+     ],
+     "label": "1.2",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V2"
+      }
+     ],
+     "n": 23
+    },
+    {
+     "id": "sc-pedrao-travessia-do-reglerito",
+     "name": "Travessia do Reglérito",
+     "grade": "V3",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 5,
+       "d": "M17.0 331.0 L73.0 331.0 L103.2 320.0 L128.0 320.0 L145.0 317.2 L166.0 310.8 L205.0 304.2 L220.0 294.5 L243.2 292.0 L336.0 292.0 L363.2 295.0 L412.0 297.0 L494.0 298.0 L503.2 300.0 L545.0 303.0 L569.0 303.2 L629.0 310.0 L649.5 310.0 L653.2 308.8 L668.5 290.0 L675.8 276.0 L679.0 257.8 L674.5 244.0 L643.2 212.2 L632.0 204.0 L608.0 181.2 L571.0 164.5 L561.0 157.8 L547.0 151.2 L540.0 145.0",
+       "fill": "",
+       "start": [
+        17,
+        331
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "1.3",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V3"
+      },
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai em pé mãos juntas no agarrão da extrema esquerda em frente a árvore e vai até o final do reglérito perfeito",
+     "n": 24
+    },
+    {
+     "id": "sc-pedrao-futuro-do-reglerito",
+     "name": "Futuro do Reglérito",
+     "grade": "V12",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 5,
+       "d": "M515.0 572.0 L543.0 572.0 L562.0 564.0 L611.0 562.0 L645.0 539.8 L670.5 515.2 L674.2 514.0 L696.0 514.0 L701.8 511.2 L699.0 509.2 L678.0 506.5 L675.2 504.5 L674.0 501.0 L674.0 488.0 L677.2 479.0 L687.2 464.0 L702.5 446.8 L703.0 416.0 L705.0 401.0 L705.0 369.0 L703.2 364.0 L693.0 348.0 L663.2 318.2 L660.2 312.8 L663.0 299.0 L676.2 274.0 L679.0 257.8 L675.8 246.0 L643.2 212.2 L632.0 204.0 L608.0 181.2 L571.0 164.5 L561.0 157.8 L547.0 151.2 L540.0 145.0",
+       "fill": "",
+       "start": [
+        515,
+        572
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "2",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V12"
+      },
+      {
+       "src": "planilha",
+       "g": "V12"
+      }
+     ],
+     "desc": "Sai sentado com 2 mãos invertidas",
+     "video": "https://www.youtube.com/shorts/mMjgzgSAfbg",
+     "n": 25
+    },
+    {
+     "id": "sc-pedrao-reglerito-perfeito-sds",
+     "name": "Reglérito Perfeito sds",
+     "grade": "V11",
+     "line": null,
+     "face": 5,
+     "sds": true,
+     "note": "",
+     "lines": [
+      {
+       "face": 5,
+       "d": "M552.0 567.0 L562.0 564.0 L611.0 562.0 L645.0 539.8 L670.5 515.2 L674.2 514.0 L696.0 514.0 L701.5 511.8 L699.0 509.2 L676.5 505.8 L674.0 501.0 L674.0 488.0 L675.2 483.0 L683.5 469.0 L702.5 446.8 L703.0 416.0 L705.0 401.0 L705.0 369.0 L696.2 352.0 L663.2 318.2 L660.2 312.8 L663.0 299.0 L675.0 278.0 L679.0 261.2 L678.8 256.0 L674.5 244.0 L643.2 212.2 L632.0 204.0 L608.0 181.2 L571.0 164.5 L561.0 157.8 L547.0 151.2 L540.0 145.0",
+       "fill": "",
+       "start": [
+        552,
+        567
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "3",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V11"
+      },
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Sai sentado com M.D. reglete batente de lado e M.E. invertida do meio",
+     "video": "https://www.youtube.com/shorts/iPd5HCv55qI",
+     "n": 26
+    },
+    {
+     "id": "sc-pedrao-reglerito-perfeito",
+     "name": "Reglérito Perfeito",
+     "grade": "V5",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 5,
+       "d": "M704.0 510.0 L678.0 506.5 L675.2 504.5 L674.0 501.0 L674.0 488.0 L677.2 479.0 L687.2 464.0 L702.5 446.8 L703.0 416.0 L705.0 401.0 L705.0 369.0 L703.2 364.0 L693.0 348.0 L663.2 318.2 L660.2 312.8 L663.0 299.0 L676.2 274.0 L679.0 257.8 L675.8 246.0 L643.2 212.2 L632.0 204.0 L608.0 181.2 L571.0 164.5 L561.0 157.8 L547.0 151.2 L540.0 145.0",
+       "fill": "",
+       "start": [
+        704,
+        510
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "4",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V5"
+      },
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sai em pé com M.E. reglete horizontal liso e M.D. reglete vertical orelhinha do lado",
+     "video": "https://www.youtube.com/shorts/sLbx4sSsa4E",
+     "n": 27
+    },
+    {
+     "id": "sc-pedrao-reglerito-atravessado",
+     "name": "Reglérito atravessado",
+     "grade": "V6",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Reglérito dominando na extrema-esquerda da pedra.",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 28
+    },
+    {
+     "id": "sc-pedrao-rasta-comic",
+     "name": "Rasta Comic",
+     "grade": "V7",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai sentado de um bico de pedra à esquerda do Rasta Chronic, terminando pela esquerda. (POLÊMICA DO BETA - PROBLEM?)",
+     "video": "https://www.youtube.com/shorts/wBrhAJRUVAE",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 29
+    },
+    {
+     "id": "sc-pedrao-primo-rasta",
+     "name": "Primo Rasta",
+     "grade": "V8",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai deitado com M.E. pequeno reglete abaulado e M.D. abraçando a barriga/teto terminando igual o COMIC",
+     "video": "https://www.youtube.com/shorts/bj8G13yit2M",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 30
+    },
+    {
+     "id": "sc-pedrao-esquina-rasta",
+     "name": "Esquina Rasta",
+     "grade": "V8",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai deitado com M.E. pequeno reglete abaulado e M.D. abraçando a barriga/teto e vai pro final do Rasta Chronic",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 31
+    },
+    {
+     "id": "sc-pedrao-acampamento-base",
+     "name": "Acampamento Base",
+     "grade": "V6/7",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Rasta Chronic dominando pela esquerda",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6/7"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 32
+    },
+    {
+     "id": "sc-pedrao-acampamento-de-loucos-ou-tambem-quero-um-fa",
+     "name": "Acampamento de Loucos OU Também quero um FA",
+     "grade": "V6/7",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Rasta Chronic terminando tudo pra esquerda da pedra (terminando tudo pra esquerda até a árvore)",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6/7"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 33
+    },
+    {
+     "id": "sc-pedrao-rasta-chronic-doidao",
+     "name": "Rasta Chronic Doidão",
+     "grade": "V8",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Rasta sds + Acampamento de Loucos (terminando tudo pra esquerda até a árvore)",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 34
+    },
+    {
+     "id": "sc-pedrao-deitdown-start",
+     "name": "Deitdown start",
+     "grade": "V7",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Começa no rasta sds e vai pro Deita e Rola",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 35
+    },
+    {
+     "id": "sc-pedrao-rolamento",
+     "name": "Rolamento",
+     "grade": "V9",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Deita e Rola fazendo a travessia para a esquerda até o fim da pedra",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 36
+    },
+    {
+     "id": "sc-pedrao-dredlock",
+     "name": "Dredlock",
+     "grade": "V9",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Rasta extensão + Acampamento de Loucos (terminando tudo pra esquerda até a árvore)",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 37
+    },
+    {
+     "id": "sc-pedrao-rasta-chronic-upgrade",
+     "name": "Rasta Chronic Upgrade",
+     "grade": "V9",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Saindo em pé do agarrão abaulado mais baixo na pedra, no tetinho",
+     "video": "https://www.youtube.com/shorts/KA2JqbeimZk",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 38
+    },
+    {
+     "id": "sc-pedrao-eis-dred",
+     "name": "Eis Dred",
+     "grade": "V10",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Rasta Upgrade + Acampamento de Loucos (terminando tudo pra esquerda até a árvore)",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 39
+    },
+    {
+     "id": "sc-pedrao-refugio",
+     "name": "Refúgio",
+     "grade": "V6",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Campo de Refugiado dominando depois do reglerito tudo pra esquerda até a árvore",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 40
+    },
+    {
+     "id": "sc-pedrao-terapia-natural",
+     "name": "Terapia Natural",
+     "grade": "V10",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai do Saci e termina no Cuca",
+     "video": "https://www.youtube.com/watch?v=FVXWbvBs-d4",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 41
+    },
+    {
+     "id": "sc-pedrao-terapia-integral",
+     "name": "Terapia Integral",
+     "grade": "V14",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai do Saci e termina no Foco Integral (Terapia + Foco, travessia pra direita terminando nos regletes em frente ao bloco separado)",
+     "video": "https://youtu.be/8tZF33xSNGk?si=E2yTo6Am4t5sWv8c&t=69",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V14"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 42
+    },
+    {
+     "id": "sc-pedrao-hueco-thanks",
+     "name": "Hueco Thanks",
+     "grade": "V10",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai em pé com mãos juntas na pinça (igual o Cuca) e termina pelo Flauta",
+     "video": "https://www.youtube.com/watch?v=dkA4Zkobdrk",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 43
+    },
+    {
+     "id": "sc-pedrao-gueto",
+     "name": "Guetô",
+     "grade": "V11",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Hueco + Saci (saída da pinça do Cuca)",
+     "video": "https://www.youtube.com/watch?v=kDkZwJ1fig4",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 44
+    },
+    {
+     "id": "sc-pedrao-hugomano",
+     "name": "Hugomano",
+     "grade": "V11",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Hueco + Campo de Concentração",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 45
+    },
+    {
+     "id": "sc-pedrao-tengu",
+     "name": "Tengu",
+     "grade": "V11",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Hueco + Exorcista",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 46
+    },
+    {
+     "id": "sc-pedrao-hueideitado",
+     "name": "HueiDeitado",
+     "grade": "V11",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Hueco + Deita e Rola",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 47
+    },
+    {
+     "id": "sc-pedrao-hueco-rasta",
+     "name": "Hueco Rasta",
+     "grade": "V12",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Hueco + Rasta Chronic",
+     "video": "https://www.youtube.com/watch?v=6w7O1vK8V0s",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V12"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 48
+    },
+    {
+     "id": "sc-pedrao-flauta-meio-teto",
+     "name": "Flauta meio teto",
+     "grade": "V6",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Meito teto + flauta",
+     "video": "https://www.youtube.com/watch?v=ZkY9ple1t6A",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 49
+    },
+    {
+     "id": "sc-pedrao-terapia-da-terra",
+     "name": "Terapia da Terra",
+     "grade": "V10",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Meio teto + Terapia",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 50
+    },
+    {
+     "id": "sc-pedrao-campo-meio-teto",
+     "name": "Campo meio teto",
+     "grade": "V7",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Meio teto + Campo de Concentração // Magrelo 2015 / lista 2011",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 51
+    },
+    {
+     "id": "sc-pedrao-exorcista-meio-teto",
+     "name": "Exorcista meio teto",
+     "grade": "V8",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Meito teto + exorcista",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 52
+    },
+    {
+     "id": "sc-pedrao-racha-cuca",
+     "name": "Racha Cuca",
+     "grade": "V8",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai sentado debaixo do teto, M.E. frizo esfarelento e M.D. invertida e vai para o Cuca pela face da frente",
+     "video": "https://www.youtube.com/watch?v=tcCZCsWAnB0",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 53
+    },
+    {
+     "id": "sc-pedrao-sensei",
+     "name": "Sensei",
+     "grade": "V11",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Racha cuca + Guetô (Saci)",
+     "video": "https://www.youtube.com/watch?v=OVwzOdxg6sk",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 54
+    },
+    {
+     "id": "sc-pedrao-huecocal",
+     "name": "Huecocal",
+     "grade": "V11",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Racha cuca + Hueco (Flauta)",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 55
+    },
+    {
+     "id": "sc-pedrao-bruce-lee",
+     "name": "Bruce Lee",
+     "grade": "V12",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Racha cuca + Hueco + Campo de Concentração",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V12"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 56
+    },
+    {
+     "id": "sc-pedrao-sensei-rasta",
+     "name": "Sensei Rasta",
+     "grade": "V12",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Racha cuca + Hueco + Rasta Chronic",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V12"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 57
+    },
+    {
+     "id": "sc-pedrao-saci-rasta",
+     "name": "Saci Rasta",
+     "grade": "V11/12",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Saída \"sentado\" debaixo do teto igual Racha Cuca, M.E. frizo esfarelento e M.D. invertida e termina no Rasta Chronic passando pelo teto",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11/12"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 58
+    },
+    {
+     "id": "sc-pedrao-deita-e-rola-kamasutra",
+     "name": "Deita e Rola Kamasutra",
+     "grade": "V10",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Saída \"sentado\" + Deita e Rola.",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 59
+    },
+    {
+     "id": "sc-pedrao-lista-de-shingler",
+     "name": "Lista de Shingler",
+     "grade": "V9",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Saída \"sentado\" + Campo Concentração.",
+     "video": "https://www.youtube.com/watch?v=bqRFh9siWps",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 60
+    },
+    {
+     "id": "sc-pedrao-exorcista-sds",
+     "name": "Exorcista SDS",
+     "grade": "V10",
+     "line": null,
+     "face": 5,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Saída \"sentado\" + Exorcista",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 61
+    },
+    {
+     "id": "sc-pedrao-flauta-sentado",
+     "name": "Flauta Sentado",
+     "grade": "V7/8",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Saída \"sentado\" + Flauta (igual o Racha cuca mas indo pelo teto)",
+     "video": "https://www.youtube.com/watch?v=jUiCO5oskQ4",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7/8"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 62
+    },
+    {
+     "id": "sc-pedrao-saci-sentado",
+     "name": "Saci Sentado",
+     "grade": "V10",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Saída \"sentado\" + Saci",
+     "video": "https://www.youtube.com/watch?v=oRTWNbf1Syk",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 63
+    },
+    {
+     "id": "sc-pedrao-dona-benta",
+     "name": "Dona Benta",
+     "grade": "V12",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Saída \"sentado\" + Terapia",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V12"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 64
+    },
+    {
+     "id": "sc-pedrao-verdade",
+     "name": "Verdade",
+     "grade": "V12",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Tia Anastácia + Hueco (terminando no Flauta)",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V12"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 65
+    },
+    {
+     "id": "sc-pedrao-perna-curta",
+     "name": "Perna Curta",
+     "grade": "V12",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Tia Anastácia + Guetô (terminando no Saci)",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V12"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 66
+    },
+    {
+     "id": "sc-pedrao-verdade-mano",
+     "name": "Verdade Mano",
+     "grade": "V12",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Tia Anastácia + Hugomano (terminando no Campo de Concentração)",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V12"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 67
+    },
+    {
+     "id": "sc-pedrao-sr-miyagi",
+     "name": "Sr. Miyagi",
+     "grade": "V13",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Tia Anastácia + Hueco Rasta (terminando no Rasta Chronic)",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V13"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 68
+    },
+    {
+     "id": "sc-pedrao-momentum",
+     "name": "Momentum",
+     "grade": "V11",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai sentado mãos juntas no agarrão buraco debaixo do teto e termina no fenda",
+     "video": "https://www.youtube.com/watch?v=lXFqZNhKC3M",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 69
+    },
+    {
+     "id": "sc-pedrao-momento-certo",
+     "name": "Momento Certo",
+     "grade": "V12",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Momentum + Hueco (Flauta)",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V12"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 70
+    },
+    {
+     "id": "sc-pedrao-momento-da-verdade",
+     "name": "Momento da Verdade",
+     "grade": "V13",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Momentum + Gueto (Saci)",
+     "video": "https://www.youtube.com/watch?v=2qBSggU3nBg",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V13"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 71
+    },
+    {
+     "id": "sc-pedrao-momento-historico",
+     "name": "Momento Histórico",
+     "grade": "V14",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Momentum + Hueco Rasta",
+     "video": "https://www.youtube.com/watch?v=XYWKp0JvuK4",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V14"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 72
+    },
+    {
+     "id": "sc-pedrao-leishmaniose-upgrade",
+     "name": "Leishmaniose Upgrade",
+     "grade": "V6",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai igual o Emília/Visconde e termina pelo Leishmaniose",
+     "video": "https://www.youtube.com/shorts/J4dOnauFv3U",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 73
+    },
+    {
+     "id": "sc-pedrao-arnicare",
+     "name": "Arnicare",
+     "grade": "V5",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai do tetinho embaixo do Tolete m.e. buraco pinça na borda da aresta e m.d. reglete quebradinho mais baixo e final no Tolete",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 74
+    },
+    {
+     "id": "sc-pedrao-arnica",
+     "name": "Arnica",
+     "grade": "V6",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai do tetinho embaixo do Tolete m.e. buraco pinça na borda da aresta e m.d. reglete quebradinho mais baixo e termina no Leish",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 75
+    },
+    {
+     "id": "sc-pedrao-catuaba",
+     "name": "Catuaba",
+     "grade": "V7",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Saindo do Arnica e tocando pro Emília quando chega nos agarrões",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 76
+    },
+    {
+     "id": "sc-pedrao-leishmaniose-shit-down",
+     "name": "Leishmaniose Shit-down",
+     "grade": "V5",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai debaixo da barriga final do leish, m.e. pinça que usa de pé do de cima e m.d. agarrão de lado",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 77
+    },
+    {
+     "id": "sc-pedrao-hospedeiro",
+     "name": "Hospedeiro",
+     "grade": "V7",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai como o Leish Shitdown e sobe reto",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 78
+    },
+    {
+     "id": "sc-pedrao-estilemanir",
+     "name": "Estilemanir",
+     "grade": "V5",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai do Leish shitdown e termina no Tolete (leish ao contrario).",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 79
+    },
+    {
+     "id": "sc-pedrao-epistemologia-circense",
+     "name": "Epistemologia circense",
+     "grade": "V6",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai do Leshi shitdown e toca pro Emília",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 80
+    },
+    {
+     "id": "sc-pedrao-encucado",
+     "name": "Encucado",
+     "grade": "V6",
+     "line": null,
+     "face": 5,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Mini extensão do Cuca, saindo de 02 regletes do tetinho e dando indo de esquerda na pinça de saída",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 81
+    }
+   ]
+  },
+  {
+   "id": "sc-jordan",
+   "key": "jordan",
+   "number": 2,
+   "name": "Bloco do Jordan",
+   "note": "A planilha chama esta seção de \"sintético\". Também cita \"Aresta??\" e \"Boulder em pé??\", sem grau.",
+   "faces": [
+    {
+     "image": "img/b02-p7-0.jpg",
+     "w": 824,
+     "h": 1062,
+     "vb": [
+      0,
+      0,
+      824,
+      1062
+     ],
+     "sourcePage": 7,
+     "note": ""
+    },
+    {
+     "image": "img/b02-p7-1.jpg",
+     "w": 1041,
+     "h": 791,
+     "vb": [
+      0,
+      0,
+      1041,
+      791
+     ],
+     "sourcePage": 7,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "sc-jordan-sintetico",
+     "name": "Sintético",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M305.0 664.0 L302.8 650.0 L299.2 641.0 L273.2 613.2 L246.8 576.0 L226.2 555.0 L210.0 526.8 L210.2 476.0 L214.8 462.0 L223.8 450.5 L225.0 446.8 L224.0 335.0 L218.0 321.0 L218.0 269.0 L215.0 262.0",
+       "fill": "",
+       "start": [
+        305,
+        664
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V8"
+      },
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Sai sentado M.E. reglete horizontal mais alto e M.D. reglete triangular vertical",
+     "video": "https://www.youtube.com/shorts/KSX2r3pewWU",
+     "n": 1
+    },
+    {
+     "id": "sc-jordan-yogananda",
+     "name": "Yogananda",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M435.0 735.0 L390.0 732.8 L385.0 731.5 L374.2 725.2 L349.0 716.8 L342.0 712.0 L330.0 698.8 L325.0 683.0 L318.8 671.0 L299.2 641.0 L273.2 613.2 L246.8 576.0 L226.2 555.0 L211.2 530.5 L210.0 526.8 L210.2 476.0 L214.8 462.0 L223.8 450.5 L225.0 446.8 L224.0 335.0 L218.0 321.0 L218.0 269.0 L215.0 262.0",
+       "fill": "",
+       "start": [
+        435,
+        735
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "2",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V10"
+      },
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Saída mais baixa do Sintético, M.E. batente perto do chão e M.D. regletinho vertical perto do diedro",
+     "n": 2
+    },
+    {
+     "id": "sc-jordan-monange-frutas-citricas",
+     "name": "Monange frutas cítricas",
+     "grade": "V5/6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M615.0 680.0 L604.0 676.0 L586.0 665.5 L530.5 621.2 L513.0 616.2 L497.0 607.5 L455.0 577.8 L443.2 567.5 L439.0 552.0 L424.8 528.0 L420.8 513.0 L411.2 500.5 L410.0 496.8 L410.0 365.0",
+       "fill": "",
+       "start": [
+        615,
+        680
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "3.1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V5"
+      },
+      {
+       "src": "planilha",
+       "g": "V5/6"
+      }
+     ],
+     "desc": "Sai como o monange mas termina quase no final do sintético, passando pelo meio da pedra por regeltes logo abaixo do mini teto",
+     "video": "https://www.youtube.com/watch?v=uHrASRVspMA",
+     "n": 3
+    },
+    {
+     "id": "sc-jordan-sabonete",
+     "name": "Sabonete",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "Só no croqui. Pode ser o Monange da planilha (V3, sobe pela aresta). Confirmar.",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M615.0 680.0 L615.0 459.0 L609.5 446.0 L605.0 418.0 L601.0 408.0 L595.0 400.0 L565.0 370.0",
+       "fill": "",
+       "start": [
+        615,
+        680
+       ]
+      }
+     ],
+     "sources": [
+      "croqui"
+     ],
+     "label": "3.2",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V2"
+      }
+     ],
+     "n": 4
+    },
+    {
+     "id": "sc-jordan-jordan",
+     "name": "Jordan",
+     "grade": "V6/8",
+     "line": null,
+     "face": 1,
+     "sds": false,
+     "note": "O croqui marca só a saída, sem desenhar a linha: mãos abertas, uma em cada lateral do módulo, ou as duas na direita.",
+     "lines": [
+      {
+       "face": 1,
+       "d": "M588 500 L588.5 500",
+       "fill": "",
+       "start": [
+        588,
+        500
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V8"
+      },
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Saída original sai em pé de braços abertos, M.D. reglete vertical e M.E. batentão na mesma altura",
+     "video": "https://www.youtube.com/watch?v=mdndt1wCtec",
+     "n": 5
+    },
+    {
+     "id": "sc-jordan-v2-do-jordan",
+     "name": "V2 do Jordan",
+     "grade": "V2",
+     "line": null,
+     "face": 1,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 1,
+       "d": "M442.0 505.0 L442.0 474.0 L438.0 434.0 L438.0 412.0 L435.0 396.8 L435.2 367.0 L443.0 348.0 L460.0 328.8 L465.2 310.0 L478.2 286.0 L500.0 258.8 L505.2 244.0 L520.0 222.0 L524.8 207.8 L521.8 185.0 L517.8 174.0 L512.0 165.0",
+       "fill": "",
+       "start": [
+        442,
+        505
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "2",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V2"
+      },
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Sai em pé de braços abertos dos batentes mais altos e sobe reto",
+     "n": 6
+    },
+    {
+     "id": "sc-jordan-jordan-sds",
+     "name": "Jordan sds",
+     "grade": "V13",
+     "line": null,
+     "face": 1,
+     "sds": true,
+     "note": "Croqui: \"Michael Jordan\".",
+     "lines": [
+      {
+       "face": 1,
+       "d": "M740.0 650.0 L735.8 637.0 L733.0 633.0 L703.2 603.2 L676.0 581.0 L621.0 551.2 L597.0 536.0 L588.0 531.8 L572.0 527.5 L557.8 517.5 L541.0 513.8 L530.0 505.0",
+       "fill": "",
+       "start": [
+        740,
+        650
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "3",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V13"
+      },
+      {
+       "src": "planilha",
+       "g": "V13"
+      }
+     ],
+     "desc": "\"sai dos pés do jordan\" Beto / agarrinha de lado?",
+     "n": 7
+    },
+    {
+     "id": "sc-jordan-monange",
+     "name": "Monange",
+     "grade": "V3",
+     "line": null,
+     "face": 1,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai sentado do batente liso abaulado embaixo na aresta e sobe por ela",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 8
+    }
+   ]
+  },
+  {
+   "id": "sc-rinoceronte",
+   "key": "rinoceronte",
+   "number": 3,
+   "name": "Bloco do Rinoceronte",
+   "note": "Na planilha, seção \"vertical antes do sintético\". A Gueixa fica na face da direita.",
+   "faces": [
+    {
+     "image": "img/b03-p8-0.jpg",
+     "w": 499,
+     "h": 664,
+     "vb": [
+      0,
+      0,
+      499,
+      664
+     ],
+     "sourcePage": 8,
+     "note": ""
+    },
+    {
+     "image": "img/b03-p8-1.jpg",
+     "w": 521,
+     "h": 674,
+     "vb": [
+      0,
+      0,
+      521,
+      674
+     ],
+     "sourcePage": 8,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "sc-rinoceronte-rinoceronte",
+     "name": "Rinoceronte",
+     "grade": "V0/1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M255.0 517.0 L253.0 506.0 L247.2 497.5 L216.0 482.5 L178.8 450.0 L134.5 428.8 L130.2 422.0 L127.5 412.0 L118.2 396.0 L111.2 378.0 L106.8 358.0 L101.2 345.0 L98.2 321.0 L92.2 303.0 L88.2 274.0 L88.0 147.0",
+       "fill": "",
+       "start": [
+        255,
+        517
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V1"
+      },
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "Sai baixo na canaleta/aresta gigante e sobe tudo pela esquerda de uma pinça buraco e uma agarra a direita",
+     "n": 1
+    },
+    {
+     "id": "sc-rinoceronte-castelinho",
+     "name": "Castelinho",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M260.0 518.0 L260.0 506.0 L256.0 474.0 L256.0 447.8 L260.2 425.0 L266.0 407.0 L285.0 376.8 L285.2 351.0 L293.8 310.0 L297.0 276.8 L297.0 221.0 L302.8 194.0 L304.0 165.0 L308.0 153.0 L308.0 133.0 L312.0 125.0",
+       "fill": "",
+       "start": [
+        260,
+        518
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "2",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V0"
+      },
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "Sai baixo na canaleta/aresta gigante e sobe RETO de uma pinça buraco e uma agarra a direita",
+     "n": 2
+    },
+    {
+     "id": "sc-rinoceronte-gueixa",
+     "name": "Gueixa",
+     "grade": "V4",
+     "line": null,
+     "face": 1,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 1,
+       "d": "M137.0 497.0 L131.8 478.0 L118.8 450.0 L107.2 435.5 L106.0 431.8 L106.8 273.0 L113.2 256.0 L123.0 242.0 L139.0 230.0 L195.0 173.8 L205.0 149.0 L223.0 121.0 L227.0 105.0 L232.0 97.0",
+       "fill": "",
+       "start": [
+        137,
+        497
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V4"
+      },
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Na face da direita, sai sentado de dois regletes lado a lado e sobe reto terminando nos chifres do meio",
+     "video": "https://www.youtube.com/shorts/8tmGGAfC8f0",
+     "n": 3
+    },
+    {
+     "id": "sc-rinoceronte-boulder-do-meio",
+     "name": "Boulder do meio",
+     "grade": "V3",
+     "line": null,
+     "face": 1,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 1,
+       "d": "M208.0 420.0 L208.2 378.0 L216.8 333.0 L217.2 312.2 L221.2 292.0 L227.0 279.0 L262.0 228.0 L269.2 210.0 L271.0 198.0 L271.0 179.0 L275.0 146.8 L275.0 103.0",
+       "fill": "",
+       "start": [
+        208,
+        420
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "2",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V3"
+      },
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai de dois regletes amarelos protuberantes e sobe meio que reto. (não acho que existe mto não)",
+     "n": 4
+    },
+    {
+     "id": "sc-rinoceronte-guerreiro-de-cocal",
+     "name": "Guerreiro de Cocal",
+     "grade": "V2",
+     "line": null,
+     "face": 1,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 1,
+       "d": "M286.0 462.0 L291.0 449.0 L310.8 418.0 L341.0 381.8 L348.8 354.0 L357.8 299.5 L358.0 236.0 L351.0 185.0 L345.0 161.8 L344.8 141.0 L337.8 121.0 L330.0 110.0",
+       "fill": "",
+       "start": [
+        286,
+        462
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "3",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V2"
+      },
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Sai da agarrona diagonal e sobe reto/direita pela mancha branca",
+     "video": "https://www.youtube.com/shorts/jZvgCap2PwE",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "id": "sc-lagartixa",
+   "key": "lagartixa",
+   "number": 4,
+   "name": "Lagartixa",
+   "note": "O croqui põe esta pedra na mesma página do Rinoceronte; a planilha a lista na área do Aqui tem Coragem.",
+   "faces": [
+    {
+     "image": "img/b04-p8-2.jpg",
+     "w": 533,
+     "h": 674,
+     "vb": [
+      0,
+      0,
+      533,
+      674
+     ],
+     "sourcePage": 8,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "sc-lagartixa-lagartixa",
+     "name": "Lagartixa",
+     "grade": "V0/1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M193.0 525.0 L192.8 486.0 L185.8 461.0 L180.0 428.0 L175.0 416.8 L175.0 382.0 L171.2 345.0 L165.8 323.0 L152.0 298.0 L152.0 247.8 L156.5 231.0 L170.0 213.0 L180.0 195.0 L196.8 178.2 L203.0 168.0 L216.8 152.0 L239.0 121.0 L255.8 104.2 L264.0 93.0 L292.0 65.0",
+       "fill": "",
+       "start": [
+        193,
+        525
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V1"
+      },
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "Á direita da árvore, saindo sentado da agarra boa e sube reto",
+     "n": 1
+    },
+    {
+     "id": "sc-lagartixa-bouldo",
+     "name": "Bouldo",
+     "grade": "V1/2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "Croqui: \"Boldo\".",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M388.0 483.0 L387.2 449.0 L372.0 384.2 L367.8 372.0 L365.5 357.0 L359.2 345.0 L355.8 330.5 L354.2 292.0 L347.5 262.0 L341.8 252.0 L328.2 237.5 L324.0 221.0 L320.8 215.0 L305.2 196.0 L290.2 171.0 L272.2 150.5 L271.0 146.8 L270.8 121.0 L260.2 100.5 L260.5 97.8 L264.0 93.0 L292.0 65.0",
+       "fill": "",
+       "start": [
+        388,
+        483
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "2",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V2"
+      },
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "Casulo + Lagartixa",
+     "n": 2
+    },
+    {
+     "id": "sc-lagartixa-casulo",
+     "name": "Casulo",
+     "grade": "V2/3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M388.0 483.0 L387.2 449.0 L366.2 364.0 L367.0 329.0 L377.5 312.0 L389.8 298.2 L397.2 287.0 L469.0 215.0 L487.0 203.2 L511.0 194.8 L530.0 178.0",
+       "fill": "",
+       "start": [
+        388,
+        483
+       ]
+      }
+     ],
+     "sources": [
+      "croqui",
+      "planilha"
+     ],
+     "label": "3",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "croqui",
+       "g": "V3"
+      },
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Sai sentado de 2 agarrões-orelha lado a lado e vai reto/direita",
+     "video": "https://youtu.be/cGKXIgcmC4I?si=0TjSt6JMzoialDeB&t=306",
+     "n": 3
+    },
+    {
+     "id": "sc-lagartixa-v0-do-largatixa",
+     "name": "v0 do Largatixa",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "Planilha: \"VB\" (mais fácil que V0).",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Á esquerda da árvore, Sai do agarrão e sobe pela canaleta",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "VB"
+      }
+     ],
+     "label": "",
+     "onPhoto": false,
+     "extra": true,
+     "n": 4
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "sc-g-esconderijo",
+   "name": "Esconderijo",
+   "desc": "",
+   "problems": [
+    {
+     "id": "sc-g-esconderijo-curupira",
+     "name": "Curupira",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai sentado no bloco de pedra la em baixo, de duas agarras abertas uns 4 palmos, e termina pra esquerda pelas invertidas",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "n": 1
+    },
+    {
+     "id": "sc-g-esconderijo-boitata",
+     "name": "Boitatá",
+     "grade": "V4/5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai igual o curupira e termina pra direita pelo agarrão",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4/5"
+      }
+     ],
+     "n": 2
+    }
+   ]
+  },
+  {
+   "id": "sc-g-coragem",
+   "name": "Aqui tem Coragem",
+   "desc": "Algumas destas linhas podem ser da pedra da Lagartixa (ex.: Senhor Raposo, \"em frente à árvore\").",
+   "problems": [
+    {
+     "id": "sc-g-coragem-fim-da-tronca",
+     "name": "Fim da Tronca",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai em pé com de um reglete/abaulado onde dá o tapa do Tronco de Pancada",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "n": 1
+    },
+    {
+     "id": "sc-g-coragem-tronco-de-pancada",
+     "name": "Tronco de Pancada",
+     "grade": "V8/9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai sentado de baixo do tetinho, M.E. abaulado na aresta, M.D. reglete no teto",
+     "video": "https://www.youtube.com/watch?v=1VKbcMfajJU",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8/9"
+      }
+     ],
+     "n": 2
+    },
+    {
+     "id": "sc-g-coragem-tronca-de-coragem",
+     "name": "Tronca de coragem",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Faz o Tronco e vai pro Aqui tem coragem por baixo",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "n": 3
+    },
+    {
+     "id": "sc-g-coragem-sempre-aqui-estou-e-vou-estar",
+     "name": "Sempre aqui estou e vou estar",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Faz o Tronco e vai pro Aqui tem coragem por cima",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "n": 4
+    },
+    {
+     "id": "sc-g-coragem-v1-do-bouldrin",
+     "name": "v1 do Bouldrin",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai em pé entre o tronco e o aqui da agarra boa e sobe reto pra esquerda",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "n": 5
+    },
+    {
+     "id": "sc-g-coragem-aqui-tem-coragem",
+     "name": "Aqui tem coragem",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai agachado no bloco de pedra M.D. batente invertido M.E. reglete logo perto",
+     "video": "https://www.youtube.com/watch?v=UFSrAEBFNHo",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "n": 6
+    },
+    {
+     "id": "sc-g-coragem-com-fe-no-pai-eterno",
+     "name": "Com fé no pai eterno",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai do aqui tem coragem e domina para a esquerda, passando por um reglete longo horizontal no meio da pedra",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "n": 7
+    },
+    {
+     "id": "sc-g-coragem-catan",
+     "name": "Catan",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Extensão do Aqui tem coragem vindo da direita saindo sentado da pedra de uma invertida embaixo do tetinho",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "n": 8
+    },
+    {
+     "id": "sc-g-coragem-aqui-tem-costume",
+     "name": "Aqui tem Costume",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai sentado da pedra de uma invertida embaixo do tetinho e sobe reto",
+     "video": "https://www.instagram.com/reel/DZ-XejZRUh4/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "n": 9
+    },
+    {
+     "id": "sc-g-coragem-tronca-de-costume",
+     "name": "Tronca de Costume",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Do Tronco pro Aqui tem Costume",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "n": 10
+    },
+    {
+     "id": "sc-g-coragem-senhor-raposo",
+     "name": "Senhor Raposo",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "linha mais a direita saindo sentado de dois regletões lado a lado e subindo reto/direita em frente a árvore",
+     "video": "https://www.youtube.com/shorts/GjQwVX3mWNA?si=FzVmNsmY3B0EsHyC",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "n": 11
+    },
+    {
+     "id": "sc-g-coragem-fantastico-senhor-raposo",
+     "name": "Fantástico Senhor Raposo",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "saindo de agarras óbvias na esquerda do bloco",
+     "video": "https://youtube.com/shorts/wZGjDRVi4pI?si=dEQmgxTh1yroHDtD",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "n": 12
+    },
+    {
+     "id": "sc-g-coragem-escroteiro",
+     "name": "Escroteiro",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai em pé de 2 regletes lado a lado no lado esquerdo. Dando a volta pelo aqui tem coragem ou pelo bud. quase embaixo do curupira.",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "n": 13
+    },
+    {
+     "id": "sc-g-coragem-escroteiro-sds",
+     "name": "Escroteiro sds",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Saindo sentado do agarrão fenda no tetinho",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "n": 14
+    }
+   ]
+  },
+  {
+   "id": "sc-g-vertical",
+   "name": "Vertical antes do Sintético",
+   "desc": "Outras linhas da planilha na mesma seção do Rinoceronte e da Gueixa.",
+   "problems": [
+    {
+     "id": "sc-g-vertical-mula-sem-cabeca",
+     "name": "Mula sem Cabeça",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Boulder da esquerda, sai de duas agarras de lado, uma mais alta que a outra",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "n": 1
+    },
+    {
+     "id": "sc-g-vertical-danca-de-shiva",
+     "name": "Dança de Shiva",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "sai sentado de braços abertos M.E. reglete de lado M.D. batentão baixo na lateral",
+     "video": "https://www.youtube.com/watch?v=yvUeLvPqq_w",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "n": 2
+    },
+    {
+     "id": "sc-g-vertical-raposinha",
+     "name": "Raposinha",
+     "grade": "V6/7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai sentado da Pinça fina/reglete e agarra lateral/pinça larga. / negativão buraco logo ao lado do dança de shiva /",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6/7"
+      }
+     ],
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "sc-g-highball",
+   "name": "Highball e Tetinho (Mogli)",
+   "desc": "",
+   "problems": [
+    {
+     "id": "sc-g-highball-buddy-guy",
+     "name": "Buddy Guy",
+     "grade": "V3/4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "highball no bloco laranja saindo agachado dos batentes baixo e subindo reto pela fenda depois do teto",
+     "video": "https://www.youtube.com/watch?v=Ei5yct8HgUQ&list=PLCkrknoPVFSqkBPw92RB1idDBOL98xHUV&index=9",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3/4"
+      }
+     ],
+     "n": 1
+    },
+    {
+     "id": "sc-g-highball-rei-louie",
+     "name": "Rei Louie",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "bloco do mogli, sai do batentão debaixo do teto e sobe pela esquerda na linha de pinças/agarras de lado",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "n": 2
+    },
+    {
+     "id": "sc-g-highball-bagheera",
+     "name": "Bagheera",
+     "grade": "V1/2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "logo a direita do Louie, sai sentado do reglete e sobe reto",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1/2"
+      }
+     ],
+     "n": 3
+    },
+    {
+     "id": "sc-g-highball-baloo",
+     "name": "Baloo",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "mogli stand. sai em pé do reglete bom na face de fora e batente no teto",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "n": 4
+    },
+    {
+     "id": "sc-g-highball-mogli",
+     "name": "Mogli",
+     "grade": "V8/9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "saida baixa do baloo, saindo do reglete faca perto do teto e regelete batente embaixo",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8/9"
+      }
+     ],
+     "n": 5
+    },
+    {
+     "id": "sc-g-highball-the-dino",
+     "name": "The Dino",
+     "grade": "V8/9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Mesma saída do Mogli finalizando para o outro lado pelo teto.",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8/9"
+      }
+     ],
+     "n": 6
+    },
+    {
+     "id": "sc-g-highball-onde-o-sol-nao-toca",
+     "name": "Onde o sol não toca",
+     "grade": "V14",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Saída sentada do The Dino, começando debaixo do teto de duas agarras de lado/invertidas",
+     "video": "https://www.instagram.com/reel/DWZLtN6kcvN/?utm_source=ig_web_button_share_sheet&igsh=MzRlODBiNWFlZA==",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V14"
+      }
+     ],
+     "n": 7
+    }
+   ]
+  },
+  {
+   "id": "sc-g-aquiboulder",
+   "name": "Aqui tem Boulder",
+   "desc": "",
+   "problems": [
+    {
+     "id": "sc-g-aquiboulder-ratim",
+     "name": "Ratim",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "À esquerda da árvore. Sai sentado M.E. batente diagonal M.D. reglete horizontal mais alto",
+     "video": "https://youtu.be/VRwIImjbZAQ?si=kWIvMYoK-n7sIOND&t=236",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "n": 1
+    },
+    {
+     "id": "sc-g-aquiboulder-aqui-tem-boulder",
+     "name": "Aqui tem Boulder",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai de um reglete horizontal a esquerda da fenda",
+     "video": "https://www.youtube.com/shorts/wU1zDqgrcLI",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "n": 2
+    },
+    {
+     "id": "sc-g-aquiboulder-aqui-tambem-tem-boulder",
+     "name": "Aqui também tem boulder",
+     "grade": "V2/3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai à direita do \"aqui tem boulder\", em um reglete batente e um abaulado bom e entra no diedro alto do \"aqui tem boulder\".",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2/3"
+      }
+     ],
+     "n": 3
+    },
+    {
+     "id": "sc-g-aquiboulder-aqui-tem-cravo",
+     "name": "Aqui tem cravo",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Variante sds do aqui tem Boulder saindo dos regletes baixos a direita que usa de pé do Aqui e vai pro final dele",
+     "video": "https://www.youtube.com/shorts/Q9Xqkd7R6GI",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "n": 4
+    },
+    {
+     "id": "sc-g-aquiboulder-aqui-tem-boulder-ext",
+     "name": "Aqui tem boulder ext.",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Saindo do agarrão invertido na aresta direita",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "n": 5
+    },
+    {
+     "id": "sc-g-aquiboulder-aqui-tem-agarrao",
+     "name": "Aqui tem agarrão",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai do agarrão invertido e vai pra direita/geladeira",
+     "video": "https://youtu.be/VRwIImjbZAQ?si=wGbvcM9nFm90b3P3&t=153",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "n": 6
+    },
+    {
+     "id": "sc-g-aquiboulder-comeco-do-fim",
+     "name": "Começo do Fim",
+     "grade": "V3/4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Aresta esquerda em frente ao Aqui tem Boulder, sai agachado com as mãos juntas em uma pinça baixa",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3/4"
+      }
+     ],
+     "n": 7
+    },
+    {
+     "id": "sc-g-aquiboulder-de-costas-pro-aqui-tem-boulder",
+     "name": "De Costas Pro aqui tem boulder",
+     "grade": "V3/4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai sentado M.E. reglete branco M.D. agarra de lado e sobe reto/esquerda",
+     "video": "https://youtu.be/VRwIImjbZAQ?si=iOgKoWD5qd6L77RP&t=321",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3/4"
+      }
+     ],
+     "n": 8
+    },
+    {
+     "id": "sc-g-aquiboulder-comeco-da-raiva",
+     "name": "Começo da Raiva",
+     "grade": "V1/2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai sentado de um reglete horizontal a direita da árvore e sobe reto/direita",
+     "video": "https://youtu.be/VRwIImjbZAQ?si=x-9fB4RFw6L2X6XN&t=282",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1/2"
+      }
+     ],
+     "n": 9
+    },
+    {
+     "id": "sc-g-aquiboulder-sustim",
+     "name": "Sustim",
+     "grade": "V1/2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai em pé duas mãos invertidas e sobe reto, ja no corredor",
+     "video": "https://youtu.be/VRwIImjbZAQ?si=89J2Y8p7OVcVNS0n&t=263",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1/2"
+      }
+     ],
+     "n": 10
+    }
+   ]
+  },
+  {
+   "id": "sc-g-cocallove",
+   "name": "Cocal Love",
+   "desc": "",
+   "problems": [
+    {
+     "id": "sc-g-cocallove-benflogim",
+     "name": "Benflogim",
+     "grade": "V3/4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai em pé M.E. bidedo de lado M.D. invertida na parte escura",
+     "video": "https://www.youtube.com/shorts/_oOgh7XCXOw",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3/4"
+      }
+     ],
+     "n": 1
+    },
+    {
+     "id": "sc-g-cocallove-benflgim-sds",
+     "name": "Benflgim sds",
+     "grade": "V3/4",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai sentado M.E. de lado M.D. pinça larga",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3/4"
+      }
+     ],
+     "n": 2
+    },
+    {
+     "id": "sc-g-cocallove-diplomacia",
+     "name": "Diplomacia",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai sentado M.D. reglete horizontal com bico M.E. reglete aberto na borda. a esquerda do Cocal Love indo reto por uma pequena geladeira",
+     "video": "https://www.youtube.com/shorts/u6oWK0jG3nE",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "n": 3
+    },
+    {
+     "id": "sc-g-cocallove-cocal-love",
+     "name": "Cocal love",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai em pé de duas orelhinhas laranjas lado a lado e sobe reto entre as faixas pretas",
+     "video": "https://www.youtube.com/shorts/qufYgNLkO00",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": "sc-g-ouro",
+   "name": "Ouro Branco",
+   "desc": "",
+   "problems": [
+    {
+     "id": "sc-g-ouro-breu",
+     "name": "Breu",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Mesma saída do Ouro Branco e dominando na face esquerda",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "n": 1
+    },
+    {
+     "id": "sc-g-ouro-ouro-branco",
+     "name": "Ouro Branco",
+     "grade": "V4/5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Teto ao lado do cocal love. Sai sentado com as mãos juntas no agarrão mais fundo e atravessa o teto todo virando na proa.",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4/5"
+      }
+     ],
+     "n": 2
+    },
+    {
+     "id": "sc-g-ouro-jogatina",
+     "name": "Jogatina",
+     "grade": "V4/5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Variante do ouro branco saindo sentado com as mãos juntas no chifre/invertida a direita do teto",
+     "video": "https://www.youtube.com/shorts/H6sNo6TrOQA",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4/5"
+      }
+     ],
+     "n": 3
+    },
+    {
+     "id": "sc-g-ouro-costas-de-pedra",
+     "name": "Costas de Pedra",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Tunel de pedra vertical ao lado do ouro branco. Sai do regletão horizontal mais baixo e sobe reto sem dar dab",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "n": 4
+    },
+    {
+     "id": "sc-g-ouro-classico-do-lado",
+     "name": "Clássico do Lado",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Mini teto passando o Ouro e do lado do Teste, sai sentado M.E. batente de lado M.D. abauldo de lado na aresta",
+     "video": "https://www.youtube.com/shorts/Ah4Fvu3_40o",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "n": 5
+    },
+    {
+     "id": "sc-g-ouro-classico-do-corredor",
+     "name": "Clássico do Corredor",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "No corredor do classico do lado, sai em pé M.E. pinça baixa boquinha M.D. pinça larga alta aberta, vai indo pra aresta e termina no topo classico",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "n": 6
+    },
+    {
+     "id": "sc-g-ouro-classico-escondido",
+     "name": "Clássico Escondido",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "No corredor do classico do lado, em frente a árvore. Sai sentado de duas meia luas boas e sobe reto.",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "n": 7
+    },
+    {
+     "id": "sc-g-ouro-teste-de-rocha",
+     "name": "Teste de Rochá",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Highball depois do Ouro Branco, onde tem umas manchas pretas na face branca. Sai sentado no 'jorge' de braços abertos M.E. agarrão longe M.D. aresta direita.",
+     "video": "https://www.youtube.com/shorts/IesMZRghq5w",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "n": 8
+    }
+   ]
+  },
+  {
+   "id": "sc-g-banca",
+   "name": "Banca",
+   "desc": "",
+   "problems": [
+    {
+     "id": "sc-g-banca-corleone",
+     "name": "Corleone",
+     "grade": "V6/7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai em pé M.E. pinça invertida M.D. agarrona de lado",
+     "video": "https://www.youtube.com/shorts/dNuDO6rniBw",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6/7"
+      }
+     ],
+     "n": 1
+    },
+    {
+     "id": "sc-g-banca-al-capone",
+     "name": "Al Capone",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Corleone sds Saindo sentado dos agarrões centrais baixos",
+     "video": "https://www.youtube.com/shorts/emVakRrnD7A",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "n": 2
+    },
+    {
+     "id": "sc-g-banca-don-corleone",
+     "name": "Don Corleone",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Extensão do Corleone vindo da aresta direita, Sai sentado do agarrão branco fenda",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "n": 3
+    },
+    {
+     "id": "sc-g-banca-a-banca",
+     "name": "A Banca",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai em pé M.D. no batente de lado (pinça do Corleone) M.E. ???",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "n": 4
+    },
+    {
+     "id": "sc-g-banca-a-mafia",
+     "name": "A Mafia",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sds da Banca saindo do agarrão central e subindo pela esquerda, chegando na pinça do Corleone de direita e voando pra borda",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "n": 5
+    },
+    {
+     "id": "sc-g-banca-tony-montana",
+     "name": "Tony Montana",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "É o Al Capone subindo pela direita, sem usar a pinça",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "n": 6
+    },
+    {
+     "id": "sc-g-banca-gangster",
+     "name": "Gangster",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sds do Don Corleone V9 saindo do agarrão central - (igual o Al Capone mas num beta burro)",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "n": 7
+    },
+    {
+     "id": "sc-g-banca-sindicato",
+     "name": "Sindicato",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai sentado do agarrão branco fenda na aresta direita e sobe rente a árvore pelas agarronas.",
+     "video": "https://youtu.be/VRwIImjbZAQ?si=y1csBi9pQ_eaxAEs&t=337",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "n": 8
+    },
+    {
+     "id": "sc-g-banca-crime-organizado",
+     "name": "Crime Organizado",
+     "grade": "V3/4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai igual Sindicato e sobe pela parte preta perto da aresta, fugindo dos agarrões da direita. É massa, vale a pena.",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3/4"
+      }
+     ],
+     "n": 9
+    },
+    {
+     "id": "sc-g-banca-maloqueiro",
+     "name": "Maloqueiro",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Extensão do Sindicato saindo sentado do agarrão buraco baixo no meio da pedra",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "n": 10
+    },
+    {
+     "id": "sc-g-banca-mafia-criminosa",
+     "name": "Mafia Criminosa",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Extensão do Crime Organizado saindo do agarrão central",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "n": 11
+    },
+    {
+     "id": "sc-g-banca-iluminati",
+     "name": "Iluminati",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "No mini diedro depois da árvore, saindo sentado com um agarrão de cada lado do diedro",
+     "video": "https://youtu.be/VRwIImjbZAQ?si=Ib3sYKzlKrkmkGSw&t=413",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "n": 12
+    },
+    {
+     "id": "sc-g-banca-coracao-de-vagabundo",
+     "name": "Coração de Vagabundo",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Sai em pé alto, M.E. agarrona de lado na face esquerda M.D. reglete machuquento na face direita",
+     "video": "https://www.youtube.com/shorts/TKJnOzOtNKw",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "n": 13
+    },
+    {
+     "id": "sc-g-banca-coracao-de-galinha",
+     "name": "Coração de Galinha",
+     "grade": "V10/11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "fa 11/9/17 Sai em pé debaixo do teto dum bico invertido de direita e esquerda de são carlos numa laca abaixo da saida do coração de vagabundo !",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10/11"
+      }
+     ],
+     "n": 14
+    },
+    {
+     "id": "sc-g-banca-coracao-de-pedra",
+     "name": "Coração de Pedra",
+     "grade": "V11/12",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "fa 18/10/17 Saída mais baixa do Coração de Vagabundo Sai em pé debaixo do teto / / M.D. próximo a aresta, M.E. mais para dentro da face /",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11/12"
+      }
+     ],
+     "n": 15
+    },
+    {
+     "id": "sc-g-banca-coracao-na-mao",
+     "name": "Coração na Mão",
+     "grade": "V10/11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Mesma saída do Coração de vagabundo mas ficando na aresta de baixo até o fim na direita.",
+     "variant": true,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10/11"
+      }
+     ],
+     "n": 16
+    }
+   ]
+  },
+  {
+   "id": "sc-outros",
+   "name": "Outras linhas do setor",
+   "desc": "Linhas da planilha sem pedra identificada.",
+   "problems": [
+    {
+     "id": "sc-outros-mesma-coisa",
+     "name": "Mesma coisa",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "Planilha: \"à esquerda do Incomum\".",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "a esq do incomum",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "n": 1
+    },
+    {
+     "id": "sc-outros-incomum",
+     "name": "Incomum",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "Planilha: \"boulder perto do Saci\".",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "desc": "Boulder perto do saci, 2 muvs",
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "n": 2
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "name": "Pedrinho",
+   "block": "Pedrão do Saci",
+   "croqui": "V3",
+   "planilha": "V2",
+   "final": "V2/3"
+  },
+  {
+   "name": "Tia Anastácia",
+   "block": "Pedrão do Saci",
+   "croqui": "V5/6",
+   "planilha": "V6/2",
+   "final": "V2/6"
+  },
+  {
+   "name": "Flauta Encantada",
+   "block": "Pedrão do Saci",
+   "croqui": "V1/4",
+   "planilha": "V3",
+   "final": "V1/4"
+  },
+  {
+   "name": "Rasta Chronic",
+   "block": "Pedrão do Saci",
+   "croqui": "V7",
+   "planilha": "V6/7",
+   "final": "V6/7"
+  },
+  {
+   "name": "Rasta Chronic SDS",
+   "block": "Pedrão do Saci",
+   "croqui": "V8",
+   "planilha": "V7/8",
+   "final": "V7/8"
+  },
+  {
+   "name": "Rasta Chronic sds extensão",
+   "block": "Pedrão do Saci",
+   "croqui": "V9",
+   "planilha": "V8",
+   "final": "V8/9"
+  },
+  {
+   "name": "Campo de Refugiados",
+   "block": "Pedrão do Saci",
+   "croqui": "V5",
+   "planilha": "V6",
+   "final": "V5/6"
+  },
+  {
+   "name": "Exorcista extensão",
+   "block": "Pedrão do Saci",
+   "croqui": "V6",
+   "planilha": "V6/7",
+   "final": "V6/7"
+  },
+  {
+   "name": "Deita e Rola",
+   "block": "Pedrão do Saci",
+   "croqui": "V6",
+   "planilha": "V5/6",
+   "final": "V5/6"
+  },
+  {
+   "name": "Exorcista",
+   "block": "Pedrão do Saci",
+   "croqui": "V5",
+   "planilha": "V4",
+   "final": "V4/5"
+  },
+  {
+   "name": "Monange frutas cítricas",
+   "block": "Bloco do Jordan",
+   "croqui": "V5",
+   "planilha": "V5/6",
+   "final": "V5/6"
+  },
+  {
+   "name": "Jordan",
+   "block": "Bloco do Jordan",
+   "croqui": "V8",
+   "planilha": "V6",
+   "final": "V6/8"
+  },
+  {
+   "name": "Rinoceronte",
+   "block": "Bloco do Rinoceronte",
+   "croqui": "V1",
+   "planilha": "V0",
+   "final": "V0/1"
+  },
+  {
+   "name": "Lagartixa",
+   "block": "Lagartixa",
+   "croqui": "V1",
+   "planilha": "V0",
+   "final": "V0/1"
+  },
+  {
+   "name": "Bouldo",
+   "block": "Lagartixa",
+   "croqui": "V2",
+   "planilha": "V1",
+   "final": "V1/2"
+  },
+  {
+   "name": "Casulo",
+   "block": "Lagartixa",
+   "croqui": "V3",
+   "planilha": "V2",
+   "final": "V2/3"
+  }
+ ]
+}
