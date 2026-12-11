@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conheça a AEP · AEP</title>
+<link rel="icon" href="../assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+<style>.prose h2 .cap{display:block;font-size:.62em;letter-spacing:.08em;text-transform:uppercase;color:var(--brand)}.prose p.art{margin:14px 0 6px}.prose p.par{margin:6px 0 6px 18px}.prose p.inc{margin:4px 0 4px 18px}.prose p.data{margin-top:28px;font-style:italic}.toc ol{margin:0;padding-left:20px;columns:2;column-gap:28px}.toc li{margin:3px 0}.toc h3{margin-top:0}.etica li{margin:8px 0}@media (max-width:700px){.toc ol{columns:1}}</style>
+</head>
+<body data-root="../" data-page="aep">
+<main id="main">
+<section class="page-h"><div class="wrap"><div class="crumbs">AEP › Conheça a AEP</div><h1>Conheça a AEP</h1><p class="mute" style="margin:0;max-width:720px">Associação de Escalada do Planalto Central: Goiás e Distrito Federal, desde 2011.</p></div></section>
+<div class="section"><div class="wrap grid two"><div class="prose"><p>A Associa&#231;&#227;o de Escalada do Planalto Central – AEP, constitui-se em sociedade civil de direito privado, sem fins lucrativos ou partid&#225;rios, possuindo tempo de dura&#231;&#227;o indeterminado, com sede administrativa e foro na cidade de Brasilia, Distrito Federal.</p>
+<p>&#201; a autoridade representativa, organizada e referendada pelos escaladores da regi&#227;o de Goi&#225;s e Distrito Federal, elaborada primeiramente pela necessidade de garantir o acesso a um dos picos de escalada esportiva mais popular da regi&#227;o: Belchior.</p>
+<p>Fundada em 22 de novembro 2011 a associa&#231;&#227;o hoje &#233; respons&#225;vel pela representa&#231;&#227;o de tudo que diz respeito &#224; escalada nos estados de Goi&#225;s e Distrito Federal, assim como o cumprimento de todas as normas estipuladas no estatuto que rege esta associa&#231;&#227;o.</p></div><div class="card"><h3>Em números</h3><div class="grid" style="grid-template-columns:1fr 1fr;row-gap:18px"><div><div class="stat">2011</div><div class="stat-l">fundação</div></div><div><div class="stat" id="nPicos">–</div><div class="stat-l">picos</div></div><div><div class="stat" id="nAtivos" style="color:#1e7b34">–</div><div class="stat-l">associados ativos</div></div><div><div class="stat" id="nInativos" style="color:#6b736e">–</div><div class="stat-l">associados inativos</div></div></div><p class="small mute" style="margin-top:16px" id="nData">Totais da lista de associados da AEP.</p><div class="row"><a class="btn" href="../associado/index.html">Quero me associar</a></div><p class="small" style="margin-top:14px"><a href="estatuto.html">Ler o Estatuto</a> · <a href="codigo-de-etica.html">Código de Ética</a></p></div></div></div>
+<div class="section" id="gestao"><div class="wrap">
+<h2 style="text-align:center;margin:0">Conheça a Gestão 2025/2026</h2>
+<p class="mute" style="text-align:center;max-width:620px;margin:8px auto 28px">Equipe 100% voluntária, dedicada a organizar eventos, preservar áreas de escalada e promover boas práticas do esporte no Planalto Central.</p>
+<style>.gestao{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:26px 34px;max-width:900px;margin:0 auto}.gestao div{display:flex;align-items:center;gap:20px}.gestao img{width:130px;height:130px;border-radius:50%;object-fit:cover;flex:none}.gestao b{display:block;font-size:20px}.gestao span{color:var(--mute,#5b6660);font-size:15px}</style>
+<div class="gestao">
+<div><img src="../assets/img/gestao/gabriel-veloso.jpg" alt="Gabriel Veloso"><p><b>Gabriel Veloso</b><span>Presidente</span></p></div>
+<div><img src="../assets/img/gestao/camila-souto.jpg" alt="Camila Souto"><p><b>Camila Souto</b><span>Vice-presidente</span></p></div>
+<div><img src="../assets/img/gestao/flavia-helena.jpg" alt="Flávia Helena"><p><b>Flávia Helena</b><span>Secretária Geral</span></p></div>
+<div><img src="../assets/img/gestao/eduarda-proenca.jpg" alt="Eduarda Proença"><p><b>Eduarda Proença</b><span>Tesoureira</span></p></div>
+<div><img src="../assets/img/gestao/thiago-tatu.jpg" alt="Thiago Tatu"><p><b>Thiago Tatu</b><span>Adjunto</span></p></div>
+<div><img src="../assets/img/gestao/airon-cesar.jpg" alt="Airon Cesar"><p><b>Airon Cesar</b><span>Adjunto</span></p></div>
+</div></div></div>
+</main>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/site.js"></script>
+<script>
+(async()=>{const D=window.AEP_DATA||{}; const p=document.getElementById('nPicos'); if(p) p.textContent=(D.regioes||[]).reduce((n,r)=>n+r.areas.length,0)||'–';
+ try{const r=await fetch('../dados/associados-resumo.json?v='+Date.now()); if(!r.ok) return; const s=await r.json();
+  document.getElementById('nAtivos').textContent=s.ativos; document.getElementById('nInativos').textContent=s.inativos;
+  if(s.atualizado){const [y,m,d]=s.atualizado.split('-'); document.getElementById('nData').textContent='Totais da lista de associados, atualizada em '+d+'/'+m+'/'+y+'.'}}catch(e){}})();
+</script>
+</body>
+</html>
