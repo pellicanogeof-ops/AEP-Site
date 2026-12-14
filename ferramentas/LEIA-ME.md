@@ -104,3 +104,5 @@ A página **AEP › Análises** agora mostra os dados reais de todos, e não mai
 2. **Implantar › Gerenciar implantações › lápis (Editar) › Versão: Nova versão › Implantar**. A URL /exec continua a mesma, o site não muda.
 3. Teste: abra a URL /exec terminada em `?analises=1`. A primeira vez pode levar até 1 minuto (lê a planilha de associados); deve aparecer um texto começando com `{"ok":true`.
 Não precisa rodar `instalar` de novo.
+
+**Atualização 14/12/2026 (noite):** depois de colar o script e publicar a nova versão, escolha a função `instalar` no menu do editor e clique **Executar** uma vez. Ela cria o gatilho `atualizarAnalises` (a cada 10 min), que deixa os totais prontos: a página Análises abre em 1 a 2 segundos em vez de até 1 minuto.
