@@ -51,6 +51,7 @@ function doPost(e) {
       new Date(), limpar(nome), email, limpar(d.cidade), limpar(d.nascimento),
       { ok: 'Em dia', vencendo: 'Vencendo', vencido: 'Vencida', 'sem-data': 'Sem data', 'nao-associado': 'Não associado' }[r.status] || r.status,
       r.plano || '', r.venc ? r.venc.split('-').reverse().join('/') : '', out.aep || '', enviado, 'Cadastro']);
+    try { CacheService.getScriptCache().remove('an-usuarios'); PropertiesService.getScriptProperties().setProperty('an-usuarios', JSON.stringify(usuariosAnalise())); } catch (e) { console.error(e); }   // Análises já mostra o novo cadastro
     return json(out);
   } catch (err) {
     console.error(err);
@@ -404,6 +405,7 @@ function instalar() {
   const ss = planilhaAcessos();
   if (!ScriptApp.getProjectTriggers().some(t => t.getHandlerFunction() === 'aoEditar'))
     ScriptApp.newTrigger('aoEditar').forSpreadsheet(ss).onEdit().create();
+  garantirGatilhoAnalises(); atualizarAnalises();
   console.log('Planilha de contribuições: ' + planilhaContrib().getUrl());
   const n = Object.keys(associados()).length;
   console.log('Planilha de acessos: ' + ss.getUrl() + ' · associados lidos: ' + n + ' · e-mails restantes hoje: ' + MailApp.getRemainingDailyQuota());
@@ -590,11 +592,27 @@ function numeroValido(aep) {
 }
 
 function analises() {
-  const cache = CacheService.getScriptCache();
-  let u = cache.get('an-usuarios'), m = cache.get('an-marcas');
-  u = u ? JSON.parse(u) : usuariosAnalise();
-  m = m ? JSON.parse(m) : marcasAnalise();
+  /* os números de associados ficam prontos na memória do script (lidos a cada 10 min pelo gatilho atualizarAnalises),
+     então a página abre em 1 a 2 segundos, sem esperar a leitura da planilha de associados (até 1 minuto) */
+  const props = PropertiesService.getScriptProperties();
+  let u = props.getProperty('an-usuarios');
+  u = u ? JSON.parse(u) : atualizarAnalises();
+  try { garantirGatilhoAnalises(); } catch (e) { console.error(e); }
+  const c = CacheService.getScriptCache().get('an-marcas');
+  const m = c ? JSON.parse(c) : marcasAnalise();
   return { ok: true, atualizado: new Date().toISOString(), usuarios: u, marcas: m };
+}
+/* gatilho de 10 em 10 minutos: relê a planilha de associados e a aba Acessos */
+function atualizarAnalises() {
+  lerAssociados();
+  CacheService.getScriptCache().remove('an-usuarios');
+  const u = usuariosAnalise();
+  try { PropertiesService.getScriptProperties().setProperty('an-usuarios', JSON.stringify(u)); } catch (e) { console.error(e); }
+  return u;
+}
+function garantirGatilhoAnalises() {
+  if (!ScriptApp.getProjectTriggers().some(t => t.getHandlerFunction() === 'atualizarAnalises'))
+    ScriptApp.newTrigger('atualizarAnalises').timeBased().everyMinutes(10).create();
 }
 /* marcas: { croqui: [[linha, 1 cadena | 2 pegão, escalador]] }. O escalador é um número de ordem, nunca o nº AEP. */
 function marcasAnalise() {

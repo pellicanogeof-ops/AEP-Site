@@ -108,6 +108,7 @@ function draw(){
   const L=(soma[cur]||{})[curS]||vazio(), total=L.total;
   const faixa=D.grades.map((g,i)=>({a:L.porFaixa[i]}));
   const nome=curS?(SET.find(x=>x.id===curS)||{}).nome+' · '+p.sigla:p.nome;
+  if(!R){ document.getElementById('pico').innerHTML='<div class="placeholder" style="min-height:160px;display:grid;place-items:center;text-align:center"><p>Carregando as cadenas e pegões…</p></div>'; return }
   if(!total && !L.peg){
     document.getElementById('pico').innerHTML=`<div class="placeholder" style="min-height:220px;display:grid;place-items:center;text-align:center"><div><h3>Sem registros em ${esc(nome)}</h3><p>${SET.length?'Nenhuma cadena marcada ainda. Associados registram cadenas no croqui digital.':'O croqui digital deste pico está em preparação; os registros começam quando ele for publicado.'}</p></div></div>`;
     return;
@@ -137,7 +138,7 @@ async function carregar(){
   if(R) aviso(`Dados de ${hora(R.atualizado)}. Atualizando…`);
   try{
     if(window.AEP_MARCAS) await AEP_MARCAS.sincronizar();
-    const ctl=new AbortController(), t=setTimeout(()=>ctl.abort(),90000);
+    const ctl=new AbortController(), t=setTimeout(()=>ctl.abort(),150000);
     const r=await fetch(API+'?analises=1&t='+Date.now(),{signal:ctl.signal}); clearTimeout(t);
     const j=await r.json(); if(!j||!j.ok) throw new Error('script');
     R=j; try{ localStorage.setItem('aep:analises', JSON.stringify(j)) }catch(e){}
