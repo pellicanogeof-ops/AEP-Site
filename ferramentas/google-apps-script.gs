@@ -29,6 +29,7 @@ function doPost(e) {
   try {
     const d = JSON.parse((e.postData && e.postData.contents) || '{}');
     if (d.acao === 'entrar') return json(entrarNumero(d));
+    if (d.acao === 'marcas') return json(receberMarcas(d));
     const email = String(d.email || '').trim().toLowerCase();
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return json({ status: 'erro', erro: 'email' });
     if (d.acao === 'contrib') return json(receberContribuicao(d, email));
@@ -61,6 +62,7 @@ function doPost(e) {
 function doGet(e) {
   if (e && e.parameter && e.parameter.noticias) return json(noticias());
   if (e && e.parameter && e.parameter.contrib) return json({ itens: contribuicoesAprovadas(String(e.parameter.setor || '')) });
+  if (e && e.parameter && e.parameter.analises) return json(analises());
   return ContentService.createTextOutput('AEP: Entrar online está funcionando.');
 }
 
@@ -114,8 +116,16 @@ function situacaoAssociado(p) {
 }
 /* lê a planilha (é um .xlsx no Drive: baixa e lê as abas Anual e Mensal). Guarda 10 minutos em cache. */
 function associados() {
-  const cache = CacheService.getScriptCache(), c = cache.get('assoc');
-  if (c) return JSON.parse(c);
+  const c = CacheService.getScriptCache().get('assoc');
+  return c ? JSON.parse(c) : lerAssociados().L;
+}
+/* contagem da página Análises: uma pessoa por e-mail (ou nome, quando não tem e-mail) */
+function resumoAssociados() {
+  const c = CacheService.getScriptCache().get('assoc-resumo');
+  return c ? JSON.parse(c) : lerAssociados().resumo;
+}
+function lerAssociados() {
+  const cache = CacheService.getScriptCache();
   const url = 'https://docs.google.com/spreadsheets/d/' + PLANILHA_ASSOCIADOS + '/export?format=xlsx';
   const blob = UrlFetchApp.fetch(url, { headers: { Authorization: 'Bearer ' + ScriptApp.getOAuthToken() } }).getBlob();
   blob.setContentType('application/zip');
@@ -149,10 +159,16 @@ function associados() {
   const hoje = Utilities.formatDate(new Date(), FUSO, 'yyyy-MM-dd'), L = {};
   const por = (email, p) => { if (!email) return; const o = L[email]; if (!o || (ativo(p) && !ativo(o))) L[email] = p; };
   const ativo = p => p.plano === 'mensal' ? p.ativo : !!p.venc && p.venc >= hoje;
-  lerAba('Anual').forEach(a => { if (a[1]) por(String(a[2] || '').toLowerCase(), { nome: a[1], plano: 'anual', venc: data(a[0]) }); });
-  lerAba('Mensal').forEach(a => { if (a[0]) por(String(a[1] || '').toLowerCase(), { nome: a[0], plano: 'mensal', ativo: /^ativo$/i.test(a[10] || '') }); });
+  const P = {};   // todas as pessoas (também as sem e-mail), para a contagem
+  const pessoa = (email, p) => { const k = email || 'nome:' + String(p.nome).toLowerCase().replace(/\s+/g, ' '); const o = P[k]; if (!o || (ativo(p) && !ativo(o))) P[k] = p; };
+  lerAba('Anual').forEach(a => { if (a[1]) { const e = String(a[2] || '').toLowerCase(), p = { nome: a[1], plano: 'anual', venc: data(a[0]) }; por(e, p); pessoa(e, p); } });
+  lerAba('Mensal').forEach(a => { if (a[0]) { const e = String(a[1] || '').toLowerCase(), p = { nome: a[0], plano: 'mensal', ativo: /^ativo$/i.test(a[10] || '') }; por(e, p); pessoa(e, p); } });
+  const resumo = { ativos: 0, vencendo: 0, vencidos: 0 };
+  Object.keys(P).forEach(k => { const s = situacaoAssociado(P[k]).status;
+    if (s === 'ok') resumo.ativos++; else if (s === 'vencendo') resumo.vencendo++; else if (s === 'vencido') resumo.vencidos++; });
   try { cache.put('assoc', JSON.stringify(L), 600); } catch (e) {}
-  return L;
+  try { cache.put('assoc-resumo', JSON.stringify(resumo), 600); } catch (e) {}
+  return { L, resumo };
 }
 
 /* ---------------- número AEP: um por e-mail, fixo, guardado na aba "Números AEP" ---------------- */
@@ -515,3 +531,99 @@ function pastaFotos() { const s = pastaSite(), p = s.getFoldersByName(PASTA_FOTO
 function limpar(s) { s = String(s || '').slice(0, 200); return /^[=+\-@]/.test(s) ? "'" + s : s; }   // evita fórmulas
 function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
 function json(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }
+
+/* ---------------- Cadenas e pegões + página AEP › Análises (14/12/2026) ----------------
+   O site manda POST { acao:'marcas', aep, itens:[{lk, id, s:'cadena'|'pegao'|'', at:'aaaa-mm-dd'}] }
+   sempre que um associado marca, troca ou desmarca uma linha no croqui digital (sem sinal, o celular guarda e manda depois).
+   Fica na aba "Marcações" da planilha "AEP – Acessos ao site": uma linha por associado + croqui + linha.
+   Desmarcar deixa o Tipo vazio. GET ?analises=1 devolve os totais para a página Análises. */
+const ABA_MARCAS = 'Marcações';
+const COLS_MARCAS = ['Nº AEP', 'Croqui', 'Linha', 'Tipo', 'Data', 'Atualizado em'];
+function abaMarcas() {
+  const ss = planilhaAcessos(); let sh = ss.getSheetByName(ABA_MARCAS);
+  if (!sh) { sh = aba(ss, ABA_MARCAS, COLS_MARCAS); sh.getRange('B:C').setNumberFormat('@'); sh.getRange('E:E').setNumberFormat('@'); }
+  return sh;
+}
+function receberMarcas(d) {
+  const aep = String(d.aep || '').trim().toUpperCase();
+  if (!numeroValido(aep)) return { ok: false, erro: 'nao-associado' };
+  const ok = s => typeof s === 'string' && s.length > 0 && s.length <= 80 && /^[\w]/.test(s) && s.indexOf('|') < 0;
+  const itens = (Array.isArray(d.itens) ? d.itens : []).slice(0, 1000).filter(x => x && ok(x.lk) && ok(String(x.id)));
+  const sh = abaMarcas(), n = sh.getLastRow();
+  const v = n > 1 ? sh.getRange(2, 1, n - 1, 3).getValues() : [], linha = {};
+  v.forEach((r, i) => linha[String(r[0]) + '|' + r[1] + '|' + r[2]] = i + 2);
+  const novas = [], agora = new Date();
+  itens.forEach(x => {
+    const tipo = x.s === 'cadena' ? 'Cadena' : x.s === 'pegao' ? 'Pegão' : '';
+    const data = /^\d{4}-\d{2}-\d{2}$/.test(String(x.at || '')) ? x.at : '';
+    const k = aep + '|' + x.lk + '|' + x.id, r = linha[k];
+    if (r > 0) sh.getRange(r, 4, 1, 3).setValues([[tipo, data, agora]]);
+    else if (r === undefined && tipo) { novas.push([aep, x.lk, String(x.id), tipo, data, agora]); linha[k] = -1; }
+  });
+  if (novas.length) sh.getRange(sh.getLastRow() + 1, 1, novas.length, COLS_MARCAS.length).setValues(novas);
+  CacheService.getScriptCache().remove('an-marcas');
+  return { ok: true, gravadas: itens.length };
+}
+/* números que existem: aba "Números AEP" e acessos de 30 dias */
+function numeroValido(aep) {
+  if (!/^AEP-\d{3,}$/.test(aep)) return false;
+  const cache = CacheService.getScriptCache(), c = cache.get('numeros');
+  if (c && JSON.parse(c).indexOf(aep) >= 0) return true;
+  const ss = planilhaAcessos(), L = [];
+  ss.getSheetByName('Números AEP').getDataRange().getValues().slice(1).forEach(r => { if (r[0]) L.push(String(r[0]).toUpperCase()); });
+  const t = ss.getSheetByName(ABA_30);
+  if (t && t.getLastRow() > 1) t.getDataRange().getValues().slice(1).forEach(r => { if (r[K['Nº AEP']]) L.push(String(r[K['Nº AEP']]).toUpperCase()); });
+  try { cache.put('numeros', JSON.stringify(L), 600); } catch (e) {}
+  return L.indexOf(aep) >= 0;
+}
+
+function analises() {
+  const cache = CacheService.getScriptCache();
+  let u = cache.get('an-usuarios'), m = cache.get('an-marcas');
+  u = u ? JSON.parse(u) : usuariosAnalise();
+  m = m ? JSON.parse(m) : marcasAnalise();
+  return { ok: true, atualizado: new Date().toISOString(), usuarios: u, marcas: m };
+}
+/* marcas: { croqui: [[linha, 1 cadena | 2 pegão, escalador]] }. O escalador é um número de ordem, nunca o nº AEP. */
+function marcasAnalise() {
+  const sh = abaMarcas(), n = sh.getLastRow(), out = {}, quem = {};
+  if (n > 1) sh.getRange(2, 1, n - 1, 4).getValues().forEach(r => {
+    const s = r[3] === 'Cadena' ? 1 : r[3] === 'Pegão' ? 2 : 0; if (!s) return;
+    const a = String(r[0]); if (!(a in quem)) quem[a] = Object.keys(quem).length + 1;
+    (out[r[1]] = out[r[1]] || []).push([String(r[2]), s, quem[a]]);
+  });
+  try { CacheService.getScriptCache().put('an-marcas', JSON.stringify(out), 3600); } catch (e) {}
+  return out;
+}
+/* associados (planilha Controle de Associados) + quem se cadastrou no site (aba Acessos): cidade e idade */
+function usuariosAnalise() {
+  const r = resumoAssociados(), L = associados();
+  const v = planilhaAcessos().getSheetByName('Acessos').getDataRange().getValues().slice(1);
+  const pessoa = {};   // último cadastro de cada e-mail
+  v.forEach(x => { const e = String(x[2] || '').trim().toLowerCase(); if (e && String(x[10] || 'Cadastro') === 'Cadastro') pessoa[e] = x; });
+  const FAIXAS = ['Até 17', '18 a 24', '25 a 34', '35 a 44', '45 a 54', '55 ou mais'];
+  const cid = {}, ida = {}; FAIXAS.concat('Não informado').forEach(f => ida[f] = [0, 0]);
+  let nao = 0;
+  Object.keys(pessoa).forEach(e => {
+    const x = pessoa[e], p = L[e], st = p ? situacaoAssociado(p).status : 'nao-associado';
+    const assoc = st === 'ok' || st === 'vencendo' ? 0 : 1;
+    if (!p) nao++;
+    let c = String(x[3] || '').trim().replace(/\s*,\s*/g, ', ').replace(/\s+/g, ' ').toLowerCase().replace(/(^|[\s,\/-])\S/g, s => s.toUpperCase()) || 'Não informado';
+    (cid[c] = cid[c] || [0, 0])[assoc]++;
+    const f = faixaIdade(x[4]); ida[f || 'Não informado'][assoc]++;
+  });
+  let cidades = Object.keys(cid).map(k => [k, cid[k][0], cid[k][1]]).sort((a, b) => (b[1] + b[2]) - (a[1] + a[2]));
+  if (cidades.length > 15) { const resto = cidades.slice(15).reduce((t, c) => [t[0] + c[1], t[1] + c[2]], [0, 0]); cidades = cidades.slice(0, 15).concat([['Outras', resto[0], resto[1]]]); }
+  const idades = Object.keys(ida).map(k => [k, ida[k][0], ida[k][1]]).filter(x => x[0] !== 'Não informado' || x[1] + x[2]);
+  const out = { ativos: r.ativos, vencendo: r.vencendo, vencidos: r.vencidos, naoAssociados: nao, cadastros: Object.keys(pessoa).length, cidades, idades };
+  try { CacheService.getScriptCache().put('an-usuarios', JSON.stringify(out), 600); } catch (e) {}
+  return out;
+}
+function faixaIdade(n) {
+  let d = null;
+  if (n instanceof Date) d = n;
+  else { const m = String(n || '').match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/); if (m) d = new Date(Number(m[3]), Number(m[2]) - 1, Number(m[1])); }
+  if (!d || isNaN(d)) return null;
+  const a = Math.floor((Date.now() - d) / 31557600000); if (a < 5 || a > 100) return null;
+  return a < 18 ? 'Até 17' : a < 25 ? '18 a 24' : a < 35 ? '25 a 34' : a < 45 ? '35 a 44' : a < 55 ? '45 a 54' : '55 ou mais';
+}

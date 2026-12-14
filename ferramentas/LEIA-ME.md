@@ -91,3 +91,16 @@ Para ativar (uma vez):
 - Mudou um croqui.json/mapa.json? Nada a fazer: com internet, o app confere de 6 em 6 horas e atualiza sozinho as cópias baixadas.
 - Mudou a lista de páginas do site? Suba `VERSAO` em `sw.js` (ex.: 'v2') para renovar a cópia guardada.
 - **Ativo desde 14/12/2026:** contagem de aparelhos por número AEP (aba "Aparelhos", aviso quando passa de 3 celulares em 30 dias), função `registrarAparelho`.
+
+## Análises com dados reais (cadenas, pegões e associados) – 14/12/2026
+A página **AEP › Análises** agora mostra os dados reais de todos, e não mais os números de exemplo:
+- **Associados ativos / perto de expirar / vencidos**: contados direto da planilha *Controle de Associados* (abas Anual e Mensal). Ativo = anuidade vence em mais de 30 dias ou Mensal ATIVO.
+- **Não associados, cidade e idade**: de quem se cadastrou no site (aba *Acessos* da planilha "AEP – Acessos ao site").
+- **Cadenas e pegões**: cada vez que um associado marca, troca ou desmarca uma linha no croqui digital, o site manda isso para o script em 2 segundos. Sem sinal, fica guardado no celular e sai sozinho quando a internet volta. As marcações antigas que já estavam no celular sobem todas na primeira vez que o associado abrir o site depois desta versão.
+- Tudo fica na aba nova **Marcações** (criada sozinha): uma linha por associado + croqui + linha (Nº AEP, Croqui, Linha, Tipo, Data). Desmarcar deixa o Tipo vazio. A página mostra só totais; o nº AEP de ninguém aparece.
+
+**Para ligar** (uma vez, uns 3 minutos, na conta aepescalada@gmail.com, de preferência numa janela InPrivate só com essa conta):
+1. Abra o projeto do Apps Script, apague todo o código e cole o `ferramentas/google-apps-script.gs` atualizado. Salve (Ctrl+S).
+2. **Implantar › Gerenciar implantações › lápis (Editar) › Versão: Nova versão › Implantar**. A URL /exec continua a mesma, o site não muda.
+3. Teste: abra a URL /exec terminada em `?analises=1`. A primeira vez pode levar até 1 minuto (lê a planilha de associados); deve aparecer um texto começando com `{"ok":true`.
+Não precisa rodar `instalar` de novo.

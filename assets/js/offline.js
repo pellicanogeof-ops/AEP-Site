@@ -342,4 +342,6 @@ window.AEP_OFF = { ROOT, suporta, baixar, remover, lista, montar, fila, liberado
 sinal(); banner();
 if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => { montar(); banner() }); else montar();
 if(navigator.onLine){ setTimeout(() => { fila.enviar(); verificarVersoes() }, 2500) }
+/* cadenas e pegões → servidor (página AEP › Análises) */
+if(!window.AEP_MARCAS && !document.querySelector('script[src*="marcas.js"]')){ const m = document.createElement('script'); m.src = ROOT + 'assets/js/marcas.js'; document.head.appendChild(m) }
 })();
