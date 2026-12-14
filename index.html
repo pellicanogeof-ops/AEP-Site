@@ -69,18 +69,23 @@
       <div class="legend" style="margin:10px 0 18px" id="grades"></div>
       <div class="row"><a class="btn" href="picos/index.html">Abrir croquis</a><a class="btn ghost" href="conta/login.html">Entrar</a></div>
     </div>
-    <div class="card">
+    <!-- Quem acessa o quê v2 (Marcelo, 14/12/2026): Site / PDF / Croquis digitais / Perfil; acesso de 30 dias = acesso completo -->
+    <div class="card acesso">
       <h3>Quem acessa o quê</h3>
-      <table class="t">
-        <thead><tr><th>Conteúdo</th><th>Sem login</th><th>Com login</th><th>Associado em dia</th></tr></thead>
+      <div class="ac-scroll"><table class="ac">
+        <thead><tr><th class="ac-c">Conteúdo</th>
+          <th><span class="ac-h">Sem login</span></th>
+          <th><span class="ac-h">Com login</span></th>
+          <th class="ac-top"><span class="ac-h">Associado em dia</span></th>
+          <th class="ac-top"><span class="ac-h">Não associado<small>30 dias</small></span></th></tr></thead>
         <tbody>
-          <tr><td>AEP, Associado, Orientações e Acesso, Análises gerais</td><td>✓</td><td>✓</td><td>✓</td></tr>
-          <tr><td>Croquis em PDF</td><td>–</td><td>✓</td><td>✓</td></tr>
-          <tr><td>Croquis digitais (cadena / pegão)</td><td>–</td><td>–</td><td>✓</td></tr>
-          <tr><td>Minhas análises</td><td>–</td><td>–</td><td>✓</td></tr>
-          <tr><td>Contribuições aos croquis (novo boulder, via, atualização)</td><td>–</td><td>–</td><td>✓</td></tr>
+          <tr><td class="ac-c"><b>Site</b><span>Picos, orientações de acesso, mapa, notícias e análises gerais</span></td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+          <tr><td class="ac-c"><b>Baixar croquis em PDF</b><span>PDF original de cada croqui</span></td><td class="n">–</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+          <tr><td class="ac-c"><b>Croquis digitais</b><span>Cadenas, pegões, offline e contribuições</span></td><td class="n">–</td><td class="n">–</td><td class="y">✓</td><td class="y">✓</td></tr>
+          <tr><td class="ac-c"><b>Perfil</b><span>Minhas análises e relatório PDF / CSV</span></td><td class="n">–</td><td class="n">–</td><td class="y">✓</td><td class="y">✓</td></tr>
         </tbody>
-      </table>
+      </table></div>
+      <p class="small mute ac-nota">Não é associado? O <a href="associado/taxas.html">acesso de 30 dias</a> libera tudo por R$ 60. Veja os <a href="associado/index.html#beneficios">benefícios de ser associado</a>.</p>
     </div>
   </div></section>
 
