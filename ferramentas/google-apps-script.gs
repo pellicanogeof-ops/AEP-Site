@@ -612,7 +612,7 @@ function usuariosAnalise() {
   const r = resumoAssociados(), L = associados();
   const v = planilhaAcessos().getSheetByName('Acessos').getDataRange().getValues().slice(1);
   const pessoa = {};   // último cadastro de cada e-mail
-  v.forEach(x => { const e = String(x[2] || '').trim().toLowerCase(); if (e && /@/.test(e)) pessoa[e] = Object.assign([], pessoa[e] || [], x.map((c, i) => c === '' && pessoa[e] ? pessoa[e][i] : c));   // todas as linhas; vazio não apaga o que a pessoa já tinha informado });
+  v.forEach(x => { const e = String(x[2] || '').trim().toLowerCase(); if (e && /@/.test(e)) pessoa[e] = Object.assign([], pessoa[e] || [], x.map((c, i) => c === '' && pessoa[e] ? pessoa[e][i] : c)); });   // todas as linhas; vazio não apaga o que a pessoa já tinha informado
   const FAIXAS = ['Até 17', '18 a 24', '25 a 34', '35 a 44', '45 a 54', '55 ou mais'];
   const cid = {}, ida = {}; FAIXAS.concat('Não informado').forEach(f => ida[f] = [0, 0]);
   let nao = 0;
