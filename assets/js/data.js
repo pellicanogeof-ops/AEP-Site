@@ -33,7 +33,7 @@ window.AEP_DATA = {
       /* o PEP tem duas páginas no menu: Boulders (Cocalcinhas) e Três Picos (esportiva) */
       subs:[
         { id:'boulders', nome:'Boulders', estilo:'Boulder',
-          resumo:'{linhas} boulders em 15 croquis digitais, no quartzito de Cocalcinhas. Os croquis são feitos com a comunidade: associados enviam linhas novas, fotos e correções para manter tudo sempre atualizado.',
+          resumo:'A formação rochosa do Parque Estadual dos Pirineus (ou Cocal) é composta por quartzitos com cristais de cianita de tons azulados, trazendo imensa beleza ao pico. Até agora estão registradas {linhas} linhas, retiradas de 15 croquis digitais. Atualizações ao croqui podem ser realizadas pela comunidade, ao enviarem novas linhas, fotos e correções.',
           /* 10 setores novos do croqui do Cocal Rock Rodeio 2026 (Marcelo, 14/12/2026) */
           setores:['jurassico','casacobra','saci','cine','ecovila','enforcados','vizinhodacobra','salaodeguerra','expedicao','moco','valeencantado','gol','fyaburn','pista','bosque'],
           /* mapa dos setores (Marcelo, 14/12/2026): coordenadas em sectors[].mapa; zonas = chips do mapa,
