@@ -267,7 +267,7 @@ function perfil(alvo, tipo0, msg0){
         <label><span class="ct-sub">Nº de costuras</span><input type="number" id="ct-prot" min="0" max="99" inputmode="numeric"></label>
         <label><span class="ct-sub">Chapas no top</span><input type="number" id="ct-top" min="0" max="9" inputmode="numeric"></label></div></div>
       <div id="ct-w-foto"><span class="lab" id="ct-foto-t">Foto com a linha</span><div id="ct-foto"></div></div>
-      <div data-em="boulder"><label><span>Localização (coordenadas)</span><input type="text" id="ct-coord" maxlength="60" placeholder="-15.8001, -48.8137"></label>
+      <div data-em="boulder via"><label><span>Localização (coordenadas)</span><input type="text" id="ct-coord" maxlength="60" placeholder="-15.8001, -48.8137"></label>
         <div class="ct-drawbar"><button type="button" class="ct-btn gh" id="ct-gps">Usar minha localização</button><a class="ct-hint" id="ct-mapa" target="_blank" rel="noopener" hidden>Ver no mapa ↗</a></div></div>
       <label><span>Comentário</span><textarea id="ct-com" maxlength="150" placeholder="Saída, dicas, onde fica (até 150 caracteres)"></textarea><div class="ct-cnt" id="ct-cnt"></div></label>
       <div data-em="boulder"><label><span>Link do vídeo</span><input type="url" id="ct-video" maxlength="300" placeholder="https://www.youtube.com/… ou https://www.instagram.com/…"></label></div>
@@ -330,7 +330,7 @@ function perfil(alvo, tipo0, msg0){
     if(!st.grau) f.push('graduação');
     if(t === 'via' && (v('ct-prot') === '' || v('ct-top') === '')) f.push('proteções e top');
     if(foto.falta()) f.push(foto.falta());
-    if(t === 'boulder' && !coordOk(v('ct-coord'))) f.push('coordenadas válidas (ex.: -15.8001, -48.8137)');
+    if((t === 'boulder' || t === 'via') && !coordOk(v('ct-coord'))) f.push('coordenadas válidas (ex.: -15.8001, -48.8137)');
     if(t === 'boulder' && !videoOk(v('ct-video'))) f.push('link do vídeo válido (começa com https://)');
     return f;
   }
@@ -385,7 +385,7 @@ function perfil(alvo, tipo0, msg0){
       const L = t === 'via' ? (st.d.sectors || []).map(s => ({id:s.id, label:s.name})) : blocos(st.d).map(x => ({id:x.b.id, label:x.label}));
       Object.assign(dados, {setor:st.setor, setorNome:nomeSetor(st.setor), bloco:ehNovo() ? '' : st.bloco,
         blocoNome:ehNovo() ? v('ct-bnome') : ((L.find(x => x.id === st.bloco) || {}).label || ''), nomeLinha:v('ct-nome'), grau:st.grau});
-      if(t === 'via') dados.protecoes = (+v('ct-prot')) + '+' + (+v('ct-top'));
+      if(t === 'via'){ dados.protecoes = (+v('ct-prot')) + '+' + (+v('ct-top')); dados.coords = coordFmt(v('ct-coord')) }
       if(t === 'boulder'){ dados.video = v('ct-video'); dados.coords = coordFmt(v('ct-coord')) }
     }
     Object.assign(dados, foto.dados());
