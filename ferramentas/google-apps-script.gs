@@ -545,8 +545,10 @@ function abaMarcas() {
   return sh;
 }
 function receberMarcas(d) {
-  const aep = String(d.aep || '').trim().toUpperCase();
-  if (!numeroValido(aep)) return { ok: false, erro: 'nao-associado' };
+  let aep = String(d.aep || '').trim().toUpperCase();
+  /* sem número válido no aparelho (ex.: sessão antiga ou nº do teste no PC): acha o número pelo e-mail */
+  if (!numeroValido(aep)) aep = numeroPorEmail(String(d.email || '').trim().toLowerCase());
+  if (!aep) return { ok: false, erro: 'nao-associado' };
   const ok = s => typeof s === 'string' && s.length > 0 && s.length <= 80 && /^[\w]/.test(s) && s.indexOf('|') < 0;
   const itens = (Array.isArray(d.itens) ? d.itens : []).slice(0, 1000).filter(x => x && ok(x.lk) && ok(String(x.id)));
   const sh = abaMarcas(), n = sh.getLastRow();
@@ -563,6 +565,16 @@ function receberMarcas(d) {
   if (novas.length) sh.getRange(sh.getLastRow() + 1, 1, novas.length, COLS_MARCAS.length).setValues(novas);
   CacheService.getScriptCache().remove('an-marcas');
   return { ok: true, gravadas: itens.length };
+}
+/* número AEP de um e-mail: aba "Números AEP"; se ainda não tem e está na planilha de associados, cria */
+function numeroPorEmail(email) {
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return '';
+  const v = planilhaAcessos().getSheetByName('Números AEP').getDataRange().getValues();
+  for (let i = 1; i < v.length; i++) if (String(v[i][1]).toLowerCase() === email) return String(v[i][0]).toUpperCase();
+  const p = associados()[email];
+  if (!p) return '';
+  CacheService.getScriptCache().remove('numeros');
+  return numeroAep(email, p.nome);
 }
 /* números que existem: aba "Números AEP" e acessos de 30 dias */
 function numeroValido(aep) {
@@ -600,7 +612,7 @@ function usuariosAnalise() {
   const r = resumoAssociados(), L = associados();
   const v = planilhaAcessos().getSheetByName('Acessos').getDataRange().getValues().slice(1);
   const pessoa = {};   // último cadastro de cada e-mail
-  v.forEach(x => { const e = String(x[2] || '').trim().toLowerCase(); if (e && String(x[10] || 'Cadastro') === 'Cadastro') pessoa[e] = x; });
+  v.forEach(x => { const e = String(x[2] || '').trim().toLowerCase(); if (e && /@/.test(e)) pessoa[e] = Object.assign([], pessoa[e] || [], x.map((c, i) => c === '' && pessoa[e] ? pessoa[e][i] : c));   // todas as linhas; vazio não apaga o que a pessoa já tinha informado });
   const FAIXAS = ['Até 17', '18 a 24', '25 a 34', '35 a 44', '45 a 54', '55 ou mais'];
   const cid = {}, ida = {}; FAIXAS.concat('Não informado').forEach(f => ida[f] = [0, 0]);
   let nao = 0;

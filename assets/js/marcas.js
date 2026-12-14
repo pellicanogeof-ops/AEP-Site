@@ -48,7 +48,7 @@ function diferenca(u){
   });
   return itens;
 }
-function pendentes(){ const u = usuario(); return u && u.aep ? diferenca(u).length : 0 }
+function pendentes(){ const u = usuario(); return u ? diferenca(u).length : 0 }
 
 let rodando = null;
 async function sincronizar(){
@@ -56,8 +56,8 @@ async function sincronizar(){
   return rodando = (async () => {
     try{
       const u = usuario(), url = API();
-      if(!u || !u.aep || !url || !navigator.onLine) return {ok:false};
-      if(sessionStorage.getItem('aep:marcas-recusado') === u.aep) return {ok:false};
+      if(!u || !url || !navigator.onLine) return {ok:false};
+      if(sessionStorage.getItem('aep:marcas-recusado') === u.email) return {ok:false};
       const itens = diferenca(u); if(!itens.length) return {ok:true, enviadas:0};
       let n = 0;
       for(let i = 0; i < itens.length; i += 400){
@@ -66,12 +66,12 @@ async function sincronizar(){
         let j;
         try{
           const r = await fetch(url, {method:'POST', signal:ctl.signal, headers:{'Content-Type':'text/plain;charset=utf-8'},
-            body:JSON.stringify({acao:'marcas', aep:u.aep, email:u.email, itens:lote.map(({lk, id, s, at}) => ({lk, id, s, at}))})});
+            body:JSON.stringify({acao:'marcas', aep:u.aep || '', email:u.email, itens:lote.map(({lk, id, s, at}) => ({lk, id, s, at}))})});
           j = await r.json();
         } finally { clearTimeout(t) }
         if(!j || !j.ok){
-          /* número não reconhecido (ex.: usuário de demonstração) ou script antigo: tenta de novo só na próxima sessão */
-          sessionStorage.setItem('aep:marcas-recusado', u.aep);
+          /* nem o número nem o e-mail são de associado, ou script antigo: tenta de novo só na próxima sessão */
+          sessionStorage.setItem('aep:marcas-recusado', u.email);
           return {ok:false, erro:j && j.erro};
         }
         const env = ler(chaveEnv(u)) || {};
