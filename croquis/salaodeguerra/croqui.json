@@ -1,0 +1,1667 @@
+{
+ "schema": 1,
+ "area": {
+  "id": "cocalcinhas",
+  "name": "Cocalcinhas"
+ },
+ "sector": {
+  "id": "salaodeguerra",
+  "name": "Salão de Guerra",
+  "gps": [
+   -15.805001,
+   -48.869683
+  ]
+ },
+ "blocks": [
+  {
+   "id": "sg-cientifico",
+   "key": "cientifico",
+   "number": 1,
+   "name": "Científico",
+   "note": "Na planilha, estas linhas estão no grupo \"Outros\".",
+   "faces": [
+    {
+     "image": "img/rr-p33-284.jpg",
+     "w": 549,
+     "h": 732,
+     "vb": [
+      0,
+      0,
+      549,
+      732
+     ],
+     "sourcePage": 33,
+     "note": ""
+    },
+    {
+     "image": "img/rr-p33-283.jpg",
+     "w": 549,
+     "h": 732,
+     "vb": [
+      0,
+      0,
+      549,
+      732
+     ],
+     "sourcePage": 33,
+     "note": ""
+    },
+    {
+     "image": "img/rr-p34-286.jpg",
+     "w": 1118,
+     "h": 1491,
+     "vb": [
+      0,
+      0,
+      1118,
+      1491
+     ],
+     "sourcePage": 34,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "sg-cientifico-dissertacao",
+     "name": "Dissertação",
+     "grade": "V9/10",
+     "line": null,
+     "face": 1,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 1,
+       "d": "M263.1 354.3 C263.1 354.3 195.5 356.2 168.1 355.8 C147.2 355.6 130.2 355.9 112.8 353.5 C96.6 351.2 79.7 347.3 66.8 342.4 C56.5 338.6 40.5 328.7 40.5 328.7",
+       "fill": "",
+       "start": [
+        263,
+        354
+       ]
+      },
+      {
+       "face": 2,
+       "d": "M581.6 771.9 C581.6 771.9 618 724.8 631.9 702.1 C643.9 682.5 653.2 662.9 661.5 644.6 C668.8 628.5 673.1 612.6 680 598.2 C686.3 584.9 695.9 572.5 700.8 561.1 C704.6 552 706.8 544.6 708.5 535.6 C710.3 525.9 710.7 516 711 504.7 C711.4 490.9 711.9 477.2 709.8 458.5 C706.5 428.9 695 376 687.6 344.9 C682.3 322.7 674.7 306.4 671.6 288.5 C668.8 272.8 667.6 257.3 668.5 243.5 C669.2 231.6 674.9 210.7 674.9 210.7",
+       "fill": "",
+       "start": [
+        582,
+        772
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V9"
+      },
+      {
+       "src": "planilha",
+       "g": "V9/10"
+      }
+     ],
+     "desc": "Sai da agarrona do teto e vira na aresta pro lado do boulder do indio",
+     "n": 1,
+     "video": "https://www.youtube.com/watch?v=Rs24i0R4ehA"
+    },
+    {
+     "id": "sg-cientifico-oppenheimer",
+     "name": "Oppenheimer",
+     "grade": "V12",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M233.3 406.6 C233.3 406.6 230.6 419.2 231.1 425 C231.6 430.3 233 434 235.6 439.8 C239.9 449.1 250.7 465.6 257.4 474.2 C262 480 270.4 487.7 270.4 487.7",
+       "fill": "",
+       "start": [
+        233,
+        407
+       ]
+      },
+      {
+       "face": 1,
+       "d": "M534.3 224.1 C534.3 224.1 528.7 227.5 524.7 229 C518.9 231.2 511.4 233.5 502.3 235 C488.6 237.2 468.7 236.1 450.3 237.9 C429.6 240 405.4 245.7 384.4 247.3 C365.4 248.7 343.1 246.4 329.8 247.7 C322.2 248.5 317 249.2 311.8 251.1 C307.5 252.6 303.9 254.6 300.5 257.4 C296.7 260.4 293.2 264.3 290.5 269.1 C287.4 274.7 285.7 282.2 283.7 289.3 C281.6 296.8 280.4 306.3 278.5 312.8 C277.1 317.6 276 320.9 274.2 325.1 C272.2 329.8 269.4 335.5 266.7 339.9 C264.3 343.6 262.5 347.1 259 349.7 C254.9 352.9 250.3 354.8 242.9 356.3 C228.6 359.4 195 358.9 177.3 358.5 C165.2 358.1 156.6 356.3 147 355.9 C138.3 355.5 130 356.5 121.9 355.8 C114.3 355.2 108.2 353.9 99.8 352.2 C88.5 350 68.2 345.6 60.1 342.6 C56.2 341.3 54.8 340.5 51.9 338.6 C48.2 336.2 39.7 328.6 39.7 328.6",
+       "fill": "",
+       "start": [
+        534,
+        224
+       ]
+      },
+      {
+       "face": 2,
+       "d": "M610.4 789.8 C610.4 789.8 613.8 782.6 613.9 779.9 C613.9 778.1 613.8 776.7 612.6 775.3 C610.1 772.6 598.9 770.7 595.9 768.3 C594.4 767.1 593.8 766.3 593.3 764.7 C592.7 762.3 592.7 759.1 594.3 754.6 C598.7 742.7 623.1 715.7 635.4 695.7 C647.2 676.5 658.8 655.6 666.8 637.1 C673.4 621.5 675.4 607.4 681.4 592.5 C687.8 576.8 699.3 560.9 704.7 545.4 C709.5 531.5 712.4 519.9 713.5 504.1 C714.9 483.4 710.8 452.8 708.3 431.5 C706.2 414.6 704.8 404.6 700.8 386.5 C694.4 357.8 675.1 304.2 670.4 276.7 C667.6 260.6 666.9 249.3 667.4 237.8 C667.9 228.6 671.9 212.9 671.9 212.9",
+       "fill": "",
+       "start": [
+        610,
+        790
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "2",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V12"
+      },
+      {
+       "src": "planilha",
+       "g": "V12"
+      }
+     ],
+     "desc": "Saindo do agarrão do v2 do outro lado do teto, e vai pro Dissertação, atravessando o teto",
+     "n": 2,
+     "video": "https://www.youtube.com/shorts/2WZB5PTMAg4"
+    }
+   ]
+  },
+  {
+   "id": "sg-salao-de-guerra",
+   "key": "salao-de-guerra",
+   "number": 2,
+   "name": "Salão de Guerra",
+   "note": "Na planilha, estas linhas estão no grupo \"Outros\".",
+   "faces": [
+    {
+     "image": "img/rr-p35-288.jpg",
+     "w": 549,
+     "h": 732,
+     "vb": [
+      0,
+      0,
+      549,
+      732
+     ],
+     "sourcePage": 35,
+     "note": ""
+    },
+    {
+     "image": "img/rr-p35-289.jpg",
+     "w": 549,
+     "h": 732,
+     "vb": [
+      0,
+      0,
+      549,
+      732
+     ],
+     "sourcePage": 35,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "sg-salao-de-guerra-serejo-s-boulder",
+     "name": "Serejo's Boulder",
+     "grade": "V2/3",
+     "line": null,
+     "face": 1,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 1,
+       "d": "M342.1 457.3 C342.1 457.3 339.1 440.5 337.7 429.3 C335.5 412.6 332.1 386.1 331.4 366.7 C330.8 350 333.6 336.2 332.7 320 C331.9 302.2 326 282 325.6 264.5 C325.1 248.8 327.1 233.3 328.9 219.9 C330.4 208.8 333.7 197.6 334.7 189.7 C335.4 184.7 335.8 181.9 335.7 177.4 C335.5 171.9 334.4 165.2 333.3 159.1 C332.2 152.8 328.9 140.4 328.9 140.4",
+       "fill": "",
+       "start": [
+        342,
+        457
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V2"
+      },
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai do agarrão no meio da face e sobe reto",
+     "n": 1
+    },
+    {
+     "id": "sg-salao-de-guerra-principe-de-gales",
+     "name": "Principe de Gales",
+     "grade": "V6",
+     "line": null,
+     "face": 1,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 1,
+       "d": "M300.4 566.3 C300.4 566.3 295.8 552.3 295.1 546.8 C294.7 542.8 294.7 540.4 295.5 536.4 C296.6 530.6 299.5 523.5 303 515.8 C307.9 505.3 318.1 492.5 323 479.6 C328 466.6 330.4 449.3 332.4 438 C333.8 430.5 334.5 425.9 334.9 418.9 C335.5 410.3 335.5 399.7 334.7 390.2 C333.9 380.9 330.3 371.4 330.2 362.6 C330.1 354.6 332.9 345.6 333.4 339.4 C333.7 335.3 333.7 334 333.5 329.2 C333 317.1 327.9 281.1 327 266.2 C326.5 257.9 326.3 254.3 326.6 246.8 C327 236.7 328.2 221.4 329.9 210.8 C331.3 202.3 334.3 194.2 335.3 188.1 C335.9 183.9 336.3 182.2 336 177.7 C335.6 169.1 329.1 140.5 329.1 140.5",
+       "fill": "",
+       "start": [
+        300,
+        566
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "2",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V6"
+      },
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Sai no teto de 02 regletes",
+     "n": 2,
+     "video": "https://www.youtube.com/shorts/iFGVIMdxS90"
+    },
+    {
+     "id": "sg-salao-de-guerra-coordenacao",
+     "name": "Coordenação",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M296.3 408.8 C296.3 408.8 299.3 397.7 300.1 390 C301.4 378.2 301.7 357.7 300.7 344.6 C299.9 334.6 298.4 326.5 296.1 318.1 C294 310.1 290.5 303.4 287.8 295.3 C284.9 286.2 281.1 275.7 279.4 266.3 C277.9 257.7 277.3 249.2 277.8 241.3 C278.4 234 279.8 228.2 282.1 220.6 C285.1 210.4 291.9 198.1 296.1 185.9 C300.6 172.8 305.5 159.2 308.2 144.2 C311.2 127.3 311.4 106.3 312 89.2 C312.5 74.2 312.1 47 312.1 47",
+       "fill": "",
+       "start": [
+        296,
+        409
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "3",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V5"
+      },
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sai em pé no meio da pedra, braços bem abertos m.e. batente lateral m.d. reglete quase invertido",
+     "n": 3,
+     "video": "https://www.youtube.com/shorts/Sna4_aYEaLw"
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "sg-g-outras-linhas-do-setor",
+   "name": "Outras linhas do setor",
+   "desc": "Na planilha, \"Outros\". Ainda sem foto.",
+   "problems": [
+    {
+     "id": "sg-g-outras-linhas-do-setor-ext-vari-e-problem",
+     "name": "ext, vari e problem",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 1,
+     "variant": true
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-v1-do-flip",
+     "name": "v1 do flip",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "Face esquerda da pedra. Sobe",
+     "n": 2
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-kickflip",
+     "name": "Kickflip",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "balanga e toe / Classico saindo do v1 e indo pra direita!",
+     "n": 3
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-flip",
+     "name": "Flip",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Forte no braço esquerdo.",
+     "n": 4
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-80-s",
+     "name": "80's",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Saindo sentado a direita da pedra, fazendo um escaladão pra esquerda no buraco, pro alto e avante",
+     "n": 5,
+     "video": "https://www.youtube.com/watch?v=oGshWkh5ous"
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-boulder-do-indio",
+     "name": "Boulder do Índio",
+     "grade": "V5/6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5/6"
+      }
+     ],
+     "desc": "Saindo baixo na aresta de um reglete comprido e sobe reto",
+     "n": 6,
+     "video": "https://www.youtube.com/shorts/ZpgLfPjQaHA"
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-descoberta-cientifica",
+     "name": "Descoberta Científica",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Saindo do boulder do índio e terminando no artigo científico",
+     "n": 7,
+     "video": "https://www.youtube.com/watch?v=zf6YZrqXnsM"
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-artigo-cientifico",
+     "name": "Artigo Científico",
+     "grade": "V9/10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9/10"
+      }
+     ],
+     "desc": "Saindo alto da aresta já fazendo o mov pra agarrona do teto",
+     "n": 8,
+     "video": "https://www.youtube.com/shorts/yX_s2q2AM2Y"
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-artigo-cientifico-pra-direita",
+     "name": "Artigo científico pra direita",
+     "grade": "V9/10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9/10"
+      }
+     ],
+     "desc": "Faz o artigo mas termina pela face da direita da pedra.",
+     "n": 9,
+     "variant": true
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-comprovacao-cientifica",
+     "name": "Comprovação Científica",
+     "grade": "V5/6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5/6"
+      }
+     ],
+     "desc": "Saíndo com as mãos invertidas agarrona do teto e fazendo um dinâmico pro lado de fora",
+     "n": 10,
+     "video": "https://www.youtube.com/shorts/XQeN1YIJBAw"
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-v2-do-comprovacao",
+     "name": "V2 do Comprovação",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Saindo dos agarrões depois do teto e subindo pela esquerda",
+     "n": 11
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-cubo-magico",
+     "name": "Cubo Mágico",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "M.e. invertida no tetinho e m.d. no reglete buraco da fenda",
+     "n": 12,
+     "video": "https://www.youtube.com/shorts/uqlEpA-d7N8"
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-pressao-ao-cubo",
+     "name": "Pressão ao Cubo",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Saida baixa do Cubo Mágico m.e. igual no tetinho e m.d. no batente baixo",
+     "n": 13,
+     "video": "https://www.youtube.com/watch?v=jJPNieIF1vA"
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-v0s-do-lado",
+     "name": "v0s do lado??",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 14
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-jahresta",
+     "name": "Jahresta",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "arestinha pressão...o SDS será incrível!",
+     "n": 15
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-corujao",
+     "name": "Corujão",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "m.e. regletito lateral e m.d. regletão borda, com bote pro topo da aresta",
+     "n": 16,
+     "video": "https://www.youtube.com/shorts/T6tjKvjkwJU",
+     "variant": true
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-frizo-da-aresta",
+     "name": "Frizo da aresta",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 17
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-ta-tudo-errado",
+     "name": "Ta tudo errado",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "em cima dos cientificos...irado mor, do lado da aresta osso do pedrao...",
+     "n": 18
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-ext-vari-e-problem-2",
+     "name": "ext, vari e problem",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 19,
+     "variant": true
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-prensado",
+     "name": "Prensado",
+     "grade": "V4/5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4/5"
+      }
+     ],
+     "desc": "Proa negativa do raxado, sai sentado abraçando a pedra m.e. primeiro reglete bom m.d. aberta na outra borda",
+     "n": 20,
+     "video": "https://www.youtube.com/shorts/pPIhR0WCgfE"
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-raxado-de-cima",
+     "name": "Raxado de cima",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Começando com a m.e. na pinça abaolada e m.d. na melhor pinça da fenda.",
+     "n": 21
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-raxado",
+     "name": "Raxado",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Sai sentado, m.e. reglete alto da fenda, próximo a aresta e m.d. reglete baixo na cara",
+     "n": 22,
+     "video": "https://www.youtube.com/watch?v=l8FIek6uKMk"
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-raxado-pro-lado",
+     "name": "Raxado pro lado",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Variante do Raxado, terminando mais a esquerda. Final um pouco mais fácil.",
+     "n": 23,
+     "variant": true
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-haxixado",
+     "name": "Haxixado",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Saindo do batentão e indo tudo pra direita.",
+     "n": 24,
+     "video": "https://www.youtube.com/watch?v=qZ-S3XEsPMc"
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-paraiboulder",
+     "name": "Paraiboulder",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "atrás do raxado",
+     "n": 25
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-mi-corazon",
+     "name": "Mi Corazon",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "regleteira perto do rachado",
+     "n": 26
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-hola-que-tal",
+     "name": "Hola que tal",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Mi corazon saindo de baixo a direita.",
+     "n": 27
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-ext-vari-e-problem-2-2",
+     "name": "ext, vari e problem",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 28,
+     "variant": true
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-irmaos-metralha",
+     "name": "Irmãos metralha",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "sds da esquerda do serejo´s boulder / Aresta pro principe",
+     "n": 29
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-aresta-metralha",
+     "name": "Aresta Metralha",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "irmaos metr. dominando na aresta da direita",
+     "n": 30
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-principe-sds",
+     "name": "Principe sds",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Príncipe com a mãe esquerda mais baixa (onde faz o calcanha)",
+     "n": 31,
+     "variant": true
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-pluricelular",
+     "name": "Pluricelular",
+     "grade": "V3/4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3/4"
+      }
+     ],
+     "desc": "Sai do agarrão e vira na esquerda. / boulder no abrigo",
+     "n": 32
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-principe-do-gueto",
+     "name": "Príncipe do Gueto??",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Do Principe pra aresta esquerda",
+     "n": 33
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-guerra-de-canudos",
+     "name": "Guerra de Canudos",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Aresta em \"frente\" ao príncipe de gales, m.e. batente de lado m.d. reglete no pé da pedra",
+     "n": 34,
+     "video": "https://www.youtube.com/shorts/2IVN6ixxEsg"
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-v2-da-face-quebradica",
+     "name": "V2 da face quebradiça??",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 35
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-sofrimento",
+     "name": "Sofrimento",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "do lado do pimento / na pedra do guerra de canudos, do outro lado. mini teto, saindo fundo de mão junta reglete/invertida",
+     "n": 36,
+     "video": "https://www.youtube.com/watch?v=FIVH1knk5C4"
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-pimento",
+     "name": "Pimento",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 37
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-jr-junior",
+     "name": "JR Junior",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "A esquerda do coordenaçao saindo dos dois abaulados",
+     "n": 38
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-coordenacao-sds",
+     "name": "Coordenação sds",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "saída??",
+     "n": 39
+    },
+    {
+     "id": "sg-g-outras-linhas-do-setor-simetria",
+     "name": "Simetria",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "mesma saída do coordenação e vai pra direita.",
+     "n": 40,
+     "video": "https://www.youtube.com/shorts/WZiNyhNrhaM"
+    }
+   ]
+  },
+  {
+   "id": "sg-g-sem-bloco-definido-na-planilha",
+   "name": "Sem bloco definido na planilha",
+   "desc": "Na planilha, \"???\". Ainda sem foto.",
+   "problems": [
+    {
+     "id": "sg-g-sem-bloco-definido-na-planilha-cerzido-invisivel",
+     "name": "Cerzido Invisível",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Highball incrível perto do Serejo's Boulder",
+     "n": 1
+    },
+    {
+     "id": "sg-g-sem-bloco-definido-na-planilha-cda",
+     "name": "CDA",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "ao lado do Bagos esmagados.",
+     "n": 2
+    },
+    {
+     "id": "sg-g-sem-bloco-definido-na-planilha-bagos-esmagados",
+     "name": "Bagos esmagados",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "???",
+     "n": 3
+    },
+    {
+     "id": "sg-g-sem-bloco-definido-na-planilha-descoordenado",
+     "name": "Descoordenado",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "?? tapao cruzado mto loko..",
+     "n": 4
+    },
+    {
+     "id": "sg-g-sem-bloco-definido-na-planilha-v2-da-sala",
+     "name": "V2 da Sala",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "v2 da sala...highball sinistro...",
+     "n": 5
+    },
+    {
+     "id": "sg-g-sem-bloco-definido-na-planilha-foot-de-elite",
+     "name": "Foot de Elite",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Mais um da série dos anões de Cocal.",
+     "n": 6
+    },
+    {
+     "id": "sg-g-sem-bloco-definido-na-planilha-mi-5",
+     "name": "MI-5",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "dentro da sala pedra cinza,sai da invertida de dir e esq na fendinha... mao dir numa agarra e esq numa fendinha.",
+     "n": 7
+    },
+    {
+     "id": "sg-g-sem-bloco-definido-na-planilha-mundano",
+     "name": "Mundano",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "???",
+     "n": 8
+    },
+    {
+     "id": "sg-g-sem-bloco-definido-na-planilha-unicelular",
+     "name": "Unicelular",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 9
+    },
+    {
+     "id": "sg-g-sem-bloco-definido-na-planilha-highlander",
+     "name": "Highlander",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 10
+    },
+    {
+     "id": "sg-g-sem-bloco-definido-na-planilha-al-careta",
+     "name": "al careta",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 11
+    },
+    {
+     "id": "sg-g-sem-bloco-definido-na-planilha-chuva-de-musgo",
+     "name": "chuva de musgo",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 12
+    },
+    {
+     "id": "sg-g-sem-bloco-definido-na-planilha-comunidade-dedo-amarelo",
+     "name": "Comunidade dedo amarelo",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 13
+    },
+    {
+     "id": "sg-g-sem-bloco-definido-na-planilha-legal",
+     "name": "Legal",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "tapão servido...Haja!!!",
+     "n": 14
+    },
+    {
+     "id": "sg-g-sem-bloco-definido-na-planilha-pata-de-tamandua",
+     "name": "Pata de Tamanduá",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 15
+    },
+    {
+     "id": "sg-g-sem-bloco-definido-na-planilha-tamandua-do-calcario",
+     "name": "tamandua do calcario",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 16
+    },
+    {
+     "id": "sg-g-sem-bloco-definido-na-planilha-trigemeos",
+     "name": "Trigemeos",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 17
+    },
+    {
+     "id": "sg-g-sem-bloco-definido-na-planilha-john-coltrane",
+     "name": "John Coltrane",
+     "grade": "V4/7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4/7"
+      }
+     ],
+     "desc": "verticalzão, saindo da aresta esquerda. \"em frente ao salao de guerra.sds\"",
+     "n": 18
+    },
+    {
+     "id": "sg-g-sem-bloco-definido-na-planilha-frases-de-nego-nego",
+     "name": "Frases de negô,negô",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "aresta de frente do coltrane",
+     "n": 19
+    },
+    {
+     "id": "sg-g-sem-bloco-definido-na-planilha-colegial",
+     "name": "Colegial",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "No setor cientifico uns bloquinhos menores, bom pra quem ta começando e quem tem pouco crash. a esq. do boulder do bello",
+     "n": 20
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "name": "Dissertação",
+   "block": "Científico",
+   "rodeio": "V9",
+   "planilha": "V9/10",
+   "final": "V9/10"
+  },
+  {
+   "name": "Serejo's Boulder",
+   "block": "Salão de Guerra",
+   "rodeio": "V2",
+   "planilha": "V3",
+   "final": "V2/3"
+  }
+ ],
+ "sourcesInfo": {
+  "rodeio": "Croqui oficial Cocal Rock Rodeio 2026",
+  "planilha": "salão_guerra_farage.xlsx"
+ }
+}

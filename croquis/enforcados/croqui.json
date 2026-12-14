@@ -1,0 +1,2623 @@
+{
+ "schema": 1,
+ "area": {
+  "id": "cocalcinhas",
+  "name": "Cocalcinhas"
+ },
+ "sector": {
+  "id": "enforcados",
+  "name": "Enforcados",
+  "gps": [
+   -15.803694,
+   -48.826636
+  ]
+ },
+ "blocks": [
+  {
+   "id": "en-ritual",
+   "key": "ritual",
+   "number": 1,
+   "name": "Ritual",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/rr-p07-211.jpg",
+     "w": 937,
+     "h": 1249,
+     "vb": [
+      0,
+      0,
+      937,
+      1249
+     ],
+     "sourcePage": 7,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "en-ritual-ritual",
+     "name": "Ritual",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M566.5 812.8 C566.5 812.8 559.4 803.6 553.3 797.9 C543.1 788.2 520.6 776.5 508.4 762.4 C496.4 748.4 490.9 729.3 480.6 713.7 C470.3 698 458.6 680.6 446.5 668.7 C436.3 658.7 426.2 654.9 414.3 645.2 C398.3 632.2 372.5 609.5 360.3 596 C352.9 587.9 349.3 582.3 344.4 574.8 C339.4 567 334.3 558.6 330.4 550.1 C326.4 541.5 323.6 533.1 320.7 523.2 C317.3 511.6 313.6 495.8 312 484.5 C310.8 475.8 310.5 467.5 310.8 461.1 C311 456.7 311 454.3 312.3 450 C314.3 443.5 318.3 436.3 324.1 426.5 C334.7 408.7 363.3 372.4 374.8 353.7 C381.6 342.7 386.8 333.5 389.4 326.4 C391 322.2 391.6 320.1 391.8 316 C392 310 390.9 302.7 388.5 294 C384.6 280 372.8 259.2 366.8 241.3 C360.9 223.7 354.5 200.6 352.8 187.5 C351.8 180.1 351.9 177.3 352.6 169.9 C353.8 156.9 363.3 130.1 363.4 117.2 C363.4 109.6 359.9 99.2 359.9 99.2",
+       "fill": "",
+       "start": [
+        567,
+        813
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V9"
+      },
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Sai a direita do negativão e sobe reto em direção a aresta, saindo pela direitinha alta",
+     "n": 1,
+     "video": "https://www.youtube.com/shorts/G3e8IempZ0o"
+    },
+    {
+     "id": "en-ritual-lancelot",
+     "name": "Lancelot",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "Boulder na aresta esquerda do blocão, saindo sentado do bloco de pedra e subindo reto",
+     "n": 2
+    },
+    {
+     "id": "en-ritual-camalot",
+     "name": "Camalot",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Boulder na aresta direita do blocão, saindo sentado do garrão e subindo reto.",
+     "n": 3
+    },
+    {
+     "id": "en-ritual-xama",
+     "name": "Xamã",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Sai a esquerda do negativão e toca pra esquerda até a outra face da pedra",
+     "n": 4
+    },
+    {
+     "id": "en-ritual-gigante",
+     "name": "Gigante",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Sai a esquerda do negativão e sobe reto pelo higball",
+     "n": 5
+    },
+    {
+     "id": "en-ritual-santo-daime",
+     "name": "Santo Daime",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Começa no Gigante e faz o final no Ritual",
+     "n": 6,
+     "video": "https://www.youtube.com/watch?v=XuUBNlW1wi8",
+     "variant": true
+    },
+    {
+     "id": "en-ritual-presente-de-grego",
+     "name": "Presente de grego",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Começo do Ritual com o final do Gigante",
+     "n": 7,
+     "variant": true
+    },
+    {
+     "id": "en-ritual-blueberry",
+     "name": "Blueberry",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai sentado de 2 regletes lado a lado. à esquerda do Peiote e à direita do Ritual.",
+     "n": 8,
+     "video": "https://www.youtube.com/shorts/y6OVvCmCCFE"
+    },
+    {
+     "id": "en-ritual-peyote",
+     "name": "Peyote",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Bloco a direita do Ritual m.e. regletão orelha m.d. reglete próximo e sobe reto",
+     "n": 9
+    }
+   ]
+  },
+  {
+   "id": "en-cachorros",
+   "key": "cachorros",
+   "number": 2,
+   "name": "Cachorros",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/rr-p08-214.jpg",
+     "w": 549,
+     "h": 732,
+     "vb": [
+      0,
+      0,
+      549,
+      732
+     ],
+     "sourcePage": 8,
+     "note": ""
+    },
+    {
+     "image": "img/rr-p08-213.jpg",
+     "w": 549,
+     "h": 732,
+     "vb": [
+      0,
+      0,
+      549,
+      732
+     ],
+     "sourcePage": 8,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "en-cachorros-cachorro-frances",
+     "name": "Cachorro francês",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M293.2 351.9 C293.2 351.9 311.6 341.6 319.7 334.5 C328.4 326.9 336.2 317 343.3 307.2 C350.7 297.1 357 286 363.2 274.6 C369.7 262.8 377.2 251.1 381.4 237.4 C386.2 222 386.8 204.3 388.9 186.4 C391.2 166.6 391.3 139.7 394.3 123.7 C396.2 113.6 398.4 108.3 401.4 99.3 C405.2 87.8 414.2 69 415.9 60.6 C416.6 56.8 416.3 55.2 416.1 51.9 C415.9 47.4 413.8 35.9 413.8 35.9",
+       "fill": "",
+       "start": [
+        293,
+        352
+       ]
+      },
+      {
+       "face": 1,
+       "d": "M214.1 540.9 C214.1 540.9 211.3 538.8 210.7 537.6 C210.1 536.5 209.8 535.5 209.9 534.1 C210.1 531.8 211.5 528.4 213.1 525.1 C215.3 520.5 218.7 514.6 222.9 509.5 C228.1 503.4 236.6 497.7 242.4 491.7 C247.7 486.3 251.6 482 256.7 475.4 C263.8 466.1 274.3 454.7 280.2 440.7 C287.4 423.2 291.4 390.3 292.7 376.9 C293.3 370.8 293 369.2 292.7 363.4 C292.1 352.9 290.4 334 287.8 318.7 C285 302.5 280.9 283.3 276.4 268.8 C272.8 257 267.7 248.2 264.1 237.5 C260.4 226.7 256.9 217.7 254.5 204.2 C251 184 249.6 145.1 249.4 127.7 C249.3 118.8 250.5 114.4 250.3 107.4 C250.2 99.8 248.4 83.7 248.4 83.7",
+       "fill": "",
+       "start": [
+        214,
+        541
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V6"
+      },
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Compressão e abaolados",
+     "n": 1,
+     "video": "https://www.youtube.com/watch?v=Yi5Rx2Dc2hk"
+    },
+    {
+     "id": "en-cachorros-vitcho",
+     "name": "Vitcho",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai de uma agarra diagonal baixa, quase na aresta e sobe pela esquerda da pedra na face positiva",
+     "n": 2,
+     "video": "https://www.youtube.com/shorts/YO-eRKbgDkU"
+    },
+    {
+     "id": "en-cachorros-professor-ticochento",
+     "name": "Professor Ticochento",
+     "grade": "V6/7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6/7"
+      }
+     ],
+     "desc": "Extensão do Vitcho, mesma saída do Cachorro Borboleta",
+     "n": 3
+    },
+    {
+     "id": "en-cachorros-cachorro-borboleta",
+     "name": "Cachorro Borboleta",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Cachorro francês sds, saindo a direita",
+     "n": 4
+    },
+    {
+     "id": "en-cachorros-abraco-de-urso",
+     "name": "Abraço de urso",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Mesma saída do Vitcho mais toca retão pra cima!",
+     "n": 5
+    },
+    {
+     "id": "en-cachorros-panda",
+     "name": "Panda",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Abraço e urso sds, saindo da direita, igual a saída do Cachorro Borboleta",
+     "n": 6
+    }
+   ]
+  },
+  {
+   "id": "en-na-lata",
+   "key": "na-lata",
+   "number": 3,
+   "name": "Na lata",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/rr-p09-217.jpg",
+     "w": 549,
+     "h": 732,
+     "vb": [
+      0,
+      0,
+      549,
+      732
+     ],
+     "sourcePage": 9,
+     "note": ""
+    },
+    {
+     "image": "img/rr-p09-216.jpg",
+     "w": 549,
+     "h": 732,
+     "vb": [
+      0,
+      0,
+      549,
+      732
+     ],
+     "sourcePage": 9,
+     "note": ""
+    },
+    {
+     "image": "img/rr-p10-219.jpg",
+     "w": 679,
+     "h": 905,
+     "vb": [
+      0,
+      0,
+      679,
+      905
+     ],
+     "sourcePage": 10,
+     "note": ""
+    },
+    {
+     "image": "img/rr-p10-220.jpg",
+     "w": 789,
+     "h": 592,
+     "vb": [
+      0,
+      0,
+      789,
+      592
+     ],
+     "sourcePage": 10,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "en-na-lata-a-tec-e-tapa",
+     "name": "A tec e tapa",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M134.6 603.2 C134.6 603.2 135.3 599.8 135.3 597.5 C135.2 593.4 132.9 586.6 132.3 581.4 C131.7 576.5 132.3 571.4 131.5 567.2 C130.8 563.7 129.1 561.4 128.1 557.8 C126.9 553.2 125.5 547.7 125.1 541.7 C124.5 534.3 125.1 523.2 125.8 516.7 C126.2 512.6 126.6 510 127.8 506.7 C129 503 131.7 499.8 133.3 495.7 C135.2 490.8 136.2 486.1 138 479.1 C140.9 467.5 146.4 447.3 148.7 432.2 C150.9 418.3 150.2 399.8 152 391.9 C152.7 388.5 153.3 387.2 154.6 384.7 C156.2 381.6 158.5 378.3 161.5 375 C165.3 370.7 170 366.4 176.3 361.8 C185.3 355.1 198.5 345.9 211.6 340.5 C226 334.6 245.3 331.5 259.6 328.7 C270.9 326.5 279.4 324.9 290.4 324.3 C302.9 323.5 319.8 324 330.8 325.2 C338.5 326.1 345 328.6 350.3 329.1 C353.9 329.5 356.5 329.6 359.3 329.1 C361.9 328.6 364.3 327.8 366.5 326.4 C368.8 325 370.8 322.8 372.7 320.6 C374.7 318.3 376.9 315.2 378.1 312.6 C379.1 310.4 379.6 309 380 306 C380.7 300.4 379.7 288.3 379.1 280.7 C378.6 274.6 377 270 377 264.2 C377 257.7 379.5 250.7 379.6 243.8 C379.8 236.5 377.9 228.9 377.8 221.6 C377.6 214.8 379.1 208.9 378.5 201.4 C377.7 191.6 374.2 176.3 372.1 167.9 C370.7 162.8 369.7 159.4 368 155.8 C366.5 152.6 365.1 149.9 362.6 147.2 C359.5 143.9 354.8 140.7 350 137.9 C344.6 134.7 339.7 131.1 331.4 129.3 C316.9 126.2 284 131.4 268.8 129.9 C259.8 128.9 254 127.4 247.7 125.2 C242.2 123.3 237.5 121 232.7 118 C227.7 114.8 222.5 110.4 218.2 106.4 C214.2 102.8 207.6 95 207.6 95",
+       "fill": "",
+       "start": [
+        135,
+        603
+       ]
+      },
+      {
+       "face": 3,
+       "d": "M119.1 480.6 C119.1 480.6 110 464.1 107.7 454.7 C105.2 444.4 105.1 432.8 105.7 420.8 C106.4 407.1 111.4 391.1 112.6 377 C113.7 364 112.3 352.8 113.3 339.2 C114.4 323.3 117.5 299.5 119.7 287.7 C120.8 281.5 121.2 278.1 123.2 273.6 C125.2 268.9 128.7 264 132 260.4 C135 257.1 138.8 254.4 141.8 252.5 C144.1 251.1 145.1 250.6 148.3 249.5 C156.2 246.8 176.9 240.8 191.6 239.8 C206.6 238.7 224.2 243.3 237.5 243.4 C247.8 243.4 255.7 241.8 264.8 241.6 C273.7 241.4 283.9 241.4 291.5 242 C297.3 242.3 301 242.9 306.5 243.8 C313.5 245.1 322.1 247.9 329.9 249.2 C337.4 250.5 346.6 252.8 352.3 251.7 C356.1 251 358.5 249.1 361.4 247 C364.6 244.6 368 241.4 370.6 237.9 C373.3 234.2 375.5 230 377.3 225.3 C379.3 220 380.7 214.9 381.5 207.4 C382.7 195.4 379.3 175.3 380.2 159.8 C381.1 144.8 387.5 124.7 386.7 116 C386.3 112.1 385.7 110.4 383.8 107.7 C381.1 104.1 375.9 101.1 370.5 97.7 C363.3 93.3 353.2 88.1 343.8 84.2 C334.2 80.3 324.5 78.6 313.4 74.5 C299.4 69.4 282.4 63.9 266.8 55.1 C248.8 45.1 225.4 26.2 212.7 16 C205.4 10.1 196 1.1 196 1.1",
+       "fill": "",
+       "start": [
+        119,
+        481
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V5"
+      },
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sai sentado a esquerda da placa laranja igual o Maracangalha e vai pro final do Na Lata passando por cima",
+     "n": 1,
+     "video": "https://www.youtube.com/watch?v=0z27AxqDDqM"
+    },
+    {
+     "id": "en-na-lata-na-lata",
+     "name": "Na Lata",
+     "grade": "V6/7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M435.5 481.1 C435.5 481.1 421.9 460.5 417.8 451.5 C414.7 444.6 414 437.9 411.7 432.2 C409.7 427.2 407 423.6 405 418.8 C402.7 413.4 400.7 408 399 401.4 C396.8 393 395.6 379.8 393.7 372.4 C392.6 367.8 390.8 365.9 390.2 361.2 C389.2 353.4 392.6 340.6 391.6 329.9 C390.5 318.2 385.2 305 383.1 293.8 C381.4 284.3 380.3 275.9 379.5 267 C378.7 258.4 378 249.9 378.2 241.3 C378.3 232.4 380.4 221.4 380.5 214.5 C380.6 210 380.6 207.4 380 203.6 C379.4 199.1 377.5 194.6 376.5 189.1 C375.2 181.7 375.2 169 373.8 163.2 C373 160.2 372.3 159 370.9 156.5 C368.9 152.9 365.6 148.1 362 144.4 C358 140.2 353.1 135.7 347.6 133.1 C341.8 130.3 335.4 129.4 327.5 128.6 C316.6 127.5 300.2 129.4 287.9 129.1 C277.1 128.7 267.3 129 257.5 126.8 C247.5 124.5 236.2 119.7 228.5 115.4 C222.8 112.2 218.4 108.9 214.8 105 C211.6 101.7 207.4 94.3 207.4 94.3",
+       "fill": "",
+       "start": [
+        435,
+        481
+       ]
+      },
+      {
+       "face": 3,
+       "d": "M374.6 362.6 C374.6 362.6 367.5 341 365.7 332.5 C364.4 326.4 364.1 322.6 363.7 316.6 C363.3 309 362.6 301.8 363.8 290.7 C365.9 270.3 379.8 227.4 381.8 204.7 C383.1 190.1 380.2 181.4 380.6 168.4 C381.1 152.9 386.4 128.6 385.7 118 C385.5 113.2 385.1 110.5 383.4 107.4 C381.6 104.3 378.6 102.2 375 99.5 C369.9 95.8 364 92.5 355 88.3 C337.9 80.5 294.3 67 278.8 60.1 C271.7 56.9 269.7 55.7 263.7 52.2 C254.2 46.6 239.5 37.3 228.2 28.9 C216.8 20.5 195.4 1.7 195.4 1.7",
+       "fill": "",
+       "start": [
+        375,
+        363
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "2",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V7"
+      },
+      {
+       "src": "planilha",
+       "g": "V6/7"
+      }
+     ],
+     "desc": "Sai em pé de 2 regletes no pequeno diedro e já pula pro agarrão de cima",
+     "n": 2
+    },
+    {
+     "id": "en-na-lata-pinoquio",
+     "name": "Pinoquio",
+     "grade": "V6/7",
+     "line": null,
+     "face": 1,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 1,
+       "d": "M277.5 488.6 C277.5 488.6 262.1 486.6 255.6 483.1 C248.8 479.5 243.8 471.4 237.8 467 C232.5 463.2 226.2 459.4 221.8 457.7 C219 456.6 217.8 456.6 214.5 456.2 C207.7 455.4 192.2 456.7 182.4 455.6 C174 454.7 164.8 452.5 159.2 450.8 C155.8 449.7 154.8 449.5 151.4 447.5 C142.8 442.4 119 423.6 110.3 414.7 C105.5 409.7 103.5 406.3 100.6 401.5 C97.4 396.4 94.3 390 92.2 385 C90.5 381.2 89.3 378 88.3 374.4 C87.3 370.8 86.6 367.9 86.1 363.4 C85.5 356.8 85.6 345.2 86.1 338.1 C86.5 332.9 88 329.5 88.1 324.8 C88.2 319.5 87.7 313.4 86.4 308 C85.1 302.6 83.6 298.5 80.3 292.4 C74.9 282.5 57.7 262.8 53.9 255.8 C52.6 253.3 52.2 252.3 51.8 250.4 C51.4 248.5 51 246.3 51.6 244.3 C52.3 241.8 54.1 239 56.4 236.7 C59.4 233.6 63.2 231 69.3 228.3 C81.5 223 115.4 218.9 127.7 213.7 C133.9 211.1 140.8 205.6 140.8 205.6",
+       "fill": "",
+       "start": [
+        278,
+        489
+       ]
+      },
+      {
+       "face": 2,
+       "d": "M424.6 698.8 C424.6 698.8 391.6 688.1 377 681.1 C363.8 674.7 351.4 662.7 340.7 659.4 C333.3 657.1 327.8 657.6 320.6 658.1 C312.3 658.7 304.3 659.7 293.7 663.5 C276.6 669.6 250 689.7 229.6 698.1 C212.6 705.1 190.7 706.5 180.7 712.5 C175.1 715.8 169.8 723.5 169.8 723.5",
+       "fill": "",
+       "start": [
+        425,
+        699
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "3",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V7"
+      },
+      {
+       "src": "planilha",
+       "g": "V6/7"
+      }
+     ],
+     "desc": "Sai sentado debaixo do teto e termina no v4 do Digão",
+     "n": 3,
+     "video": "https://www.youtube.com/watch?v=zgTtHmnOShQ"
+    },
+    {
+     "id": "en-na-lata-figaro",
+     "name": "Fígaro",
+     "grade": "V8/9",
+     "line": null,
+     "face": 1,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 1,
+       "d": "M275 488.5 C275 488.5 260 485.7 253.3 481.9 C245.7 477.6 237.6 466.6 232.3 462.9 C229.6 461 228.5 460.5 225.6 459.3 C220.8 457.4 211.1 456.5 206 453.7 C201.9 451.4 198.2 447.9 196.4 445.1 C195.2 443.3 194.8 441.6 194.5 439.8 C194.2 437.9 193.8 436.3 194.5 434 C195.9 429.5 204.7 421.2 206.4 416.2 C207.4 413.1 207.2 411 206.8 408 C206.3 404.4 205 400.8 202.8 396.2 C199.3 389.1 191.1 379.1 186.1 370.3 C181.1 361.8 176.2 352.9 172.6 344.3 C169.3 336.2 166.7 327.1 165 320.3 C163.8 315.2 162.9 310.6 162.6 306.9 C162.4 304.3 162.2 302.8 162.9 300.2 C163.9 296.3 167.1 289.4 170.2 286.1 C172.6 283.6 174.2 283.1 178.4 281.2 C189.1 276.4 221 269.1 239.5 262.2 C255.6 256.2 274.2 247.9 283.7 243 C288.5 240.5 290.4 239.3 294 236.7 C298.6 233.4 303.5 229.3 308.3 224.2 C314.3 218 320.3 206.8 326.3 201.3 C330.8 197.3 335.3 195 339.7 192.7 C343.6 190.7 351.3 187.9 351.3 187.9",
+       "fill": "",
+       "start": [
+        275,
+        488
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "4",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V9"
+      },
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Saída sentada debaixo do teto e subindo pela direita do Pinóquio",
+     "n": 4,
+     "video": "https://www.youtube.com/watch?v=_Ur_b8f__rI"
+    },
+    {
+     "id": "en-na-lata-essencia",
+     "name": "Essência",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Boulder de bote à esquerda do Na lata.",
+     "n": 5
+    },
+    {
+     "id": "en-na-lata-chapeu-de-palha",
+     "name": "Chapéu de palha",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai do A tec e tapa tocando reto pra cima",
+     "n": 6
+    },
+    {
+     "id": "en-na-lata-maracangalha",
+     "name": "Maracangalha",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Sai sentado a esquerda da placa laranja, m.d. reglete vertical m.e. ombretinha, e atravessa por baixo até o Na Lata e termina lá no bote",
+     "n": 7,
+     "video": "https://www.youtube.com/watch?v=W67xXf0C7ig",
+     "variant": true
+    },
+    {
+     "id": "en-na-lata-na-lata-sds",
+     "name": "Na Lata sds",
+     "grade": "V7/8",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7/8"
+      }
+     ],
+     "desc": "Sai sentado a esquerda do diedro de 2 regletes lado a lado e sobe reto pelo bote",
+     "n": 8,
+     "video": "https://www.youtube.com/watch?v=7hIagKEwwdw"
+    },
+    {
+     "id": "en-na-lata-maracutaia",
+     "name": "Maracutaia",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Volta do Maracangalha. Sai do na lata sds e termina pelo no Chapéu de Palha, atravessando a placa laranja por baixo",
+     "n": 9,
+     "video": "https://www.youtube.com/shorts/uaBbGLeAFOI",
+     "variant": true
+    },
+    {
+     "id": "en-na-lata-v4-do-digao",
+     "name": "v4 do Digão",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Final do pinóquio, saindo em pé da lacona diagonal.",
+     "n": 10
+    },
+    {
+     "id": "en-na-lata-gepeto",
+     "name": "Gepeto",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Sai em pé da laca diagona (v4 do Digão) e atravessa até o agarrão do na lata pela borda abaulada",
+     "n": 11,
+     "video": "https://www.youtube.com/shorts/yQE6TIx4QZc"
+    },
+    {
+     "id": "en-na-lata-gideon",
+     "name": "Gideon",
+     "grade": "V12",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V12"
+      }
+     ],
+     "desc": "Pinóquio + Gepeto. Extensão do Gepeto saindo sentado debaixo do teto.",
+     "n": 12,
+     "video": "https://www.youtube.com/shorts/JmY4njdfKlI"
+    },
+    {
+     "id": "en-na-lata-papo-torto",
+     "name": "Papo Torto",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai igual debaixo do teto e atravessa pelas agarras maiores e mais altas",
+     "n": 13,
+     "video": "https://www.youtube.com/shorts/IdKJKDxquQo"
+    },
+    {
+     "id": "en-na-lata-papo-reto",
+     "name": "Papo Reto",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sai sentado debaixo do teto e atravessa até a proa pelo meio do teto utilizando as agarras mais baixo/centrais do tetão",
+     "n": 14,
+     "video": "https://www.youtube.com/watch?v=-fRvjTMlWp4",
+     "variant": true
+    },
+    {
+     "id": "en-na-lata-jiminy-cricket",
+     "name": "Jiminy Cricket",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Sai sentado debaixo do teto e vai até a ponta da proa usando principalmente a aresta do teto.",
+     "n": 15,
+     "video": "https://www.youtube.com/watch?v=WPH28J22zBA",
+     "variant": true
+    },
+    {
+     "id": "en-na-lata-v2-do-papo",
+     "name": "v2 do papo??",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 16
+    }
+   ]
+  },
+  {
+   "id": "en-forest-gump",
+   "key": "forest-gump",
+   "number": 4,
+   "name": "Forest Gump",
+   "note": "Na planilha, estas linhas estão no grupo \"Sintonia\".",
+   "faces": [
+    {
+     "image": "img/rr-p11-222.jpg",
+     "w": 1077,
+     "h": 1436,
+     "vb": [
+      0,
+      0,
+      1077,
+      1436
+     ],
+     "sourcePage": 11,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "en-forest-gump-forest-gump",
+     "name": "Forest Gump",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M295.9 965.4 C295.9 965.4 310.6 964.5 320.4 964.8 C335.2 965.4 354.4 972.4 375.8 970.6 C406.2 968.1 463.4 951.9 484.7 940.7 C494.9 935.3 498.4 930.3 504.9 923.6 C512.2 916.1 521.1 905.4 525.8 897.2 C529.3 891.1 530.7 886.6 532.5 879.8 C534.8 871.1 536.9 858.1 537.3 848.7 C537.7 841 537.4 835.3 536.1 827.7 C534.5 818.4 530.1 809.8 527.3 797.1 C522.9 777.2 517.2 741.3 515.6 718.9 C514.4 702 514.7 688.8 515.9 674.5 C517 660.9 522.6 650 521.9 635 C521 614.5 510.3 581.3 504 563.1 C500 551.3 497.3 545.7 491.4 534.9 C482.7 518.9 462.8 495.8 454.5 477.5 C447.8 462.7 447.8 449.2 442.3 435 C436.4 419.5 427.8 403.3 419.8 388.2 C411.9 373.2 405 360.6 394.7 344.6 C381.2 323.6 355.1 293.2 344.3 274 C337.6 262 331.3 243.1 331.3 243.1",
+       "fill": "",
+       "start": [
+        296,
+        965
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V6"
+      },
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "",
+     "n": 1,
+     "video": "https://www.youtube.com/shorts/3LWgt-IT1is"
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "en-g-ja-e",
+   "name": "Ja é",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "en-g-ja-e-ja-vem",
+     "name": "Já vem",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Saindo alto. Esquerda no garrão e direita no reglete ao lado e vai reto no negativo (pra esquerda é o Já É)",
+     "n": 1
+    },
+    {
+     "id": "en-g-ja-e-ja-vai",
+     "name": "Já vai",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Extensão do Já vem. Saindo mais embaixo de um reglete esquerdo de lado/invertido e um grande de direito.",
+     "n": 2,
+     "variant": true
+    },
+    {
+     "id": "en-g-ja-e-ja-e",
+     "name": "Já é",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Saindo alto de um agarrão e reglete do lado e segue no negativão até o topo.",
+     "n": 3
+    },
+    {
+     "id": "en-g-ja-e-ja-era",
+     "name": "Já era",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Extensão do Já é. Saindo de baixo igual o Já vai",
+     "n": 4,
+     "video": "https://www.youtube.com/watch?v=nDiM3TwJeNc",
+     "variant": true
+    },
+    {
+     "id": "en-g-ja-e-chamado-de-jah",
+     "name": "Chamado de Jah",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai de um garrao e da um tapão de direita.",
+     "n": 5
+    },
+    {
+     "id": "en-g-ja-e-ele-nao",
+     "name": "Ele não",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Saída do Já vem/é (alta) e terminando no Chamado de Jah",
+     "n": 6,
+     "variant": true
+    },
+    {
+     "id": "en-g-ja-e-ele-nunca",
+     "name": "Ele nunca",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Mesma saída do Já Era/ Vai e terminando Chamado de Jah.",
+     "n": 7,
+     "variant": true
+    }
+   ]
+  },
+  {
+   "id": "en-g-corredor",
+   "name": "Corredor",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "en-g-corredor-rei-arthur",
+     "name": "Rei Arthur",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Essa ai quem quebra alguma coisa vai ser considerado o Rei Arthur de cocal. A.K.A. Quadradão",
+     "n": 1
+    },
+    {
+     "id": "en-g-corredor-fieis-do-gueto",
+     "name": "Fieis do Gueto",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sai do agarrão a esquerda no negativinho e sobe em direção a aresta direita.",
+     "n": 2
+    },
+    {
+     "id": "en-g-corredor-sol-maior",
+     "name": "Sol Maior",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Regletes classicos, invertida incrivel e topoooo!",
+     "n": 3
+    },
+    {
+     "id": "en-g-corredor-execucao",
+     "name": "Execução",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai \"deitado\" de um regletão asa delta bem obvio (pé do corredor) bloca pra um abaulado e toca pro Corredor da Morte",
+     "n": 4
+    },
+    {
+     "id": "en-g-corredor-corredor-da-morte",
+     "name": "Corredor da Morte",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai de um batente e sobe por uns regletes",
+     "n": 5,
+     "video": "https://www.youtube.com/watch?v=d9QLw4DwQUs"
+    },
+    {
+     "id": "en-g-corredor-cadeira-eletrica",
+     "name": "Cadeira elétrica",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Extensão do corredor da morte vindo do Blocada",
+     "n": 6
+    },
+    {
+     "id": "en-g-corredor-blocada-do-ano",
+     "name": "Blocada do Ano",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Sai de um agarrão de lado e batente embaixo e toca reto.",
+     "n": 7
+    },
+    {
+     "id": "en-g-corredor-pena-capital",
+     "name": "Pena Capital",
+     "grade": "V7/8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7/8"
+      }
+     ],
+     "desc": "Saindo da direita (pinça e batente) e terminando no v3 la do meio.",
+     "n": 8
+    },
+    {
+     "id": "en-g-corredor-sunt",
+     "name": "Sunt",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "travessia de abaulados na entrada do salão do ritual",
+     "n": 9,
+     "video": "https://www.youtube.com/watch?v=L04sqn8Dz_Y"
+    }
+   ]
+  },
+  {
+   "id": "en-g-cachorro-do-mato",
+   "name": "Cachorro do mato",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "en-g-cachorro-do-mato-vzero-seco",
+     "name": "Vzero seco",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "Bloco a direita do cachorro do mato. sai em pé dos regletão alto",
+     "n": 1
+    },
+    {
+     "id": "en-g-cachorro-do-mato-vzero-seco-sds",
+     "name": "Vzero seco sds",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "",
+     "n": 2
+    },
+    {
+     "id": "en-g-cachorro-do-mato-cachorro-do-mato",
+     "name": "Cachorro do mato",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Pros fundos passando a esquerda do ritual. Proa saindo do abaulado baixo",
+     "n": 3
+    },
+    {
+     "id": "en-g-cachorro-do-mato-muttley",
+     "name": "Muttley",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "mesmo bloco do cachorro do mato, boulder a direita. Sai em pé do abaulado e sobe reto",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": "en-g-teto-chines",
+   "name": "Teto chinês",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "en-g-teto-chines-shaolin",
+     "name": "Shaolin",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "sai da direita do teto, num agarrão fenda.",
+     "n": 1,
+     "video": "https://www.youtube.com/shorts/bBo7zozBOfY"
+    },
+    {
+     "id": "en-g-teto-chines-made-in-china",
+     "name": "Made in China",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "sai da esquerda do teto, lá embaixo. 2 mãos num regletão horizontal.",
+     "n": 2,
+     "video": "https://www.youtube.com/watch?v=BKANPEhj6pE"
+    },
+    {
+     "id": "en-g-teto-chines-shoyu",
+     "name": "Shoyu",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "saindo do agarrão alto na aresta e voltando o made in china por dentro do teto e saindo num corredorzinho",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "en-g-sintonia",
+   "name": "Sintonia",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "en-g-sintonia-v2-em-frente-ao-sintonia",
+     "name": "V2 em frente ao sintonia",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "",
+     "n": 1
+    },
+    {
+     "id": "en-g-sintonia-rala-peito",
+     "name": "Rala peito",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Na pedra em frente ao sintonia. Saída sds dois regletes abaulados bem na esquerda da pedra e vira reto.valeu Vicente pela visão da saída, agora fazer a travessia entrando no V2 clássico",
+     "n": 2
+    },
+    {
+     "id": "en-g-sintonia-caverninha",
+     "name": "Caverninha",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "no salaozinho do haribô.saindo de dentro do reglete novo / saindo com a mao no regletim",
+     "n": 3
+    },
+    {
+     "id": "en-g-sintonia-hardbo",
+     "name": "Hardbô",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Fica na caverninha em frente ao sintonia. / saindo com a mão esquerda de ombro e reglete de direita",
+     "n": 4
+    },
+    {
+     "id": "en-g-sintonia-hardbo-sds",
+     "name": "Hardbô sds",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Boulder de frente pro sintonia. Saí com a mão esquerda alta de ombro e a direita bem baixa.",
+     "n": 5
+    },
+    {
+     "id": "en-g-sintonia-macaquice",
+     "name": "Macaquice",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "saída de duas agarras mais baixas no montê. Descendo a rampa lado esquerdo do Sintonia. Pedra a esquerda, no buraco na altura da cabeça.",
+     "n": 6
+    },
+    {
+     "id": "en-g-sintonia-nem-tem-toe",
+     "name": "Nem tem toe",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai dos regletes grandes da fenda a esquerda do Sintonia e vai pra esquerda em um reglete quadrado de fora.",
+     "n": 7,
+     "video": "https://www.youtube.com/watch?v=t1YVyowt1UI"
+    },
+    {
+     "id": "en-g-sintonia-gratitoe",
+     "name": "Gratitoe",
+     "grade": "V6/7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6/7"
+      }
+     ],
+     "desc": "Um mov mais baixo que o Nem temtoe, md invertida, me reglete na reta",
+     "n": 8,
+     "variant": true
+    },
+    {
+     "id": "en-g-sintonia-distorcao",
+     "name": "Distorção",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Saindo dos dois regletes igual o Nem temtoe e toca pra cima na diagonal direta.",
+     "n": 9,
+     "video": "https://www.youtube.com/shorts/tZxAw6cAazM?feature=share"
+    },
+    {
+     "id": "en-g-sintonia-sintonia",
+     "name": "Sintonia",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "M.e. na fenda baixa, logo ao lado do tetinho, m.d. reglete alto da direita.",
+     "n": 10,
+     "video": "https://www.youtube.com/watch?v=Nk_Fm26GixQ"
+    },
+    {
+     "id": "en-g-sintonia-sintonia-sds",
+     "name": "Sintonia sds",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Sai sentado m.d. invertida no tetinho m.e. reglete horizontal na fenda logo ao lado do tetinho",
+     "n": 11,
+     "video": "https://www.youtube.com/watch?v=q7KwXZmk300"
+    },
+    {
+     "id": "en-g-sintonia-freezer",
+     "name": "Freezer",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Geladerinha de frente pro tarja preta.",
+     "n": 12
+    },
+    {
+     "id": "en-g-sintonia-abaolado-enforcado",
+     "name": "Abaolado enforcado",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Perto do tarja preta",
+     "n": 13
+    },
+    {
+     "id": "en-g-sintonia-tarja-preta",
+     "name": "Tarja preta",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "",
+     "n": 14,
+     "video": "https://www.youtube.com/watch?v=Q5fhDvKJbGs"
+    },
+    {
+     "id": "en-g-sintonia-tarja-preta-shit-down-start",
+     "name": "Tarja preta shit down start",
+     "grade": "V8/9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8/9"
+      }
+     ],
+     "desc": "Saindo do batente mais de baixo do Tarja Preta",
+     "n": 15,
+     "video": "https://www.youtube.com/shorts/8FB6j4Uu75s",
+     "variant": true
+    },
+    {
+     "id": "en-g-sintonia-tarja-treta",
+     "name": "Tarja Treta",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Saindo das agarras mais de baixo da esquerda do bloco do Tarja Preta. Um friso de direta e um abaulado de esquerda.",
+     "n": 16,
+     "video": "https://www.youtube.com/watch?v=F1co7rAWFiA",
+     "variant": true
+    },
+    {
+     "id": "en-g-sintonia-v4-do-tarja-preta",
+     "name": "v4 do tarja preta",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "",
+     "n": 17
+    }
+   ]
+  },
+  {
+   "id": "en-g-sem-bloco-definido-na-planilha",
+   "name": "Sem bloco definido na planilha",
+   "desc": "Na planilha, \"???\". Ainda sem foto.",
+   "problems": [
+    {
+     "id": "en-g-sem-bloco-definido-na-planilha-pac-verme",
+     "name": "Pac Verme",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "???",
+     "n": 1
+    },
+    {
+     "id": "en-g-sem-bloco-definido-na-planilha-pac-teria",
+     "name": "Pac Téria",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Variante do Pac Verme saindo pela direita",
+     "n": 2
+    },
+    {
+     "id": "en-g-sem-bloco-definido-na-planilha-pacleury",
+     "name": "Pacleury",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "PagVeg(Lú) tocando pro Marrom Bombom. / Pedra pequena tipo disco voador saindo da direita e indo pra esquerda/aresta",
+     "n": 3
+    },
+    {
+     "id": "en-g-sem-bloco-definido-na-planilha-marrom-bombom",
+     "name": "Marrom bombom",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "Clássico na pedra do pacverme!",
+     "n": 4
+    },
+    {
+     "id": "en-g-sem-bloco-definido-na-planilha-multi-sports",
+     "name": "Multi Sports",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "1 muv",
+     "n": 5
+    },
+    {
+     "id": "en-g-sem-bloco-definido-na-planilha-cupula-do-trovao",
+     "name": "Cúpula do trovão",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "boulder de fonteneblosso / morde....tapa...retapa...e vira.",
+     "n": 6
+    },
+    {
+     "id": "en-g-sem-bloco-definido-na-planilha-fontainepassas",
+     "name": "Fontainepassas",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "???",
+     "n": 7
+    },
+    {
+     "id": "en-g-sem-bloco-definido-na-planilha-fontainepassos",
+     "name": "Fontainepassos",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Cuidado na virada gang!!",
+     "n": 8
+    },
+    {
+     "id": "en-g-sem-bloco-definido-na-planilha-enforcados",
+     "name": "Enforcados",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Bloco do Fontainepassos, boulder da direita. Projeto hard vindo de baixo",
+     "n": 9
+    },
+    {
+     "id": "en-g-sem-bloco-definido-na-planilha-escalibur",
+     "name": "Escalibur",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "???",
+     "n": 10
+    },
+    {
+     "id": "en-g-sem-bloco-definido-na-planilha-agora-vem",
+     "name": "Agora vem",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "linha doida d+ vai por debaxo da roca e domina!",
+     "n": 11
+    },
+    {
+     "id": "en-g-sem-bloco-definido-na-planilha-nos-no-gueto",
+     "name": "Nós no gueto",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "perto do agora vem / beta da flag",
+     "n": 12
+    },
+    {
+     "id": "en-g-sem-bloco-definido-na-planilha-snoop-dogg-dogg",
+     "name": "Snoop dogg dogg",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "???",
+     "n": 13
+    },
+    {
+     "id": "en-g-sem-bloco-definido-na-planilha-faro",
+     "name": "Faro",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "???",
+     "n": 14
+    },
+    {
+     "id": "en-g-sem-bloco-definido-na-planilha-proveniente",
+     "name": "Proveniente",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "irado maromba !!! pinças incriveis !",
+     "n": 15
+    },
+    {
+     "id": "en-g-sem-bloco-definido-na-planilha-bom-viva",
+     "name": "Bom Vivã",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "pressão peitoral, extenção do proveniente.",
+     "n": 16,
+     "variant": true
+    },
+    {
+     "id": "en-g-sem-bloco-definido-na-planilha-egliberto-soares",
+     "name": "Egliberto Soares",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "???",
+     "n": 17
+    },
+    {
+     "id": "en-g-sem-bloco-definido-na-planilha-ostra-man",
+     "name": "Ostra Man",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "???",
+     "n": 18
+    },
+    {
+     "id": "en-g-sem-bloco-definido-na-planilha-indigente-direct",
+     "name": "Indigente direct",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "parece q ele e forcado pra dir,sendo q a linha e reto,dae pra da grau nego forca pro da lata",
+     "n": 19
+    },
+    {
+     "id": "en-g-sem-bloco-definido-na-planilha-navegador",
+     "name": "Navegador",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "?? botezim clássico",
+     "n": 20
+    },
+    {
+     "id": "en-g-sem-bloco-definido-na-planilha-preto-no-branco",
+     "name": "Preto no Branco",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "???",
+     "n": 21
+    },
+    {
+     "id": "en-g-sem-bloco-definido-na-planilha-projeto-solitario",
+     "name": "Projeto Solitário",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "usando o pé do jorge",
+     "n": 22
+    },
+    {
+     "id": "en-g-sem-bloco-definido-na-planilha-acrobatico",
+     "name": "Acrobático",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Esse com certeza eu ja tinha feito mas como não tinha nome decidi registrar. Classico! Atenção na seg!",
+     "n": 23
+    },
+    {
+     "id": "en-g-sem-bloco-definido-na-planilha-sotao",
+     "name": "Sótão",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Acho que é FA. Boulder espremido no buraco em cima da pedra que atravessa pra chegar no cachorro frances / vitcho. Sai com a mão esquerda alta numa agarra boa e a direita baixa,",
+     "n": 24
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "name": "Na Lata",
+   "block": "Na lata",
+   "rodeio": "V7",
+   "planilha": "V6/7",
+   "final": "V6/7"
+  },
+  {
+   "name": "Pinoquio",
+   "block": "Na lata",
+   "rodeio": "V7",
+   "planilha": "V6/7",
+   "final": "V6/7"
+  },
+  {
+   "name": "Fígaro",
+   "block": "Na lata",
+   "rodeio": "V9",
+   "planilha": "V8",
+   "final": "V8/9"
+  }
+ ],
+ "sourcesInfo": {
+  "rodeio": "Croqui oficial Cocal Rock Rodeio 2026",
+  "planilha": "enforcados_farage.xlsx"
+ }
+}

@@ -141,10 +141,52 @@ function Save-AcessoSite($ev, $r){
     }
     Save-Email $ev.email $ev.nome $assunto $corpo; $enviado = 'salvo no PC'
   }
-  Add-CsvRow (Join-Path $Registros 'acessos-site.csv') @('Data e hora','Nome','E-mail','Cidade/País','Data de nascimento','Situação da anuidade','Plano','Vencimento','Nº AEP','E-mail') @(
-    (Get-Date).ToString('dd/MM/yyyy HH:mm:ss'), $ev.nome, $ev.email, $ev.cidade, $ev.nascimento, $sit, $r.plano, $venc, $r.aep, $enviado)
+  Add-AcessoLinha $ev.nome $ev.email $ev.cidade $ev.nascimento $sit $r.plano $venc $r.aep $enviado 'Cadastro'
+}
+# uma linha em acessos-site.csv (a coluna Forma = Entrar (nº AEP) / Cadastro entrou em 13/12/2026: completa o cabeçalho antigo)
+function Add-AcessoLinha($nome, $email, $cidade, $nasc, $sit, $plano, $venc, $aep, $enviado, $forma){
+  $arq = Join-Path $Registros 'acessos-site.csv'
+  if (Test-Path $arq) {
+    $t = [IO.File]::ReadAllText($arq, [Text.Encoding]::UTF8); $i = $t.IndexOf("`n")
+    if ($i -gt 0 -and $t.Substring(0, $i) -notmatch 'Forma') { [IO.File]::WriteAllText($arq, $t.Substring(0, $i).TrimEnd("`r") + ';"Forma"' + "`r`n" + $t.Substring($i + 1), $utf8bom) }
+  }
+  Add-CsvRow $arq @('Data e hora','Nome','E-mail','Cidade/País','Data de nascimento','Situação da anuidade','Plano','Vencimento','Nº AEP','E-mail','Forma') @(
+    (Get-Date).ToString('dd/MM/yyyy HH:mm:ss'), $nome, $email, $cidade, $nasc, $sit, $plano, $venc, $aep, $enviado, $forma)
+}
+# Entrar com nome + nº AEP (13/12/2026): o número está em associados.csv; o nome precisa ter uma palavra em comum com o da lista
+function Get-Palavras([string]$s){
+  $n = $s.Normalize([Text.NormalizationForm]::FormD) -replace '\p{Mn}', ''
+  @($n.ToLower() -split '[^a-z]+' | Where-Object { $_.Length -ge 3 -and $_ -notmatch '^(das?|dos?|del|von)$' })
+}
+function Test-Entrar($ev){
+  $m = [regex]::Match([string]$ev.aep, '^\s*(?:AEP[-\s]?)?(\d{3,6})\s*$', 'IgnoreCase')
+  if (-not $m.Success) { return @{ status = 'numero-nao-encontrado' } }
+  $n = 'AEP-' + ([int]$m.Groups[1].Value).ToString('0000')
+  # (PowerShell não diferencia maiúsculas: $socio e $res precisam de nomes diferentes)
+  $socio = Get-Associados | Where-Object { $_.n -eq $n } | Select-Object -First 1
+  if (-not $socio -or -not $socio.email) { return @{ status = 'numero-nao-encontrado' } }
+  $lista = Get-Palavras $socio.nome
+  if (-not (Get-Palavras $ev.nome | Where-Object { $lista -contains $_ })) { return @{ status = 'nome-nao-confere' } }
+  $res = Test-Acesso ([pscustomobject]@{ email = $socio.email })
+  $res.email = $socio.email; $res.nome = $socio.nome
+  $res   # Entrar não grava em acessos-site.csv (registro só no Cadastro)
+}
+# Acesso de 30 dias (Pix): no PC o pedido vai para <Registros>\acesso-30-dias.csv e o comprovante para <Registros>\comprovantes.
+# A aprovação e o número de 30 dias são feitos pelo Google Apps Script (online).
+function Save-PedidoPix($ev){
+  $tipos = @{ 'image/jpeg'='.jpg'; 'image/png'='.png'; 'image/webp'='.webp'; 'application/pdf'='.pdf' }
+  if (-not $ev.comprovante -or -not $tipos[[string]$ev.tipo]) { return @{ ok = $false; erro = 'comprovante' } }
+  $id = 'P' + (Get-Date).ToString('yyMMdd-HHmmss')
+  $dir = Join-Path $Registros 'comprovantes'; New-Item -ItemType Directory -Force $dir | Out-Null
+  $arq = Join-Path $dir ($id + $tipos[[string]$ev.tipo])
+  [IO.File]::WriteAllBytes($arq, [Convert]::FromBase64String([string]$ev.comprovante))
+  Add-CsvRow (Join-Path $Registros 'acesso-30-dias.csv') @('ID','Pedido em','Status','Nome','E-mail','Cidade/País','Data de nascimento','Comprovante') @(
+    $id, (Get-Date).ToString('dd/MM/yyyy HH:mm:ss'), 'Pendente', $ev.nome, $ev.email, $ev.cidade, $ev.nascimento, $arq)
+  @{ ok = $true; id = $id }
 }
 . (Join-Path $root 'ferramentas\smtp.ps1')
+# número real de linhas de cada croqui -> dados/contagem.json (usado nos resumos dos picos)
+try { & (Join-Path $root 'ferramentas\contar-linhas.ps1') | Out-Null } catch { Write-Warning "contagem: $_" }
 $l = New-Object System.Net.HttpListener
 $l.Prefixes.Add("http://localhost:$Port/")
 $l.Start()
@@ -168,8 +210,13 @@ try {
       try {
         $rd = New-Object IO.StreamReader($ctx.Request.InputStream, [Text.Encoding]::UTF8)
         $txt = $rd.ReadToEnd(); $rd.Close()
-        $ev = $txt | ConvertFrom-Json; $r = Test-Acesso $ev
-        if (-not $ev.silencioso) { try { Save-AcessoSite $ev $r } catch { Write-Host "Erro ao registrar o acesso: $_" } }
+        $ev = $txt | ConvertFrom-Json
+        if ($ev.acao -eq 'entrar') { $r = Test-Entrar $ev }
+        elseif ($ev.acao -eq 'pix') { $r = Save-PedidoPix $ev }
+        else {
+          $r = Test-Acesso $ev
+          if (-not $ev.silencioso) { try { Save-AcessoSite $ev $r } catch { Write-Host "Erro ao registrar o acesso: $_" } }
+        }
         $out = [Text.Encoding]::UTF8.GetBytes(($r | ConvertTo-Json -Compress))
         $ctx.Response.ContentType = 'application/json; charset=utf-8'; $ctx.Response.OutputStream.Write($out, 0, $out.Length)
       } catch { Write-Host "Erro no acesso: $_"; $ctx.Response.StatusCode = 400 }
@@ -180,7 +227,7 @@ try {
       try {
         $lista = Get-Associados | Where-Object { $_.email } | Sort-Object nome | ForEach-Object {
           $st = (Test-Acesso ([pscustomobject]@{ email = $_.email })).status
-          [ordered]@{ nome = $_.nome; email = $_.email; plano = $_.plano; status = $st } }
+          [ordered]@{ nome = $_.nome; email = $_.email; plano = $_.plano; status = $st; aep = $_.n } }
         $out = [Text.Encoding]::UTF8.GetBytes((ConvertTo-Json @($lista) -Compress))
         $ctx.Response.ContentType = 'application/json; charset=utf-8'; $ctx.Response.OutputStream.Write($out, 0, $out.Length)
       } catch { Write-Host "Erro na lista de teste: $_"; $ctx.Response.StatusCode = 500 }

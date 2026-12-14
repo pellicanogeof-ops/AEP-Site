@@ -15,7 +15,12 @@
 <section class="page-h"><div class="wrap"><div class="crumbs">AEP › Conheça a AEP</div><h1>Conheça a AEP</h1><p class="mute" style="margin:0;max-width:720px">Associação de Escalada do Planalto Central: Goiás e Distrito Federal, desde 2011.</p></div></section>
 <div class="section"><div class="wrap grid two"><div class="prose"><p>A Associa&#231;&#227;o de Escalada do Planalto Central – AEP, constitui-se em sociedade civil de direito privado, sem fins lucrativos ou partid&#225;rios, possuindo tempo de dura&#231;&#227;o indeterminado, com sede administrativa e foro na cidade de Brasilia, Distrito Federal.</p>
 <p>&#201; a autoridade representativa, organizada e referendada pelos escaladores da regi&#227;o de Goi&#225;s e Distrito Federal, elaborada primeiramente pela necessidade de garantir o acesso a um dos picos de escalada esportiva mais popular da regi&#227;o: Belchior.</p>
-<p>Fundada em 22 de novembro 2011 a associa&#231;&#227;o hoje &#233; respons&#225;vel pela representa&#231;&#227;o de tudo que diz respeito &#224; escalada nos estados de Goi&#225;s e Distrito Federal, assim como o cumprimento de todas as normas estipuladas no estatuto que rege esta associa&#231;&#227;o.</p></div><div class="card"><h3>Em números</h3><div class="grid" style="grid-template-columns:1fr 1fr;row-gap:18px"><div><div class="stat">2011</div><div class="stat-l">fundação</div></div><div><div class="stat" id="nPicos">–</div><div class="stat-l">picos</div></div><div><div class="stat" id="nAtivos" style="color:#1e7b34">–</div><div class="stat-l">associados ativos</div></div><div><div class="stat" id="nInativos" style="color:#6b736e">–</div><div class="stat-l">associados inativos</div></div></div><p class="small mute" style="margin-top:16px" id="nData">Totais da lista de associados da AEP.</p><div class="row"><a class="btn" href="../associado/index.html">Quero me associar</a></div><p class="small" style="margin-top:14px"><a href="estatuto.html">Ler o Estatuto</a> · <a href="codigo-de-etica.html">Código de Ética</a></p></div></div></div>
+<p>Fundada em 22 de novembro 2011 a associa&#231;&#227;o hoje &#233; respons&#225;vel pela representa&#231;&#227;o de tudo que diz respeito &#224; escalada nos estados de Goi&#225;s e Distrito Federal, assim como o cumprimento de todas as normas estipuladas no estatuto que rege esta associa&#231;&#227;o.</p></div><div class="card numeros"><div class="nm-h"><div class="kicker">AEP</div><h3>Em números</h3></div><div class="nm-b">
+<div class="nm-grid"><div class="nm-t"><b>2011</b><span>Fundação · 22/11</span></div><div class="nm-t"><b id="nPicos">–</b><span>Picos</span></div></div>
+<div class="nm-a"><div class="nm-r"><div class="on"><b id="nAtivos">–</b><span>Associados ativos</span></div><div class="off"><b id="nInativos">–</b><span>Associados inativos</span></div></div><div class="nm-bar"><i id="nBar"></i></div><small id="nTotal">&nbsp;</small></div>
+<p class="nm-d" id="nData">Totais da lista de associados da AEP.</p>
+<a class="btn" href="../associado/index.html">Quero me associar</a>
+<p class="nm-l"><a href="estatuto.html">Ler o Estatuto</a> · <a href="codigo-de-etica.html">Código de Ética</a></p></div></div></div></div>
 <div class="section" id="gestao"><div class="wrap">
 <h2 style="text-align:center;margin:0">Conheça a Gestão 2025/2026</h2>
 <p class="mute" style="text-align:center;max-width:620px;margin:8px auto 28px">Equipe 100% voluntária, dedicada a organizar eventos, preservar áreas de escalada e promover boas práticas do esporte no Planalto Central.</p>
@@ -33,9 +38,10 @@
 <script src="../assets/js/site.js"></script>
 <script>
 (async()=>{const D=window.AEP_DATA||{}; const p=document.getElementById('nPicos'); if(p) p.textContent=(D.regioes||[]).reduce((n,r)=>n+r.areas.length,0)||'–';
- try{const r=await fetch('../dados/associados-resumo.json?v='+Date.now()); if(!r.ok) return; const s=await r.json();
-  document.getElementById('nAtivos').textContent=s.ativos; document.getElementById('nInativos').textContent=s.inativos;
-  if(s.atualizado){const [y,m,d]=s.atualizado.split('-'); document.getElementById('nData').textContent='Totais da lista de associados, atualizada em '+d+'/'+m+'/'+y+'.'}}catch(e){}})();
+ const s=await AEP_UTIL.resumo(); if(!s) return; const $=id=>document.getElementById(id), tot=(+s.ativos||0)+(+s.inativos||0);
+ $('nAtivos').textContent=s.ativos; $('nInativos').textContent=s.inativos;
+ if(tot){const pc=Math.round(100*s.ativos/tot); $('nTotal').textContent=tot+' associados no total · '+pc+'% em dia'; requestAnimationFrame(()=>$('nBar').style.width=pc+'%')}
+ if(s.atualizado){const [y,m,d]=s.atualizado.split('-'); $('nData').textContent='Lista de associados atualizada em '+d+'/'+m+'/'+y+'.'}})();
 </script>
 </body>
 </html>

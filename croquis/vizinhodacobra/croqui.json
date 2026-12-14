@@ -1,0 +1,1672 @@
+{
+ "schema": 1,
+ "area": {
+  "id": "cocalcinhas",
+  "name": "Cocalcinhas"
+ },
+ "sector": {
+  "id": "vizinhodacobra",
+  "name": "Vizinho da Cobra",
+  "gps": [
+   -15.803672,
+   -48.872342
+  ]
+ },
+ "blocks": [
+  {
+   "id": "vz-faquir",
+   "key": "faquir",
+   "number": 1,
+   "name": "Faquir",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/rr-p32-279.jpg",
+     "w": 769,
+     "h": 577,
+     "vb": [
+      0,
+      0,
+      769,
+      577
+     ],
+     "sourcePage": 32,
+     "note": ""
+    },
+    {
+     "image": "img/rr-p32-280.jpg",
+     "w": 769,
+     "h": 577,
+     "vb": [
+      0,
+      0,
+      769,
+      577
+     ],
+     "sourcePage": 32,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "vz-faquir-fuzil-ar15",
+     "name": "Fuzil AR15",
+     "grade": "V9/10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M62.9 346 C62.9 346 69.7 339.1 74.5 335.1 C81.4 329.2 91.8 322.6 101 314.7 C112 305.2 123.7 290.7 135.5 281.6 C146 273.5 158.4 266.1 167.7 261.8 C174.3 258.8 180 257.4 185.3 256.1 C189.6 255 192.2 254.5 196.9 254.2 C204.2 253.6 216.3 253.4 224.8 254.5 C232.3 255.5 238.3 257.3 245.5 259.9 C253.8 262.8 262 266.8 271.8 271.8 C284.6 278.3 304 291.2 315.1 296.6 C321.8 299.8 325.6 301.2 331.7 303.2 C338.8 305.6 346.9 306.6 355.4 309.3 C365.5 312.6 379.6 320 388.1 322.3 C393.2 323.6 396.5 323.8 400.8 324.2 C405.3 324.5 409.6 324.9 414.7 324.1 C421.2 323.1 429.7 320.5 436.5 317.2 C443.2 313.9 449.6 308.8 455.2 304.5 C460.2 300.7 464 298.2 468.7 292.8 C475.9 284.7 486 270.6 492 258.6 C497.8 247 501.3 234 504.6 222.1 C507.6 211.3 510.4 198.1 511.3 190.4 C511.8 186.1 511 184.4 511.7 180.2 C512.9 173 516.6 162.2 520.6 151.8 C525.7 138.3 541 106.7 541 106.7",
+       "fill": "",
+       "start": [
+        63,
+        346
+       ]
+      },
+      {
+       "face": 1,
+       "d": "M67.5 310.7 C67.5 310.7 72.2 301.2 75.2 297.1 C78.1 293.2 81.6 288.6 85.2 286.7 C88.1 285.2 90.4 285 94.2 285 C100.7 285 113.8 289.8 120.7 289.9 C125 290 128 289.3 131.3 288.3 C134.6 287.4 137.7 286.1 140.6 284.5 C143.5 282.9 146 281.4 148.6 278.7 C152.4 274.8 156.9 267.8 159.5 262.2 C161.8 257 163.1 251.5 164 246.4 C164.7 241.8 164.8 239.1 164.5 233.1 C163.9 219.7 156.9 185.6 156.2 169.3 C155.8 159.2 155.7 151.8 157.3 144.6 C158.7 138.5 160.7 133.6 164 128.6 C167.6 122.9 174.2 118.1 178.8 112.7 C183.1 107.6 188.3 102 190.6 97.1 C192.3 93.5 193.2 90.3 193.1 86.9 C193 83.5 190.1 76.9 190.1 76.9",
+       "fill": "",
+       "start": [
+        68,
+        311
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V10"
+      },
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Extensão do AK47 vindo da aresta esquerda",
+     "n": 1,
+     "variant": true
+    },
+    {
+     "id": "vz-faquir-ak-47",
+     "name": "AK-47",
+     "grade": "V8/9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M423.5 330.9 C423.5 330.9 434.4 317.1 441.4 310.6 C449.5 303.1 461.7 297.2 469.9 289 C477.8 281.2 484.2 273.6 489.9 262.8 C497.2 249 503.6 225.9 507.2 211.4 C509.7 201.2 509.6 193.4 511.4 184.9 C513.1 176.7 514.4 170.5 517.7 161.1 C522.8 146.6 541.3 107 541.3 107",
+       "fill": "",
+       "start": [
+        423,
+        331
+       ]
+      },
+      {
+       "face": 1,
+       "d": "M150 290.8 C150 290.8 158.1 266 160.4 254.5 C162.5 244.3 164 234.7 164 225.2 C163.9 216.2 161.3 209.2 160.4 199.1 C159.1 185.1 156.8 161.2 158.1 149.1 C158.9 142 159.7 137.8 162.5 132.6 C165.7 126.6 173 121.4 177.3 115.9 C181.1 111 184.6 106.3 187.1 101.3 C189.4 96.6 191.3 91.4 191.8 87.1 C192.2 83.5 190.7 77.1 190.7 77.1",
+       "fill": "",
+       "start": [
+        150,
+        291
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "2",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V9"
+      },
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Saindo em pé das invertidas abertas a esquerda do bloco e indo reto/direita",
+     "n": 2
+    },
+    {
+     "id": "vz-faquir-deixa-isso-pra-la",
+     "name": "Deixa isso pra la",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "osso,irado,tecnico e classico.",
+     "n": 3,
+     "video": "https://youtu.be/fuQF4o-QbKw?si=Q2y250LoKFJe28bO&t=1"
+    },
+    {
+     "id": "vz-faquir-deixa-isso-pra-la-sds",
+     "name": "Deixa isso pra lá SDS",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Na pedra do AK47, contornando pela esquerda.",
+     "n": 4
+    },
+    {
+     "id": "vz-faquir-desabunde-se",
+     "name": "Desabunde-se",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Fendinha do lado direito do \"deixa isso para la\". SDS",
+     "n": 5
+    },
+    {
+     "id": "vz-faquir-estapeia",
+     "name": "Estapeia",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Aresta esquerda da pedra, saindo baixo",
+     "n": 6
+    },
+    {
+     "id": "vz-faquir-it-s-a-peia",
+     "name": "It's a peia",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "saindo das invertidas, faz um lance de direita e vai pra aresta.",
+     "n": 7
+    },
+    {
+     "id": "vz-faquir-ak-47-sds",
+     "name": "AK-47 SDS",
+     "grade": "V10/11",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10/11"
+      }
+     ],
+     "desc": "Sai de duas invertidas perfeitas sentado na laca.",
+     "n": 8
+    },
+    {
+     "id": "vz-faquir-vespa-radioativa",
+     "name": "Vespa Radioativa",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Começa como o AK 47 sds e finaliza no It's a peia",
+     "n": 9
+    },
+    {
+     "id": "vz-faquir-in-natura",
+     "name": "In Natura",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Sai bem alto, m.d. super alta mini reglete, m.e. um pouco mais baixa mini reglete",
+     "n": 10
+    },
+    {
+     "id": "vz-faquir-e-na-tora",
+     "name": "E na tora",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Adiciona 1 mov no In Natura, descendo a m.d. pra um regletinho na altura do peito",
+     "n": 11
+    },
+    {
+     "id": "vz-faquir-sadhu",
+     "name": "Sadhu",
+     "grade": "V12",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V12"
+      }
+     ],
+     "desc": "Saindo do Faquir e terminando no In Natura.",
+     "n": 12,
+     "variant": true
+    },
+    {
+     "id": "vz-faquir-lacas-guinsu",
+     "name": "Lacas Guinsu",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sai em pé de 2 regletes invertidos e sobe reto.",
+     "n": 13
+    },
+    {
+     "id": "vz-faquir-faquir",
+     "name": "Faquir",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Faquir saindo mais baixo, saindo como o Solas",
+     "n": 14
+    },
+    {
+     "id": "vz-faquir-oni-giri-sds",
+     "name": "Oni Giri SDS",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "saindo de m.d. agarrinha muito ruim m.e. orelha mais baixa, saindo com a bunda no chão e pés pra baixo. e o Faquir pela frente.",
+     "n": 15,
+     "variant": true
+    },
+    {
+     "id": "vz-faquir-solas-sao-voces",
+     "name": "Solas são vocês",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "saindo mais a direita da face m.e. reglete lateral pequeno, m.d. reglete horizontal baixo.",
+     "n": 16
+    },
+    {
+     "id": "vz-faquir-corte-rapido",
+     "name": "Corte Rápido",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Lado direito do bloco, m.e. no reglete cortante e m;d. no reglete batente mais pra baixo",
+     "n": 17
+    },
+    {
+     "id": "vz-faquir-nao-e-dado-nao",
+     "name": "Não é dado não",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "esquina da pedra do lacas guinsu,a direita. Tetinho. SDS",
+     "n": 18
+    },
+    {
+     "id": "vz-faquir-ta-dominado",
+     "name": "Tá dominado",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "na pedra do lacas guinsu.",
+     "n": 19
+    },
+    {
+     "id": "vz-faquir-ta-dominado-pelo-meio",
+     "name": "Tá Dominado pelo meio",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "??",
+     "n": 20
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "vz-g-sotogari",
+   "name": "Sotogari",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "vz-g-sotogari-entala-ai",
+     "name": "Entala ai",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "na pedra a esquerda do sotogari, sds do garrão e regret's pra cima",
+     "n": 1
+    },
+    {
+     "id": "vz-g-sotogari-espera-ai",
+     "name": "Espera aí",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "sai com com a mão esquerda e direita já meio alta, calcanhar esquerdo travado tunmm, move de esquerda pra agarra de cima e vira pelo sotogari",
+     "n": 2
+    },
+    {
+     "id": "vz-g-sotogari-pede-pra-sair",
+     "name": "Pede pra sair",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Esquerda do sotogari / extensão do espera aí.",
+     "n": 3
+    },
+    {
+     "id": "vz-g-sotogari-escambalando",
+     "name": "Escambalando",
+     "grade": "V2/3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2/3"
+      }
+     ],
+     "desc": "sotogari saindo de cima, dos agarrões da borda",
+     "n": 4
+    },
+    {
+     "id": "vz-g-sotogari-sotogari",
+     "name": "Sotogari",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Sai sentado de agarrões e voa pra borda.",
+     "n": 5
+    },
+    {
+     "id": "vz-g-sotogari-di-giorgio",
+     "name": "Di Giorgio",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Bloco branco na trilha p o sotogari. Boulder do meio , invertida e topo.",
+     "n": 6
+    },
+    {
+     "id": "vz-g-sotogari-importado",
+     "name": "Importado",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Bolder da esquerda. Mão direita na aresta e esquerda na invertida.",
+     "n": 7
+    }
+   ]
+  },
+  {
+   "id": "vz-g-xeque-mate",
+   "name": "Xeque mate",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "vz-g-xeque-mate-aresta-na-floresta",
+     "name": "Aresta na floresta",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Aresta esquerda do bloco xeque-mate, m.e. bolso-buraco e m.d. pé do xeque mate",
+     "n": 1
+    },
+    {
+     "id": "vz-g-xeque-mate-xeque-mate",
+     "name": "Xeque Mate",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Sai em pé, m.e. reglete diagonal m.d. regletinho de ombro, indo pra esquerda",
+     "n": 2
+    },
+    {
+     "id": "vz-g-xeque-mate-xeque-pastor",
+     "name": "Xeque Pastor",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Xeque Mate saindo sentado, m.e.",
+     "n": 3
+    },
+    {
+     "id": "vz-g-xeque-mate-xeque-sem-fundo",
+     "name": "Xeque sem fundo",
+     "grade": "V10/11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10/11"
+      }
+     ],
+     "desc": "Xeque mate saindo com as duas mãos baixas (adicionando um muv ao xeque pastor).",
+     "n": 4,
+     "variant": true
+    },
+    {
+     "id": "vz-g-xeque-mate-ecos-da-madrugada",
+     "name": "Ecos da Madrugada",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Mesma saída do Xeque, reglete diagonal e ombro, indo tudo pra direita",
+     "n": 5
+    },
+    {
+     "id": "vz-g-xeque-mate-ecos-da-madrugada-sds",
+     "name": "Ecos da Madrugada sds",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Mesma saída do Xeque sds",
+     "n": 6
+    },
+    {
+     "id": "vz-g-xeque-mate-toque-de-recolher",
+     "name": "Toque de recolher",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Ecos da madrugada saindo com as duas mãos mais baixas (adicionando um muv ao Ecos sds).",
+     "n": 7,
+     "variant": true
+    },
+    {
+     "id": "vz-g-xeque-mate-tome",
+     "name": "Tome",
+     "grade": "V6/7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6/7"
+      }
+     ],
+     "desc": "Saindo m.d. rampa sebo e m.e. mini reglete de lado",
+     "n": 8
+    },
+    {
+     "id": "vz-g-xeque-mate-surpresa",
+     "name": "Surpresa",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Sai sentado, m.d. na aresta da direita, m.e. reglete perto do joelho",
+     "n": 9
+    },
+    {
+     "id": "vz-g-xeque-mate-vizinho-da-cobra",
+     "name": "Vizinho da Cobra",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Aresta direita do ecos. m.e. reglete saída do ecos, m.d. regletão da aresta quase no chão.",
+     "n": 10
+    },
+    {
+     "id": "vz-g-xeque-mate-pao-com-mel",
+     "name": "Pâo com mel",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai sentado de baixo do negativo em um reglete/batente comprido. De frente para o xeque mate.",
+     "n": 11
+    },
+    {
+     "id": "vz-g-xeque-mate-to-na-fila",
+     "name": "To na fila",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "???",
+     "n": 12
+    },
+    {
+     "id": "vz-g-xeque-mate-fura-fila",
+     "name": "Fura Fila",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sai do Pão de mel/Tô na fila, toca pra direita com um tapão longo na borda.",
+     "n": 13
+    },
+    {
+     "id": "vz-g-xeque-mate-gnarls-barkley",
+     "name": "Gnarls Barkley",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Aresta a esquerda do VIP.",
+     "n": 14,
+     "video": "https://youtu.be/iocPRc7NIaE?si=wledgSAqtmX3JbUX&t=487"
+    },
+    {
+     "id": "vz-g-xeque-mate-in-the-vip",
+     "name": "In The VIP",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "a direita do Gnarls Barkley, começa em pé / Pés lixo e um dinâmico num reglete de lado extremamente indisposto",
+     "n": 15
+    },
+    {
+     "id": "vz-g-xeque-mate-vip-sds",
+     "name": "VIP sds",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "sds do In The Vip começando no Gnarls Barkley...",
+     "n": 16
+    },
+    {
+     "id": "vz-g-xeque-mate-in-the-pinca",
+     "name": "In the Pinça",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "???",
+     "n": 17
+    },
+    {
+     "id": "vz-g-xeque-mate-casulo",
+     "name": "Casulo",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Perto do 'Gnarls Barkley'. / c controce e vai",
+     "n": 18
+    }
+   ]
+  },
+  {
+   "id": "vz-g-sem-bloco-definido-na-planilha",
+   "name": "Sem bloco definido na planilha",
+   "desc": "Na planilha, \"???\". Ainda sem foto.",
+   "problems": [
+    {
+     "id": "vz-g-sem-bloco-definido-na-planilha-jesus-chorou",
+     "name": "Jesus Chorou",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Provavelmente bloco novo com alguns boulders de v1 a v6/7, por enquanto. No vale onde tem o boulder xeque-mate, continua bastante pra frente, até chegar em uma pedra alaranjada, levemente negativa.",
+     "n": 1
+    },
+    {
+     "id": "vz-g-sem-bloco-definido-na-planilha-banana-boat",
+     "name": "Banana Boat",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "Provavel bloco novo,",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "id": "vz-g-sem-bloco-definido-na-planilha-2",
+   "name": "Sem bloco definido na planilha",
+   "desc": "Na planilha, \"???\". Ainda sem foto.",
+   "problems": [
+    {
+     "id": "vz-g-sem-bloco-definido-na-planilha-2-deixa-isso-por-cima",
+     "name": "Deixa isso por cima",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "???",
+     "n": 1
+    },
+    {
+     "id": "vz-g-sem-bloco-definido-na-planilha-2-escala-fontaines",
+     "name": "Escala fontaines",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Incrível, só abaulados !!! / Abauladera irada, domínio quase FOCA LOKA.",
+     "n": 2,
+     "video": "https://youtu.be/iocPRc7NIaE?si=ex4O5Mh8v5n1eC2P&t=147"
+    },
+    {
+     "id": "vz-g-sem-bloco-definido-na-planilha-2-pressao-inrustida-pelo-meio",
+     "name": "Pressão Inrustida pelo meio",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "",
+     "n": 3,
+     "video": "https://youtu.be/iocPRc7NIaE?si=VnL8yQ-XhqKe3_v1&t=258"
+    },
+    {
+     "id": "vz-g-sem-bloco-definido-na-planilha-2-trafego-vespeiro",
+     "name": "Tráfego Vespeiro",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "Boulder no bloco a direita antes do bloco vizinho da cobra. / Começa lá embaixo na esquerda com o reglete e o calcanhar, o mais baixo que der. Depois do primeiro agarrão já vai pra a direita através dos regletes pra o Orelha de Carneiro",
+     "n": 4
+    },
+    {
+     "id": "vz-g-sem-bloco-definido-na-planilha-2-pataca-ruim",
+     "name": "pataca ruim",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "no caminho do xeque mate atras do negativão",
+     "n": 5
+    },
+    {
+     "id": "vz-g-sem-bloco-definido-na-planilha-2-cinfel",
+     "name": "Cinfel",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 6
+    },
+    {
+     "id": "vz-g-sem-bloco-definido-na-planilha-2-senti-firmeza-demacol",
+     "name": "Senti firmeza Demacol",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "domínio de fontaine",
+     "n": 7
+    },
+    {
+     "id": "vz-g-sem-bloco-definido-na-planilha-2-give-and-take",
+     "name": "Give and take",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "regretin, 1 mov, ranca taio! / o beta do pé alto facilitou muito!",
+     "n": 8
+    },
+    {
+     "id": "vz-g-sem-bloco-definido-na-planilha-2-mata-leao",
+     "name": "Mata Leão",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "dominio irado.. / fiz o domínio diferente .... nada de mata leão !!! o lance é alavaaaaaaanca !!!",
+     "n": 9
+    },
+    {
+     "id": "vz-g-sem-bloco-definido-na-planilha-2-role",
+     "name": "rolê",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "sai do mata leão e domina pela esquerda",
+     "n": 10
+    },
+    {
+     "id": "vz-g-sem-bloco-definido-na-planilha-2-hurricane",
+     "name": "Hurricane",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "sds, saída em um tetinho muito maneiro,como sempre as intermediarias me ajudam.",
+     "n": 11
+    },
+    {
+     "id": "vz-g-sem-bloco-definido-na-planilha-2-v2-do-xeque-mate",
+     "name": "V2 do Xeque-Mate",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "teto baixo na frente do xeque-mate",
+     "n": 12
+    },
+    {
+     "id": "vz-g-sem-bloco-definido-na-planilha-2-teiu",
+     "name": "Teiu",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "nas alturas",
+     "n": 13
+    },
+    {
+     "id": "vz-g-sem-bloco-definido-na-planilha-2-aresta-do-vizinho",
+     "name": "Aresta do Vizinho",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 14
+    },
+    {
+     "id": "vz-g-sem-bloco-definido-na-planilha-2-a-garra-de-tamandua",
+     "name": "A Garra de Tamanduá",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "",
+     "n": 15
+    },
+    {
+     "id": "vz-g-sem-bloco-definido-na-planilha-2-calcanhar-de-aquiles",
+     "name": "Calcanhar de Aquiles",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "tapão na pinça muito doido !!!",
+     "n": 16
+    },
+    {
+     "id": "vz-g-sem-bloco-definido-na-planilha-2-pede-pra-entrar",
+     "name": "pede pra entrar",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "pede pra sair dominando nas pataca mor da eskerda!",
+     "n": 17
+    },
+    {
+     "id": "vz-g-sem-bloco-definido-na-planilha-2-toli-toli-tola",
+     "name": "Toli Toli Tola",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Travessia de abaolados",
+     "n": 18
+    },
+    {
+     "id": "vz-g-sem-bloco-definido-na-planilha-2-bode-velho",
+     "name": "Bode velho",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "do lado transformers",
+     "n": 19
+    },
+    {
+     "id": "vz-g-sem-bloco-definido-na-planilha-2-negatividade-suprema",
+     "name": "Negatividade Suprema",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "ta maluco...a bagaça é pra baixo...valeu stives",
+     "n": 20
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "name": "Fuzil AR15",
+   "block": "Faquir",
+   "rodeio": "V10",
+   "planilha": "V9",
+   "final": "V9/10"
+  },
+  {
+   "name": "AK-47",
+   "block": "Faquir",
+   "rodeio": "V9",
+   "planilha": "V8",
+   "final": "V8/9"
+  }
+ ],
+ "sourcesInfo": {
+  "rodeio": "Croqui oficial Cocal Rock Rodeio 2026",
+  "planilha": "Vizinho da Cobra_farage.xlsx"
+ }
+}

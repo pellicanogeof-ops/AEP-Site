@@ -1,0 +1,1651 @@
+{
+ "schema": 1,
+ "area": {
+  "id": "cocalcinhas",
+  "name": "Cocalcinhas"
+ },
+ "sector": {
+  "id": "valeencantado",
+  "name": "Vale Encantado",
+  "gps": [
+   -15.803472,
+   -48.856224
+  ]
+ },
+ "blocks": [
+  {
+   "id": "ve-nebulosa",
+   "key": "nebulosa",
+   "number": 1,
+   "name": "Nebulosa",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/rr-p64-356.jpg",
+     "w": 775,
+     "h": 1033,
+     "vb": [
+      0,
+      0,
+      775,
+      1033
+     ],
+     "sourcePage": 64,
+     "note": ""
+    },
+    {
+     "image": "img/rr-p65-358.jpg",
+     "w": 1118,
+     "h": 1491,
+     "vb": [
+      0,
+      0,
+      1118,
+      1491
+     ],
+     "sourcePage": 65,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "ve-nebulosa-supernova",
+     "name": "Supernova",
+     "grade": "V11",
+     "line": null,
+     "face": 1,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 1,
+       "d": "M272.1 852.6 C272.1 852.6 267.5 801.3 263 783.5 C260 771.8 257.1 763.4 252 755.3 C247.2 747.8 242 742.5 233.6 736.1 C220.5 726.2 193.7 717.8 177.8 706.4 C163.7 696.4 151.6 685.9 141.7 672.9 C131.5 659.7 124.5 645 117.8 627.6 C109.6 606 103.1 577.6 98.9 552.3 C94.8 527.1 94.3 505.7 93 476.1 C91.2 434.8 86.1 355.6 91.3 327.9 C93.5 316.5 96.6 312.2 100.7 304.8 C105 297 108.9 290.9 116.8 282.5 C130.7 267.9 182.2 230.1 182.2 230.1",
+       "fill": "",
+       "start": [
+        272,
+        853
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V11"
+      },
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Sai em pé com braços esticados, m.e. na rampa e m.d. na pinça. e sobe reto/esquerda. Verdadeiro teste de regletagem!",
+     "n": 1,
+     "video": "https://www.youtube.com/watch?v=ccb4qLQ-19s"
+    },
+    {
+     "id": "ve-nebulosa-supernova-downloaded",
+     "name": "Supernova downloaded",
+     "grade": "V12",
+     "line": null,
+     "face": 1,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 1,
+       "d": "M459.2 1034.2 C459.2 1034.2 446.6 944.6 438.8 917.3 C434.4 901.8 430.4 893.2 424.6 882.1 C418.9 871 411.7 858.8 404.3 850.6 C398.2 844 391.2 838.9 384.8 835.3 C379.6 832.3 376.7 830.5 369.4 829.1 C353.8 826.3 309.8 832.8 293.6 829.9 C285.5 828.4 280.8 826.5 276 823.2 C271.7 820.2 269.1 817.4 265.5 811.6 C258.5 800 249.6 765.1 244.2 753.7 C241.7 748.6 240.7 746.4 237.9 743.1 C234.7 739.3 231.5 736.7 225.3 732.4 C211.2 722.6 168.5 705.1 152.2 690.9 C141.5 681.7 136 671.9 130.5 662.7 C125.8 655.1 123.5 650.4 120 640.4 C113.4 622 104.3 583.2 99.3 559.1 C95.4 540.2 92.1 526.6 91.1 508 C89.9 486 94.8 459.8 94.7 435.7 C94.6 411.6 90.6 383.7 90.8 363.4 C90.9 348.5 91.4 336.1 93.6 324.7 C95.3 315.5 97.8 307 101.3 300 C104.3 294 106.4 290.9 112.2 284.8 C124.8 271.7 180.6 231.1 180.6 231.1",
+       "fill": "",
+       "start": [
+        459,
+        1034
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "2",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V12"
+      },
+      {
+       "src": "planilha",
+       "g": "V12"
+      }
+     ],
+     "desc": "Saída sentada do supernova, m.e. reglete horizontal bom e m.d. reglete vertical a direita da aresta",
+     "n": 2
+    },
+    {
+     "id": "ve-nebulosa-nebulosa",
+     "name": "Nebulosa",
+     "grade": "V6",
+     "line": null,
+     "face": 1,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 1,
+       "d": "M272.6 852.3 C272.6 852.3 265.6 823.4 263.8 806.6 C261.7 786.2 260.4 759.4 262.3 738.3 C264 719.8 268.4 703.9 272.9 686.6 C277.6 668.7 285.4 650.4 290.2 632.9 C294.7 616.7 297.3 597.9 301.3 585.4 C304 576.8 308 572.9 309.8 564.2 C312.4 551.7 312.8 533.4 310.8 516.5 C308.5 496.5 301.4 474.2 294.4 452.4 C286.7 428.6 273.9 398.3 265.5 379.3 C260 366.8 257.7 361.9 250.5 348.6 C236.3 322.2 181.8 233.2 181.8 233.2",
+       "fill": "",
+       "start": [
+        273,
+        852
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "3",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V6"
+      },
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Saída em pé com braços abertos, m.e. na rampa e m.d. na pinça e indo pra direita.",
+     "n": 3,
+     "video": "https://www.youtube.com/shorts/Ru9DJeCFR3E"
+    },
+    {
+     "id": "ve-nebulosa-down-nebulosa",
+     "name": "Down Nebulosa",
+     "grade": "V9",
+     "line": null,
+     "face": 1,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 1,
+       "d": "M458.7 1038.3 C458.7 1038.3 457.6 1010.9 454.7 993.3 C450.5 967.7 438.9 920.9 432 900.1 C428.4 889.2 426.2 884 421.6 876 C416.3 866.8 408.3 856.1 401.1 848.7 C395.1 842.4 388.7 836.4 382.5 833.3 C377.5 830.9 374.3 830.3 367.7 829.7 C355.1 828.7 326.6 835.1 311.9 834.1 C302.2 833.4 295.3 832.5 288 828.8 C280.2 825 272.5 818.1 267 810.7 C261.2 802.7 257 790.7 254.6 782.2 C252.7 775.7 251.9 771.8 251.9 764.6 C251.9 753.1 255.8 732.7 258.6 719.7 C260.8 709.5 263.1 701.7 266.4 692.7 C269.9 683.2 274.8 676.4 279.3 664.1 C286.8 643.4 298.8 600.5 303.3 578.4 C306.1 564.7 307.2 556.8 307.6 544.7 C308 530.6 307.9 517.1 304.8 498.7 C299.7 469.7 289.6 427.3 272.9 388.4 C251.9 339.4 181 231.4 181 231.4",
+       "fill": "",
+       "start": [
+        459,
+        1038
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "4",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V9"
+      },
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Saída sentada do nebulosa, m.e. reglete horizontal bom e m.d. reglete vertical a direita da aresta",
+     "n": 4,
+     "video": "https://www.youtube.com/watch?v=9wZLVi75F4g"
+    },
+    {
+     "id": "ve-nebulosa-ah-esse-boulder",
+     "name": "Ah esse boulder",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M347.9 678.4 C347.9 678.4 349.3 669.7 349.6 664.3 C350 657.1 348.6 648.1 349.3 638.9 C350.2 627.8 354.4 613.8 355.6 602.4 C356.6 592.7 357.7 586.2 356.4 575 C354.2 556.1 340.6 520.3 336.4 500.4 C333.7 487.3 332.3 478.5 331.3 467.5 C330.4 456.7 330 444.4 330.6 434.9 C331.1 427.5 331.9 421.9 333.6 415.3 C335.3 408.2 337 400.8 341.2 393.8 C346.5 385.1 356.8 374.8 364.7 368.3 C371.2 362.9 376.9 359.5 384.3 356.1 C392.7 352.2 404.9 351.1 412.9 347 C419.6 343.6 423.5 340.7 429.7 334.5 C440.4 323.5 461.5 292.2 466.9 282.3 C468.9 278.8 469.7 276.8 470 274.6 C470.3 272.9 470.4 272.3 469.8 270.1 C467.6 261.9 451.9 230.7 442.4 214.9 C434.5 201.8 425.8 188.8 417.9 181 C412.5 175.7 409.3 173.7 402 169.8 C388.7 162.8 352.8 153.5 342 147.2 C337.5 144.6 336.5 143.4 333.3 140 C328.2 134.5 316.1 115.6 316.1 115.6",
+       "fill": "",
+       "start": [
+        348,
+        678
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "5",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V5"
+      },
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sai em pé de braços abertos, m.e. reglete batente e m.d. pinça na aresta",
+     "n": 5,
+     "video": "https://www.youtube.com/watch?v=vkmrhGlDaQY"
+    },
+    {
+     "id": "ve-nebulosa-espacial",
+     "name": "Espacial",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai em pé de braços abertos, m.e. regelte alto e m.d. reglete de lado",
+     "n": 6,
+     "video": "https://www.youtube.com/watch?v=x9pgv914lls"
+    },
+    {
+     "id": "ve-nebulosa-espacial-sds",
+     "name": "Espacial sds",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Adiciona um mov no Espacial, m.e. reglete invertido na altura do peito, m.d. reglete de lado mais alto.",
+     "n": 7
+    },
+    {
+     "id": "ve-nebulosa-guerreiro-espiritual-de-pe",
+     "name": "Guerreiro espiritual de pé",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Sai com m.e. no reglete invertido e m.d. na pinça alta.",
+     "n": 8,
+     "video": "https://www.youtube.com/shorts/XYh-_uCA7Ho"
+    },
+    {
+     "id": "ve-nebulosa-guerreiro-espiritual",
+     "name": "Guerreiro Espiritual",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Sai sentado da agarrona vertical, subindo pela esquerda da canelta",
+     "n": 9,
+     "video": "https://youtu.be/TfpQSg--OmU?si=VXqcA49VzqUP_UUz&t=90"
+    },
+    {
+     "id": "ve-nebulosa-ladrao-de-toca-fitas",
+     "name": "Ladrão de toca fitas",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Saída na lacona do Guerreiro Espiritual e vai para direita.",
+     "n": 10
+    },
+    {
+     "id": "ve-nebulosa-ladrao-de-dvd",
+     "name": "Ladrão de dvd",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Sai sentado com m.d. em um regletão inclinado e m.e. numa pontinha na mesma altura.",
+     "n": 11,
+     "video": "https://www.youtube.com/shorts/g4fGE9idicE"
+    },
+    {
+     "id": "ve-nebulosa-esperanca",
+     "name": "Esperança",
+     "grade": "V12/13",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V12/13"
+      }
+     ],
+     "desc": "Variante do Supernova down, saindo de um reglete inclinado e uma pinça embiaxo dele, permanecendo pela esquerda e evitando fazer os mesmos movs do Sup. Down",
+     "n": 12,
+     "variant": true
+    },
+    {
+     "id": "ve-nebulosa-lunar",
+     "name": "Lunar",
+     "grade": "V9/10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9/10"
+      }
+     ],
+     "desc": "Variante do Down Nebulosa, saindo mais a esquerda. Sai sentado com m.e. pinça alta e m.d. reglete inclinado.",
+     "n": 13,
+     "video": "https://www.youtube.com/watch?v=d4HrvmPjTS0",
+     "variant": true
+    },
+    {
+     "id": "ve-nebulosa-lunar-sds",
+     "name": "Lunar sds",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Adiciona 1 movimento no Lunar, saindo com as duas mãos na agarra da direita.",
+     "n": 14,
+     "variant": true
+    },
+    {
+     "id": "ve-nebulosa-all-in",
+     "name": "All in",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Saída em pé com a pínça do nebulosa e o regletão ao lado.",
+     "n": 15,
+     "video": "https://www.youtube.com/shorts/n5lp1X5ovwE"
+    },
+    {
+     "id": "ve-nebulosa-down-in",
+     "name": "Down in",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Saída sentada do down in, igual o Down Nebulosa,m.e. reglete horizontal bom e m.d. reglete vertical a direita da aresta.",
+     "n": 16
+    },
+    {
+     "id": "ve-nebulosa-addon",
+     "name": "Addon",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Outra saída sentada do All in, saindo de um reglete inclinado e uma pinça embiaxo dele",
+     "n": 17,
+     "video": "https://www.youtube.com/watch?v=tc9ZWGwj1po",
+     "variant": true
+    },
+    {
+     "id": "ve-nebulosa-marcus-garvey",
+     "name": "Marcus Garvey",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai baixo na fenda e sobe por ela até o positivo e dali vai reto",
+     "n": 18
+    },
+    {
+     "id": "ve-nebulosa-ah-esse-boulder-sds",
+     "name": "Ah esse boulder sds",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sai com a m.e. invertida perto do chão e m.d. na mesma pinça do de cima.",
+     "n": 19
+    },
+    {
+     "id": "ve-nebulosa-cometa",
+     "name": "Cometa",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Aresta do Ah esse boulder. v7 acho q nao",
+     "n": 20
+    },
+    {
+     "id": "ve-nebulosa-cometa-halley",
+     "name": "Cometa Halley",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Cometa Sds...",
+     "n": 21
+    },
+    {
+     "id": "ve-nebulosa-flutuante",
+     "name": "Flutuante",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "",
+     "n": 22
+    },
+    {
+     "id": "ve-nebulosa-memoria-flutuante",
+     "name": "Memória Flutuante",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Flutuante sds (saindo igual ah esse boulder sds??)",
+     "n": 23
+    },
+    {
+     "id": "ve-nebulosa-positivo-tem-boulder",
+     "name": "POSITIVO TEM BOULDER?",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 24
+    },
+    {
+     "id": "ve-nebulosa-positivao-facil",
+     "name": "POSITIVÃO FÁCIL",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 25
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "ve-g-ta-em-casa",
+   "name": "Tá em casa",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "ve-g-ta-em-casa-ta-em-casa",
+     "name": "Tá em casa",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Clássico esse teto! Agora eh voltar pra linha completa!",
+     "n": 1
+    },
+    {
+     "id": "ve-g-ta-em-casa-",
+     "name": "??",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "id": "ve-g-marimbondo-tatu",
+   "name": "Marimbondo Tatu",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "ve-g-marimbondo-tatu-barrados-no-baile",
+     "name": "Barrados no Baile",
+     "grade": "V5/6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5/6"
+      }
+     ],
+     "desc": "Sds na aresta esquerda da pedra.",
+     "n": 1
+    },
+    {
+     "id": "ve-g-marimbondo-tatu-dor",
+     "name": "Dor",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "beta novo bem suave , nen perde os pés, talvez v6 hard",
+     "n": 2
+    },
+    {
+     "id": "ve-g-marimbondo-tatu-marimbondo-tatu",
+     "name": "Marimbondo Tatu",
+     "grade": "V5/6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5/6"
+      }
+     ],
+     "desc": "Sai em pé de um batente diagonal",
+     "n": 3
+    },
+    {
+     "id": "ve-g-marimbondo-tatu-synoeca-cyanae",
+     "name": "Synoeca Cyanae",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Saindo no batente e indo para a aresta",
+     "n": 4
+    },
+    {
+     "id": "ve-g-marimbondo-tatu-virada-de-anao",
+     "name": "Virada de Anão",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "Do lado esquerdo do marimbondo. saída apertada e virada também,]. Tem uma pedra atrás do boulder. os grandões passam mal pra não dar dab nas costas.",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "id": "ve-g-choro-tris",
+   "name": "Choro Tris",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "ve-g-choro-tris-ray-coniff",
+     "name": "Ray Coniff",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Subindo o bloco do Por um Tris,ao invés de virar à dir. pro You Rock vira pra esq.Negativo, sds das pinças.",
+     "n": 1
+    },
+    {
+     "id": "ve-g-choro-tris-you-rock",
+     "name": "You Rock",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "sombra e ar condicionado no gueto...",
+     "n": 2
+    },
+    {
+     "id": "ve-g-choro-tris-you-rock-sds",
+     "name": "You Rock sds",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "a saida é muita baixa.",
+     "n": 3
+    },
+    {
+     "id": "ve-g-choro-tris-por-um-tris",
+     "name": "Por um Tris",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Sai em pé, m.e. reglete horizontal e m.d. agarra de lado alta / Infinito Parte 2",
+     "n": 4,
+     "video": "https://youtu.be/fuQF4o-QbKw?si=gwP0PMcgezSoZNRt&t=455"
+    },
+    {
+     "id": "ve-g-choro-tris-choro-tris",
+     "name": "Choro Tris",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "SDS do Por Um Tris / agarras boas muv longo e forte! o vale é sinistro",
+     "n": 5
+    },
+    {
+     "id": "ve-g-choro-tris-ogro",
+     "name": "Ogro",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "mão esq. num regletrim minúsculo e direita noutro reglete... e é só regletera...segue na aresta pra esquerda,",
+     "n": 6
+    },
+    {
+     "id": "ve-g-choro-tris-ogro-sds",
+     "name": "Ogro sds",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "",
+     "n": 7
+    },
+    {
+     "id": "ve-g-choro-tris-a-um-passo-da-eternidade",
+     "name": "A um passo da eternidade",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Pedra do Choro tris! meio",
+     "n": 8
+    },
+    {
+     "id": "ve-g-choro-tris-a-um-passo-da-eternidade-sds",
+     "name": "A um passo da eternidade sds",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sai sentado / Infinito Parte 2",
+     "n": 9,
+     "video": "https://youtu.be/fuQF4o-QbKw?si=XI4wf0u1y1bP25Wv&t=79"
+    },
+    {
+     "id": "ve-g-choro-tris-vagao",
+     "name": "Vagão",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "bouldim da aresta...pra cima...continuando a aresta até o final vira a locomotiva.",
+     "n": 10
+    },
+    {
+     "id": "ve-g-choro-tris-locomotiva-do-frechou",
+     "name": "Locomotiva do Frechou",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Aresta / The Firsts",
+     "n": 11
+    },
+    {
+     "id": "ve-g-choro-tris-draculino",
+     "name": "Draculino",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "No negativinho do choro tris / Infinito Parte 2",
+     "n": 12,
+     "video": "https://youtu.be/fuQF4o-QbKw?si=vgjTz_wpIlP69qcI&t=159"
+    }
+   ]
+  },
+  {
+   "id": "ve-g-duvida-planilha",
+   "name": "Dúvida (planilha)",
+   "desc": "Na planilha, \"DÚVIDA\". Ainda sem foto.",
+   "problems": [
+    {
+     "id": "ve-g-duvida-planilha-janela-secreta",
+     "name": "Janela Secreta",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Movimentaçao de teto irada / tem q virar o teto sem arrastar",
+     "n": 1
+    },
+    {
+     "id": "ve-g-duvida-planilha-transformer",
+     "name": "Transformer",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "sds e hard / mov esticado",
+     "n": 2,
+     "video": "https://youtu.be/iocPRc7NIaE?si=axhxZBXsATNFxJnh&t=77"
+    },
+    {
+     "id": "ve-g-duvida-planilha-clube-dos-30",
+     "name": "Clube dos 30",
+     "grade": "V4/5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4/5"
+      }
+     ],
+     "desc": "highball",
+     "n": 3
+    },
+    {
+     "id": "ve-g-duvida-planilha-escada-dos-pirineus",
+     "name": "Escada dos Pirineus",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "Infinito Parte 2",
+     "n": 4,
+     "video": "https://youtu.be/fuQF4o-QbKw?si=_iZ1GfiqqhjlDjuL&t=378"
+    },
+    {
+     "id": "ve-g-duvida-planilha-bella-vista",
+     "name": "Bella Vista",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "Infinito Parte 2",
+     "n": 5,
+     "video": "https://youtu.be/fuQF4o-QbKw?si=MB1eFLjxIfBABp0I&t=410"
+    },
+    {
+     "id": "ve-g-duvida-planilha-sem-compromisso",
+     "name": "Sem Compromisso",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Começa sit down, vai pela aresta e vira nos batentes.",
+     "n": 6
+    },
+    {
+     "id": "ve-g-duvida-planilha-o-grito",
+     "name": "O Grito",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "uma placa antes do blocão do jardins / Bote muito loco! / saindo das merdinha",
+     "n": 7
+    },
+    {
+     "id": "ve-g-duvida-planilha-richard-clayderman",
+     "name": "Richard Clayderman",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "sai agachado com a mão esquerda num regletinho de lado e direita num regletinho mais abaixo, e toca reto.",
+     "n": 8
+    },
+    {
+     "id": "ve-g-duvida-planilha-tortuga",
+     "name": "Tortuga",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "É só cair para descobrir a razão do nome.",
+     "n": 9
+    },
+    {
+     "id": "ve-g-duvida-planilha-dilema",
+     "name": "Dilema",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "missão da base ficou top",
+     "n": 10
+    },
+    {
+     "id": "ve-g-duvida-planilha-via-sacra",
+     "name": "Via Sacra",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Dilema saindo da agarra de saída do Tortuga.",
+     "n": 11,
+     "variant": true
+    },
+    {
+     "id": "ve-g-duvida-planilha-cara-de-pau",
+     "name": "Cara de Pau",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "",
+     "n": 12
+    },
+    {
+     "id": "ve-g-duvida-planilha-e746",
+     "name": "E746",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "",
+     "n": 13
+    },
+    {
+     "id": "ve-g-duvida-planilha-ze-bob-ext",
+     "name": "Zé Bob ext",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "extensão do bouldim irado... bauladera....calcanha...pá",
+     "n": 14
+    },
+    {
+     "id": "ve-g-duvida-planilha-depois-da-chuva",
+     "name": "Depois da Chuva",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 15
+    },
+    {
+     "id": "ve-g-duvida-planilha-espremedor",
+     "name": "Espremedor",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "o boldim sai sentado...e vai pra direita....tapão servido!!! reto é o espremedor de frutas",
+     "n": 16
+    },
+    {
+     "id": "ve-g-duvida-planilha-nepotismo",
+     "name": "Nepotismo",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 17
+    },
+    {
+     "id": "ve-g-duvida-planilha-corra-que-a-chuva-vem-ae",
+     "name": "Corra que a chuva vem ae",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 18
+    },
+    {
+     "id": "ve-g-duvida-planilha-ferroada-legal",
+     "name": "Ferroada Legal",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "",
+     "n": 19
+    },
+    {
+     "id": "ve-g-duvida-planilha-morcegao",
+     "name": "Morcegão",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "",
+     "n": 20
+    },
+    {
+     "id": "ve-g-duvida-planilha-piramide",
+     "name": "Piramide",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "diedro loko demais",
+     "n": 21
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "sourcesInfo": {
+  "rodeio": "Croqui oficial Cocal Rock Rodeio 2026",
+  "planilha": "Vale_encantado_farage.xlsx"
+ }
+}

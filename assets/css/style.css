@@ -41,7 +41,7 @@ main{flex:1}
 .nav li.open>.dd{display:block}
 .dd a{display:block;padding:9px 12px;border-radius:9px;text-decoration:none;color:var(--ink);font-size:15.5px}
 .dd a:hover,.dd a[aria-current=page]{background:var(--brand-50);color:var(--brand-dk)}
-.dd.mega{display:none;grid-template-columns:repeat(5,minmax(172px,auto));gap:6px 10px;min-width:920px;right:-170px;left:auto;align-items:start}
+.dd.mega{display:none;grid-template-columns:repeat(4,minmax(172px,auto));gap:6px 10px;min-width:920px;right:-170px;left:auto;align-items:start}
 /* ponte invisível entre o botão e o submenu: o mouse não "cai" no vão e o menu não fecha */
 .dd::before{content:"";position:absolute;left:0;right:0;top:-12px;height:12px}
 .ar .arl,.col.hov .arl{display:none;padding-left:8px;border-left:2px solid var(--brand-50);margin:2px 0 6px 12px}
@@ -217,3 +217,201 @@ img.avatar{object-fit:cover;padding:0}
 .aviso-servidor{background:#fff4d6;border-bottom:2px solid #e0a800;color:#3d2f00;padding:12px 18px;font-size:15px;line-height:1.45;text-align:center}
 .aviso-servidor a{color:inherit;text-decoration:underline}
 
+
+/* ---------- responsivo: celular, tablet e computador (Marcelo, 11/12/2026) ---------- */
+@media(min-width:981px){
+  /* menu Picos: centralizado na tela, nunca sai pela borda em telas de 1000–1200 px */
+  .dd.mega{position:fixed;top:60px;left:50%;right:auto;transform:translateX(-50%);width:min(980px,calc(100vw - 32px));min-width:0;grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(max-width:980px){
+  .nav{max-height:calc(100dvh - 68px);overscroll-behavior:contain}
+  .dd a,.art{min-height:44px;display:flex;align-items:center}
+  .grid.two{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+  body{font-size:16px}
+  h3{font-size:18px}
+  .site-h .wrap{min-height:60px;gap:12px}
+  .nav{max-height:calc(100dvh - 60px)}
+  .brand img{width:38px;height:38px}
+  .brand b{font-size:20px}
+  .brand span{font-size:11px;max-width:150px}
+  .hero p{font-size:17px}
+  .hero svg.ridge{height:46px}
+  .page-h .wrap{padding-top:22px;padding-bottom:18px}
+  .page-h.photo .wrap{padding-top:64px;padding-bottom:20px}
+  .card{padding:16px}
+  .grid{gap:14px}
+  .btn{padding:0 16px}
+  .notice{padding:12px 14px}
+  /* cartões de pico: foto ao lado do texto, para a lista não ficar enorme */
+  .card.pico-card{display:flex;flex-direction:row;align-items:stretch;padding:0}
+  .pico-card .ph{aspect-ratio:auto;width:40%;min-height:112px;flex:none}
+  .pico-card .ph .tag.dark{display:none}
+  .pico-card .ph .cnt{left:8px;right:auto;top:auto;bottom:8px;font-size:11px}
+  .pico-card .bd{padding:12px 14px;align-self:center}
+  .pico-card h3{font-size:16.5px}
+  /* setores dos croquis: botões dividem a largura */
+  .sector .acts .btn{flex:1 1 auto}
+  .sector .thumb{margin:-4px -4px 2px}
+  /* tabelas: rolam de lado em vez de estourar a tela */
+  table.t{display:block;overflow-x:auto;font-size:14.5px}
+  table.t th,table.t td{padding:8px 8px}
+  .brow{grid-template-columns:7.4em minmax(0,1fr) 3.6em;gap:8px;font-size:14px}
+  .mapframe{aspect-ratio:4/3}
+  .venc{flex-wrap:wrap}
+  form.f{max-width:none}
+  .site-f{margin-top:24px}
+  .site-f .wrap{grid-template-columns:1fr 1fr;gap:22px 16px;padding-top:30px}
+  .site-f .wrap>div:first-child{grid-column:1/-1}
+  .aviso-servidor{font-size:14px;text-align:left}
+}
+@media(max-width:340px){
+  .brand span{display:none}
+}
+
+/* ---------- barra deslizante (slider), 12/12/2026 ---------- */
+.sl{position:relative}
+.sl-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.sl-track::-webkit-scrollbar{display:none}
+.sl-track>*{scroll-snap-align:start;flex:0 0 auto}
+.sl-btn{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.95);color:var(--ink);font:700 26px/1 Archivo,sans-serif;display:grid;place-items:center;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.15);padding:0 0 3px}
+.sl-btn:hover{background:var(--brand-50);color:var(--brand-dk)}
+.sl-btn.prev{left:-14px}.sl-btn.next{right:-14px}
+.sl-dots{display:flex;justify-content:center;gap:4px;margin-top:10px}
+.sl-dots button{width:28px;height:28px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
+.sl-dots button::before{content:"";width:9px;height:9px;border-radius:50%;background:#c9ccc2;transition:all .2s}
+.sl-dots button[aria-current=true]::before{background:var(--brand);width:22px;border-radius:5px}
+.sl.fits .sl-btn,.sl.fits .sl-dots{display:none}
+
+/* Início: slides em tela cheia */
+.hero-sl{background:var(--brand-dk);position:relative}
+.hero-sl .sl-track{gap:0}
+.hero-sl .slide{width:100%;min-height:clamp(380px,58vh,560px);display:flex;align-items:center;color:#fff;background:#22481a center/cover no-repeat;position:relative}
+.hero-sl .slide::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,30,12,.88) 0%,rgba(15,30,12,.62) 48%,rgba(15,30,12,.18) 100%)}
+.hero-sl .slide .wrap{position:relative;z-index:1;width:100%;padding-top:40px;padding-bottom:84px}
+.hero-sl .slide h2{font-size:clamp(32px,4.6vw,56px);line-height:1.05;margin:6px 0 12px;color:#fff;max-width:760px}
+.hero-sl .slide p{font-size:19px;max-width:600px;opacity:.95;margin:0}
+.hero-sl .kicker{color:#cfe6b9}
+.hero-sl .sl-btn{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.45);color:#fff;box-shadow:none}
+.hero-sl .sl-btn:hover{background:rgba(255,255,255,.3);color:#fff}
+.hero-sl .sl-btn.prev{left:14px}.hero-sl .sl-btn.next{right:14px}
+.hero-sl .sl-dots{position:absolute;left:0;right:0;bottom:56px;z-index:3;margin:0}
+.hero-sl .sl-dots button::before{background:rgba(255,255,255,.55)}
+.hero-sl .sl-dots button[aria-current=true]::before{background:#fff}
+.hero-sl svg.ridge{position:absolute;left:0;right:0;bottom:-2px;width:100%;height:46px;display:block;z-index:2;pointer-events:none}
+
+/* Picos: um slider por região, 3 cartões por vez no computador */
+.reg{margin-top:40px}.reg:first-child{margin-top:0}
+.reg-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:14px}
+.reg-h h2{margin:0}
+.reg .sl-track{padding:4px 2px 8px}
+.reg .sl-track>.card{width:calc((100% - 32px)/3)}
+@media (max-width:980px){ .reg .sl-track>.card{width:calc((100% - 16px)/2)} .hero-sl .sl-btn{display:none} }
+@media (max-width:640px){
+  .reg .sl-track>.card{width:82%}
+  .sl-btn{display:none}
+  .hero-sl .slide{min-height:440px;align-items:flex-end}
+  .hero-sl .slide::before{background:linear-gradient(0deg,rgba(15,30,12,.92) 0%,rgba(15,30,12,.7) 55%,rgba(15,30,12,.25) 100%)}
+  .hero-sl .slide p{font-size:16.5px}
+  .hero-sl .slide .wrap{padding-bottom:108px}
+  .hero-sl .sl-dots{bottom:50px}
+  .hero-sl .slide .row .btn{flex:1 1 auto}
+}
+/* caixa de orientações com abas (Como chegar / Regras / Boas práticas), 12/12/2026 */
+.guia{padding-top:10px}
+.guia-tabs{display:flex;gap:4px;border-bottom:2px solid var(--line);margin:0 -6px 16px;padding:0 6px;overflow-x:auto;scrollbar-width:none}
+.guia-tabs::-webkit-scrollbar{display:none}
+.guia-tabs button{flex:none;min-height:46px;padding:0 14px;border:0;background:none;font:700 16px Archivo,sans-serif;color:var(--mute);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px;white-space:nowrap}
+.guia-tabs button:hover{color:var(--brand-dk)}
+.guia-tabs button[aria-selected=true]{color:var(--brand-dk);border-bottom-color:var(--brand)}
+.guia-pn ol,.guia-pn ul{margin-top:0}
+@media (max-width:640px){ .guia-tabs{gap:0} .guia-tabs button{flex:1 1 0;min-width:0;padding:0 3px;font-size:13.5px;line-height:1.15;white-space:normal} }
+.guia-pn a.tel{display:inline-flex;align-items:center;gap:6px;min-height:40px;font-weight:700;white-space:nowrap}
+.guia-pn a.tel::before{content:"\260E"}
+.emerg li{margin-bottom:10px}
+#tab-emergencia[aria-selected=true]{color:#a12a1f;border-bottom-color:#c0392b}
+
+/* capa verde original como 1º slide do Início (12/12/2026) */
+.hero-sl .slide.verde{background:linear-gradient(160deg,var(--brand-dk) 0%,var(--brand) 55%,var(--brand-2) 100%)}
+.hero-sl .slide.verde::before{display:none}
+.hero-sl .slide.verde .kicker{color:#e4f1d6}
+
+/* Minhas análises › Por pico (Vias por pico › setor, Boulders por setor › bloco) */
+.pk-mod{margin-top:14px}.pk-mod h4{margin:0 0 6px;font:800 13px Archivo,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--brand);display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--line);padding-bottom:4px}
+.pk-mod h4 span{text-transform:none;letter-spacing:0;font-weight:400;font-family:"Source Sans 3",sans-serif}
+.pk-row{display:grid;grid-template-columns:minmax(7em,11em) minmax(0,1fr) 3.6em;gap:10px;align-items:center;width:100%;padding:6px 4px;border:0;border-radius:8px;background:none;color:var(--ink);font:inherit;font-size:15px;text-align:left}
+button.pk-row{cursor:pointer;min-height:40px}button.pk-row:hover{background:var(--line)}
+.pk-row.zero{color:var(--mute)}
+.pk-l{display:flex;align-items:center;gap:6px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.pk-ar{display:inline-block;width:1em;flex:none;color:var(--mute);transition:transform .2s;font-weight:800}
+.pk-row.open .pk-ar{transform:rotate(90deg)}
+.pk-bar{display:flex;height:12px;border-radius:6px;overflow:hidden;background:var(--line)}.pk-bar i{display:block;height:100%;transition:width .4s}
+.pk-n{text-align:right;font-variant-numeric:tabular-nums;line-height:1.1}.pk-n small{display:block;font-size:11px;color:var(--mute)}
+.pk-subs{margin:2px 0 8px 1.4em;padding-left:10px;border-left:2px solid var(--line)}
+.pk-row.sub{font-size:14px;padding:4px}.pk-row.sub .pk-l{font-weight:400}.pk-row.sub .pk-bar{height:8px}
+.pk-open{display:inline-block;margin:4px 4px 0}
+@media (max-width:640px){.pk-row{grid-template-columns:minmax(6em,8.5em) minmax(0,1fr) 3em;gap:8px;font-size:14px}}
+.pk-t{min-width:0;overflow:hidden;text-overflow:ellipsis}
+
+/* Taxas: Anual e Mensal em pares, caixas do mesmo tamanho, botão Pagamento sempre embaixo */
+.tx-h{margin:30px 0 14px}.tx-h:first-child{margin-top:0}
+@media (min-width:760px){ .grid.taxas{grid-template-columns:repeat(2,1fr)} }
+.card.tx{display:flex;flex-direction:column}
+.card.tx h3{margin-top:10px}
+.card.tx ul{margin-bottom:18px}
+.card.tx .btn,.card.tx .tag{align-self:flex-start}
+.card.tx .btn{margin-top:auto}
+.pix-qr{width:220px;max-width:100%;background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px}
+.pix-qr svg{display:block;width:100%;height:auto}
+textarea.i{font:inherit;padding:10px 14px;border-radius:10px;border:1px solid #cfd2ca;background:#fff;color:var(--ink);width:100%;box-sizing:border-box}
+
+/* ---- Em números (Conheça a AEP) e faixa de números na home (Marcelo, 14/12/2026) ---- */
+.numeros{padding:0;overflow:hidden;align-self:start}
+.numeros .nm-h{background:var(--brand-dk);color:#fff;padding:18px 22px}
+.numeros .nm-h .kicker{margin:0;color:#cfe6b9}
+.numeros .nm-h h3{margin:4px 0 0;color:#fff}
+.numeros .nm-b{padding:20px 22px 22px}
+.nm-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.nm-t{background:var(--brand-50);border-radius:12px;padding:14px 16px}
+.nm-t b{display:block;font:800 clamp(28px,3vw,38px)/1 Archivo,sans-serif;color:var(--brand-dk)}
+.nm-t span{display:block;color:var(--mute);font-size:14px;margin-top:6px}
+.nm-a{margin-top:12px;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.nm-a .nm-r{display:flex;justify-content:space-between;gap:12px}
+.nm-a .nm-r b{display:block;font:800 clamp(28px,3vw,38px)/1 Archivo,sans-serif}
+.nm-a .nm-r span{display:block;color:var(--mute);font-size:14px;margin-top:6px}
+.nm-a .on b{color:#1e7b34}.nm-a .off{text-align:right}.nm-a .off b{color:#6b736e}
+.nm-bar{height:10px;border-radius:5px;background:#dcdfd8;margin:14px 0 8px;overflow:hidden}
+.nm-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--brand),var(--brand-2));border-radius:5px;transition:width .8s ease}
+.nm-a small{color:var(--mute);font-size:13px}
+.numeros .nm-d{font-size:13px;color:var(--mute);margin:12px 0 16px}
+.numeros .btn{width:100%}
+.numeros .nm-l{text-align:center;font-size:14px;margin:12px 0 0}
+.faixa-num{position:relative;z-index:2;margin-top:-34px}
+.faixa-num .fn{display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-radius:var(--r);box-shadow:var(--shadow);border:1px solid var(--line);overflow:hidden}
+.faixa-num .fn>div{padding:18px 20px;text-align:center;border-left:1px solid var(--line)}
+.faixa-num .fn>div:first-child{border-left:0}
+.faixa-num b{display:block;font:800 clamp(26px,3.4vw,40px)/1 Archivo,sans-serif;color:var(--brand-dk)}
+.faixa-num .on b{color:#1e7b34}.faixa-num .off b{color:#6b736e}
+.faixa-num span{display:block;color:var(--mute);font-size:14px;margin-top:6px}
+.faixa-num p{text-align:center;font-size:12px;color:var(--mute);margin:8px 0 0}
+@media (max-width:640px){.faixa-num{margin-top:-20px}.faixa-num .fn>div{padding:14px 6px}.faixa-num span{font-size:12.5px}}
+
+/* ---- botões embaixo de cada croqui (Marcelo, 14/12/2026): Abrir croqui em cima, PDF e Offline lado a lado ---- */
+.sector .acts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto;padding-top:4px}
+.sector .acts>*{min-width:0}
+.sector .acts>:first-child{grid-column:1/-1}
+.sector .acts>:last-child:nth-child(2){grid-column:1/-1}
+.sector .acts .btn{width:100%;min-height:42px;padding:0 12px;font-size:15px;white-space:nowrap}
+.sector .acts [data-off]{display:flex;gap:6px;flex-wrap:nowrap;width:100%}
+.sector .acts [data-off]:empty{display:none}
+.sector .acts [data-off]:has(.off-st){grid-column:1/-1;justify-content:space-between;background:var(--brand-50);border-radius:21px;padding:2px 3px 2px 14px}
+.sector .acts .off-b{flex:1;min-height:42px;border-radius:22px;font-size:15px;background:transparent;color:var(--brand-dk);border-color:var(--brand)}
+.sector .acts .off-b:hover{background:var(--brand-50);color:var(--brand-dk)}
+.sector .acts .off-b[disabled]{background:#eeede8;border-color:#e2e1db;color:#8a918c}
+.sector .acts .off-b.off-x{flex:0 0 auto;min-height:36px;border-color:transparent;font-size:14px;color:var(--mute)}
+.sector .acts .off-b.off-x:hover{color:#b3261e;background:#fff}
+.sector .acts .off-st{align-self:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sector .acts .off-err{grid-column:1/-1}
+.sector .acts [data-off]:has(.off-err){flex-wrap:wrap;grid-column:1/-1}
+.sector .acts:has([data-off] .off-st)>.btn,.sector .acts:has([data-off] .off-err)>.btn{grid-column:1/-1}

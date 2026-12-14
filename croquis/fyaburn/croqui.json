@@ -1,0 +1,2604 @@
+{
+ "schema": 1,
+ "area": {
+  "id": "cocalcinhas",
+  "name": "Cocalcinhas"
+ },
+ "sector": {
+  "id": "fyaburn",
+  "name": "29 e Fya Burn",
+  "gps": [
+   -15.803212,
+   -48.837597
+  ]
+ },
+ "blocks": [
+  {
+   "id": "fy-pirata",
+   "key": "pirata",
+   "number": 1,
+   "name": "Pirata",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/rr-p76-386.jpg",
+     "w": 549,
+     "h": 732,
+     "vb": [
+      0,
+      0,
+      549,
+      732
+     ],
+     "sourcePage": 76,
+     "note": ""
+    },
+    {
+     "image": "img/rr-p76-385.jpg",
+     "w": 549,
+     "h": 732,
+     "vb": [
+      0,
+      0,
+      549,
+      732
+     ],
+     "sourcePage": 76,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "fy-pirata-soon-come",
+     "name": "Soon Come",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M219.2 402.1 C219.2 402.1 216.8 359.1 218 344.9 C218.7 336.4 220.8 332.7 221.9 324.7 C223.4 313.2 225.8 298.6 225.3 282.3 C224.7 259.9 215.7 222.4 214.2 202.8 C213.4 191.2 213.4 183.1 213.9 175.2 C214.3 169.3 215.1 164.6 216.1 159.7 C217.1 155.3 217.6 152.1 219.8 147.1 C223.6 138.7 235.9 122.5 240 114.9 C242.1 111 242.9 109.9 244.2 105.6 C246.7 97.3 250 67.1 250 67.1",
+       "fill": "",
+       "start": [
+        219,
+        402
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V7"
+      },
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Saída em pé, m.e. abauladão grande e m.d. invertida na outra face",
+     "n": 1,
+     "video": "https://www.youtube.com/shorts/ksmK5Pr40jg"
+    },
+    {
+     "id": "fy-pirata-pirata",
+     "name": "Pirata",
+     "grade": "V5",
+     "line": null,
+     "face": 1,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 1,
+       "d": "M367.8 556.4 C367.8 556.4 363.8 552.5 359.8 549.4 C349.8 541.7 318.2 522.4 305 512 C296.9 505.5 292.3 501.1 286.5 495.1 C280.5 488.9 274.9 480.9 269.7 475.4 C265.5 470.9 262 469.1 257.7 463.9 C250.9 455.6 239.2 437.9 234.9 428.4 C232.3 422.8 231.5 418.5 230.5 413.9 C229.7 410 229.2 407.2 229.2 402.7 C229.2 396.3 230.7 387 232.2 379 C233.8 370.4 236 360 238.8 352.8 C240.9 347.3 243.3 343.3 246.1 338.9 C248.8 334.5 251.7 330.5 255.4 326.3 C259.9 321.3 265.4 316.3 271.7 311.5 C279.3 305.7 289.7 298.7 298.4 294.6 C305.9 291 310.8 290 320.5 287.2 C338.2 281.9 381.6 273.8 396.7 267.3 C403.8 264.2 407.3 261.9 411.2 258.2 C414.9 254.6 418 249.7 419.8 245.4 C421.3 241.8 421.7 239.3 422.1 234.4 C423 225 422.7 204.8 421.2 192.8 C420.1 183.4 418 176.9 415.6 167.9 C412.8 157.2 410.7 145.6 404.7 132.8 C396.5 114.9 372 83.9 366.6 72.5 C364.7 68.4 364.2 66.5 363.6 63.6 C363 60.9 362.8 55.6 362.8 55.6",
+       "fill": "",
+       "start": [
+        368,
+        556
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "2",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V5"
+      },
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sai da direita da pedra com as mãos próximas em um troféu saltado, quase no dab da pedra de trás",
+     "n": 2,
+     "video": "https://www.youtube.com/watch?v=V7Ja7SVbPa4"
+    },
+    {
+     "id": "fy-pirata-peixe-cuceta",
+     "name": "Peixe Cuceta",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Saída sentado m.d. regletão branco fundo m.e. batentinho do lado (calcanha do bicho pau) e sobe pro postivo",
+     "n": 3
+    },
+    {
+     "id": "fy-pirata-bicho-pau",
+     "name": "Bicho Pau",
+     "grade": "V10/11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10/11"
+      }
+     ],
+     "desc": "Saída deitada do Soon Come, m.e. rampinha ponta da quina de baixo e m.d. regletinho perto",
+     "n": 4,
+     "video": "https://www.youtube.com/watch?v=T4zqYKkreh0"
+    },
+    {
+     "id": "fy-pirata-bicho-preguica",
+     "name": "Bicho Preguiça",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Saída em m.e. regletão vertical bom m.d. reglete de lado multipontas e sobe reto",
+     "n": 5
+    },
+    {
+     "id": "fy-pirata-artefatos",
+     "name": "Artefatos",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Saída sentada do Bicho preguiça. m.e. invertida gordinha m.d. reglete multi pontas",
+     "n": 6
+    },
+    {
+     "id": "fy-pirata-pirateado",
+     "name": "Pirateado",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Pirata terminando pra esquerda",
+     "n": 7,
+     "variant": true
+    },
+    {
+     "id": "fy-pirata-pirata-perneta",
+     "name": "Pirata perneta",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Começa à esquerda e termina no pirata.",
+     "n": 8,
+     "variant": true
+    },
+    {
+     "id": "fy-pirata-ginasio",
+     "name": "Ginásio",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "bloco perto do Pirata, mas mais pra cima sentido Saci. Da direita pra esquerda jogada de pé e toes malanders.",
+     "n": 9
+    }
+   ]
+  },
+  {
+   "id": "fy-missao",
+   "key": "missao",
+   "number": 2,
+   "name": "Missão",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/rr-p77-388.jpg",
+     "w": 1047,
+     "h": 1396,
+     "vb": [
+      0,
+      0,
+      1047,
+      1396
+     ],
+     "sourcePage": 77,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "fy-missao-rastazana",
+     "name": "Rastazana",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M136.9 903.5 C136.9 903.5 130.5 867.3 132.2 854.4 C133.4 845.4 137.1 837.5 140.5 832.3 C142.8 828.7 145 827.1 148.4 824.6 C153.1 821.1 160.2 817.1 167.2 814.3 C175.3 811.1 183 809.3 194.3 807 C212.4 803.5 246.4 801.4 265.7 797.8 C279.1 795.3 289.9 793 299.3 789.7 C306.7 787.2 314.2 784.8 318.2 780.9 C321.1 778 322 774.6 323.2 770.5 C324.7 765.2 326 757 325.5 751.6 C325.2 747.5 324.6 745.9 322.3 741 C315.6 727.1 284.3 681.2 272.1 666.2 C266.3 659 264.2 656.7 257.9 651.5 C248.3 643.7 229.1 636 218.5 626.4 C209.2 617.9 202.5 607.7 196.3 598 C190.6 589.2 186 580.3 182.3 571 C178.6 561.9 175.8 553.3 174 542.9 C171.9 530.4 171.5 511.4 171.7 500.7 C171.9 494.2 172.2 490.5 173.3 485 C174.5 478.7 176.1 473.4 179 465 C184.4 450 194.2 424.1 205.3 403.3 C217.9 379.8 233.7 356.5 252.3 331.8 C274.4 302.6 319.8 260.2 331 240.5 C335.4 232.6 337.1 222.1 337.1 222.1",
+       "fill": "",
+       "start": [
+        137,
+        903
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V9"
+      },
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Sai sentado do topo do bloco que sai do teto",
+     "n": 1,
+     "video": "https://www.youtube.com/shorts/5I8WkowsJzo"
+    },
+    {
+     "id": "fy-missao-missao",
+     "name": "Missão",
+     "grade": "V6/7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M541.6 840.3 C541.6 840.3 502.5 806.2 489.1 797.8 C481.7 793.2 476.3 793.7 470.7 789.2 C464 783.6 456.1 773 452.8 765 C450.2 758.5 450.2 752.7 450.3 745.6 C450.5 736.8 453 725.2 455.4 716.3 C457.7 708.3 460.2 701.8 463.9 694.4 C468.1 686 477 675.8 479.9 668.7 C481.8 664.2 482.5 660.9 482.8 657 C483 653 482.9 648.4 481.5 645 C480.2 641.7 478.1 638.3 475 636.4 C471.4 634.2 466.9 634.2 460.6 633.6 C448.8 632.6 427.8 631.8 409.7 633.9 C388.5 636.5 361.5 646.6 341.4 650.1 C325.9 652.9 311.9 654.4 299.5 655 C289.8 655.5 282.5 656.7 273.5 654.4 C262.4 651.7 250.9 644.5 238.6 636.7 C223 626.7 200.4 609.5 188.8 597.5 C181.1 589.5 175.5 583.1 172.3 575 C169.3 567.3 168.4 557.9 169.4 550.2 C170.3 542.9 176 537.3 177.5 529.6 C179.2 520.6 176.3 510.5 177.5 499.2 C179 484.9 184.3 464 187.9 450.8 C190.5 441.3 191.4 436.8 195.9 426.8 C204.6 407.3 228 366.9 242.5 345.2 C252.9 329.7 260.8 320.5 272.2 307.1 C286 290.9 309 271.7 320.4 255.6 C328.8 243.8 338.1 221.8 338.1 221.8",
+       "fill": "",
+       "start": [
+        542,
+        840
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "2",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V7"
+      },
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Sai em pé m.d. invertida no teto mais perto, m.e. reglete de ombro",
+     "n": 2,
+     "video": "https://www.youtube.com/shorts/ooQoM89U6UY"
+    },
+    {
+     "id": "fy-missao-dor-de-cabeca",
+     "name": "Dor de Cabeça",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Sai em pé de 2 regletes pequenos na base na canaleta",
+     "n": 3,
+     "video": "https://www.youtube.com/watch?v=4pjMRK1ok24"
+    },
+    {
+     "id": "fy-missao-enxaqueca",
+     "name": "Enxaqueca",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Extensão do Dor de Cabeça saindo sentado na base da fenda, mesma saída do A casa caiu",
+     "n": 4,
+     "video": "https://www.youtube.com/watch?v=ozHPQVaYVm0"
+    },
+    {
+     "id": "fy-missao-a-casa-caiu",
+     "name": "A casa caiu",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Sai sentado de dentro do teto na grande fissura",
+     "n": 5
+    },
+    {
+     "id": "fy-missao-rastazana-sds",
+     "name": "Rastazana sds",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Saindo dos pés usados no rastazana, adicionando 2 movs",
+     "n": 6,
+     "video": "https://www.youtube.com/watch?v=M_0MYLIfIHc",
+     "variant": true
+    },
+    {
+     "id": "fy-missao-missao-cumprida",
+     "name": "Missão Cumprida",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Polêmicas a parte, sai sentado m.e. rampa m.d. agarra de lado, conforme FA. Sair agachado e/ou já entalado diminui o grau",
+     "n": 7,
+     "video": "https://www.youtube.com/watch?v=y7JXFkpj8wE"
+    },
+    {
+     "id": "fy-missao-rastatana",
+     "name": "Rastatana",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai sentado no bloco nos agarrões mais próximos",
+     "n": 8,
+     "video": "https://www.youtube.com/watch?v=0x6MumfRqJ4"
+    },
+    {
+     "id": "fy-missao-dread-lion",
+     "name": "Dread Lion",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Sai do Rastatana e vai pro A Casa Caiu / ÁRVORE NO MEIO",
+     "n": 9,
+     "variant": true
+    },
+    {
+     "id": "fy-missao-catule",
+     "name": "Catulé",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Missão cumprida pro a casa caiu / ÁRVORE NO MEIO / Não matem o catulé!!! Da pra puxar ele pro lado e escalar numa boa... Ombreta nervosa esse boulder, talvez v10",
+     "n": 10,
+     "variant": true
+    }
+   ]
+  },
+  {
+   "id": "fy-ganjao",
+   "key": "ganjao",
+   "number": 3,
+   "name": "Ganjão",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/rr-p78-390.jpg",
+     "w": 1123,
+     "h": 842,
+     "vb": [
+      0,
+      0,
+      1123,
+      842
+     ],
+     "sourcePage": 78,
+     "note": ""
+    },
+    {
+     "image": "img/rr-p79-393.jpg",
+     "w": 549,
+     "h": 732,
+     "vb": [
+      0,
+      0,
+      549,
+      732
+     ],
+     "sourcePage": 79,
+     "note": ""
+    },
+    {
+     "image": "img/rr-p79-392.jpg",
+     "w": 549,
+     "h": 732,
+     "vb": [
+      0,
+      0,
+      549,
+      732
+     ],
+     "sourcePage": 79,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "fy-ganjao-ganjao",
+     "name": "Ganjão",
+     "grade": "V9/10",
+     "line": null,
+     "face": 1,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 1,
+       "d": "M254.7 484.7 C254.7 484.7 255.6 478.9 257 475.7 C258.8 471.6 261.4 467.3 265.9 462.7 C273.3 455.2 292.8 445.2 300.4 438.2 C304.7 434.1 306.5 431.2 309.5 427.2 C312.8 422.7 317 417 319.2 412.1 C321.1 408 322.1 404.5 322.6 400.2 C323.3 395.1 322 388.9 322.3 383.3 C322.6 378 324.5 372.2 324.2 367.6 C324 364 323 360.6 321.9 358 C321 356.1 320.3 355.2 318.6 353.4 C315.2 349.8 306 342.5 301.5 339.5 C298.8 337.7 297.8 336.9 294.6 335.8 C288.4 333.6 274.5 333.4 265.4 330.9 C257 328.5 249.9 324.1 241.6 321.3 C232.9 318.5 224.6 316.6 214.2 314.2 C200.7 311 183.1 306 167.4 304.2 C151.7 302.4 134.6 305.1 119.8 303.2 C106.8 301.5 92.5 297.1 83.3 294.2 C77.5 292.3 74.2 291.2 69.5 288.7 C64 285.8 58.1 281.3 52.6 277.1 C46.8 272.6 39.1 266.9 35.5 262.6 C33.2 260 31.1 255.3 31.1 255.3",
+       "fill": "",
+       "start": [
+        255,
+        485
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V10"
+      },
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Sai sentado de duas invertidas e atravessa o negativão por cima pra esquerda",
+     "n": 1,
+     "video": "https://www.youtube.com/shorts/wUkx6bIjebM"
+    },
+    {
+     "id": "fy-ganjao-grandao",
+     "name": "Grandão",
+     "grade": "V2/4",
+     "line": null,
+     "face": 1,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 1,
+       "d": "M254.6 484.6 C254.6 484.6 258.6 474.7 261.6 470.2 C264.7 465.5 268 461.5 273.2 457 C280.6 450.4 296.2 444.3 303.6 436.3 C309.8 429.7 313.1 422 316.5 414.1 C320 405.9 321 393.5 324.2 388 C326.1 384.9 328 383.5 330.4 381.7 C332.8 379.9 335.2 378.6 338.6 377.1 C343.5 375.1 349.2 373 357.1 371.6 C370.1 369.2 393.9 370.8 410 368.1 C424.2 365.8 439.2 361.5 449.1 357.6 C455.8 354.9 459.6 352.7 465 349.1 C471.3 344.8 477.1 338.4 484.3 333 C492.5 326.7 505.3 319.5 511.8 313.7 C516 309.9 518.1 307.2 521.1 303 C524.6 298.1 528.5 291.5 531.1 285.4 C533.7 279.5 534.5 273.2 536.9 267 C539.4 260.3 544.5 252.4 546.1 246.9 C547.2 243.3 547.3 241.2 547.6 237.5 C548 232.3 547.9 225.3 547.5 218.5 C547 210.7 544 200.3 544.6 193.2 C544.9 188 548.2 179.7 548.2 179.7",
+       "fill": "",
+       "start": [
+        255,
+        485
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "2",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V4"
+      },
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Sai sentado de duas invertidas e vai pra face da direita e sobe",
+     "n": 2,
+     "video": "https://www.youtube.com/watch?v=tcvQ5dnCaUs"
+    },
+    {
+     "id": "fy-ganjao-kalunguinha",
+     "name": "Kalunguinha",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M512.6 450.2 C512.6 450.2 495.7 428.3 488.7 417.9 C482.6 408.8 476.2 401 472.8 391.4 C469.2 381.5 467.8 370.9 468 359.4 C468.1 345.7 475.7 314.5 475.7 314.5",
+       "fill": "",
+       "start": [
+        513,
+        450
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "3",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V7"
+      },
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sai em pé m.e. reglete de ombro m.d. reglete de lado",
+     "n": 3,
+     "video": "https://www.youtube.com/shorts/GnLEz3u_N7M"
+    },
+    {
+     "id": "fy-ganjao-kalunga",
+     "name": "Kalunga",
+     "grade": "V12",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M550.3 540.5 C550.3 540.5 545.5 531 544.3 526 C543.1 521 542.4 516.5 543.1 510.5 C544.1 501.6 551.8 486.2 553.3 477.9 C554.2 473 554.9 469.5 554.1 466 C553.4 462.9 551.7 460.5 549.7 458 C547.3 454.9 544.7 452.5 539.8 449 C529.9 442.1 501 431.5 490.9 422.6 C484.8 417.3 482.4 413.3 479.2 406.5 C474.8 397.4 470.9 384.8 469.9 371.7 C468.5 355 475.6 314.2 475.6 314.2",
+       "fill": "",
+       "start": [
+        550,
+        540
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "4",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V12"
+      },
+      {
+       "src": "planilha",
+       "g": "V12"
+      }
+     ],
+     "desc": "saindo sentado de agarras boas no trilho diagonal quase vertical",
+     "n": 4,
+     "video": "https://www.youtube.com/watch?v=vtQUml8b0RE"
+    },
+    {
+     "id": "fy-ganjao-aquamarine",
+     "name": "Aquamarine",
+     "grade": "V13",
+     "line": null,
+     "face": 2,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 2,
+       "d": "M182.2 504.1 C182.2 504.1 181.1 495.7 179.5 488.9 C176.2 474.9 163.1 443.9 160.3 425 C158.1 410.5 159 398.9 160 385.6 C160.9 371.9 162.6 356.3 166.1 344.2 C169.1 334.1 173.3 325.5 177.9 317.4 C182.3 309.8 185.4 304.4 192.9 296.9 C206 283.9 242.3 263.9 255 251.7 C261.7 245.2 264.9 239.6 268.2 234.5 C270.7 230.9 272.1 228.8 273.9 224.7 C276.6 218.6 279.7 208.6 281.6 200.6 C283.5 192.8 285.2 183.8 285.6 177.2 C286 172.4 285.8 169.7 285.2 164.6 C284.1 156.5 279.2 143.2 278 133.8 C277.1 126.2 277.2 118.5 277.6 112.7 C277.9 108.4 278.2 106 279.3 101.7 C280.9 95.3 287.4 78.3 287.4 78.3",
+       "fill": "",
+       "start": [
+        182,
+        504
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "5",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V13"
+      },
+      {
+       "src": "planilha",
+       "g": "V13"
+      }
+     ],
+     "desc": "Sai como o Sangue e sobe pra direita",
+     "n": 5,
+     "video": "https://youtu.be/J3pvOqT0pc4?si=M09RGNmS7pKl7k8G&t=263"
+    },
+    {
+     "id": "fy-ganjao-aresta",
+     "name": "Aresta?",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 6
+    },
+    {
+     "id": "fy-ganjao-alternativa",
+     "name": "Alternativa",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "boulder na esquerda do Diamba; 2 movs; saí de uma bolachinha invertida de esquerda e um reglete batente de direita, ergue, tapa na borda e rebota no agarrão!",
+     "n": 7
+    },
+    {
+     "id": "fy-ganjao-sociedade-alternativa",
+     "name": "Sociedade Alternativa",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Alternativa + Bhang",
+     "n": 8,
+     "variant": true
+    },
+    {
+     "id": "fy-ganjao-bhang",
+     "name": "Bhang",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Começa pela aresta esquerda e atravessa a pedra pelo alto",
+     "n": 9
+    },
+    {
+     "id": "fy-ganjao-diamba",
+     "name": "Diamba",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sentado de 2 regletes pequenos no meio da pedra e indo para o altar a esquerda",
+     "n": 10,
+     "video": "https://www.youtube.com/shorts/Dv1bq2eZ-CY"
+    },
+    {
+     "id": "fy-ganjao-diamba-negra",
+     "name": "Diamba Negra",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Emenda o Diamba com o Bhang",
+     "n": 11,
+     "video": "https://www.youtube.com/watch?v=k3oKg79zx10",
+     "variant": true
+    },
+    {
+     "id": "fy-ganjao-riscos",
+     "name": "Riscos",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Sai da invertidona e vai tudo pra direita por baixo",
+     "n": 12,
+     "video": "https://www.youtube.com/watch?v=PFKFzb33ONY"
+    },
+    {
+     "id": "fy-ganjao-riscos-extension",
+     "name": "Riscos Extension",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Sai da aresta na agarra horizontal pra \"dentro\"",
+     "n": 13,
+     "variant": true
+    },
+    {
+     "id": "fy-ganjao-safari",
+     "name": "Safari",
+     "grade": "V12",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V12"
+      }
+     ],
+     "desc": "Sai da invertidona e sobe em diagonal pra direira por uma linha de regletes afiados",
+     "n": 14
+    },
+    {
+     "id": "fy-ganjao-pietra",
+     "name": "Pietra",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Riscos ao contrário, sai do Grandão e vai tudo pra esquerda por baixo",
+     "n": 15,
+     "variant": true
+    },
+    {
+     "id": "fy-ganjao-aresta-do-kalunga",
+     "name": "Aresta do Kalunga",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "saindo sentado na base da aresta de um regletão batente diagonal",
+     "n": 16
+    },
+    {
+     "id": "fy-ganjao-kayapo",
+     "name": "Kayapó",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Sai sentado logo a direita/alto do Kalunga de 2 regletes horizontais. Saída do Kalunga é usada de pé na saída",
+     "n": 17
+    },
+    {
+     "id": "fy-ganjao-karajas",
+     "name": "Karajás",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Saída de 2 regletes diagonais opostos. Do lado direito do Kayapó",
+     "n": 18
+    },
+    {
+     "id": "fy-ganjao-kariri",
+     "name": "Kariri",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Saindo com as duas mãos na lacona",
+     "n": 19
+    },
+    {
+     "id": "fy-ganjao-sangue-de-barata",
+     "name": "Sangue de Barata",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sai sentado do agarrão em frente a árvore",
+     "n": 20,
+     "video": "https://www.youtube.com/watch?v=4mSwP57tL9s"
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "fy-g-antes-do-ganjao",
+   "name": "Antes do Ganjão",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "fy-g-antes-do-ganjao-esquerda",
+     "name": "Esquerda",
+     "grade": "V3/4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3/4"
+      }
+     ],
+     "desc": "",
+     "n": 1
+    },
+    {
+     "id": "fy-g-antes-do-ganjao-filosofilets",
+     "name": "Filosofilets",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "atras do gandjao",
+     "n": 2
+    },
+    {
+     "id": "fy-g-antes-do-ganjao-abaulafilets",
+     "name": "Abaulafilets",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "A direita da árvore, saindo embaixo da mancha laranja. m.d. lateral m.e. invertida",
+     "n": 3,
+     "video": "https://www.youtube.com/watch?v=BIkIsbyigh4"
+    },
+    {
+     "id": "fy-g-antes-do-ganjao-filoso-fya",
+     "name": "Filoso Fya",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "A direita do Abaulofilets, mãos juntas num batentinho baixo horizontal e vai pra cima/direita",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": "fy-g-poeta",
+   "name": "Poeta",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "fy-g-poeta-quentin-tarantino",
+     "name": "Quentin Tarantino",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai da fenda do teto e vai reto pra borda",
+     "n": 1,
+     "video": "https://www.youtube.com/watch?v=OFDP0URk_TE"
+    },
+    {
+     "id": "fy-g-poeta-quentin-extensao",
+     "name": "Quentin extensão",
+     "grade": "V4/5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4/5"
+      }
+     ],
+     "desc": "Extensão vindo bem da direita pela fenda",
+     "n": 2,
+     "variant": true
+    },
+    {
+     "id": "fy-g-poeta-insossa",
+     "name": "Insossa",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai sentado do agarrão horizontal na base do tetinho e sobre reto em direção a agarra em V",
+     "n": 3
+    },
+    {
+     "id": "fy-g-poeta-poeta-do-tinder",
+     "name": "Poeta do Tinder",
+     "grade": "V8/9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8/9"
+      }
+     ],
+     "desc": "Sai sentado na base do bloco, m.e. pinça esfarelenta, m.d. regletão mais baixo.",
+     "n": 4,
+     "video": "https://www.youtube.com/watch?v=jPoiGDvIsH0"
+    },
+    {
+     "id": "fy-g-poeta-ultimo-romantico",
+     "name": "Último Romântico",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Sai na direita do bloco do Poeta e cruza terminando na ponta esquerda",
+     "n": 5,
+     "variant": true
+    }
+   ]
+  },
+  {
+   "id": "fy-g-fenix",
+   "name": "Fênix",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "fy-g-fenix-fenix",
+     "name": "Fênix",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Face sombreada da esquerda, sai em pé de 2 linguetas/batentes grandes e sobe reto.",
+     "n": 1,
+     "video": "https://www.youtube.com/watch?v=uH1_5u52dJY"
+    },
+    {
+     "id": "fy-g-fenix-dragao",
+     "name": "Dragão",
+     "grade": "V6/8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6/8"
+      }
+     ],
+     "desc": "A direita do Fênix, sai em pé de um reglete asa delta próximo a aresta esquerda e sobe reto/direita. Atenção ao último mov",
+     "n": 2,
+     "video": "https://youtu.be/HLe0NRBATwg?si=oDGbXa1zvbZIutS1&t=15"
+    },
+    {
+     "id": "fy-g-fenix-combustao-espontanea",
+     "name": "Combustão Espontânea",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "A direita do Dragão, sai em pé de cima do jorge, e pula pro agarrão batente em cima. 70% adrena 30% jump.",
+     "n": 3,
+     "video": "https://www.youtube.com/watch?v=RhqA7Q7gi4o"
+    },
+    {
+     "id": "fy-g-fenix-la-furia-mahalo",
+     "name": "La Furia Mahalo",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Boulder abaixo da seg do fenix sai da caverninha e domina o high ultra ball",
+     "n": 4
+    },
+    {
+     "id": "fy-g-fenix-missao-impossivel",
+     "name": "Missão Impossível",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sai em pé e sobe a fenda/diedro a esquerda do Pepalantus",
+     "n": 5,
+     "video": "https://www.youtube.com/watch?v=wlckx0sm2U8"
+    },
+    {
+     "id": "fy-g-fenix-pepalantus",
+     "name": "Pepalantus",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Sai sentado da rampa/buraco redondo mais baixo e sobe pela direita na barriga",
+     "n": 6,
+     "video": "https://www.youtube.com/watch?v=esPopj-4JmA"
+    },
+    {
+     "id": "fy-g-fenix-007",
+     "name": "\"007\"",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Pepalantus saindo bem da esquerda em baixo; 5 movs a mais",
+     "n": 7,
+     "variant": true
+    },
+    {
+     "id": "fy-g-fenix-enraizado",
+     "name": "Enraizado",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "A direita do Pepalantus, sai de uma lateral laranja e sobe reto fugindo do dab da árvore",
+     "n": 8
+    }
+   ]
+  },
+  {
+   "id": "fy-g-fya-burn-lunaticos",
+   "name": "Fya Burn - Lunáticos",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "fy-g-fya-burn-lunaticos-bloco-da-frente-1",
+     "name": "bloco da frente 1",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "Na aresta virada pro Lunáticos, sai m.e. agarra de lado e m.d. abauladinho perto e sobe reto",
+     "n": 1
+    },
+    {
+     "id": "fy-g-fya-burn-lunaticos-bloco-da-frente-2",
+     "name": "bloco da frente 2",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "Do outro lado do bloco no negativinho, saindo baixo",
+     "n": 2
+    },
+    {
+     "id": "fy-g-fya-burn-lunaticos-lunaticos",
+     "name": "Lunáticos",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai no agarrão de mão junta e sobe a aresta esquerda do bloco sem usar o jorge.",
+     "n": 3,
+     "video": "https://www.youtube.com/shorts/P0yAq9f44s4"
+    },
+    {
+     "id": "fy-g-fya-burn-lunaticos-um-passo-de-cada-vez",
+     "name": "Um passo de cada vez",
+     "grade": "V9/10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9/10"
+      }
+     ],
+     "desc": "Sai no topo do \"jorge\" em baixo do agarrão do Lunáticos e sobe reto pelos regletes, terminando no topo da aresta",
+     "n": 4,
+     "video": "https://youtu.be/HLe0NRBATwg?si=g9M_W_T6EVwLxNpH&t=149"
+    },
+    {
+     "id": "fy-g-fya-burn-lunaticos-fada-madrinha",
+     "name": "Fada Madrinha",
+     "grade": "V8/9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8/9"
+      }
+     ],
+     "desc": "Sai no topo do \"jorge\" em baixo do agarrão do Lunáticos e vai pro Sininho",
+     "n": 5
+    },
+    {
+     "id": "fy-g-fya-burn-lunaticos-sininho",
+     "name": "Sininho",
+     "grade": "V4/5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4/5"
+      }
+     ],
+     "desc": "Sai sentado no canto direito do bloco m.e no regletinho com espinho azul e m.d no regletinho aberto mais baixo perto da árvore.",
+     "n": 6,
+     "video": "https://www.youtube.com/shorts/Ig8TyrZ1mvw"
+    }
+   ]
+  },
+  {
+   "id": "fy-g-blocos-pra-direita",
+   "name": "Blocos pra direita",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "fy-g-blocos-pra-direita-casquinha-de-abaolado",
+     "name": "Casquinha de Abaolado",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai sentado no garrão na esquerda e atravessa por cima nos abaolados.",
+     "n": 1
+    },
+    {
+     "id": "fy-g-blocos-pra-direita-casquinha-direct",
+     "name": "Casquinha direct",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Saída sds à direita do casquinha de abaolado e sobe reto",
+     "n": 2,
+     "variant": true
+    },
+    {
+     "id": "fy-g-blocos-pra-direita-bicho-grilo",
+     "name": "Bicho Grilo",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Face de trás da pedra do casquinha, sai no agarrão baixo e usa o jorge pra subir.",
+     "n": 3
+    },
+    {
+     "id": "fy-g-blocos-pra-direita-eucalipto",
+     "name": "Eucalipto",
+     "grade": "V3/4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3/4"
+      }
+     ],
+     "desc": "arestinha classica dificil de nao dar dab. Sai com a mao esquerda no agarrao e direita invertida em uma ponta",
+     "n": 4
+    },
+    {
+     "id": "fy-g-blocos-pra-direita-bacurau",
+     "name": "Bacurau",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sai igual o coruja na direita da pedra e atravessa por baixo virando na aresta esquerda",
+     "n": 5
+    },
+    {
+     "id": "fy-g-blocos-pra-direita-coruja",
+     "name": "Coruja",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Linha reta na aresta",
+     "n": 6
+    },
+    {
+     "id": "fy-g-blocos-pra-direita-africanitos-0-grau",
+     "name": "Africanitos 0 Grau",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "meio que pa direita meio que reto / rala peito",
+     "n": 7
+    },
+    {
+     "id": "fy-g-blocos-pra-direita-quebra-jump",
+     "name": "Quebra Jump",
+     "grade": "V4/5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4/5"
+      }
+     ],
+     "desc": "High ball depois dos africanitos.",
+     "n": 8
+    },
+    {
+     "id": "fy-g-blocos-pra-direita-quebra-jump-upgrade",
+     "name": "Quebra Jump upgrade",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "blocao incrivel,pegou no psico legal! / saindo mais de baixo de uma agarra que parece que vai vir nos peito",
+     "n": 9
+    }
+   ]
+  },
+  {
+   "id": "fy-g-fya-burn-bloco-pra-esquerda-do-lunatico",
+   "name": "Fya Burn - bloco pra esquerda do lunático",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "fy-g-fya-burn-bloco-pra-esquerda-do-lunatico-ky",
+     "name": "KY",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Atrás do Max Romeo. Top out pelo buraco no teto!!",
+     "n": 1
+    },
+    {
+     "id": "fy-g-fya-burn-bloco-pra-esquerda-do-lunatico-sincerinha",
+     "name": "Sincerinha?",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Na pedra do Fya à esquerda, saindo de 2 agarras lado a lado e subindo por uma canaleta",
+     "n": 2
+    },
+    {
+     "id": "fy-g-fya-burn-bloco-pra-esquerda-do-lunatico-max-romeo",
+     "name": "Max Romeo",
+     "grade": "V5/6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5/6"
+      }
+     ],
+     "desc": "Sai em pé, agarrão de lado e reglete ponta no teto e sobe reto pelo diedro/barriga",
+     "n": 3,
+     "video": "https://www.youtube.com/shorts/uXmfIwzkVT0"
+    },
+    {
+     "id": "fy-g-fya-burn-bloco-pra-esquerda-do-lunatico-gorillaz",
+     "name": "Gorillaz",
+     "grade": "V5/6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5/6"
+      }
+     ],
+     "desc": "Extensão do max romeo saindo do agarrão baixo no meio",
+     "n": 4,
+     "variant": true
+    },
+    {
+     "id": "fy-g-fya-burn-bloco-pra-esquerda-do-lunatico-gregory-isaacs",
+     "name": "Gregory Isaacs",
+     "grade": "V6/7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6/7"
+      }
+     ],
+     "desc": "Extensãozinha do Max/Gorillaz saindo de duas invertidas atrás do teto.",
+     "n": 5,
+     "variant": true
+    },
+    {
+     "id": "fy-g-fya-burn-bloco-pra-esquerda-do-lunatico-war-in-a-babylon-war-inna-babylon",
+     "name": "War in a babylon / War inna babylon",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "max romeo pra esq. / Max vai reto e esse pra esquerda!",
+     "n": 6,
+     "variant": true
+    },
+    {
+     "id": "fy-g-fya-burn-bloco-pra-esquerda-do-lunatico-war-inna-babylon-sds",
+     "name": "War inna babylon sds",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "???",
+     "n": 7,
+     "variant": true
+    },
+    {
+     "id": "fy-g-fya-burn-bloco-pra-esquerda-do-lunatico-michel-telo",
+     "name": "Michel Teló",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Linha pra direita saindo do agarrão no meio da pedra",
+     "n": 8
+    },
+    {
+     "id": "fy-g-fya-burn-bloco-pra-esquerda-do-lunatico-ai-se-eu-te-pego",
+     "name": "Aí se eu te pego",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Extensão do Michel Teló, saindo das invertidas \"atrás\" do teto e sobe na direita entre as 2 árvores.",
+     "n": 9,
+     "video": "https://www.youtube.com/shorts/cT0PXwz5fY4",
+     "variant": true
+    },
+    {
+     "id": "fy-g-fya-burn-bloco-pra-esquerda-do-lunatico-bob-marley",
+     "name": "Bob Marley",
+     "grade": "V6/7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6/7"
+      }
+     ],
+     "desc": "Sai do agarrão baixo e atravessa tudo pra esquerda terminando no v3 canaleta",
+     "n": 10
+    },
+    {
+     "id": "fy-g-fya-burn-bloco-pra-esquerda-do-lunatico-the-wailers",
+     "name": "The wailers",
+     "grade": "V7/8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7/8"
+      }
+     ],
+     "desc": "Exstensão do Bob Marley saindo das invertidas \"atrás\" do teto (atravessando tudo pra esquerda terminando no v3)",
+     "n": 11,
+     "video": "https://www.youtube.com/shorts/HsZ7ZGS8H2M",
+     "variant": true
+    },
+    {
+     "id": "fy-g-fya-burn-bloco-pra-esquerda-do-lunatico-clinton-fearon",
+     "name": "Clinton Fearon",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "tapanca de saída! (bob marley reto) (????)",
+     "n": 12,
+     "variant": true
+    },
+    {
+     "id": "fy-g-fya-burn-bloco-pra-esquerda-do-lunatico-maia-gabeira",
+     "name": "Maia Gabeira",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Meio forçado mas pra quem quer o boulder mais duro dessa pedra eh obrigatório. Mesma saída dos classicos e vai pra direita.",
+     "n": 13
+    },
+    {
+     "id": "fy-g-fya-burn-bloco-pra-esquerda-do-lunatico-carlos-burle",
+     "name": "Carlos Burle",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Saí da direita total e faz o Maia Gabeira.",
+     "n": 14
+    },
+    {
+     "id": "fy-g-fya-burn-bloco-pra-esquerda-do-lunatico-impossivel-nao-existir",
+     "name": "Impossível não existir?",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai na invertidona no teto e sobe pela face que \"chega\" no bloco.",
+     "n": 15
+    }
+   ]
+  },
+  {
+   "id": "fy-g-fya-burn-sem-bloco-definido",
+   "name": "Fya Burn: sem bloco definido",
+   "desc": "Na planilha, \"??? fya\". Ainda sem foto.",
+   "problems": [
+    {
+     "id": "fy-g-fya-burn-sem-bloco-definido-gong",
+     "name": "Gong",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "v zerao dos melhores do mundo!!!",
+     "n": 1
+    },
+    {
+     "id": "fy-g-fya-burn-sem-bloco-definido-o-primeiro-de-muitos",
+     "name": "O primeiro de muitos",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "???",
+     "n": 2
+    },
+    {
+     "id": "fy-g-fya-burn-sem-bloco-definido-o-abominavel-homem-da-head",
+     "name": "O abominavel homem da head",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "???",
+     "n": 3
+    },
+    {
+     "id": "fy-g-fya-burn-sem-bloco-definido-pe-grande-do-gueto",
+     "name": "Pé grande do gueto",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "???",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": "fy-g-sem-bloco-definido-na-planilha",
+   "name": "Sem bloco definido na planilha",
+   "desc": "Na planilha, \"???\". Ainda sem foto.",
+   "problems": [
+    {
+     "id": "fy-g-sem-bloco-definido-na-planilha-gracas-a-deus",
+     "name": "Graças a Deus",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "V3 do lado do Vai da Fé, mesma saída, mas para a esquerda. / pedra a esquerda do Iaia...",
+     "n": 1
+    },
+    {
+     "id": "fy-g-sem-bloco-definido-na-planilha-pendula-la",
+     "name": "Pendula lá",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "boulder do Muniz!!",
+     "n": 2
+    },
+    {
+     "id": "fy-g-sem-bloco-definido-na-planilha-abaolados-do-carica",
+     "name": "abaolados do carica",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Aberto pelo mestre dos magos Ricardo Linhares!",
+     "n": 3
+    },
+    {
+     "id": "fy-g-sem-bloco-definido-na-planilha-beta-taliba",
+     "name": "Beta talibã",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "garra de lado incrível.",
+     "n": 4
+    },
+    {
+     "id": "fy-g-sem-bloco-definido-na-planilha-crypton",
+     "name": "Crypton",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Base ruim.Embaixo do historia sem fim (via??)",
+     "n": 5
+    },
+    {
+     "id": "fy-g-sem-bloco-definido-na-planilha-tem-que-trabalhar",
+     "name": "Tem que trabalhar",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Saida do Crypton e toca reto.",
+     "n": 6
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "name": "Missão",
+   "block": "Missão",
+   "rodeio": "V7",
+   "planilha": "V6",
+   "final": "V6/7"
+  },
+  {
+   "name": "Ganjão",
+   "block": "Ganjão",
+   "rodeio": "V10",
+   "planilha": "V9",
+   "final": "V9/10"
+  },
+  {
+   "name": "Grandão",
+   "block": "Ganjão",
+   "rodeio": "V4",
+   "planilha": "V2",
+   "final": "V2/4"
+  }
+ ],
+ "sourcesInfo": {
+  "rodeio": "Croqui oficial Cocal Rock Rodeio 2026",
+  "planilha": "29_farage.xlsx"
+ }
+}

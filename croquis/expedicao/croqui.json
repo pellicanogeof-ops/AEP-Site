@@ -1,0 +1,2284 @@
+{
+ "schema": 1,
+ "area": {
+  "id": "cocalcinhas",
+  "name": "Cocalcinhas"
+ },
+ "sector": {
+  "id": "expedicao",
+  "name": "Expedição Segredo e Sociedade Secreta",
+  "gps": [
+   -15.808757,
+   -48.853253
+  ]
+ },
+ "blocks": [
+  {
+   "id": "ex-mundo",
+   "key": "mundo",
+   "number": 1,
+   "name": "Mundo",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/rr-p48-320.jpg",
+     "w": 921,
+     "h": 1228,
+     "vb": [
+      0,
+      0,
+      921,
+      1228
+     ],
+     "sourcePage": 48,
+     "note": ""
+    },
+    {
+     "image": "img/rr-p49-322.jpg",
+     "w": 703,
+     "h": 527,
+     "vb": [
+      0,
+      0,
+      703,
+      527
+     ],
+     "sourcePage": 49,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "ex-mundo-o-mundo-se-acabando-em-sexo",
+     "name": "O mundo se acabando em sexo",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M662.8 782.4 C662.8 782.4 636.8 777.7 629.1 775 C624.9 773.5 622.9 772.7 619.7 770.2 C615.4 766.8 609.4 760.6 606.7 755.1 C604.2 750.1 603.7 745.4 603.3 739 C602.8 729.6 604.7 714.9 606.6 703.9 C608.2 694 610.3 685.1 613.4 675.9 C616.6 666.4 620.3 658.2 625.6 648 C632.7 634.5 648.9 612.6 653.3 602.8 C655.2 598.6 656.1 595.7 656.2 593.1 C656.3 591.4 656.1 590.2 655.2 588.7 C653.6 586.1 649.7 582.9 645.2 580.6 C638.2 577.1 626.3 577.9 615.8 572.9 C601 565.8 581.1 549.7 567.4 537.3 C555.6 526.4 544.2 512.4 537.4 503.5 C533.4 498.2 532.1 496.1 528.7 490.2 C522.8 479.7 511.9 458.4 506.4 444.5 C502 433.6 499 427.8 496.7 414.5 C492.3 389.4 492.4 332 492.9 303.9 C493.2 286.6 496.2 274.2 495.8 262.1 C495.4 252.6 492.6 244.4 492.1 237 C491.7 231.3 491.6 228.3 492.4 221.7 C493.9 209.2 499.9 185 504.4 168.2 C508.5 153 514.7 137.9 518 125.3 C520.5 115.4 521.8 108.5 523.3 98.7 C525.1 86.9 527.5 59.3 527.5 59.3",
+       "fill": "",
+       "start": [
+        663,
+        782
+       ]
+      },
+      {
+       "face": 1,
+       "d": "M366.3 279.4 C366.3 279.4 358.3 284.1 351.8 285.4 C339.9 287.8 315 286.3 299.7 285.7 C287.7 285.3 277.5 284.9 267.6 283 C258.7 281.3 250.2 279.6 242.8 275.4 C235.3 271 229.4 264.4 222.9 256.8 C214.9 247.3 205.7 233.4 199.4 221.8 C193.8 211.5 189.8 201.4 186.2 191.2 C182.8 181.6 181.8 170.3 178.1 162.4 C175.2 156.1 171.5 151.1 167.6 146.8 C164.2 143 160.7 140 156.7 137.6 C152.8 135.2 149 133.6 144.2 132.3 C138.3 130.6 131.4 129.9 123.7 129.3 C113.8 128.6 97.2 130.5 89.7 129.2 C85.8 128.5 83.5 127.7 81 126.2 C78.5 124.6 76.9 122.7 74.7 120 C71.5 116.1 66.2 109 64.5 104.1 C63.2 100.4 63.3 97.5 63.4 93.8 C63.5 89.6 65.3 80.4 65.3 80.4",
+       "fill": "",
+       "start": [
+        366,
+        279
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V8"
+      },
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Sai do agarrão baixo no meio da pedra e sobe na diagonal esquerda até a aresta",
+     "n": 1,
+     "video": "https://www.youtube.com/watch?v=hV5DI3vkHlI"
+    },
+    {
+     "id": "ex-mundo-o-mundo-da-voltas",
+     "name": "O mundo da voltas",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Extensão d'O mundo saindo do outro lado da pedra na direita (final do mafaga)",
+     "n": 2
+    },
+    {
+     "id": "ex-mundo-shark-attack",
+     "name": "Shark Attack",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "agarroes diagonal / aresta",
+     "n": 3
+    },
+    {
+     "id": "ex-mundo-mafagafinger",
+     "name": "Mafagafinger",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "",
+     "n": 4,
+     "video": "https://www.youtube.com/shorts/QfcpL1CIAyw"
+    },
+    {
+     "id": "ex-mundo-forca-leve",
+     "name": "Força leve",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sai do Shark Attack e vai pra direita até o Mafagafinger.",
+     "n": 5,
+     "variant": true
+    },
+    {
+     "id": "ex-mundo-hobbit",
+     "name": "Hobbit",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Do mundo acabando em sexo pro Mafagafinger. Chega no agarrão e desce pra saída do mafaga.",
+     "n": 6,
+     "variant": true
+    }
+   ]
+  },
+  {
+   "id": "ex-tetao",
+   "key": "tetao",
+   "number": 2,
+   "name": "Tetão",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/rr-p49-323.jpg",
+     "w": 631,
+     "h": 841,
+     "vb": [
+      0,
+      0,
+      631,
+      841
+     ],
+     "sourcePage": 49,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "ex-tetao-maximo-respeito",
+     "name": "Máximo respeito",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M235.6 825.4 C235.6 825.4 231.3 797.2 228.7 785.7 C226.6 776.5 225.5 770.2 221.7 761.3 C216.6 749.1 206 733.3 198 720.5 C190.7 708.8 181.4 697.5 175.9 687.4 C171.7 679.7 169.5 673.7 166.5 666 C163.1 657.2 161.1 647.1 157 637.2 C152.3 625.9 142.7 612 139.1 601.9 C136.6 594.9 135.7 588.3 135 583.2 C134.6 579.9 134.6 577.9 134.8 574.8 C135 571.1 135.4 566.7 136.4 562.4 C137.6 557.4 139.2 552.5 142.1 546.8 C146 539.1 153.1 529.2 159.5 521.2 C165.9 513.1 172.1 505.4 180.5 498.4 C189.9 490.5 207.3 482.5 213.8 477.1 C216.9 474.5 216.6 473.4 220 470.6 C229.1 463 259.4 445.2 275.6 434 C288.5 425.2 298 415.6 309.7 409.3 C320.4 403.6 333.2 401.4 342.6 397 C350.1 393.6 355.2 389.5 362.1 386.3 C369.2 382.8 374.7 380.7 384.8 377 C403.8 369.9 450.7 356.7 468.6 348.8 C477.6 344.9 483 342.3 488 338.2 C492 334.8 497.3 327.1 497.3 327.1",
+       "fill": "",
+       "start": [
+        236,
+        825
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V4"
+      },
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Saí com a mão esquerda mais embaixo e um foot na esquerda.",
+     "n": 1
+    },
+    {
+     "id": "ex-tetao-badalar-da-meia-noite",
+     "name": "Badalar da meia noite",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Bloquinho assim que chega. v3 hard com pendulao quase obrigatoriooo!",
+     "n": 2
+    },
+    {
+     "id": "ex-tetao-cha-das-4-20",
+     "name": "Chá das 4:20",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Badalar saindo mais de baixo! / m.d. na pinça bem ao fundo e m.e. meio de tridedo logo ao lado.",
+     "n": 3
+    },
+    {
+     "id": "ex-tetao-raridade-sincera",
+     "name": "Raridade Sincera",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "dureza do monte travessia nos abaulados / saidinha de montê",
+     "n": 4
+    },
+    {
+     "id": "ex-tetao-chupa-maias",
+     "name": "Chupa Maias",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Raridade sincera saindo de baixo / saida das pinças",
+     "n": 5
+    },
+    {
+     "id": "ex-tetao-delicatesia",
+     "name": "Delicatésia",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "positivo maneiro / estilo fontaine",
+     "n": 6
+    },
+    {
+     "id": "ex-tetao-desorientado",
+     "name": "Desorientado",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Pedra em cima do delicatécia. Sem usar a pedra de baixo.",
+     "n": 7
+    },
+    {
+     "id": "ex-tetao-i-love-fumacinha",
+     "name": "I love fumacinha",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Máximo respeito indo reto no highball",
+     "n": 8
+    },
+    {
+     "id": "ex-tetao-firmeza-total",
+     "name": "Firmeza Total",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Sai a direita do Máximo de duas pinças e termina nele",
+     "n": 9,
+     "video": "https://www.youtube.com/watch?v=nO5WLase6iw"
+    },
+    {
+     "id": "ex-tetao-moleza-total",
+     "name": "Moleza Total",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Mesma saída do Máximo terminando no I love",
+     "n": 10
+    },
+    {
+     "id": "ex-tetao-dodo",
+     "name": "Dodo",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "belão",
+     "n": 11
+    },
+    {
+     "id": "ex-tetao-maximo-dodo",
+     "name": "Máximo Dodo",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "belão / dodo terminando no Maximo Respeito!",
+     "n": 12
+    },
+    {
+     "id": "ex-tetao-incorrigivel",
+     "name": "Incorrigivel",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Mini boulder da pedra encostada no maximo respeito.",
+     "n": 13
+    }
+   ]
+  },
+  {
+   "id": "ex-tetao-classico",
+   "key": "tetao-classico",
+   "number": 3,
+   "name": "Tetão Clássico",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/rr-p50-325.jpg",
+     "w": 1077,
+     "h": 1436,
+     "vb": [
+      0,
+      0,
+      1077,
+      1436
+     ],
+     "sourcePage": 50,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "ex-tetao-classico-teleferico",
+     "name": "Teleférico",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M195.2 1002.6 C195.2 1002.6 195.2 980.8 198.7 970 C202.6 957.8 209.6 949 219.3 933.4 C237.8 903.5 286.9 838.2 305.5 806.2 C316.1 788 317.8 777.1 327.5 761.8 C339.5 742.9 360 722.5 374.4 702.9 C387.8 684.6 404.3 663.2 411.3 648.1 C415.7 638.7 415.8 634 418.3 623.7 C422.5 606 433.4 574.9 432.2 551.6 C431 529 415.1 499.7 412.4 485.9 C411.2 479.8 410.6 476.7 411.1 472.3 C411.5 468.1 412.6 464 414.9 460.2 C417.4 456 421.9 451.8 426.2 448.7 C430.4 445.7 433.3 444.3 440.2 441.7 C456.5 435.4 503.2 422.7 526.4 418 C541.9 414.9 554.2 415.4 565.4 412.9 C574.3 410.8 583.3 408.6 588.7 405.2 C592.2 403 594.2 401 596.1 397.6 C598.6 393.1 600.6 384.9 600.4 379.5 C600.3 375.2 598.8 371.6 597 367.8 C595 363.5 588.5 355.4 588.5 355.4",
+       "fill": "",
+       "start": [
+        195,
+        1003
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V4"
+      },
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Aresta esquerda",
+     "n": 1,
+     "video": "https://www.youtube.com/watch?v=O6koX1TUJ9A"
+    },
+    {
+     "id": "ex-tetao-classico-classico",
+     "name": "Clássico",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Extensão do Teleférico saindo da invertidona debaixo do teto",
+     "n": 2
+    },
+    {
+     "id": "ex-tetao-classico-obra-de-arte",
+     "name": "Obra de arte",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Extensão do Clássico saindo do Style (pé da pedra)",
+     "n": 3
+    },
+    {
+     "id": "ex-tetao-classico-amyr-klink",
+     "name": "Amyr Klink",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Mesma saída do Clássico, subindo reto por dentro do teto",
+     "n": 4
+    },
+    {
+     "id": "ex-tetao-classico-expedicao-segredo",
+     "name": "Expedição Segredo",
+     "grade": "V12",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V12"
+      }
+     ],
+     "desc": "Extensão do Amyr Klink saindo do Style (pé da pedra)",
+     "n": 5
+    },
+    {
+     "id": "ex-tetao-classico-papirus",
+     "name": "Papirus",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Saindo alto. AGARRAS QUEBRADAS",
+     "n": 6
+    },
+    {
+     "id": "ex-tetao-classico-escultura",
+     "name": "Escultura",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Saindo das invertidas e subindo mais pela direita do teto terminando no Papirus AGARRAS QUEBRADAS?",
+     "n": 7
+    },
+    {
+     "id": "ex-tetao-classico-conquistador",
+     "name": "Conquistador",
+     "grade": "V13",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V13"
+      }
+     ],
+     "desc": "Extensão do Escultura saindo do Style (pé da pedra)",
+     "n": 8
+    },
+    {
+     "id": "ex-tetao-classico-style",
+     "name": "Style",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Pé da pedra pro outro lado",
+     "n": 9
+    },
+    {
+     "id": "ex-tetao-classico-freestyle",
+     "name": "Freestyle",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Mesma saída do Clássico, virando pro pé da pedra no Style / Pendulo insano",
+     "n": 10
+    },
+    {
+     "id": "ex-tetao-classico-new-style",
+     "name": "New Style",
+     "grade": "V12",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V12"
+      }
+     ],
+     "desc": "Sai do Teleférico e termina no Style",
+     "n": 11
+    },
+    {
+     "id": "ex-tetao-classico-briofitas",
+     "name": "Briófitas",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "",
+     "n": 12
+    },
+    {
+     "id": "ex-tetao-classico-segredo",
+     "name": "Segredo",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Sai do batente grande e sobe reto meio esquerda.",
+     "n": 13
+    },
+    {
+     "id": "ex-tetao-classico-corredor",
+     "name": "Corredor",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Em frente ao v0zerão",
+     "n": 14
+    },
+    {
+     "id": "ex-tetao-classico-dnit",
+     "name": "DNIT",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai no tetinho e sobe reto/direita (na esquerda da face)",
+     "n": 15
+    },
+    {
+     "id": "ex-tetao-classico-geo-line",
+     "name": "Geo line",
+     "grade": "V4/5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4/5"
+      }
+     ],
+     "desc": "Sai do DNIT e vai pro Pré Domínio / Sai dos abaolados",
+     "n": 16,
+     "variant": true
+    },
+    {
+     "id": "ex-tetao-classico-pre-dominio",
+     "name": "Pré dominio",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Pinçona top",
+     "n": 17
+    },
+    {
+     "id": "ex-tetao-classico-picareta",
+     "name": "Picareta",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai igual o pré dominio e faz a linha da direita",
+     "n": 18
+    },
+    {
+     "id": "ex-tetao-classico-machadinha",
+     "name": "Machadinha",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Extensão do Picareta saindo do DNIT",
+     "n": 19,
+     "variant": true
+    },
+    {
+     "id": "ex-tetao-classico-small-axe",
+     "name": "Small Axe",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Sai do corredor e vira no Picareta (extensão do Machadinha)",
+     "n": 20,
+     "variant": true
+    },
+    {
+     "id": "ex-tetao-classico-vzerao",
+     "name": "Vzerão",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "De frente pro Corredor",
+     "n": 21
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "ex-g-baby-beef",
+   "name": "Baby beef",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "ex-g-baby-beef-baby-beef",
+     "name": "Baby beef",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "",
+     "n": 1
+    },
+    {
+     "id": "ex-g-baby-beef-baby-beef-the-kid",
+     "name": "Baby beef the Kid",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Saindo lá no pé da pedra, no agarrão mais longe e termina no Baby beef",
+     "n": 2,
+     "variant": true
+    },
+    {
+     "id": "ex-g-baby-beef-t-bone",
+     "name": "T-bone",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Sai do baby beef mas termina mais pra esquerda",
+     "n": 3,
+     "variant": true
+    },
+    {
+     "id": "ex-g-baby-beef-rubayat",
+     "name": "Rubayat",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Extensão do T-bone saindo lá da direita no agarrão mais longe",
+     "n": 4,
+     "variant": true
+    },
+    {
+     "id": "ex-g-baby-beef-kid-beef-the-baby",
+     "name": "Kid Beef the Baby",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Baby Beef indo pra direita.",
+     "n": 5
+    },
+    {
+     "id": "ex-g-baby-beef-trato-feito",
+     "name": "Trato feito",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "De frente pro Baby beef... Abaolados de fontaine incriveis!",
+     "n": 6
+    },
+    {
+     "id": "ex-g-baby-beef-ideologia",
+     "name": "Ideologia",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Mesma pedra do Trato Feito.. boulder técnico e Forte.",
+     "n": 7
+    }
+   ]
+  },
+  {
+   "id": "ex-g-catarro",
+   "name": "Catarro",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "ex-g-catarro-catarro-de-macaco-resinado",
+     "name": "Catarro de macaco resinado",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "aresta de um bloco depois do maximo respeito.",
+     "n": 1,
+     "video": "https://www.youtube.com/shorts/rovYQItF1ec"
+    },
+    {
+     "id": "ex-g-catarro-forage-the-kid",
+     "name": "Forage the Kid",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Catarro ext",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "id": "ex-g-sem-bloco-definido-na-planilha",
+   "name": "Sem bloco definido na planilha",
+   "desc": "Na planilha, \"???\". Ainda sem foto.",
+   "problems": [
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-familia-conjuntivite",
+     "name": "Família Conjuntivite",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Pendulo mor",
+     "n": 1
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-secossa",
+     "name": "Secossa",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Fml conjuntivite ext.",
+     "n": 2
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-hidroponico-fontora",
+     "name": "Hidropônico Fontora",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "belão",
+     "n": 3
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-no-ar-rarefeito",
+     "name": "No ar rarefeito",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "",
+     "n": 4
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-hidroponico-fontoura",
+     "name": "Hidropônico Fontoura",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Mesma saida do Ar Rarefeito mas toca pro hidropônico!",
+     "n": 5
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-marrom-que-ta-no-bong",
+     "name": "Marrom que tá no Bong",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Calcanha direito alto na saída",
+     "n": 6
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-fim-do-mundo",
+     "name": "Fim do Mundo",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "reto",
+     "n": 7
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-127-horas",
+     "name": "127 horas",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "??",
+     "n": 8
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-osmar",
+     "name": "Osmar",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "belão",
+     "n": 9
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-cafe-torrado",
+     "name": "Café Torrado",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "belão",
+     "n": 10
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-cafe-tostado",
+     "name": "Café tostado",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Estilo o Portal!!!",
+     "n": 11
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-chama-os-macaco",
+     "name": "Chama os Macaco",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "",
+     "n": 12
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-rosinha",
+     "name": "Rosinha",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "belão",
+     "n": 13
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-na-moral",
+     "name": "Na moral",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "",
+     "n": 14
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-na-morol",
+     "name": "Na Morol",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "",
+     "n": 15
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-voa-passarinho-voa",
+     "name": "Voa passarinho, voa!",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Hard, tecnico com movimentos de cabeça pra baixo!",
+     "n": 16
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-guarana-strong",
+     "name": "Guaraná strong",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "belão",
+     "n": 17
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-norqreina",
+     "name": "norqreina",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "fernandim",
+     "n": 18
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-fountaincocal",
+     "name": "Fountaincocal",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "belão",
+     "n": 19
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-por-que-parou",
+     "name": "Por que parou?",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "no caminho do café tostado, nao vale a pena parar, vai pro café q eh melhor!",
+     "n": 20
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-um-maluco-no-pedaco",
+     "name": "Um maluco no pedaço",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "belão um Boulder baixo de frente pro café torrado, compressão!!",
+     "n": 21
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-equilibrium",
+     "name": "Equilibrium",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "belão",
+     "n": 22
+    }
+   ]
+  },
+  {
+   "id": "ex-g-postal",
+   "name": "Postal",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "ex-g-postal-cartao-postal",
+     "name": "Cartão Postal",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Aresta highball saindo alto e dois regletes da fenda",
+     "n": 1,
+     "video": "https://www.youtube.com/watch?v=DY8a0SJK1z0"
+    },
+    {
+     "id": "ex-g-postal-postal",
+     "name": "Postal",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Extensão do Cartão saindo mais a direita na mancha laranja",
+     "n": 2,
+     "variant": true
+    },
+    {
+     "id": "ex-g-postal-nano-fakas",
+     "name": "Nano Fakas",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "na base do Cartão Postal...",
+     "n": 3
+    },
+    {
+     "id": "ex-g-postal-nano-fakas-sds",
+     "name": "Nano Fakas Sds",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "sds na base do Cartão Postal... sai de 2 regletinhos com um pé bom...",
+     "n": 4
+    },
+    {
+     "id": "ex-g-postal-fakinhas",
+     "name": "Fakinhas",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "na base do Cartão Postal...",
+     "n": 5
+    },
+    {
+     "id": "ex-g-postal-fakas-cruzadas",
+     "name": "Fakas cruzadas",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Sai do Nano Fakas sds e cruza p o Fakinhas na esquerda.",
+     "n": 6,
+     "variant": true
+    }
+   ]
+  },
+  {
+   "id": "ex-g-sem-bloco-definido-na-planilha-2",
+   "name": "Sem bloco definido na planilha",
+   "desc": "Na planilha, \"???\". Ainda sem foto.",
+   "problems": [
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-2-aquarela",
+     "name": "Aquarela",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "rafael passos / Boulder de força, resista e mtaaa tecnic! Tetão de 15 muvs, linha puraaaa e linda demais!",
+     "n": 1
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-2-porco-espinho",
+     "name": "Porco Espinho",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "rafael e belão",
+     "n": 2
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-2-porco-espeta",
+     "name": "Porco Espeta",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "rafael / Estranho e espeta!",
+     "n": 3
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-2-vai-vendo",
+     "name": "Vai Vendo",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "belão",
+     "n": 4
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-2-olha-aqui",
+     "name": "Olha aqui",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "belão",
+     "n": 5
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-2-acredia",
+     "name": "Acredia",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "belão",
+     "n": 6
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-2-entrevado",
+     "name": "Entrevado",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "rafael passos / o da direita!",
+     "n": 7
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-2-e-assim-mesmo",
+     "name": "É assim mesmo",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "belão",
+     "n": 8
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-2-entretido",
+     "name": "Entretido",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "rafael passos",
+     "n": 9
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-2-e-tudo-nosso",
+     "name": "É tudo nosso",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "belão e hugo",
+     "n": 10
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-2-e-tudo-nosso-sds",
+     "name": "É tudo nosso SDS",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "hugo barcellos",
+     "n": 11
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-2-piramba",
+     "name": "Piramba",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "fernandim e jordan",
+     "n": 12
+    },
+    {
+     "id": "ex-g-sem-bloco-definido-na-planilha-2-vertente",
+     "name": "Vertente",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Muvs longos e fortes",
+     "n": 13
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "sourcesInfo": {
+  "rodeio": "Croqui oficial Cocal Rock Rodeio 2026",
+  "planilha": "Exped_Sociedade_Secreta_farage.xlsx"
+ }
+}

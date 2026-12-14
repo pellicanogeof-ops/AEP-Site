@@ -2,7 +2,10 @@
  * AEP – "Entrar" do site (versão online). Roda na conta aepescalada@gmail.com.
  * Passo a passo para instalar: ferramentas/LEIA-ME.md (seção "Entrar online").
  *
- * O site envia (POST, texto JSON): { nome, email, cidade, nascimento: 'dd/mm/aaaa', silencioso }
+ * O site envia (POST, texto JSON):
+ *   Cadastro: { acao:'cadastro', nome, email, cidade, nascimento: 'dd/mm/aaaa', silencioso }
+ *   Entrar:   { acao:'entrar', nome, aep }  → confere o número na aba "Números AEP" (ver entrarNumero)
+ *   Pix:      { acao:'pix', nome, email, cidade, nascimento, comprovante (base64), tipo } → acesso de 30 dias (ver pedidoPix)
  * O script:
  *   1. confere o e-mail na planilha "Controle de Associados" (abas Anual e Mensal);
  *   2. decide a situação: em dia (vence em mais de 30 dias, ou Mensal ATIVO) / vencendo (0 a 30 dias) / vencida / não associado;
@@ -25,16 +28,20 @@ function doPost(e) {
   const lock = LockService.getScriptLock(); lock.waitLock(20000);
   try {
     const d = JSON.parse((e.postData && e.postData.contents) || '{}');
+    if (d.acao === 'entrar') return json(entrarNumero(d));
     const email = String(d.email || '').trim().toLowerCase();
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return json({ status: 'erro', erro: 'email' });
+    if (d.acao === 'contrib') return json(receberContribuicao(d, email));
+    if (d.acao === 'pix') return json(pedidoPix(d, email));
     const nome = String(d.nome || '').trim().slice(0, 120);
     const r = situacao(email);
     const out = { status: r.status, plano: r.plano || '', venc: r.venc || '', dias: r.dias };
     if (r.status === 'ok') out.aep = numeroAep(email, r.nome || nome);
+    if (out.aep) registrarAparelho(out.aep, d.dispositivo);
     if (d.silencioso) return json(out);
 
     let enviado = 'não';
-    if (r.status !== 'nao-associado' && podeEnviar(email, r.status)) {
+    if (r.status !== 'nao-associado' && (r.plano !== '30 dias' || r.status === 'ok') && podeEnviar(email, r.status)) {
       enviarEmail(email, nome || r.nome, r, out.aep);
       enviado = 'sim';
     }
@@ -42,20 +49,61 @@ function doPost(e) {
     planilhaAcessos().getSheetByName('Acessos').appendRow([
       new Date(), limpar(nome), email, limpar(d.cidade), limpar(d.nascimento),
       { ok: 'Em dia', vencendo: 'Vencendo', vencido: 'Vencida', 'sem-data': 'Sem data', 'nao-associado': 'Não associado' }[r.status] || r.status,
-      r.plano || '', r.venc ? r.venc.split('-').reverse().join('/') : '', out.aep || '', enviado]);
+      r.plano || '', r.venc ? r.venc.split('-').reverse().join('/') : '', out.aep || '', enviado, 'Cadastro']);
     return json(out);
   } catch (err) {
     console.error(err);
     return json({ status: 'erro', erro: String(err) });
   } finally { lock.releaseLock(); }
 }
-/* abrir a URL no navegador mostra se o script está no ar */
-function doGet() { return ContentService.createTextOutput('AEP: Entrar online está funcionando.'); }
+/* GET: ?noticias=1 → as 3 publicações mais recentes do Instagram (página Notícias do site);
+   sem parâmetro → mostra se o script está no ar */
+function doGet(e) {
+  if (e && e.parameter && e.parameter.noticias) return json(noticias());
+  if (e && e.parameter && e.parameter.contrib) return json({ itens: contribuicoesAprovadas(String(e.parameter.setor || '')) });
+  return ContentService.createTextOutput('AEP: Entrar online está funcionando.');
+}
+
+/* ---------------- Notícias (Instagram @aepescalada) ----------------
+   FEED_INSTAGRAM = endereço do feed JSON do Behold (behold.so, plano grátis), ligado ao Instagram da AEP.
+   O script busca o feed no máximo a cada 3 horas e guarda as 3 publicações mais recentes, então o limite
+   de visualizações do plano grátis nunca é atingido, por mais visitas que o site tenha. */
+const FEED_INSTAGRAM = 'https://feeds.behold.so/MjMijvcL7w72D2CgURhK';
+function noticias() {
+  const cache = CacheService.getScriptCache(), c = cache.get('noticias');
+  if (c) return JSON.parse(c);
+  const props = PropertiesService.getScriptProperties();
+  let out = { posts: [] };
+  if (FEED_INSTAGRAM) {
+    try {
+      const j = JSON.parse(UrlFetchApp.fetch(FEED_INSTAGRAM, { muteHttpExceptions: true }).getContentText());
+      const lista = Array.isArray(j) ? j : (j.posts || []);
+      out.posts = lista.slice(0, 3).map(p => {
+        const sz = p.sizes || {}, im = (sz.medium || sz.large || sz.full || {}).mediaUrl;
+        return { url: p.permalink, data: p.timestamp, tipo: p.mediaType || '',
+                 legenda: String(p.prunedCaption || p.caption || '').slice(0, 600),
+                 img: im || p.thumbnailUrl || p.mediaUrl || '' };
+      }).filter(p => p.url);
+      if (out.posts.length) props.setProperty('noticias', JSON.stringify(out));   // última leitura boa
+    } catch (err) { console.error('Notícias: ' + err); }
+  }
+  if (!out.posts.length) out = JSON.parse(props.getProperty('noticias') || '{"posts":[]}');
+  cache.put('noticias', JSON.stringify(out), 3 * 3600);
+  return out;
+}
 
 /* ---------------- situação do associado ---------------- */
 function situacao(email) {
   const p = associados()[email];
-  if (!p) return { status: 'nao-associado' };
+  const t = acesso30(email);
+  if (!p) return t || { status: 'nao-associado' };
+  if (t && t.status === 'ok') {   // acesso de 30 dias válido vale mais que uma anuidade vencida ou vencendo
+    const a = situacaoAssociado(p);
+    return a.status === 'ok' ? a : t;
+  }
+  return situacaoAssociado(p);
+}
+function situacaoAssociado(p) {
   if (p.plano === 'mensal') return p.ativo ? { status: 'ok', plano: 'mensal', nome: p.nome } : { status: 'vencido', plano: 'mensal', nome: p.nome };
   if (!p.venc) return { status: 'sem-data', plano: 'anual', nome: p.nome };
   const hoje = new Date(); hoje.setHours(0, 0, 0, 0);
@@ -133,7 +181,16 @@ function planilhaAcessos() {
     props.setProperty('planilhaAcessos', ss.getId());
   }
   aba(ss, 'Acessos', ['Data e hora', 'Nome', 'E-mail', 'Cidade/País', 'Data de nascimento', 'Situação da anuidade', 'Plano', 'Vencimento', 'Nº AEP', 'E-mail enviado']);
+  const ac = ss.getSheetByName('Acessos');
+  if (ac && !ac.getRange(1, 11).getValue()) ac.getRange(1, 11).setValue('Forma').setFontWeight('bold');   // Entrar (nº AEP) ou Cadastro
   aba(ss, 'Números AEP', ['Nº AEP', 'E-mail', 'Nome', 'Criado em']);
+  if (!ss.getSheetByName(ABA_30)) {
+    const sh = aba(ss, ABA_30, COLS_30), st = sh.getRange('C2:C');
+    st.setDataValidation(SpreadsheetApp.newDataValidation().requireValueInList(['Pendente', 'Aprovado', 'Recusado'], true).build());
+    const regra = (txt, cor) => SpreadsheetApp.newConditionalFormatRule().whenTextEqualTo(txt).setBackground(cor).setRanges([st]).build();
+    sh.setConditionalFormatRules([regra('Pendente', '#fff3c4'), regra('Aprovado', '#d7efcf'), regra('Recusado', '#f6d3cf')]);
+    sh.getRange('C1').setNote('Confira o Pix no extrato da AEP e mude para "Aprovado": o número AEP é criado, vale 30 dias e vai por e-mail para a pessoa.\n"Recusado" se o pagamento não entrou.');
+  }
   const p1 = ss.getSheetByName('Página1') || ss.getSheetByName('Sheet1');
   if (p1 && ss.getSheets().length > 2 && p1.getLastRow() === 0) ss.deleteSheet(p1);
   return ss;
@@ -152,7 +209,8 @@ function enviarEmail(email, nome, r, aep) {
   let assunto, corpo;
   if (r.status === 'ok') {
     assunto = 'Seu número AEP: ' + aep;
-    corpo = p('Sua anuidade está <b>em dia</b>' + (r.venc ? ' (válida até ' + fmt(r.venc) + ')' : ' (plano mensal ativo)') + '.') +
+    corpo = p(r.plano === '30 dias' ? 'Seu <b>acesso de 30 dias</b> está ativo (válido até ' + fmt(r.venc) + ').' :
+        'Sua anuidade está <b>em dia</b>' + (r.venc ? ' (válida até ' + fmt(r.venc) + ')' : ' (plano mensal ativo)') + '.') +
       '<div style="font-size:28px;font-weight:bold;color:#22481a;margin:10px 0 16px;letter-spacing:1px">' + esc(aep) + '</div>' +
       p('Com o seu número AEP você abre os <b>croquis digitais</b> de todos os picos, marca cadenas e pegões e acompanha suas análises. Os croquis originais em PDF também estão liberados.') +
       (SITE_URL ? botao('Abrir o site da AEP', SITE_URL) : '');
@@ -184,12 +242,275 @@ function podeEnviar(email, status) {
   return true;
 }
 
-/* rode esta função UMA vez no editor (botão Executar) para autorizar o script e criar a pasta e a planilha */
+/* ---------------- Entrar com nome + nº AEP ----------------
+   O número vem da aba "Números AEP" (criado no Cadastro de quem está em dia, ou na aprovação do acesso de 30 dias).
+   O nome tem de ter pelo menos uma palavra em comum com o nome do cadastro (sem acento, maiúscula ou minúscula). */
+function entrarNumero(d) {
+  const m = String(d.aep || '').trim().match(/^(?:AEP[-\s]?)?(\d{3,6})$/i);
+  if (!m) return { status: 'numero-nao-encontrado' };
+  const n = 'AEP-' + ('000' + Number(m[1])).slice(-4), nome = String(d.nome || '').trim().slice(0, 120);
+  const v = planilhaAcessos().getSheetByName('Números AEP').getDataRange().getValues();
+  let email = '', nomeLista = '';
+  for (let i = 1; i < v.length; i++) if (String(v[i][0]).toUpperCase() === n) { email = String(v[i][1]).toLowerCase(); nomeLista = String(v[i][2]); break; }
+  if (!email) return { status: 'numero-nao-encontrado' };
+  const p = associados()[email];
+  if (!mesmoNome(nome, [nomeLista, p && p.nome])) return { status: 'nome-nao-confere' };
+  const r = situacao(email);
+  const out = { status: r.status, plano: r.plano || '', venc: r.venc || '', dias: r.dias, email: email, nome: (p && p.nome) || nomeLista || nome };
+  if (r.status === 'ok') { out.aep = n; registrarAparelho(n, d.dispositivo); }
+  else if (r.status === 'nao-associado') out.status = 'vencido';   // tem número mas saiu da lista
+  // Entrar não grava na aba "Acessos" (Marcelo, 13/12/2026: registro só no Cadastro)
+  if ((out.status === 'vencendo' || out.status === 'vencido') && r.plano !== '30 dias' && podeEnviar(email, out.status)) enviarEmail(email, out.nome, r, '');
+  return out;
+}
+/* ---------------- Aparelhos por número AEP (app/offline, 14/12/2026; PENDENTE: colar esta versão e implantar) ----------------
+   O site manda um identificador aleatório por aparelho (localStorage "aep:dispositivo"; não identifica a pessoa).
+   Aba "Aparelhos" em "AEP – Acessos ao site": uma linha por número + aparelho, com o primeiro e o último uso.
+   Se o mesmo número foi usado em mais de LIMITE_APARELHOS aparelhos nos últimos 30 dias, a coluna "Alerta" marca as linhas
+   e a AEP recebe um aviso por e-mail (no máximo 1 por número a cada 7 dias). Nada é bloqueado: a AEP decide o que fazer. */
+const LIMITE_APARELHOS = 3;
+const ABA_APARELHOS = 'Aparelhos';
+function registrarAparelho(numero, dispositivo) {
+  try {
+    const id = String(dispositivo || '').replace(/[^\w-]/g, '').slice(0, 64);
+    if (!numero || !id) return;
+    const sh = aba(planilhaAcessos(), ABA_APARELHOS, ['Nº AEP', 'Aparelho', 'Primeiro uso', 'Último uso', 'Usos', 'Alerta']);
+    const v = sh.getDataRange().getValues(), agora = new Date(), lim = agora.getTime() - 30 * 864e5;
+    let linha = -1;
+    for (let i = 1; i < v.length; i++) if (String(v[i][0]) === numero && String(v[i][1]) === id) { linha = i; break; }
+    if (linha < 0) { sh.appendRow([numero, id, agora, agora, 1, '']); v.push([numero, id, agora, agora, 1, '']); linha = v.length - 1; }
+    else { sh.getRange(linha + 1, 4, 1, 2).setValues([[agora, Number(v[linha][4] || 0) + 1]]); v[linha][3] = agora; }
+    const recentes = [];
+    for (let i = 1; i < v.length; i++) if (String(v[i][0]) === numero && new Date(v[i][3]).getTime() >= lim) recentes.push(i);
+    if (recentes.length <= LIMITE_APARELHOS) return;
+    const txt = recentes.length + ' aparelhos em 30 dias';
+    recentes.forEach(i => sh.getRange(i + 1, 6).setValue(txt).setBackground('#f6d3cf'));
+    const props = PropertiesService.getScriptProperties(), k = 'aparelhos:' + numero;
+    if (Date.now() - Number(props.getProperty(k) || 0) > 7 * 864e5 && MailApp.getRemainingDailyQuota() > 0) {
+      props.setProperty(k, String(Date.now()));
+      MailApp.sendEmail({ to: Session.getEffectiveUser().getEmail(), subject: 'AEP: número ' + numero + ' usado em ' + txt,
+        htmlBody: '<p>O número <b>' + esc(numero) + '</b> entrou no site em <b>' + txt + '</b> (limite: ' + LIMITE_APARELHOS + ').</p><p>Veja a aba "' + ABA_APARELHOS + '" da planilha "' + ARQUIVO + '". Pode ser a mesma pessoa com celular novo, ou o número compartilhado.</p>',
+        name: 'Site da AEP' });
+    }
+  } catch (e) { console.error('registrarAparelho', e); }
+}
+function mesmoNome(a, lista) {
+  const pal = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().split(/[^a-z]+/).filter(w => w.length >= 3 && !/^(das?|dos?|del|von)$/.test(w));
+  const A = pal(a); if (!A.length) return false;
+  return lista.some(b => { const B = pal(b); return A.some(w => B.indexOf(w) >= 0); });
+}
+
+/* ---------------- Acesso de 30 dias (R$ 60,00 por Pix) ----------------
+   Página Taxas: a pessoa paga o Pix e envia o comprovante pelo site → linha "Pendente" na aba "Acesso 30 dias"
+   (planilha "AEP – Acessos ao site") e e-mail de aviso para a conta da AEP.
+   A AEP confere o Pix no extrato e muda o Status para "Aprovado" → o script (gatilho aoEditar, criado por instalar())
+   cria o número AEP, marca 30 dias de validade e manda o número por e-mail. Daí a pessoa entra com nome + número. */
+const ABA_30 = 'Acesso 30 dias';
+const COLS_30 = ['ID', 'Pedido em', 'Status', 'Nome', 'E-mail', 'Cidade/País', 'Data de nascimento', 'Comprovante', 'Nº AEP', 'Início', 'Válido até', 'E-mail enviado', 'Observação'];
+const DIAS_ACESSO = 30;
+const PASTA_COMPROVANTES = 'Acesso 30 dias – comprovantes';
+const K = {}; COLS_30.forEach((n, i) => K[n] = i);
+
+function pedidoPix(d, email) {
+  const nome = limpar(d.nome).slice(0, 120), tipo = String(d.tipo || '');
+  if (!nome || !d.cidade || !/^\d{2}\/\d{2}\/\d{4}$/.test(String(d.nascimento || ''))) return { ok: false, erro: 'dados' };
+  if (!d.comprovante || !/^(image\/(jpeg|png|webp)|application\/pdf)$/.test(tipo)) return { ok: false, erro: 'comprovante' };
+  if (String(d.comprovante).length > 7e6) return { ok: false, erro: 'grande' };
+  const props = PropertiesService.getScriptProperties(), hoje = Utilities.formatDate(new Date(), FUSO, 'yyyy-MM-dd'), ch = 'px:' + email;
+  const reg = JSON.parse(props.getProperty(ch) || '{}'), n = reg.d === hoje ? reg.n : 0;
+  if (n >= 3) return { ok: false, erro: 'limite' };
+  props.setProperty(ch, JSON.stringify({ d: hoje, n: n + 1 }));
+  const id = 'P' + Utilities.formatDate(new Date(), FUSO, 'yyMMdd-HHmmss') + '-' + Math.floor(Math.random() * 900 + 100);
+  const s = pastaSite(), pp = s.getFoldersByName(PASTA_COMPROVANTES), pasta = pp.hasNext() ? pp.next() : s.createFolder(PASTA_COMPROVANTES);
+  const ext = tipo === 'application/pdf' ? '.pdf' : tipo === 'image/png' ? '.png' : tipo === 'image/webp' ? '.webp' : '.jpg';
+  const arq = pasta.createFile(Utilities.newBlob(Utilities.base64Decode(String(d.comprovante)), tipo, id + ext));
+  const L = COLS_30.map(() => '');
+  L[K['ID']] = id; L[K['Pedido em']] = new Date(); L[K['Status']] = 'Pendente'; L[K['Nome']] = nome; L[K['E-mail']] = email;
+  L[K['Cidade/País']] = limpar(d.cidade); L[K['Data de nascimento']] = limpar(d.nascimento);
+  const sh = planilhaAcessos().getSheetByName(ABA_30);
+  sh.appendRow(L);
+  sh.getRange(sh.getLastRow(), K['Comprovante'] + 1).setRichTextValue(SpreadsheetApp.newRichTextValue().setText('Ver comprovante').setLinkUrl(arq.getUrl()).build());
+  try {   // aviso para a AEP (a própria conta do script)
+    MailApp.sendEmail({ to: Session.getEffectiveUser().getEmail(), subject: 'Acesso 30 dias: novo comprovante Pix de ' + nome,
+      htmlBody: '<p>' + esc(nome) + ' (' + esc(email) + ') enviou um comprovante de Pix de R$ 60,00.</p><p><a href="' + arq.getUrl() + '">Ver comprovante</a> · <a href="' + planilhaAcessos().getUrl() + '">Abrir a planilha</a> (aba "' + ABA_30 + '")</p><p>Confira no extrato e mude o Status para <b>Aprovado</b>: o número AEP vai sozinho por e-mail.</p>' });
+  } catch (err) { console.error(err); }
+  return { ok: true, id: id };
+}
+/* acesso de 30 dias mais recente deste e-mail (null se nunca teve um aprovado) */
+function acesso30(email) {
+  const sh = planilhaAcessos().getSheetByName(ABA_30); if (!sh || sh.getLastRow() < 2) return null;
+  const v = sh.getDataRange().getValues(); let fim = null, nome = '';
+  for (let i = 1; i < v.length; i++) {
+    if (String(v[i][K['E-mail']]).toLowerCase() !== email || String(v[i][K['Status']]).toLowerCase() !== 'aprovado') continue;
+    const f = v[i][K['Válido até']]; if (f instanceof Date && (!fim || f > fim)) { fim = f; nome = String(v[i][K['Nome']]); }
+  }
+  if (!fim) return null;
+  const venc = Utilities.formatDate(fim, FUSO, 'yyyy-MM-dd'), [y, m, dd] = venc.split('-').map(Number);
+  const hoje = new Date(); hoje.setHours(0, 0, 0, 0);
+  const dias = Math.round((new Date(y, m - 1, dd) - hoje) / 864e5);
+  return { status: dias < 0 ? 'vencido' : 'ok', plano: '30 dias', venc: venc, dias: dias, nome: nome };
+}
+/* gatilho "ao editar" da planilha de acessos: Status → Aprovado cria o número e manda o e-mail */
+function aoEditar(e) {
+  const sh = e.range.getSheet();
+  if (sh.getName() !== ABA_30 || e.range.getColumn() > K['Status'] + 1 || e.range.getLastColumn() < K['Status'] + 1) return;
+  for (let r = Math.max(2, e.range.getRow()); r <= e.range.getLastRow(); r++) aprovar30(sh, r);
+}
+function aprovar30(sh, r) {
+  const L = sh.getRange(r, 1, 1, COLS_30.length).getValues()[0];
+  if (String(L[K['Status']]).toLowerCase() !== 'aprovado' || L[K['Válido até']]) return;
+  const email = String(L[K['E-mail']]).trim().toLowerCase(); if (!email) return;
+  /* renovação antes de acabar: os 30 dias novos começam no fim do acesso atual */
+  const atual = acesso30(email), hoje = new Date(); hoje.setHours(0, 0, 0, 0);
+  let ini = hoje;
+  if (atual && atual.status === 'ok') { const [y, m, d] = atual.venc.split('-').map(Number); ini = new Date(y, m - 1, d + 1); }
+  const fim = new Date(ini.getFullYear(), ini.getMonth(), ini.getDate() + DIAS_ACESSO - 1);
+  const n = numeroAep(email, L[K['Nome']]);
+  sh.getRange(r, K['Nº AEP'] + 1, 1, 3).setValues([[n, ini, fim]]);
+  sh.getRange(r, K['Início'] + 1, 1, 2).setNumberFormat('dd/mm/yyyy');
+  const fmt = dt => Utilities.formatDate(dt, FUSO, 'dd/MM/yyyy');
+  const p = t => '<p style="margin:0 0 12px;font-size:16px;line-height:1.5">' + t + '</p>';
+  const html = '<div style="background:#f4f2ec;padding:24px 0;font-family:Arial,sans-serif;color:#18211b"><div style="max-width:560px;margin:0 auto;background:#fff;border-radius:14px;padding:28px">' +
+    '<h2 style="margin:0 0 16px;color:#22481a">AEP · Associação de Escalada do Planalto Central</h2>' + p('Olá, ' + esc(L[K['Nome']] || email) + '!') +
+    p('Recebemos o seu Pix. Seu <b>acesso de 30 dias</b> está liberado de <b>' + fmt(ini) + '</b> até <b>' + fmt(fim) + '</b>.') +
+    '<div style="font-size:28px;font-weight:bold;color:#22481a;margin:10px 0 16px;letter-spacing:1px">' + esc(n) + '</div>' +
+    p('No site da AEP, vá em <b>Entrar</b> e use o seu nome e este número. Você terá os croquis digitais de todos os picos, cadenas e pegões, as análises e os PDFs.') +
+    (SITE_URL ? '<p style="margin:18px 0"><a href="' + SITE_URL + 'conta/login.html" style="background:#22481a;color:#fff;text-decoration:none;padding:12px 20px;border-radius:10px;font-weight:bold;display:inline-block">Entrar no site</a></p>' : '') +
+    '<p style="font-size:13px;color:#5b6660;margin-top:24px">Você recebeu este e-mail porque pagou o acesso de 30 dias no site da AEP.</p></div></div>';
+  let ok = 'não';
+  try { MailApp.sendEmail({ to: email, subject: 'Seu acesso AEP de 30 dias: ' + n, htmlBody: html, name: 'AEP – Associação de Escalada do Planalto Central' }); ok = 'sim'; } catch (err) { console.error(err); }
+  sh.getRange(r, K['E-mail enviado'] + 1).setValue(ok);
+}
+
+/* rode esta função UMA vez no editor (botão Executar) para autorizar o script e criar a pasta e a planilha.
+   Rode de novo depois de colar uma versão nova: ela cria o que faltar (aba "Acesso 30 dias" e o gatilho de aprovação). */
 function instalar() {
   const ss = planilhaAcessos();
+  if (!ScriptApp.getProjectTriggers().some(t => t.getHandlerFunction() === 'aoEditar'))
+    ScriptApp.newTrigger('aoEditar').forSpreadsheet(ss).onEdit().create();
+  console.log('Planilha de contribuições: ' + planilhaContrib().getUrl());
   const n = Object.keys(associados()).length;
   console.log('Planilha de acessos: ' + ss.getUrl() + ' · associados lidos: ' + n + ' · e-mails restantes hoje: ' + MailApp.getRemainingDailyQuota());
 }
+
+/* ---------------- Contribuições aos croquis (Perfil › Contribuir com croquis e "Sugerir atualização") ----------------
+   Só associado em dia envia. Tipos: Boulder (novo boulder, PEP Boulders e Serra do Pouso Alto), Via (via esportiva nova)
+   e Atualização (nova graduação, nome, foto com a linha ou comentário de uma linha que já existe).
+   Cada envio vira uma linha na planilha "AEP – Contribuições aos croquis" (pasta 1-SITE_ACCESS), com Status "Pendente".
+   A AEP revisa e muda para "Aprovado" ou "Recusado". O croqui digital lê as aprovadas (?contrib=1&setor=...) e as mostra
+   sozinho; pode levar até 10 minutos depois da aprovação. Dá para corrigir as colunas de texto antes de aprovar. */
+const ARQ_CONTRIB = 'AEP – Contribuições aos croquis';
+const PASTA_FOTOS = 'Contribuições – fotos';
+const LIMITE_CONTRIB_DIA = 10;     // por e-mail
+const COLS = ['ID', 'Recebida em', 'Status', 'Tipo', 'Croqui', 'Bloco / setor', 'Nome', 'Graduação', 'Nome atual', 'Graduação atual',
+  'Proteções (costuras+top)', 'Coordenadas', 'Comentário', 'Vídeo', 'Foto', 'Enviado por', 'E-mail', 'Nº AEP', 'Observação da revisão', 'Publicada em', 'Dados técnicos (não editar)'];
+const C = {}; COLS.forEach((n, i) => C[n] = i);   // índice de cada coluna (base 0)
+const TIPOS = { boulder: 'Boulder', via: 'Via', atualizacao: 'Atualização' };
+
+function receberContribuicao(d, email) {
+  if (situacao(email).status !== 'ok') return { ok: false, erro: 'nao-associado' };
+  const tipo = String(d.tipo || ''), setor = String(d.setor || '').replace(/[^\w-]/g, '');
+  const nomeL = limpar(d.nomeLinha).slice(0, 80), grau = limpar(d.grau).slice(0, 12), novoB = !d.bloco;
+  const temFoto = !!d.foto, desenhada = d.modoFoto === 'desenhar';
+  if (!TIPOS[tipo] || !setor) return { ok: false, erro: 'dados' };
+  if (temFoto && desenhada && (!d.fotoLinha || !d.linha || !d.linha.d)) return { ok: false, erro: 'dados' };
+  if (tipo !== 'atualizacao' && (!grau || !nomeL || !temFoto || (novoB && !d.blocoNome))) return { ok: false, erro: 'dados' };
+  if (tipo === 'via' && !/^\d{1,2}\+\d$/.test(String(d.protecoes || ''))) return { ok: false, erro: 'dados' };
+  if (tipo === 'atualizacao' && (!d.linhaId || (!nomeL && !grau && !temFoto && !d.comentario))) return { ok: false, erro: 'dados' };
+  const video = /^https?:\/\/\S+$/.test(String(d.video || '')) ? String(d.video).slice(0, 300) : '';
+  const coords = /^-?\d{1,2}(\.\d+)?,\s*-?\d{1,3}(\.\d+)?$/.test(String(d.coords || '').trim()) ? String(d.coords).trim() : '';
+  /* limite por pessoa e por dia */
+  const props = PropertiesService.getScriptProperties(), hoje = Utilities.formatDate(new Date(), FUSO, 'yyyy-MM-dd'), ch = 'ct:' + email;
+  const reg = JSON.parse(props.getProperty(ch) || '{}'), n = reg.d === hoje ? reg.n : 0;
+  if (n >= LIMITE_CONTRIB_DIA) return { ok: false, erro: 'limite' };
+  props.setProperty(ch, JSON.stringify({ d: hoje, n: n + 1 }));
+
+  const id = 'C' + Utilities.formatDate(new Date(), FUSO, 'yyMMdd-HHmmss') + '-' + Math.floor(Math.random() * 900 + 100);
+  const tec = { setor: setor, bloco: String(d.bloco || ''), linhaId: String(d.linhaId || '') };
+  let link = '';
+  if (temFoto) {
+    /* foto "desenhada no site": guarda a foto limpa (vai para o croqui, com a linha por cima) e a com a linha (para revisar);
+       foto "já com a linha": guarda só ela, e ela mesma vai para o croqui */
+    const pasta = pastaFotos();
+    const f1 = pasta.createFile(Utilities.newBlob(Utilities.base64Decode(String(d.foto)), 'image/jpeg', id + '.jpg'));
+    tec.foto = f1.getId(); tec.w = Number(d.w) || 0; tec.h = Number(d.h) || 0; link = f1.getUrl();
+    if (desenhada) {
+      const f2 = pasta.createFile(Utilities.newBlob(Utilities.base64Decode(String(d.fotoLinha)), 'image/jpeg', id + '-com-linha.jpg'));
+      link = f2.getUrl();
+      tec.linha = { d: String(d.linha.d).replace(/[^MLCZ0-9.\s-]/gi, '').slice(0, 40000), start: (d.linha.start || []).slice(0, 2).map(Number) };
+    }
+  }
+  const L = COLS.map(() => '');
+  L[C['ID']] = id; L[C['Recebida em']] = new Date(); L[C['Status']] = 'Pendente'; L[C['Tipo']] = TIPOS[tipo];
+  L[C['Croqui']] = limpar(d.setorNome || setor);
+  L[C['Bloco / setor']] = limpar(d.blocoNome || d.bloco || '') + (tipo !== 'atualizacao' && novoB ? (tipo === 'via' ? ' (setor novo)' : ' (bloco novo)') : '');
+  L[C['Nome']] = nomeL; L[C['Graduação']] = grau; L[C['Nome atual']] = limpar(d.nomeAtual); L[C['Graduação atual']] = limpar(d.grauAtual);
+  L[C['Proteções (costuras+top)']] = tipo === 'via' ? String(d.protecoes) : ''; L[C['Coordenadas']] = coords;
+  L[C['Comentário']] = limpar(d.comentario).slice(0, 150); L[C['Vídeo']] = video;
+  L[C['Enviado por']] = limpar(d.nome); L[C['E-mail']] = email; L[C['Nº AEP']] = limpar(d.aep);
+  L[C['Dados técnicos (não editar)']] = JSON.stringify(tec);
+  const sh = planilhaContrib().getSheetByName('Contribuições');
+  sh.appendRow(L);
+  if (link) sh.getRange(sh.getLastRow(), C['Foto'] + 1).setRichTextValue(SpreadsheetApp.newRichTextValue().setText('Ver foto').setLinkUrl(link).build());
+  return { ok: true, id: id };
+}
+
+/* lista das aprovadas de um setor, no formato que o croqui digital entende (5 minutos em cache) */
+function contribuicoesAprovadas(setor) {
+  setor = setor.replace(/[^\w-]/g, '');
+  const cache = CacheService.getScriptCache(), c = cache.get('ct:' + setor);
+  if (c) return JSON.parse(c);
+  const sh = planilhaContrib().getSheetByName('Contribuições'), v = sh.getDataRange().getValues(), out = [];
+  const chave = {}; Object.keys(TIPOS).forEach(k => chave[TIPOS[k]] = k);
+  const pub = C['Publicada em'];
+  for (let i = 1; i < v.length; i++) {
+    const L = v[i], col = n => String(L[C[n]] == null ? '' : L[C[n]]).trim();
+    if (col('Status').toLowerCase() !== 'aprovado') continue;
+    let tec; try { tec = JSON.parse(L[C['Dados técnicos (não editar)']]); } catch (e) { continue; }
+    if (setor && tec.setor !== setor) continue;
+    const tipo = chave[col('Tipo')]; if (!tipo) continue;
+    const it = { id: col('ID'), tipo: tipo, setor: tec.setor, bloco: tec.bloco, linhaId: tec.linhaId,
+      blocoNome: col('Bloco / setor').replace(/\s*\((bloco|setor) novo\)\s*$/, ''), nome: col('Nome'), grau: col('Graduação'),
+      protecoes: col('Proteções (costuras+top)'), coords: col('Coordenadas'),
+      comentario: col('Comentário'), video: col('Vídeo'), autor: col('Enviado por').split(' ')[0],
+      data: L[C['Recebida em']] instanceof Date ? Utilities.formatDate(L[C['Recebida em']], FUSO, 'dd/MM/yyyy') : '' };
+    if (tec.foto) {
+      if (!L[pub]) {   // na primeira leitura depois de aprovada: deixa a foto visível para quem tem o link
+        try { DriveApp.getFileById(tec.foto).setSharing(DriveApp.Access.ANYONE_WITH_LINK, DriveApp.Permission.VIEW); } catch (e) { console.error(e); continue; }
+      }
+      it.foto = { url: 'https://drive.google.com/thumbnail?id=' + tec.foto + '&sz=w2000', w: tec.w, h: tec.h };
+      if (tec.linha) it.linha = tec.linha;
+    }
+    if (!L[pub]) sh.getRange(i + 1, pub + 1).setValue(new Date());
+    out.push(it);
+  }
+  try { cache.put('ct:' + setor, JSON.stringify(out), 300); } catch (e) {}
+  return out;
+}
+function planilhaContrib() {
+  const props = PropertiesService.getScriptProperties();
+  let id = props.getProperty('planilhaContrib'), ss = null;
+  if (id) try { ss = SpreadsheetApp.openById(id); } catch (e) { ss = null; }
+  if (!ss) {
+    const pasta = pastaSite(), arqs = pasta.getFilesByName(ARQ_CONTRIB);
+    if (arqs.hasNext()) ss = SpreadsheetApp.openById(arqs.next().getId());
+    else { ss = SpreadsheetApp.create(ARQ_CONTRIB); DriveApp.getFileById(ss.getId()).moveTo(pasta); }
+    props.setProperty('planilhaContrib', ss.getId());
+  }
+  if (!ss.getSheetByName('Contribuições')) {
+    const sh = aba(ss, 'Contribuições', COLS);
+    const st = sh.getRange('C2:C');
+    st.setDataValidation(SpreadsheetApp.newDataValidation().requireValueInList(['Pendente', 'Aprovado', 'Recusado'], true).build());
+    const regra = (txt, cor) => SpreadsheetApp.newConditionalFormatRule().whenTextEqualTo(txt).setBackground(cor).setRanges([st]).build();
+    sh.setConditionalFormatRules([regra('Pendente', '#fff3c4'), regra('Aprovado', '#d7efcf'), regra('Recusado', '#f6d3cf')]);
+    sh.getRange('C1').setNote('Mude para "Aprovado" para publicar no croqui digital (aparece em até 10 minutos), ou "Recusado".\nAntes de aprovar, dá para corrigir Bloco / setor (só os novos), Nome, Graduação, Proteções, Coordenadas, Comentário e Vídeo.');
+    sh.setColumnWidths(1, 2, 130); sh.setColumnWidth(C['Comentário'] + 1, 260); sh.hideColumns(COLS.length);
+    const p1 = ss.getSheetByName('Página1') || ss.getSheetByName('Sheet1'); if (p1) ss.deleteSheet(p1);
+  }
+  return ss;
+}
+function pastaSite() { const p = DriveApp.getFoldersByName(PASTA); return p.hasNext() ? p.next() : DriveApp.createFolder(PASTA); }
+function pastaFotos() { const s = pastaSite(), p = s.getFoldersByName(PASTA_FOTOS); return p.hasNext() ? p.next() : s.createFolder(PASTA_FOTOS); }
 
 function limpar(s) { s = String(s || '').slice(0, 200); return /^[=+\-@]/.test(s) ? "'" + s : s; }   // evita fórmulas
 function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }

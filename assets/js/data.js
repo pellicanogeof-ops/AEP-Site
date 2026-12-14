@@ -21,49 +21,99 @@ window.AEP_DATA = {
       ],
       pdfs:[['Croqui Cocalcinhas 2023','pep-cocalcinhas-2023.pdf'],['Croqui Cocalcinhas 2023 (versão para abrir)','pep-cocalcinhas-2023-abrir.pdf'],['Croqui Setor Jurássico (2016)','pep-cocalcinhas-setor-jurassico-2016.pdf'],['Croqui Jurassic v2','pep-jurassic-v2.pdf'],['Croqui Rockocal','pep-rockocal.pdf'],['Mini Guia Três Picos','pep-tres-picos-mini-guia.pdf']],
       placeholder:true,
+      /* Regras da PEP (texto do Marcelo, 12/12/2026), valem para Boulders e Três Picos; **texto** sai em negrito */
+      regrasTitulo:'Regras da PEP',
+      regras:[
+        'Horário de funcionamento ao público de 8h às 17h.',
+        'Proibida a entrada de animais domésticos e bebidas alcoólicas.',
+        'Proibido pernoite na PEP e o uso de caixas de som nos setores.',
+        'Acesso à PEP em horário especial somente para escaladores com **código** de acesso, nos horários de 17h às 00h e de 5h às 8h.',
+        'É necessário ir à sede da PEP para entrevista e obtenção do código. Para agendamento, tratar diretamente com a PEP pelo contato: +55 62 99163-9288.'
+      ],
       /* o PEP tem duas páginas no menu: Boulders (Cocalcinhas) e Três Picos (esportiva) */
       subs:[
         { id:'boulders', nome:'Boulders', estilo:'Boulder',
-          resumo:'Os setores de boulder de Cocalcinhas: Jurássico, Casa de Cobra / Florestinha, Saci e Cinematográfico.',
-          setores:['jurassico','casacobra','saci','cine'],
-          pdfs:[['Croqui Cocalcinhas 2023','pep-cocalcinhas-2023.pdf'],['Croqui Cocalcinhas 2023 (versão para abrir)','pep-cocalcinhas-2023-abrir.pdf'],['Croqui Setor Jurássico (2016)','pep-cocalcinhas-setor-jurassico-2016.pdf'],['Croqui Jurassic v2','pep-jurassic-v2.pdf'],['Croqui Rockocal','pep-rockocal.pdf']] },
+          resumo:'{linhas} boulders em 15 croquis digitais, no quartzito de Cocalcinhas. Os croquis são feitos com a comunidade: associados enviam linhas novas, fotos e correções para manter tudo sempre atualizado.',
+          /* 10 setores novos do croqui do Cocal Rock Rodeio 2026 (Marcelo, 14/12/2026) */
+          setores:['jurassico','casacobra','saci','cine','ecovila','enforcados','vizinhodacobra','salaodeguerra','expedicao','moco','valeencantado','gol','fyaburn','pista','bosque'],
+          /* mapa dos setores (Marcelo, 14/12/2026): coordenadas em sectors[].mapa; zonas = chips do mapa,
+             as coordenadas são do estacionamento de cada setor; de leste para oeste a partir da Guarita Leste (zonas 1 a 6 do croqui do Rock Rodeio 2026) */
+          zonas:[
+            { nome:'Jurássico',             setores:['jurassico'] },
+            { nome:'Enforcados',            setores:['enforcados'] },
+            { nome:'Ecovila, Saci e Pista', setores:['ecovila','fyaburn','saci','pista'] },
+            { nome:'Cine e Mocó',           setores:['cine','moco'] },
+            { nome:'Gol e Vale Encantado',  setores:['gol','valeencantado'] },
+            { nome:'Bosque',                setores:['bosque'] },
+            { nome:'Casa da Cobra',         setores:['salaodeguerra','vizinhodacobra','casacobra'] } ],
+          /* Localização: Guarita Leste do PEP (Marcelo, 12/12/2026) */
+          mapa:{lat:-15.8001009, lon:-48.8137401, zoom:15, nome:'Guarita Leste do Parque Estadual dos Pireneus', link:'https://maps.app.goo.gl/ANzJfgdFhAEbdFzq5'},
+          pdfs:[['Croqui Cocalcinhas 2023','pep-cocalcinhas-2023.pdf'],['Croqui Cocalcinhas 2023 (versão para abrir)','pep-cocalcinhas-2023-abrir.pdf'],['Croqui Setor Jurássico (2016)','pep-cocalcinhas-setor-jurassico-2016.pdf'],['Croqui Jurassic v2','pep-jurassic-v2.pdf'],['Croqui Rockocal','pep-rockocal.pdf'],['Croqui Cocal Rock Rodeio 2026','pep-rock-rodeio-2026.pdf']] },
         { id:'trespicos', nome:'Três Picos', estilo:'Escalada esportiva', distancia:'≈ 125 km de Brasília',
           resumo:'Vias esportivas nos Três Picos, no Teto do estacionamento e na clássica Rolling Stones.',
-          setores:['trespicos'], mapa:{lat:-15.7833, lon:-48.8333, zoom:13, aprox:true}, placeholder:false,
+          setores:['trespicos'],
+          /* Localização: Pico dos Pireneus (Marcelo, 12/12/2026) */
+          mapa:{lat:-15.7922484, lon:-48.8352102, zoom:15, nome:'Pico dos Pireneus', link:'https://maps.app.goo.gl/qbgdd59uLmL8YTWy6'}, placeholder:false,
           acesso:[
             'Os Três Picos ficam dentro do Parque Estadual da Serra dos Pireneus, na divisa entre Cocalzinho de Goiás e Pirenópolis. Coordenadas aproximadas: 15° 47′ S, 48° 50′ O.',
             'Distâncias aproximadas: Cocalzinho de Goiás 6 km, Pirenópolis 20 km, Brasília 125 km, Goiânia 160 km. O estacionamento fica perto da casa abandonada e da capela.',
             'Setor Estacionamento: pare o carro e escale as duas vias do Teto ou a clássica Rolling Stones.',
-            'Setor Três Picos: do estacionamento, cerca de 15 minutos de caminhada. A trilha começa à esquerda do Teto; o primeiro trecho é uma descida. Quando ficar plana, o Paredão aparece à esquerda; continue contornando a pedra pela esquerda.',
-            'Emergência: Hospital Estadual Ernestina Lopes Jaime, Rua Pireneus s/nº, Centro, Pirenópolis (GO), (62) 3331-3635.'
+            'Setor Três Picos: do estacionamento, cerca de 15 minutos de caminhada. A trilha começa à esquerda do Teto; o primeiro trecho é uma descida. Quando ficar plana, o Paredão aparece à esquerda; continue contornando a pedra pela esquerda.'
           ],
+          emergencia:['Hospital Estadual Ernestina Lopes Jaime: Rua Pireneus s/nº, Centro, Pirenópolis (GO), (62) 3331-3635.'],
           pdfs:[['Mini Guia Três Picos','pep-tres-picos-mini-guia.pdf']] }
       ] },
     { id:'macaco', sigla:'Macaco', nome:'Morro do Macaco', local:'Entre Cocalzinho de Goiás e Pirenópolis (GO)',
       distancia:'≈ 130 km de Brasília', estilo:'Escalada esportiva',
       resumo:'Paredes de escalada esportiva divididas em três patamares (Primeiro, Segundo e Terceiro), com croqui digital completo.',
-      mapa:{lat:-15.83, lon:-48.72, zoom:11, aprox:true},
+      /* Localização e boas práticas extras (Marcelo, 12/12/2026) */
+      mapa:{lat:-15.7786345, lon:-48.935639, zoom:15, nome:'Acampamento do Morro do Macaco', link:'https://maps.app.goo.gl/EEKmaTibVcAXPWyD8'},
+      praticas:['Trilha de acesso de ~1,7 km.','Utilize roupas e sapatos adequados.','Mantenha-se hidratado.','Respeite os moradores da propriedade.','Compre produtos produzidos localmente.'],
       acesso:[
         'Acesso pela BR-070 sentido Cocalzinho de Goiás.',
         'Texto de acesso detalhado (estacionamento, trilha, tempo de caminhada) a ser enviado pela diretoria.'
       ],
       pdfs:[['Croqui Morro do Macaco','macaco.pdf']],
       placeholder:true },
+    { id:'cidadedepedra', sigla:'Cidade de Pedra', nome:'Cidade de Pedra', local:'A noroeste de Cocalzinho de Goiás (GO)',
+      distancia:'≈ 18 km de Cocalzinho (≈ 50 min)', estilo:'Escalada esportiva',
+      resumo:'Pedra do Elefante e Sentinela da Pedra: 16 vias esportivas em 2 setores, do 5 ao 8a.',
+      /* Localização e boas práticas (Marcelo, 14/12/2026); croqui do Mini Croqui Cidade de Pedra (ago/2018) */
+      mapa:{lat:-15.7266912, lon:-48.8923664, zoom:14, nome:'Cidade de Pedra', link:'https://maps.app.goo.gl/AFdhPLEuisTrJ8wE7'},
+      praticas:['Usar veículo 4x4.','Muito marimbondo.','Mosquitos suicidas.','Não perder a chave do carro.'],
+      acesso:[
+        'De Cocalzinho de Goiás, são cerca de 18 km e uns 50 minutos de carro até o fim da estrada principal (ponto Z do croqui).',
+        'Do ponto Z, siga a estrada de terra até o estacionamento (Y). O trecho final pede veículo 4x4.',
+        'Do estacionamento, siga a trilha até a Pedra do Elefante e a Sentinela da Pedra. Coordenadas das vias: -15.712612, -48.891723 (cerca de 1,6 km ao norte do ponto "Cidade de Pedra" do Google Maps).'
+      ],
+      pdfs:[['Mini Croqui Cidade de Pedra (2018)','cidade-de-pedra.pdf']] },
     { id:'belquior', sigla:'Belquior', nome:'Belchior', rotulo:'Belquior', local:'Água Fria de Goiás (GO)',
       distancia:'≈ 125 km de Brasília (1h40)', estilo:'Escalada esportiva em calcário',
       resumo:'Salões e cavernas de calcário com mais de 200 vias esportivas em 12 setores, do Parque de Diversões ao Avacir.',
-      mapa:{lat:-15.13, lon:-47.76, zoom:12, aprox:true},
+      /* Localização e regras (Marcelo, 12/12/2026) */
+      mapa:{lat:-15.1300377, lon:-47.7586275, zoom:15, nome:'Falésia Belchior', link:'https://maps.app.goo.gl/QxQCRV4WP84Qen9N9'},
+      regrasTitulo:'Regras',
+      regras:[
+        'Cadeado de acesso da fazenda Belquior, senha: **\*6546**.',
+        'Mantenha a porteira sempre fechada e trancada.',
+        'Wi-Fi Belchior: rede **HughesNet_30**, senha **HNF70CC2**.'
+      ],
       acesso:[
         'Saindo de Brasília pela BR-020: cerca de 8 km depois da entrada de Planaltina (DF), pegue a rampa à direita para a DF-345, sentido São Gabriel (GO) e Alto Paraíso.',
         'Cerca de 6 km depois de São Gabriel, vire à esquerda no trevo em direção a Água Fria de Goiás, pela GO-230.',
-        'Vire à direita em direção à fábrica de cimento. Depois da fábrica, siga mais 6 km: há uma entrada de terra escondida à direita, que leva ao estacionamento.',
-        'Emergência: Bombeiros (61) 3901-3448 ou 193. Centro de Saúde de Água Fria, (62) 3464-1342 (soro antiofídico).'
+        'Vire à direita em direção à fábrica de cimento. Depois da fábrica, siga mais 6 km: há uma entrada de terra escondida à direita, que leva ao estacionamento.'
+      ],
+      /* contatos de emergência perto do pico, na aba Emergência (Marcelo, 14/12/2026: saiu do Como chegar) */
+      emergencia:[
+        'Bombeiros: (61) 3901-3448 ou 193.',
+        'Centro de Saúde de Água Fria: (62) 3464-1342 (soro antiofídico).'
       ],
       pdfs:[['Guia de Escalada do Belchior','belchior-guia.pdf']] },
     { id:'vico', sigla:'Vico', nome:'Vico', local:'Unaí (MG)',
       distancia:'≈ 170 km de Brasília', estilo:'Escalada esportiva em calcário',
       resumo:'Falésia de calcário em Unaí, com 89 vias esportivas em 12 setores, da Carrancas ao Agreste.',
-      mapa:{lat:-16.36, lon:-46.90, zoom:10, aprox:true},
+      /* Localização (Marcelo, 12/12/2026) */
+      mapa:{lat:-16.1820013, lon:-46.8154409, zoom:15, nome:'Falésia de Unaí', link:'https://maps.app.goo.gl/S68GeLYNmBMbdrKs5'},
       acesso:[
         'De Brasília, pegue a saída sudoeste pela BR-251 até Unaí (MG).',
         'Em Unaí, no primeiro balão vire à esquerda e siga para o Centro pela Rua Herculano Oliveira até a Av. Governador Valadares. Passe a ponte e, no primeiro balão, pegue à direita.',
@@ -81,8 +131,9 @@ window.AEP_DATA = {
         'A entrada fica à esquerda, numa porteira antiga logo após o km 176. Da porteira ao estacionamento são 400 m. Nunca estacione na rodovia.',
         'Preencha o Termo de Conhecimento de Riscos com o brigadista de plantão.',
         'Volte uns 200 m pela estrada até o início da trilha principal, bem marcada, que passa por todos os setores. O Primeiro Setor fica a 700 m.',
-        'Dentro do Parque Nacional: proibido fogueira, acampar e animais domésticos. O Parque não tem serviço de resgate.'
+        'Dentro do Parque Nacional: proibido fogueira, acampar e animais domésticos.'
       ],
+      emergencia:['O Parque Nacional não tem serviço de resgate.'],
       pdfs:[['Guia de Escalada Serra do Pouso Alto (2022)','pouso-alto-guia.pdf']] },
     { id:'baleia', sigla:'Morro da Baleia', nome:'Morro da Baleia', local:'Mulungu, entre Alto Paraíso e São Jorge (GO)',
       distancia:'≈ 240 km de Brasília', estilo:'Escalada esportiva em quartzito',
@@ -93,8 +144,9 @@ window.AEP_DATA = {
         'Depois da entrada da cachoeira, na bifurcação, siga pela esquerda, sentido Pousada Recanto da Baleia. Após 500 m, em frente à trilha do mirante, vire à direita.',
         'Deixe a cancela de arame como estava. No fim da estrada, passe o portão do Mulungu e feche-o; pegue a estrada à esquerda e, após 200 m, a primeira à direita. Mais 70 m e você chega à casa-base.',
         'Estacione ocupando só uma vaga. A trilha começa 700 m depois da casa-base, à esquerda, entre duas peças de eucalipto: 900 m e 200 m de desnível até as vias.',
-        'Capacete indispensável. Emergência: 193 (Bombeiros GO) e 192 (SAMU).'
+        'Capacete indispensável.'
       ],
+      emergencia:['Bombeiros GO: 193.','SAMU: 192.'],
       pdfs:[['Guia de Escalada Morro da Baleia','baleia-guia.pdf']] },
     { id:'fercal', sigla:'Fercal', nome:'Fercal', local:'Fercal (DF)',
       distancia:'≈ 50 km do centro de Brasília', estilo:'Escalada esportiva em calcário',
@@ -110,7 +162,7 @@ window.AEP_DATA = {
   ],
   /* menu Picos agrupado por região (ids das áreas: pico, ou pico-sub para o PEP) */
   regioes: [
-    { nome:'Cocalzinho',            areas:['pep-boulders','pep-trespicos','macaco'] },
+    { nome:'Cocalzinho',            areas:['pep-boulders','pep-trespicos','macaco','cidadedepedra'] },
     { nome:'Chapada dos Veadeiros', areas:['belquior','baleia','pousoalto'] },
     { nome:'Brasília',              areas:['fercal'] },
     { nome:'Unaí',                  areas:['vico'] }
@@ -122,15 +174,32 @@ window.AEP_DATA = {
   config: { registroUrl: '',
     /* URL do Google Apps Script do Entrar (conta aepescalada@gmail.com): confere a anuidade, envia o e-mail e grava em 1-SITE_ACCESS.
        Vazia: no PC o serve.ps1 faz a conferência. Ver ferramentas/LEIA-ME.md */
-    acessoUrl: '' },
+    acessoUrl: 'https://script.google.com/macros/s/AKfycbze9kle9_-bjApCXIjz6RQcTI19pnFflw2QNjkS19JOujGTfEUPXH9io32eYbudjz6lbQ/exec',
+    /* feed JSON do Behold (Instagram @aepescalada). O site usa direto só se o Apps Script ainda não devolver as notícias */
+    noticiasFeed: 'https://feeds.behold.so/MjMijvcL7w72D2CgURhK',
+    /* Pix do acesso de 30 dias (página Taxas). chave = chave Pix da AEP (CNPJ, e-mail, telefone +55... ou aleatória);
+       nome (até 25 letras) e cidade (até 15) do recebedor, como no banco. Chave vazia: a página mostra "chave em breve". */
+    pix: { chave: '', nome: 'AEP ESCALADA', cidade: 'BRASILIA', valor: 60 } },
   /* setores com croqui digital pronto (pasta croquis/<id>/) */
   sectors: [
-    { id:'jurassico', pico:'pep',    nome:'Setor Jurássico',            area:'', lk:'croqui-sends-v1',           thumb:'img/b01-p26.jpg', pdf:'pep-jurassic-v2.pdf' },
-    { id:'casacobra', pico:'pep',    nome:'Casa de Cobra / Florestinha', area:'', lk:'croqui-casacobra-sends-v1', thumb:'img/b01-p10-0.jpg', pdf:'pep-cocalcinhas-2023.pdf' },
-    { id:'saci',      pico:'pep',    nome:'Saci (Pista)',               area:'', lk:'croqui-saci-sends-v1',      thumb:'img/b01-p5-0.jpg', pdf:'pep-cocalcinhas-2023.pdf' },
-    { id:'cine',      pico:'pep',    nome:'Setor Cinematográfico',      area:'', lk:'croqui-cine-sends-v1',      thumb:'img/b01-p18.jpg', pdf:'pep-cocalcinhas-2023.pdf' },
+    { id:'jurassico', pico:'pep',    nome:'Setor Jurássico',            area:'', lk:'croqui-sends-v1',           thumb:'img/b01-p26.jpg', pdf:'pep-jurassic-v2.pdf', mapa:{lat:-15.807896, lon:-48.815828} },
+    { id:'casacobra', pico:'pep',    nome:'Casa de Cobra / Florestinha', area:'', lk:'croqui-casacobra-sends-v1', thumb:'img/b01-p10-0.jpg', pdf:'pep-cocalcinhas-2023.pdf', mapa:{lat:-15.8044593, lon:-48.8752203} },
+    { id:'saci',      pico:'pep',    nome:'Saci',                       area:'', lk:'croqui-saci-sends-v1',      thumb:'img/b01-p5-0.jpg', pdf:'pep-cocalcinhas-2023.pdf', mapa:{lat:-15.803212, lon:-48.837597} },
+    { id:'cine',      pico:'pep',    nome:'Setor Cinematográfico',      area:'', lk:'croqui-cine-sends-v1',      thumb:'img/b01-p18.jpg', pdf:'pep-cocalcinhas-2023.pdf', mapa:{lat:-15.808757, lon:-48.853253} },
+    { id:'ecovila',   pico:'pep',    nome:'Setor Ecovila',              area:'', lk:'croqui-ecovila-sends-v1',   thumb:'img/b05-p29-1.jpg', pdf:'pep-cocalcinhas-2023.pdf', mapa:{lat:-15.802886, lon:-48.836364} },
+    { id:'enforcados',     pico:'pep', nome:'Enforcados',          area:'', lk:'croqui-enforcados-sends-v1',     thumb:'img/rr-p07-211.jpg', pdf:'pep-rock-rodeio-2026.pdf', mapa:{lat:-15.803694, lon:-48.826636} },
+    { id:'vizinhodacobra', pico:'pep', nome:'Vizinho da Cobra',    area:'', lk:'croqui-vizinhodacobra-sends-v1', thumb:'img/rr-p32-279.jpg', pdf:'pep-rock-rodeio-2026.pdf', mapa:{lat:-15.803672, lon:-48.872342} },
+    { id:'salaodeguerra',  pico:'pep', nome:'Salão de Guerra',     area:'', lk:'croqui-salaodeguerra-sends-v1',  thumb:'img/rr-p33-284.jpg', pdf:'pep-rock-rodeio-2026.pdf', mapa:{lat:-15.805001, lon:-48.869683} },
+    { id:'expedicao',      pico:'pep', nome:'Expedição Segredo e Sociedade Secreta', area:'', lk:'croqui-expedicao-sends-v1', thumb:'img/rr-p48-320.jpg', pdf:'pep-rock-rodeio-2026.pdf', secreto:true /* local secreto, sem coordenadas (Marcelo, 14/12/2026) */ },
+    { id:'moco',           pico:'pep', nome:'Mocó',                area:'', lk:'croqui-moco-sends-v1',           thumb:'img/rr-p51-328.jpg', pdf:'pep-rock-rodeio-2026.pdf', mapa:{lat:-15.808757, lon:-48.853253} },
+    { id:'valeencantado',  pico:'pep', nome:'Vale Encantado',      area:'', lk:'croqui-valeencantado-sends-v1',  thumb:'img/rr-p64-356.jpg', pdf:'pep-rock-rodeio-2026.pdf', mapa:{lat:-15.803472, lon:-48.856224} },
+    { id:'gol',            pico:'pep', nome:'Gol',                 area:'', lk:'croqui-gol-sends-v1',            thumb:'img/rr-p66-361.jpg', pdf:'pep-rock-rodeio-2026.pdf', mapa:{lat:-15.807224, lon:-48.853400} },
+    { id:'fyaburn',        pico:'pep', nome:'29 e Fya Burn',       area:'', lk:'croqui-fyaburn-sends-v1',        thumb:'img/rr-p76-386.jpg', pdf:'pep-rock-rodeio-2026.pdf', mapa:{lat:-15.802886, lon:-48.836364} },
+    { id:'pista',          pico:'pep', nome:'Pista',               area:'', lk:'croqui-pista-sends-v1',          thumb:'img/rr-p80-396.jpg', pdf:'pep-rock-rodeio-2026.pdf', mapa:{lat:-15.803170, lon:-48.838420} },
+    { id:'bosque',         pico:'pep', nome:'Bosque',              area:'', lk:'croqui-bosque-sends-v1',         thumb:'img/rr-p93-429.jpg', pdf:'pep-rock-rodeio-2026.pdf', mapa:{lat:-15.801946, lon:-48.862570} },
     { id:'trespicos', pico:'pep',    nome:'Três Picos',                 area:'Escalada esportiva no PEP', lk:'croqui-trespicos-sends-v1', thumb:'img/tres-picos-panorama.jpg', pdf:'pep-tres-picos-mini-guia.pdf', sport:true },
     { id:'macaco',    pico:'macaco', nome:'Morro do Macaco',            area:'Primeiro, Segundo e Terceiro patamar', lk:'croqui-macaco-sends-v1', thumb:'img/primeiro-panorama.jpg', pdf:'macaco.pdf', sport:true },
+    { id:'cidadedepedra', pico:'cidadedepedra', nome:'Cidade de Pedra',    area:'Pedra do Elefante e Sentinela da Pedra', lk:'croqui-cidadedepedra-sends-v1', thumb:'img/elefante-vias-1-3.jpg', pdf:'cidade-de-pedra.pdf', sport:true },
     { id:'belquior',  pico:'belquior', nome:'Belchior',                 area:'12 setores, do Parque de Diversões ao Avacir', lk:'croqui-belquior-sends-v1', thumb:'img/mapa-principal.jpg', pdf:'belchior-guia.pdf', sport:true },
     { id:'vico',      pico:'vico',   nome:'Vico',                       area:'12 setores, da Carrancas ao Agreste', lk:'croqui-vico-sends-v1', thumb:'img/tailandia.jpg', pdf:'vico-guia.pdf', sport:true },
     { id:'baleia',    pico:'baleia', nome:'Morro da Baleia',            area:'5 setores, do Mezanino à Baixada', lk:'croqui-baleia-sends-v1', thumb:'img/terreo.jpg', pdf:'baleia-guia.pdf', sport:true },
@@ -140,7 +209,12 @@ window.AEP_DATA = {
   /* Números de EXEMPLO para a pré-visualização das análises.
      Serão substituídos pelos dados reais quando houver um servidor (backend). */
   exemplo: {
-    usuarios: { associados: 86, naoAssociados: 214 },
+    usuarios: { ativos: 64, vencendo: 9, vencidos: 13, naoAssociados: 214 },
+    /* [cidade/país, associados (ativos + perto de expirar), não associados (inclui vencidos)] */
+    cidades: [['Brasília, Brasil', 41, 118], ['Goiânia, Brasil', 12, 37], ['Pirenópolis, Brasil', 6, 16], ['Anápolis, Brasil', 4, 11],
+              ['Alto Paraíso de Goiás, Brasil', 3, 9], ['São Paulo, Brasil', 2, 12], ['Unaí, Brasil', 1, 6], ['Outros países', 0, 18]],
+    /* faixas de idade: [faixa, associados, não associados] */
+    idades: [['Até 17', 1, 14], ['18 a 24', 12, 61], ['25 a 34', 31, 82], ['35 a 44', 19, 38], ['45 a 54', 8, 22], ['55 ou mais', 2, 10]],
     cadenasPorPico: {
       pep:      { total: 1240, porFaixa:[512, 438, 214, 66, 10], escaladores: 61 },
       macaco:   { total: 386,  porFaixa:[120, 151, 89, 24, 2],   escaladores: 34 },

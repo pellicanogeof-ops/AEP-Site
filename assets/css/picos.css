@@ -1,0 +1,103 @@
+/* Mapa dos picos (assets/js/picos-mapa.js), na página inicial e em Picos (Marcelo, 13/12/2026).
+   Mapa real com um ponto (foto) em cada pico; prévia ao lado (desktop) ou abaixo (celular). */
+.pm{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(300px,1fr);gap:clamp(18px,2.6vw,34px);align-items:start}
+.pm-map{position:relative}
+.pm-leaf{position:relative;z-index:0;isolation:isolate;height:clamp(420px,62vh,600px);border-radius:var(--r);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:#e8eadf}
+.pm-leaf.off{display:grid;place-items:center;text-align:center;padding:24px;color:var(--mute)}
+.pm-leaf .leaflet-control-layers{border-radius:10px;font:600 14px "Source Sans 3",sans-serif}
+.pm-leaf .leaflet-control-zoom a{width:38px;height:38px;line-height:36px;font-size:20px}
+.pm-hint{font-size:13.5px;color:var(--mute);margin:10px 0 0}
+
+/* pontos */
+.pmk{overflow:visible}
+.pmk-dot{position:absolute;left:-6px;top:-6px;width:12px;height:12px;border-radius:50%;background:var(--rc);border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4)}
+.pmk-leg{position:absolute;left:0;top:-1px;height:2px;width:var(--len,0);background:var(--rc);transform-origin:0 50%;transform:rotate(var(--ang,0));display:none;box-shadow:0 0 0 1px rgba(255,255,255,.7)}
+.pmk.desloc .pmk-leg{display:block}
+.pmk-pin{position:absolute;left:-27px;top:-27px;width:54px;height:54px;transform:translate(var(--dx,0),var(--dy,0));cursor:pointer}
+.pm-leaf .pmk-pin img{display:block;width:100%!important;height:100%!important;border-radius:50%;object-fit:cover;background:#fff;border:4px solid var(--rc);box-shadow:0 4px 12px rgba(0,0,0,.35);transition:transform .2s cubic-bezier(.3,1.4,.5,1)}
+.pmk-pin b{position:absolute;top:calc(100% + 3px);left:50%;transform:translateX(-50%);white-space:nowrap;font:800 12.5px/1.5 Archivo,sans-serif;color:var(--ink);background:#fff;padding:0 7px;border-radius:9px;box-shadow:0 1px 4px rgba(0,0,0,.3);pointer-events:none}
+.pmk:hover .pmk-pin img,.pmk.on .pmk-pin img{transform:scale(1.15)}
+.pmk.on .pmk-pin img{border-width:5px;animation:pm-pulse 1.8s ease-out infinite}
+.pmk.on .pmk-pin b{background:var(--rc);color:#fff}
+.pmk:focus{outline:none}
+.pmk:focus-visible .pmk-pin img{outline:3px solid var(--focus);outline-offset:2px}
+@keyframes pm-pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--rc) 70%,transparent),0 4px 12px rgba(0,0,0,.35)}100%{box-shadow:0 0 0 16px transparent,0 4px 12px rgba(0,0,0,.35)}}
+.pm-leaf.dim .pmk{opacity:.3;transition:opacity .2s}
+.pm-leaf.dim .pmk.hl,.pm-leaf.dim .pmk.on{opacity:1}
+@media (prefers-reduced-motion:reduce){.pmk-pin img{transition:none}.pmk.on .pmk-pin img{animation:none}}
+
+/* regiões */
+.pm-reg{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px;padding:0;list-style:none}
+.pm-reg button{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:#fff;font:600 15px "Source Sans 3",sans-serif;color:var(--ink);cursor:pointer}
+.pm-reg button::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--rc)}
+.pm-reg button:hover,.pm-reg button[aria-pressed=true]{border-color:var(--rc);background:color-mix(in srgb,var(--rc) 10%,#fff)}
+.pm-reg small{color:var(--mute);font-weight:400}
+
+/* painel de prévia */
+.pm-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;margin-top:52px}
+.pm-card .ph{height:190px;background:#24321f center/cover no-repeat;position:relative}
+.pm-card .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.55))}
+.pm-card .ph .tag{position:absolute;left:14px;bottom:12px;z-index:1;background:var(--rc);color:#fff}
+.pm-card .bd{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.pm-card h3{font-size:clamp(22px,2.2vw,28px);margin:0 0 4px}
+.pm-card .meta{font-size:14.5px;color:var(--mute);margin:0 0 10px}
+.pm-card .facts{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.pm-card .facts span{font:700 12.5px Archivo,sans-serif;border-radius:6px;padding:3px 8px;background:var(--brand-50);color:var(--brand-dk)}
+.pm-card .facts .aprox{background:#fff4cc;color:#6b5200}
+.pm-card p{margin:0 0 16px}
+.pm-card .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.pm-card .nav2{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid var(--line);margin:16px -20px -20px;padding:8px 10px}
+.pm-card .nav2 button{min-width:44px;min-height:44px;border:0;background:none;border-radius:22px;font:600 15px "Source Sans 3",sans-serif;color:var(--brand-dk);cursor:pointer;padding:0 12px}
+.pm-card .nav2 button:hover{background:var(--brand-50)}
+.pm-card .nav2 span{font-size:13.5px;color:var(--mute)}
+.pm-card.intro{padding:26px 24px;background:linear-gradient(165deg,#fff 0%,var(--brand-50) 100%)}
+.pm-card.intro .tag{align-self:flex-start}
+.pm-card.intro h3{font-size:clamp(24px,2.4vw,30px)}
+.pm-card.intro .acts{margin-top:6px}
+
+.pm-lista-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:36px;margin:48px 0 18px}
+.pm-lista-h h2{margin:0}
+
+@media (max-width:900px){
+  .pm{grid-template-columns:1fr;gap:14px}
+  .pm-card{margin-top:0}
+  .pm-card .ph{height:150px}
+  .pm-card.intro{padding:20px}
+  .pm-leaf{height:clamp(360px,62vh,480px)}
+}
+@media (max-width:640px){
+  .pm-reg{gap:6px}
+  .pm-reg button{min-height:38px;padding:0 11px;font-size:14px}
+  .pm-card .acts .btn{flex:1 1 auto}
+  .pm-lista-h{margin-top:32px;padding-top:26px}
+  .pmk-pin{left:-23px;top:-23px;width:46px;height:46px}
+  .pmk-pin b{font-size:11.5px}
+}
+
+/* Mapa dos setores (assets/js/setores-mapa.js), PEP Boulders (Marcelo, 14/12/2026). Usa as mesmas classes .pm do mapa dos picos. */
+.pm-set .pm-leaf{background:#3b4a33}
+.pm-set .pmk-pin b{font-size:12px}
+.pm-set .pm-card .meta a{color:inherit;text-decoration:none;border-bottom:1px dotted currentColor}
+.pm-set .pm-card .meta a:hover{color:var(--brand-dk)}
+.pm-set .pm-card .facts .ld{background:none;color:var(--mute)}
+.pm-set .pm-card .acts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pm-set .pm-card .acts>.btn:first-child{grid-column:1/-1}
+.pm-set .pm-card .acts>[data-off]{display:flex}
+.pm-set .pm-card .acts>[data-off]:has(.off-st){grid-column:1/-1}
+.pm-set .pm-card .acts>[data-off] .off-b:not(.off-x){width:100%;justify-content:center;min-height:44px}
+.pm-p{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:6px;background:#1d4ed8;color:#fff;font:800 13px/1 Archivo,sans-serif;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4);vertical-align:-5px}
+.pm-gua{overflow:visible}
+.pm-gua .pm-p{position:absolute;left:-11px;top:-11px}
+.pm-gua b{position:absolute;right:14px;top:-9px;white-space:nowrap;font:700 11.5px/1.5 Archivo,sans-serif;color:#fff;background:#1d4ed8;padding:0 6px;border-radius:8px;pointer-events:none}
+/* PEP é largo (6 km leste-oeste, 0,7 km norte-sul): mapa mais largo e pontos menores */
+.pm.pm-set{grid-template-columns:minmax(0,2.5fr) minmax(280px,1fr)}
+.pm-set .pm-leaf{height:clamp(420px,58vh,560px)}
+.pm-set .pmk-pin{left:-22px;top:-22px;width:44px;height:44px}
+.pm-set .pm-leaf .pmk-pin img{border-width:3px}
+.pm-set .pmk-pin b{font-size:11.5px;padding:0 6px}
+@media (max-width:900px){.pm.pm-set{grid-template-columns:1fr}}
+.pm-set .pm-leaf.compacto .pmk-pin{left:-15px;top:-15px;width:30px;height:30px}
+.pm-set .pm-leaf.compacto .pmk-pin img{border-width:2px}
+.pm-set .pm-leaf.compacto .pmk-pin b{font-size:10px;padding:0 4px;top:calc(100% + 1px)}
+.pm-set .pm-leaf.compacto .pmk-dot{left:-4px;top:-4px;width:8px;height:8px}
+.pm-set .pm-leaf.compacto .pmk.on .pmk-pin{z-index:2}

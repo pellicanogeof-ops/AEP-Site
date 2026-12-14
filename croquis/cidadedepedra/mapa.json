@@ -1,0 +1,4 @@
+{"overview":{"image":"img/mapa-vias.jpg","w":1600,"h":971,"caption":"Mapa das vias do croqui (Google Earth, 2018). A linha tracejada é a trilha. Toque num setor ao lado.","extra":[{"image":"img/acesso-cocalzinho.jpg","caption":"Acesso: de Cocalzinho (X) ao ponto Z"},{"image":"img/acesso-estacionamento.jpg","caption":"Acesso: do ponto Z ao estacionamento (Y)"}]},
+"sectors":{
+"cp-elefante":{"pts":{"1":[563,767],"2":[520,742],"3":[488,705],"4":[400,584],"5":[343,478],"6":[316,383],"7":[293,323],"8":[260,295],"9":[228,163],"10":[316,167],"11":[410,265],"12":[485,381],"13":[647,658]},"paths":{}},
+"cp-sentinela":{"pts":{"a":[851,176],"b":[900,131],"c":[953,110]},"paths":{}}}}

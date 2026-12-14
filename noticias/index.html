@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Notícias · AEP</title>
+<link rel="icon" href="../assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+<style>
+.news{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px}
+.news .post{display:flex;flex-direction:column;padding:0;overflow:hidden;color:inherit;text-decoration:none}
+.news .post .img{aspect-ratio:1/1;background:#e9e5da center/cover no-repeat;position:relative}
+.news .post .img .tag{position:absolute;left:12px;top:12px}
+.news .post .bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.news .post .cap{margin:0;line-height:1.5;white-space:pre-line;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
+.news .post .mais{margin-top:auto;font-weight:700;color:var(--green,#22481a)}
+.news .sk{min-height:420px;background:linear-gradient(90deg,#eee9dd,#f6f3ec,#eee9dd);background-size:200% 100%;animation:sk 1.4s infinite;border-radius:16px}
+@keyframes sk{to{background-position:-200% 0}}
+</style>
+</head>
+<body data-root="../" data-page="noticias">
+<main id="main">
+<section class="page-h"><div class="wrap"><div class="crumbs">Notícias</div><h1>Notícias</h1>
+  <p class="mute" style="margin:0;max-width:720px">As 3 publicações mais recentes da AEP no Instagram.</p></div></section>
+<div class="section"><div class="wrap">
+  <div class="news" id="news"><div class="sk"></div><div class="sk"></div><div class="sk"></div></div>
+  <div class="row" style="margin-top:26px"><a class="btn ghost" href="https://www.instagram.com/aepescalada/" target="_blank" rel="noopener">Ver tudo no Instagram @aepescalada</a></div>
+</div></div>
+</main>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/site.js"></script>
+<script>
+/* As publicações vêm do Google Apps Script da AEP (acessoUrl + ?noticias=1), que lê o feed do Instagram
+   uma vez a cada poucas horas e guarda em cache. Ver ferramentas/LEIA-ME.md, seção Notícias. */
+(async function(){
+const esc=AEP_UTIL.esc, box=document.getElementById('news'), url=(AEP_DATA.config||{}).acessoUrl;
+const vazio=t=>{box.innerHTML=`<div class="card" style="grid-column:1/-1"><h3 style="margin-top:0">Acompanhe a AEP no Instagram</h3><p>${t}</p><a class="btn" href="https://www.instagram.com/aepescalada/" target="_blank" rel="noopener">Abrir @aepescalada</a></div>`};
+const feed=(AEP_DATA.config||{}).noticiasFeed;
+let posts=[];
+if(url) try{ const r=await fetch(url+'?noticias=1'); const j=await r.json(); posts=(j.posts||[]).slice(0,3) }catch(e){}
+/* reserva: lê o feed do Behold direto (conta no limite de visualizações do plano grátis) */
+if(!posts.length && feed) try{ const j=await (await fetch(feed)).json(); posts=(Array.isArray(j)?j:(j.posts||[])).slice(0,3).map(p=>{const sz=p.sizes||{}; return {url:p.permalink, data:p.timestamp, tipo:p.mediaType||'', legenda:p.prunedCaption||p.caption||'', img:(sz.medium||sz.large||sz.full||{}).mediaUrl||p.thumbnailUrl||p.mediaUrl||''}}) }catch(e){}
+if(!url && !feed) return vazio('As notícias aparecem aqui assim que o feed do Instagram for conectado.');
+if(!posts.length) return vazio('Não foi possível carregar as publicações agora. Veja as novidades direto no Instagram.');
+const data=s=>{const d=new Date(s); return isNaN(d)?'':d.toLocaleDateString('pt-BR',{day:'2-digit',month:'long',year:'numeric'})};
+const tipo={VIDEO:'Vídeo',CAROUSEL_ALBUM:'Álbum'};
+box.innerHTML=posts.map(p=>`<a class="card post" href="${esc(p.url)}" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('${esc(p.img)}')">${tipo[p.tipo]?`<span class="tag dark">${tipo[p.tipo]}</span>`:''}</div>
+  <div class="bd"><span class="small mute">${esc(data(p.data))}</span><p class="cap">${esc(p.legenda||(p.tipo==='CAROUSEL_ALBUM'?'Álbum de fotos no Instagram.':p.tipo==='VIDEO'?'Vídeo no Instagram.':'Publicação no Instagram.'))}</p><span class="mais">Ver no Instagram →</span></div></a>`).join('');
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,3471 @@
+{
+ "schema": 1,
+ "area": {
+  "id": "cocalcinhas",
+  "name": "Cocalcinhas"
+ },
+ "sector": {
+  "id": "pista",
+  "name": "Pista",
+  "gps": [
+   -15.80317,
+   -48.83842
+  ]
+ },
+ "blocks": [
+  {
+   "id": "pi-relampago",
+   "key": "relampago",
+   "number": 1,
+   "name": "Relâmpago",
+   "note": "Na planilha, estas linhas estão no grupo \"Outros\".",
+   "faces": [
+    {
+     "image": "img/rr-p80-396.jpg",
+     "w": 1123,
+     "h": 842,
+     "vb": [
+      0,
+      0,
+      1123,
+      842
+     ],
+     "sourcePage": 80,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "pi-relampago-iaia",
+     "name": "Iaia",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M537.9 659.4 C537.9 659.4 536.1 652.8 533.5 647.8 C527.9 636.8 510.5 616.2 500.5 597.7 C489.3 576.8 478.3 550 470.4 528 C463.7 509.1 457.8 490.2 454.9 474.1 C452.7 461.5 452.3 451.4 452.3 439.7 C452.4 427.5 455.2 414.3 455.7 402.3 C456.1 391.3 454.8 381.8 455.4 370.6 C456 357.7 456.8 346.5 460 329.5 C465.4 300.3 482.5 237 491 212.4 C495 200.7 496.1 197.3 501.8 187.1 C511.7 169.1 541.2 134.4 550.8 116.7 C556.1 107 560.7 92.7 560.7 92.7",
+       "fill": "",
+       "start": [
+        538,
+        659
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V11"
+      },
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Sai do agarrão buraco no centro da pedra e vai reto/direita, utilizando o bloco de baixo",
+     "n": 1,
+     "video": "https://vimeo.com/59623181"
+    },
+    {
+     "id": "pi-relampago-relampago",
+     "name": "Relâmpago",
+     "grade": "V6/7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M537.9 659.8 C537.9 659.8 548.5 655.2 554.2 651.8 C561.1 647.6 569.8 641 575.9 635.8 C580.9 631.5 584.2 628.4 588.7 623.1 C594.8 615.7 601.5 606 608.2 594.7 C617.4 579.4 631.1 553.9 637.1 538.4 C641 528.1 642.1 521.9 644 511.8 C646.6 498.9 648.7 483.8 649.9 467.1 C651.4 445.7 649.3 410.9 650.8 393.9 C651.6 384.7 654 380 654.3 372.8 C654.5 365.5 652.3 359.5 651.9 350.4 C651.3 336.1 651.1 311.1 652.7 295.4 C653.9 283.4 656 274.1 658.8 263.9 C661.4 253.8 665.6 245.7 668.7 234.6 C672.8 220.2 676.3 197 680.3 184.5 C682.8 176.6 684.5 172.4 687.9 165.8 C692.4 157.3 705.7 138.4 705.7 138.4",
+       "fill": "",
+       "start": [
+        538,
+        660
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "2",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V7"
+      },
+      {
+       "src": "planilha",
+       "g": "V6/7"
+      }
+     ],
+     "desc": "Sai do agarrão buraco no centro da pedra e vai pra direita, utilizando o bloco de baixo",
+     "n": 2,
+     "video": "https://www.youtube.com/shorts/EvaXErD1WQM"
+    }
+   ]
+  },
+  {
+   "id": "pi-estrias",
+   "key": "estrias",
+   "number": 2,
+   "name": "Estrias",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/rr-p81-398.jpg",
+     "w": 549,
+     "h": 732,
+     "vb": [
+      0,
+      0,
+      549,
+      732
+     ],
+     "sourcePage": 81,
+     "note": ""
+    },
+    {
+     "image": "img/rr-p81-399.jpg",
+     "w": 549,
+     "h": 732,
+     "vb": [
+      0,
+      0,
+      549,
+      732
+     ],
+     "sourcePage": 81,
+     "note": ""
+    },
+    {
+     "image": "img/rr-p82-401.jpg",
+     "w": 1118,
+     "h": 1491,
+     "vb": [
+      0,
+      0,
+      1118,
+      1491
+     ],
+     "sourcePage": 82,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "pi-estrias-estrias",
+     "name": "Estrias",
+     "grade": "V3/4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M317.3 572.6 C317.3 572.6 313.3 573.7 310.4 573.3 C304.8 572.6 294.7 568.7 286.6 564.7 C277.1 559.9 265.4 551.6 257.2 545.7 C251 541.3 246.8 538 241.4 533.2 C235.1 527.6 227.4 520.3 222.1 514.1 C217.6 508.9 215.5 505.8 211.1 498.9 C202.9 486.1 187.4 461.4 179.2 441.5 C171.2 422.1 165.8 396.6 162.2 380.9 C160 371.1 158.8 365.6 158.1 356.8 C157.2 346.1 159.2 332.9 158.3 321.4 C157.4 310.4 154.1 301.9 153.1 289.1 C151.6 270.7 151.9 237 153.2 221 C153.9 212.2 155.8 207.2 156.5 200.6 C157 194.4 157.2 189.2 157 182.6 C156.6 174.4 154.3 162.8 154.1 155.2 C154 149.8 154.9 146.5 154.8 141.5 C154.7 135.4 154.2 128.5 153 121.4 C151.5 113.2 149.7 102.7 146.4 94.9 C143.3 87.8 137.3 81.7 134.3 76 C132 71.5 129.2 63.5 129.2 63.5",
+       "fill": "",
+       "start": [
+        317,
+        573
+       ]
+      },
+      {
+       "face": 2,
+       "d": "M829.1 1195.8 C829.1 1195.8 765.4 1181.7 743.1 1173.3 C728 1167.5 716.7 1161.4 706.5 1154.6 C698 1149.1 693.1 1145.2 685.1 1136.9 C671.7 1122.9 653.4 1097.4 637.8 1074.4 C620.1 1048.3 601.7 1012.3 585.4 987.9 C572.8 969.2 560 955.2 549.8 939.6 C541 926.1 535.7 913.1 527.1 900.4 C518.3 887.4 505.9 874.8 497.2 862.7 C489.5 852.1 482.4 842.5 477.1 832 C471.9 821.9 470.2 812.1 465.3 801 C459.4 787.4 449 771.9 443.5 757 C438.3 742.6 436 730.5 432.7 713.1 C427.9 688.6 422 646.2 419.8 623.1 C418.4 608.7 419.3 601.1 418 588.1 C416.4 571.5 411.5 551.1 410.2 532 C408.9 512.3 408.3 491.6 410.5 471.6 C412.8 451.4 416.1 432 423.6 411.5 C432.3 387.6 453.1 359.1 462.5 337.9 C469.3 322.6 474.2 312 477.4 297.3 C480.9 280.8 481.2 259.3 481.3 243.2 C481.4 230.1 478.8 221.8 479.3 207.7 C480 186.8 490.3 151.6 489.3 129.9 C488.7 114 485.1 102.5 480.4 89.2 C475.5 75.3 465.9 62.3 460.2 48.3 C454.5 34.4 446.3 5.7 446.3 5.7",
+       "fill": "",
+       "start": [
+        829,
+        1196
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V4"
+      },
+      {
+       "src": "planilha",
+       "g": "V3/4"
+      }
+     ],
+     "desc": "Saída da direita e sobe pela face da frente da pedra",
+     "n": 1,
+     "video": "https://www.youtube.com/watch?v=eEkrtMv-c-A"
+    },
+    {
+     "id": "pi-estrias-celulite",
+     "name": "Celulite",
+     "grade": "V1/3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M309.9 579.5 C309.9 579.5 303.6 569.9 301.4 563.8 C298.7 556.3 298.5 544.8 296 537.6 C294.1 532.1 290.9 528.5 289 523.9 C287.3 519.4 286.1 516.1 285.2 510.4 C283.6 500.9 284.6 484 283.2 472.4 C281.9 462.3 278.6 453.9 277.5 444.4 C276.4 434.7 278 425.9 276.7 414.5 C275 398.9 269.6 375 266 359.6 C263.3 348.2 259.4 339.9 257.8 330.2 C256.2 321.2 257.2 312.1 256 303.6 C254.9 295.5 252.1 288.2 250.9 280.1 C249.8 271.8 249.7 262.8 249.4 254.2 C249 245.7 247.8 236.8 248.6 228.9 C249.4 221.7 251.2 214.6 253.5 208.5 C255.5 203.2 257.8 199 261 194.2 C264.7 188.7 270.8 183.8 274.8 177.9 C279 171.7 283.3 163.3 285.4 157.8 C286.8 154.3 287.9 148.8 287.9 148.8",
+       "fill": "",
+       "start": [
+        310,
+        580
+       ]
+      },
+      {
+       "face": 1,
+       "d": "M295.2 542.3 C295.2 542.3 288.5 534.7 285.6 530.2 C282.5 525.3 280.6 518 277.5 514.1 C275.2 511.2 272.5 510.6 270 507.9 C266.6 504.4 263.7 499.9 259.8 493.9 C253.4 483.9 242.8 466.9 236.6 452.7 C230.5 438.6 226.2 421.5 222.9 409 C220.5 399.7 220 392.9 217.7 384.6 C215.2 375.6 210.9 367 208 357.1 C204.8 346.2 201.3 331.3 199.7 321.6 C198.7 315.1 199.3 310.3 198.3 305 C197.3 299.8 194.7 295.3 193.8 289.9 C192.8 284 192.9 277.4 192.8 270.6 C192.8 263 193 254.6 193.7 246.5 C194.5 238.4 195.6 230.8 197.3 221.9 C199.2 211.2 202.5 195.4 205.2 186.7 C206.9 181.5 208 179 210.4 174.4 C213.8 168 218.1 160.9 224.6 152.5 C234.8 139.2 257.2 118.8 268.4 104.3 C276.5 93.7 283.3 85 287.2 74.8 C290.7 65.5 291.6 54.6 291.6 46 C291.6 39 289.2 33.6 288.6 27 C287.9 19.9 287.9 4.5 287.9 4.5",
+       "fill": "",
+       "start": [
+        295,
+        542
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "2",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V3"
+      },
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "Saída da direita como o Estrias e sobe pela canaleta diedro",
+     "n": 2,
+     "video": "https://www.youtube.com/watch?v=JzRcSRpNvLk"
+    },
+    {
+     "id": "pi-estrias-little-miss-sunshine",
+     "name": "Little Miss Sunshine",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Do lado esquerdo do estrias Saindo de baixo e tocando pela aresta na esquerda",
+     "n": 3
+    },
+    {
+     "id": "pi-estrias-estrias-pelo-meio",
+     "name": "Estrias pelo meio",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Aresta esquerda do Estrias.",
+     "n": 4
+    },
+    {
+     "id": "pi-estrias-esquias",
+     "name": "Esquias",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "sai da esqueda da pedra e toca pro estrias.",
+     "n": 5,
+     "variant": true
+    },
+    {
+     "id": "pi-estrias-estrias-lateral",
+     "name": "Estrias Lateral",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "a esquerda do estrias. saindo sentado de mão junta na agarra buraco.",
+     "n": 6,
+     "video": "https://www.youtube.com/shorts/y6pMM1aE4cI"
+    },
+    {
+     "id": "pi-estrias-skills",
+     "name": "Skills",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sai do estrias e vai pra esquerda pelo meio da pedra",
+     "n": 7,
+     "video": "https://www.youtube.com/shorts/3vyFF-dTTR8",
+     "variant": true
+    }
+   ]
+  },
+  {
+   "id": "pi-5-e-60",
+   "key": "5-e-60",
+   "number": 3,
+   "name": "5 e 60",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/rr-p83-403.jpg",
+     "w": 549,
+     "h": 732,
+     "vb": [
+      0,
+      0,
+      549,
+      732
+     ],
+     "sourcePage": 83,
+     "note": ""
+    },
+    {
+     "image": "img/rr-p83-404.jpg",
+     "w": 549,
+     "h": 732,
+     "vb": [
+      0,
+      0,
+      549,
+      732
+     ],
+     "sourcePage": 83,
+     "note": ""
+    },
+    {
+     "image": "img/rr-p84-406.jpg",
+     "w": 1118,
+     "h": 1491,
+     "vb": [
+      0,
+      0,
+      1118,
+      1491
+     ],
+     "sourcePage": 84,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "pi-5-e-60-carnica",
+     "name": "Carniça",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M172.1 522.8 C172.1 522.8 169.9 522 168.2 520.5 C162.7 515.5 146.4 492.7 139.7 482.1 C135.3 475.1 132.8 470.6 130.2 464 C127.2 456.9 124.7 447.8 123.2 440.7 C121.9 435 121.3 430 121 424.9 C120.7 420.2 120.7 416.4 121.3 411.1 C122 403.7 124.2 393 126.1 385 C127.6 378.1 129.4 371.5 131.4 365.7 C133 360.8 134.3 357.2 136.6 352.4 C139.6 346.1 145.4 338.5 148.4 331.6 C151.2 325.3 153.4 318.8 154.3 312.7 C155.2 307.2 154.9 302.9 154.4 296.8 C153.7 288.1 149.3 273.8 149.3 265.9 C149.4 261 150.2 258.4 151.5 253.9 C153.3 247.7 156.2 240.4 160.1 232.7 C165.3 222.5 177.3 207.9 181.2 198.9 C183.6 193.5 183.1 189.7 185 185.1 C187 180.1 190.5 176.2 193.2 170 C197 161.3 202.3 147.5 204.1 137.1 C205.6 128.2 205.6 119.5 204.7 111.8 C203.8 105 202 99.6 199.5 93 C196.5 85.2 192.2 76.5 186.9 68 C180.9 58.2 172.1 44.1 164.4 38.1 C159.2 33.9 148.3 31.1 148.3 31.1",
+       "fill": "",
+       "start": [
+        172,
+        523
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V5"
+      },
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sai sentado m.d. esfarelenta, m.e. copinho tridedo perto.",
+     "n": 1,
+     "video": "https://www.youtube.com/watch?v=cP2WchAJRAk"
+    },
+    {
+     "id": "pi-5-e-60-5-e-60",
+     "name": "5 e 60",
+     "grade": "V6/7",
+     "line": null,
+     "face": 1,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 1,
+       "d": "M308.1 549.3 C308.1 549.3 305.7 548.6 304.2 547.6 C301.3 545.7 297 541.9 292.9 537.2 C286.5 530 276.3 515.8 271.4 507 C267.9 500.8 267.9 496.1 264.4 490.1 C259.8 482.3 249.9 471.1 244.3 464.8 C240.7 460.8 237.7 459 234.9 455.3 C231.6 451.1 229.3 446.5 226.2 440.4 C221.6 431.3 214.4 416.8 211 405.9 C208.2 396.6 207.2 388.8 206.2 379.3 C205.1 368.5 204.5 355.3 205.2 344.4 C205.7 334.6 208.7 324.9 209.2 316.7 C209.7 310.4 208.8 304.9 209.1 299.6 C209.3 295 210.4 292 210.7 286.7 C211.1 278.3 209.7 265.1 210.1 254.4 C210.5 243.5 212.4 235.2 213 221.9 C213.9 200.7 213.9 156.3 212.9 139.6 C212.5 132.2 211.4 129.5 211 123.7 C210.6 116.8 210.8 100.7 210.8 100.7",
+       "fill": "",
+       "start": [
+        308,
+        549
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "2",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V7"
+      },
+      {
+       "src": "planilha",
+       "g": "V6/7"
+      }
+     ],
+     "desc": "Mesma saída do Carniça e indo reto, sem usar o agarrão da esquerda",
+     "n": 2,
+     "video": "https://www.youtube.com/watch?v=rVolI4ffg1s",
+     "variant": true
+    },
+    {
+     "id": "pi-5-e-60-4-e-20",
+     "name": "4 e 20",
+     "grade": "V6/7",
+     "line": null,
+     "face": 2,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 2,
+       "d": "M693.8 844.1 C693.8 844.1 663.1 835.8 648.4 828.5 C632.7 820.7 617.9 809.3 602.8 797.8 C586.6 785.4 569.5 768 554.5 756.2 C542.4 746.7 533.4 741.9 520.4 731.6 C501.8 716.8 474.1 692.7 454.9 674.2 C438.7 658.6 421.6 640.5 412 628.9 C406.5 622.3 403.7 618.9 400 612.7 C395.7 605.4 391.5 596.4 388.5 587.8 C385.5 579 383.3 569.4 381.9 560.6 C380.7 552.5 380.1 546.5 380.3 537.1 C380.7 522.7 382.8 501.5 386.4 482.9 C390.3 462.8 394.4 443.1 403.6 420.8 C415.6 391.6 448.4 348.5 457.5 325 C462.3 312.5 464.4 294.6 464.4 294.6",
+       "fill": "",
+       "start": [
+        694,
+        844
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "3",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V7"
+      },
+      {
+       "src": "planilha",
+       "g": "V6/7"
+      }
+     ],
+     "desc": "Saída na aresta direita, m.e. tridedo e m.d. pinça vertical",
+     "n": 3,
+     "video": "https://www.youtube.com/shorts/q8BVlPpaHnw"
+    },
+    {
+     "id": "pi-5-e-60-escorregador",
+     "name": "Escorregador",
+     "grade": "V2/5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2/5"
+      }
+     ],
+     "desc": "Sai sentado m.e. reglete fundinho, m.d. buraco bem baixo. Grau depende se utilizar a pedra da direita",
+     "n": 4,
+     "video": "https://www.youtube.com/shorts/puNW-YWt6-Y",
+     "variant": true
+    },
+    {
+     "id": "pi-5-e-60-aquecimento-global",
+     "name": "Aquecimento global",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "Mesma saída do Carniça e indo pela direita pelos regletes pequenos",
+     "n": 5,
+     "video": "https://www.youtube.com/watch?v=AEKdd8xIerM"
+    },
+    {
+     "id": "pi-5-e-60-recadastramento-biometrico",
+     "name": "Recadastramento Biométrico",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Entre o 4:20 e o 5:60 começando com a direita alta.",
+     "n": 6
+    },
+    {
+     "id": "pi-5-e-60-chuva-de-castanha",
+     "name": "Chuva de Castanha",
+     "grade": "V1/2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1/2"
+      }
+     ],
+     "desc": "a direita do 5:60. começa com a esquerda no reglete e direita de invertida. começa parecido com o amendoin.FA?",
+     "n": 7
+    },
+    {
+     "id": "pi-5-e-60-digestivo",
+     "name": "Digestivo",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "saindo baixo no centro da pedra e indo pro 4:20 em um mov.",
+     "n": 8,
+     "video": "https://www.youtube.com/shorts/NY3LeNj5qpM",
+     "variant": true
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "pi-g-outras-linhas-do-setor",
+   "name": "Outras linhas do setor",
+   "desc": "Na planilha, \"Outros\". Ainda sem foto.",
+   "problems": [
+    {
+     "id": "pi-g-outras-linhas-do-setor-ext-vari-e-problem",
+     "name": "ext, vari e problem",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "descrição",
+     "n": 1,
+     "variant": true
+    },
+    {
+     "id": "pi-g-outras-linhas-do-setor-2007-degraus",
+     "name": "2007 Degraus",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "boulder da lacona esquerda",
+     "n": 2
+    },
+    {
+     "id": "pi-g-outras-linhas-do-setor-degrau-legal",
+     "name": "Degrau (legal?)",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "Saindo do agarrão na esquerda da pedra e indo reto.",
+     "n": 3
+    },
+    {
+     "id": "pi-g-outras-linhas-do-setor-degrau-a-degrau",
+     "name": "Degrau a degrau",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Saindo do agarrão na esquerda da pedra e indo pra aresta.",
+     "n": 4,
+     "variant": true
+    },
+    {
+     "id": "pi-g-outras-linhas-do-setor-revanche",
+     "name": "Revanche",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Sai m.e. do batentão diagonal próximo a aresta e m.d. reglete biquinho",
+     "n": 5,
+     "video": "https://www.youtube.com/watch?v=RtVWcBJdR_Y"
+    },
+    {
+     "id": "pi-g-outras-linhas-do-setor-linha",
+     "name": "Linha",
+     "grade": "V8/9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8/9"
+      }
+     ],
+     "desc": "Sai do agarrão buraco no centro da pedra e vai pela esquerda, utilizando o bloco de baixo",
+     "n": 6,
+     "video": "https://www.youtube.com/shorts/s31J2c8isoY"
+    },
+    {
+     "id": "pi-g-outras-linhas-do-setor-linha-sem-jorge",
+     "name": "Linha sem jorge",
+     "grade": "V8/9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8/9"
+      }
+     ],
+     "desc": "Sem o bloco de baixo",
+     "n": 7,
+     "variant": true
+    },
+    {
+     "id": "pi-g-outras-linhas-do-setor-relampago-sem-jorge",
+     "name": "Relâmpago sem jorge",
+     "grade": "V8/9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8/9"
+      }
+     ],
+     "desc": "Sem o bloco de baixo",
+     "n": 8,
+     "variant": true
+    },
+    {
+     "id": "pi-g-outras-linhas-do-setor-raio",
+     "name": "Raio",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "extensão do relâmpago vindo do tormenta por baixo????",
+     "n": 9,
+     "variant": true
+    },
+    {
+     "id": "pi-g-outras-linhas-do-setor-raio-pelas-venta",
+     "name": "Raio pelas venta",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Do Relâmpago para o Tormenta pelo meio da pedra de cima",
+     "n": 10,
+     "video": "https://www.youtube.com/watch?v=iQdoALlB_pQ",
+     "variant": true
+    },
+    {
+     "id": "pi-g-outras-linhas-do-setor-windguru",
+     "name": "Windguru",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Saindo duas mãos abaixo do relâmpago agarrão branco abaulado, atravessa por baixp para lateral direita da rocha e domina pela lateral.",
+     "n": 11,
+     "variant": true
+    },
+    {
+     "id": "pi-g-outras-linhas-do-setor-granizo",
+     "name": "Granizo",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Relâmpago saindo de duas invertidas embaixo do regletão central e indo reto, sem usar as agarras da lateral",
+     "n": 12,
+     "video": "https://www.youtube.com/shorts/56dZM2i-xOQ",
+     "variant": true
+    },
+    {
+     "id": "pi-g-outras-linhas-do-setor-tormenta",
+     "name": "Tormenta",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sai na aresta direita, no bloco de baixo e sobe pela aresta",
+     "n": 13,
+     "video": "https://www.youtube.com/watch?v=Fdpdi1OhhMA"
+    },
+    {
+     "id": "pi-g-outras-linhas-do-setor-atormentado",
+     "name": "Atormentado",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Do Tormenta para o Relâmpago pelo meio da pedra de cima",
+     "n": 14,
+     "variant": true
+    }
+   ]
+  },
+  {
+   "id": "pi-g-quebra-cabeca",
+   "name": "quebra cabeça",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "pi-g-quebra-cabeca-montezuma",
+     "name": "Montezuma",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai dos agarrões mais a esquerda da fenda.",
+     "n": 1
+    },
+    {
+     "id": "pi-g-quebra-cabeca-quebra-cabeca",
+     "name": "Quebra cabeça",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Sai m.e. lateral da pedra e m.d. invertida",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "id": "pi-g-frizo",
+   "name": "Frizo",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "pi-g-frizo-prato-feito",
+     "name": "Prato feito",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "boulder da aresta esquerda",
+     "n": 1
+    },
+    {
+     "id": "pi-g-frizo-prato-feito-com-crista",
+     "name": "Prato feito com crista",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "Sai igual o Prato Feito e domina mais pra direita.",
+     "n": 2
+    },
+    {
+     "id": "pi-g-frizo-menisco",
+     "name": "Menisco",
+     "grade": "V7/8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7/8"
+      }
+     ],
+     "desc": "Sai sentado m.d. mini reglete quadradinho m.e. invertida pequena",
+     "n": 3,
+     "video": "https://www.youtube.com/shorts/feayu7tZEEs"
+    },
+    {
+     "id": "pi-g-frizo-garcao",
+     "name": "Garção",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Sai do fundo do buraco e sobe reto pelo Menisco",
+     "n": 4,
+     "video": "https://www.youtube.com/watch?v=vKyINOtUhOs"
+    },
+    {
+     "id": "pi-g-frizo-quem-nao-menisca-nao-petisca",
+     "name": "Quem não menisca não petisca",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "Sai de braços abertos",
+     "n": 5,
+     "variant": true
+    },
+    {
+     "id": "pi-g-frizo-frizo",
+     "name": "Frizo",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sai do frizo horizontal bem marcado no meio da pedra",
+     "n": 6,
+     "video": "https://www.youtube.com/shorts/w5wBj70Bqi0"
+    },
+    {
+     "id": "pi-g-frizo-frizo-sem-arroz",
+     "name": "Frizo sem arroz",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "Sai da invertida logo abaixo do frizo e sobe por ele",
+     "n": 7,
+     "video": "https://www.youtube.com/watch?v=ASqMyTvpgG0"
+    },
+    {
+     "id": "pi-g-frizo-arroz-no-frizo",
+     "name": "Arroz no frizo",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Sai de dentro do buraco lá da esquerda, mesma saída do Garção?",
+     "n": 8
+    },
+    {
+     "id": "pi-g-frizo-feijoada",
+     "name": "Feijoada",
+     "grade": "V11/12",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11/12"
+      }
+     ],
+     "desc": "Sai do Arroz no Frizo e cruza toda a pedra pra direita, terminando nos agarões da aresta.",
+     "n": 9,
+     "video": "https://www.youtube.com/watch?v=JI12WQIfOl4"
+    },
+    {
+     "id": "pi-g-frizo-feijao-de-corda",
+     "name": "Feijão de Corda",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Variante do Frizo, m.e. no frizo horizontal e m.d. no reglete quadradinho",
+     "n": 10,
+     "variant": true
+    },
+    {
+     "id": "pi-g-frizo-arroz-com-feijao",
+     "name": "Arroz com Feijão",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Sai da aresta direita e termina no Frizo",
+     "n": 11,
+     "video": "https://www.youtube.com/shorts/jra2G_-D4pc"
+    },
+    {
+     "id": "pi-g-frizo-aresta-do-frizo",
+     "name": "Aresta do frizo",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "Sobe a aresta direita",
+     "n": 12
+    }
+   ]
+  },
+  {
+   "id": "pi-g-bloco-da-direita-parte-de-tras-do-relampago",
+   "name": "bloco da direita - parte de trás do relâmpago",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "pi-g-bloco-da-direita-parte-de-tras-do-relampago-front-lever-baiano",
+     "name": "Front Lever baiano",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Mini boulder, no bloco logo a direita do Frizo. Sai deitado, com a mão direita em um agarrão e a esquerda em um reglete triangular.",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "pi-g-ninja",
+   "name": "Ninja",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "pi-g-ninja-tartaruga",
+     "name": "Tartaruga",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "a esquerda do ninja, saindo sentado m.e. batentão bom e m.d. reglete no topinho da curva.",
+     "n": 1,
+     "video": "https://www.youtube.com/watch?v=PKoQCHU1eRA"
+    },
+    {
+     "id": "pi-g-ninja-ninja",
+     "name": "Ninja",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "a esquerda da arvore, saindo sentado.",
+     "n": 2,
+     "video": "https://www.youtube.com/watch?v=VRnW4ktDXno"
+    },
+    {
+     "id": "pi-g-ninja-bouldinho-do-bloco-da-direita",
+     "name": "bouldinho do bloco da direita",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 3
+    },
+    {
+     "id": "pi-g-ninja-bouldinho-do-bloco-da-direita-2",
+     "name": "bouldinho do bloco da direita",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": "pi-g-from-the-gueto",
+   "name": "From the gueto",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "pi-g-from-the-gueto-brownie",
+     "name": "Brownie",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Aresta da esquerda indo pra direita terminando na fenda do pull man",
+     "n": 1
+    },
+    {
+     "id": "pi-g-from-the-gueto-pull-man",
+     "name": "Pull Man",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Do batentão no meio da pedar pra esquerda.",
+     "n": 2,
+     "video": "https://www.youtube.com/shorts/egqPxHMLh_s"
+    },
+    {
+     "id": "pi-g-from-the-gueto-pull-man-sds",
+     "name": "Pull Man sds",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "m.e. regelte horizontal perto do pé do de cima e m.d. batente lateral laranja.",
+     "n": 3
+    },
+    {
+     "id": "pi-g-from-the-gueto-from-the-gueto",
+     "name": "From the gueto",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Pull Man tocando reto terminando pra direita no topo da pedra",
+     "n": 4,
+     "video": "https://www.youtube.com/watch?v=V4XH7PWuORA"
+    },
+    {
+     "id": "pi-g-from-the-gueto-made-in-cocal",
+     "name": "Made in Cocal",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Saída sds reglete horizontal e batente laranja indo reto no from the gueto",
+     "n": 5
+    },
+    {
+     "id": "pi-g-from-the-gueto-jabulani",
+     "name": "Jabulani",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sai do batente no meio da pedra e toca pra aresta direita.",
+     "n": 6
+    },
+    {
+     "id": "pi-g-from-the-gueto-jabulani-sds",
+     "name": "Jabulani sds",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Saída sds reglete horizontal e batente laranja terminando pra aresta direita.",
+     "n": 7
+    },
+    {
+     "id": "pi-g-from-the-gueto-bafana-bafana",
+     "name": "Bafana bafana",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Muito classíco, boulder com agarras abauladas, regletes muito macios, na pedra do from de gueto, talvez V4???",
+     "n": 8,
+     "variant": true
+    },
+    {
+     "id": "pi-g-from-the-gueto-espirito-de-equipe",
+     "name": "Espírito de Equipe",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "M.e em uma pinça rampa mais alta, m.d no pe do pull man. Tipo 4/5 Boulder fica proximo ao jabulani",
+     "n": 9,
+     "variant": true
+    }
+   ]
+  },
+  {
+   "id": "pi-g-ranca-ombro",
+   "name": "Ranca ombro",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "pi-g-ranca-ombro-ranca-ombro",
+     "name": "Ranca Ombro",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "saindo de duas laterais baixas",
+     "n": 1,
+     "video": "https://www.youtube.com/shorts/U0JnD5_xu84"
+    },
+    {
+     "id": "pi-g-ranca-ombro-ranca-pra-direita",
+     "name": "Ranca pra direita??",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 2
+    },
+    {
+     "id": "pi-g-ranca-ombro-tranquilo-e-calmo",
+     "name": "Tranquilo e Calmo",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "braços abertos m.e. batente vertical e m.d. invertida vertical (sem usar o nut de pedra)",
+     "n": 3
+    },
+    {
+     "id": "pi-g-ranca-ombro-tranquilidade",
+     "name": "Tranquilidade",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "tranquilo e calmo indo reto no nut de pedra e subindo por ali",
+     "n": 4
+    },
+    {
+     "id": "pi-g-ranca-ombro-nada-a-declarar",
+     "name": "Nada a declarar",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Extensão do tranquilo e calmo vindo mais da direita, saindo aos pés do Tratado",
+     "n": 5
+    },
+    {
+     "id": "pi-g-ranca-ombro-declaracao-tranquila",
+     "name": "Declaração Tranquila",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Extensão do Tranquilidade vindo mais da direita, saindo aos pés do Tratado",
+     "n": 6
+    },
+    {
+     "id": "pi-g-ranca-ombro-paciencia",
+     "name": "Paciência",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "sai do tranquilo e calmo e vai por baixo pro ranca ombro",
+     "n": 7,
+     "variant": true
+    },
+    {
+     "id": "pi-g-ranca-ombro-tratado-de-tordesilhas",
+     "name": "Tratado de Tordesilhas",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Sai em pé do fenda reglete e de um regletinho a direita",
+     "n": 8,
+     "video": "https://www.youtube.com/watch?v=sNeE5Ea-RkQ"
+    },
+    {
+     "id": "pi-g-ranca-ombro-bandeirantes",
+     "name": "Bandeirantes",
+     "grade": "V13",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V13"
+      }
+     ],
+     "desc": "Tratado sds, saindo reto embaixo",
+     "n": 9,
+     "video": "https://www.instagram.com/p/DRSUC4zkZeu/"
+    },
+    {
+     "id": "pi-g-ranca-ombro-dois-tempos",
+     "name": "dois tempos",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "valeu kassan, na pedra do declaraçao! boulder incredibou",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "id": "pi-g-bloquinho-da-esquerda",
+   "name": "bloquinho da esquerda",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "pi-g-bloquinho-da-esquerda-terracap",
+     "name": "Terracap",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "esquerda da pedra???",
+     "n": 1
+    },
+    {
+     "id": "pi-g-bloquinho-da-esquerda-boulder-sem-nome-do-idiota-do-linha",
+     "name": "Boulder sem nome do idiota do Linha",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "saindo do Terracap e indo pra esquerda ...",
+     "n": 2
+    },
+    {
+     "id": "pi-g-bloquinho-da-esquerda-adamantium",
+     "name": "Adamantium",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "???",
+     "n": 3
+    },
+    {
+     "id": "pi-g-bloquinho-da-esquerda-adamantium-sentado",
+     "name": "Adamantium sentado",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Saí do Terracap, e vai pro adamantium,",
+     "n": 4,
+     "variant": true
+    }
+   ]
+  },
+  {
+   "id": "pi-g-selva",
+   "name": "Selva",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "pi-g-selva-selva",
+     "name": "Selva",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Saindo de direita mais alto, de um regletinho mto pequeno...movimento isolado?6 ou 5?",
+     "n": 1
+    },
+    {
+     "id": "pi-g-selva-selvagem",
+     "name": "Selvagem",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Esq agarrāo invertido e dir regletando um abauladinho",
+     "n": 2
+    },
+    {
+     "id": "pi-g-selva-selva-real",
+     "name": "Selva Real",
+     "grade": "V6/7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6/7"
+      }
+     ],
+     "desc": "Selvagem de baixo",
+     "n": 3
+    },
+    {
+     "id": "pi-g-selva-linha-direta",
+     "name": "Linha Direta",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "botezinho mto massa, a direita do selvagem",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": "pi-g-street-fighter",
+   "name": "Street Fighter",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "pi-g-street-fighter-ken-masters",
+     "name": "Ken Masters",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "???",
+     "n": 1
+    },
+    {
+     "id": "pi-g-street-fighter-akuma",
+     "name": "Akuma",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "Sds do blanka, saindo a esquerda embaixo (aresta esquerda)",
+     "n": 2,
+     "variant": true
+    },
+    {
+     "id": "pi-g-street-fighter-chun-li",
+     "name": "Chun Li",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "da quina esquerda da pedra saindo baixo do reglete texturizado branco !",
+     "n": 3,
+     "variant": true
+    },
+    {
+     "id": "pi-g-street-fighter-ken-master-sds",
+     "name": "Ken Master SDS",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Saindo sentado da esquerda da pedra e terminando na direitona",
+     "n": 4
+    },
+    {
+     "id": "pi-g-street-fighter-cammy",
+     "name": "Cammy",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "??",
+     "n": 5
+    },
+    {
+     "id": "pi-g-street-fighter-blanka",
+     "name": "Blanka",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sentado no meio da pedra indo pra esquerda",
+     "n": 6
+    },
+    {
+     "id": "pi-g-street-fighter-roryuken",
+     "name": "Roryuken",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Sentado no meio da pedra indo reto / direita",
+     "n": 7,
+     "video": "https://youtu.be/E4oh-dXVBOA?si=VQ8iKlVhHjEfjRni&t=55"
+    },
+    {
+     "id": "pi-g-street-fighter-sagat",
+     "name": "Sagat",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Saindo com as duas mão no batente laranja a direita da pedra e tocando pra esquerda / meio ( Roryuken).",
+     "n": 8,
+     "variant": true
+    },
+    {
+     "id": "pi-g-street-fighter-fei-long",
+     "name": "Fei-long",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Sagat terminando no Blanka",
+     "n": 9,
+     "variant": true
+    },
+    {
+     "id": "pi-g-street-fighter-eddie-gordo",
+     "name": "Eddie Gordo",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Da extrema direita pra extrema esquerda, saindo de um garrão quase atrás da pedra, terminando no Blanka",
+     "n": 10
+    },
+    {
+     "id": "pi-g-street-fighter-e-honda",
+     "name": "E Honda",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Sai do agarrão a direita do outro lado da pedra e termina no meio/ Roryuken.",
+     "n": 11
+    },
+    {
+     "id": "pi-g-street-fighter-mister-bison",
+     "name": "Mister bison",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Sai do garrao a direita do outro lado da pedra e termina na direita/ Ken masters.",
+     "n": 12
+    },
+    {
+     "id": "pi-g-street-fighter-vegas",
+     "name": "Vegas",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "saidinha osso de cabeça pra baixo !",
+     "n": 13
+    },
+    {
+     "id": "pi-g-street-fighter-balrog",
+     "name": "Balrog",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "pedra atrás do bloco do street,",
+     "n": 14
+    },
+    {
+     "id": "pi-g-street-fighter-you-win",
+     "name": "You Win",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "???",
+     "n": 15
+    },
+    {
+     "id": "pi-g-street-fighter-ossidao",
+     "name": "Ossidão",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "street fighter",
+     "n": 16
+    },
+    {
+     "id": "pi-g-street-fighter-presenca-natural",
+     "name": "Presença Natural",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "street fighter",
+     "n": 17
+    }
+   ]
+  },
+  {
+   "id": "pi-g-esparadrapos",
+   "name": "Esparadrapos",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "pi-g-esparadrapos-no-notion",
+     "name": "No Notion",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai encostado na pedra de trás, m.e. de ombro m.d. reglete de lado. ARESTA on the left of strike and no dab / boldim entre o strike e o arestão.",
+     "n": 1
+    },
+    {
+     "id": "pi-g-esparadrapos-no-dab",
+     "name": "No Dab",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai em pé m.e. reglete na face negativa m.d. regletinho afiado na direita da aresta perto do joelho.",
+     "n": 2
+    },
+    {
+     "id": "pi-g-esparadrapos-strike",
+     "name": "Strike",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "reconheci a pedra graças ao video do Brasas / trava bem o ombro",
+     "n": 3
+    },
+    {
+     "id": "pi-g-esparadrapos-strike-sentado",
+     "name": "Strike Sentado",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Strike saindo sentado, com uma agarra a mais de esquerda. / Blocadas de ombro",
+     "n": 4
+    },
+    {
+     "id": "pi-g-esparadrapos-sindrome-de-jah",
+     "name": "Síndrome de Jah",
+     "grade": "V4/5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4/5"
+      }
+     ],
+     "desc": "Sai sentado das pinças / regletes lado a lado perto do chão. cai pro mini diedro e toca pra cima",
+     "n": 5
+    },
+    {
+     "id": "pi-g-esparadrapos-ate-la-em-cima",
+     "name": "Até lá em cima",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Sai em pé de braços abertos uma mão de cada lado da aresta. arestinha em frente ao Jah problem",
+     "n": 6
+    },
+    {
+     "id": "pi-g-esparadrapos-faz-minha-cabeca",
+     "name": "Faz Minha Cabeca",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "sds, finaliza pra direita",
+     "n": 7
+    },
+    {
+     "id": "pi-g-esparadrapos-volta-a-mao",
+     "name": "Volta A Mao",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "",
+     "n": 8
+    },
+    {
+     "id": "pi-g-esparadrapos-porpechens-i-m-sorry",
+     "name": "Porpechens I'm Sorry",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Sai sentado no bloco m.e. abaulado na esquerda da aresta m.d. reglete dentro da aresta",
+     "n": 9
+    },
+    {
+     "id": "pi-g-esparadrapos-se-vira-nos-30",
+     "name": "Se Vira nos 30",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Viradinha irada...não precisa nem falar q não vale a pedra de baixo né.",
+     "n": 10
+    },
+    {
+     "id": "pi-g-esparadrapos-jorge-no-more",
+     "name": "Jorge No More",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sds ao lado do No Dab",
+     "n": 11
+    },
+    {
+     "id": "pi-g-esparadrapos-kome-jonnes",
+     "name": "Komé Jonnes",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "sai com a dir na boa e a esq no regletrim q quebrou...",
+     "n": 12
+    },
+    {
+     "id": "pi-g-esparadrapos-cabeca-chata",
+     "name": "Cabeça Chata",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "sai sentado mao dir perto do rosto e esq no batentinho,toca pros batente",
+     "n": 13
+    },
+    {
+     "id": "pi-g-esparadrapos-transtorno-bipolar",
+     "name": "Transtorno Bipolar",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Sai sentado do reglete frizo debaixo do teto. TETO perto do strike e No Dab.",
+     "n": 14
+    },
+    {
+     "id": "pi-g-esparadrapos-woman-in-chens",
+     "name": "Woman In Chens",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "sai sentado da invertida de esq ea dir no tridedo. bem parecido com o Kome Jonnes so q o tapa e de dir. na pedra do onde que desce",
+     "n": 15
+    },
+    {
+     "id": "pi-g-esparadrapos-c-naum-tem-papel-vai-na-foia",
+     "name": "C Naum Tem Papel,Vai Na Foia",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "pra tras da pedra do frizo,sai sentado e vai abracando",
+     "n": 16
+    },
+    {
+     "id": "pi-g-esparadrapos-jagube",
+     "name": "Jagube",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "??",
+     "n": 17
+    },
+    {
+     "id": "pi-g-esparadrapos-onde-que-desce",
+     "name": "Onde Que Desce?",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "highballzinho de boa,mais dificl descer q subir",
+     "n": 18
+    },
+    {
+     "id": "pi-g-esparadrapos-moonwalker",
+     "name": "Moonwalker",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sai sentado de braços abertos m.d. abaulado na borda m.e. reglete no negativo / arestinha tecnic e prexonnn...tem q dançar o break pra mandar....",
+     "n": 19
+    },
+    {
+     "id": "pi-g-esparadrapos-transtorno-mental",
+     "name": "Transtorno mental",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "sds do garrão do bipolar, o outro e muito longe",
+     "n": 20
+    }
+   ]
+  },
+  {
+   "id": "pi-g-duvida-planilha",
+   "name": "Dúvida (planilha)",
+   "desc": "Na planilha, \"DÚVIDA\". Ainda sem foto.",
+   "problems": [
+    {
+     "id": "pi-g-duvida-planilha-ressaca",
+     "name": "Ressaca",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "FA do Fernandim",
+     "n": 1
+    },
+    {
+     "id": "pi-g-duvida-planilha-honesto",
+     "name": "Honesto",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Pico irado!",
+     "n": 2
+    },
+    {
+     "id": "pi-g-duvida-planilha-sinceridade-honesta",
+     "name": "Sinceridade Honesta",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Sai do Projeto Sincero e manda o Honesto.",
+     "n": 3
+    },
+    {
+     "id": "pi-g-duvida-planilha-arestinha-de-jah",
+     "name": "Arestinha de Jah",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "???",
+     "n": 4
+    },
+    {
+     "id": "pi-g-duvida-planilha-gracas-a-deus",
+     "name": "Graças a Deus",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "???",
+     "n": 5
+    },
+    {
+     "id": "pi-g-duvida-planilha-check-up-do-ombro",
+     "name": "Check-up do Ombro",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "???",
+     "n": 6
+    },
+    {
+     "id": "pi-g-duvida-planilha-teste-de-tendao",
+     "name": "Teste de Tendão",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "mesma pedra do check up, saida de dois reglets da esquerda",
+     "n": 7
+    },
+    {
+     "id": "pi-g-duvida-planilha-fat-grip",
+     "name": "Fat grip",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Pedra logo atrás do bloco do Avocado/Vale dos Ecos. Sai de duas pinças invertidas no tetinho( única saída que tem mesmo) e sobe pelo vertical.",
+     "n": 8
+    },
+    {
+     "id": "pi-g-duvida-planilha-varal",
+     "name": "Varal",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "perto do saci",
+     "n": 9
+    },
+    {
+     "id": "pi-g-duvida-planilha-perdido-no-gueto",
+     "name": "Perdido no gueto",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "???",
+     "n": 10
+    },
+    {
+     "id": "pi-g-duvida-planilha-palavras-fortes",
+     "name": "Palavras fortes",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "parede",
+     "n": 11
+    },
+    {
+     "id": "pi-g-duvida-planilha-olhos-de-telescopio",
+     "name": "Olhos de telescopio",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "",
+     "n": 12
+    },
+    {
+     "id": "pi-g-duvida-planilha-urina",
+     "name": "Urina",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "agarra parece com a do ureia! bao demais bloco novo!!",
+     "n": 13
+    },
+    {
+     "id": "pi-g-duvida-planilha-puro-osso",
+     "name": "Puro Osso",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "mesmo bloco do urina! mais osso q o urina! v5?",
+     "n": 14
+    },
+    {
+     "id": "pi-g-duvida-planilha-presenca-natural",
+     "name": "Presença Natural",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "boulder do fenooooomeno!!!!",
+     "n": 15
+    },
+    {
+     "id": "pi-g-duvida-planilha-sem-nexo",
+     "name": "Sem Nexo",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Acho que é o Sem Nexo mesmo. Isoladão do Com Nexo, pelo que entendi.",
+     "n": 16
+    },
+    {
+     "id": "pi-g-duvida-planilha-com-nexo",
+     "name": "Com nexo",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Trenzinho da alegria! Valeu galera! Sem arrastar, pêndulo limpo! um movimento",
+     "n": 17
+    },
+    {
+     "id": "pi-g-duvida-planilha-oxi-fih",
+     "name": "Oxi Fih",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "fa bello",
+     "n": 18
+    },
+    {
+     "id": "pi-g-duvida-planilha-exposicao-visual",
+     "name": "Exposição Visual",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "FA do mano Elber bouldãoo",
+     "n": 19
+    },
+    {
+     "id": "pi-g-duvida-planilha-havaianas-da-humildade",
+     "name": "Havaianas da Humildade",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "",
+     "n": 20
+    },
+    {
+     "id": "pi-g-duvida-planilha-calculo-de-risco",
+     "name": "Calculo de risco",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Derruba marmanjo!",
+     "n": 21
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "name": "Relâmpago",
+   "block": "Relâmpago",
+   "rodeio": "V7",
+   "planilha": "V6/7",
+   "final": "V6/7"
+  },
+  {
+   "name": "Estrias",
+   "block": "Estrias",
+   "rodeio": "V4",
+   "planilha": "V3/4",
+   "final": "V3/4"
+  },
+  {
+   "name": "Celulite",
+   "block": "Estrias",
+   "rodeio": "V3",
+   "planilha": "V1",
+   "final": "V1/3"
+  },
+  {
+   "name": "5 e 60",
+   "block": "5 e 60",
+   "rodeio": "V7",
+   "planilha": "V6/7",
+   "final": "V6/7"
+  },
+  {
+   "name": "4 e 20",
+   "block": "5 e 60",
+   "rodeio": "V7",
+   "planilha": "V6/7",
+   "final": "V6/7"
+  }
+ ],
+ "sourcesInfo": {
+  "rodeio": "Croqui oficial Cocal Rock Rodeio 2026",
+  "planilha": "Pista_farage.xlsx"
+ }
+}

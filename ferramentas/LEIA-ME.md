@@ -14,10 +14,11 @@ O e-mail é conferido na planilha **Controle de Associados** (abas Anual e Mensa
 
 1. Entre em https://script.google.com com a conta **aepescalada@gmail.com** e clique em **Novo projeto**. Dê o nome "AEP – Entrar".
 2. Apague o conteúdo e cole todo o arquivo `ferramentas/google-apps-script.gs`. Salve.
-3. No topo, escolha a função **instalar** e clique em **Executar**. O Google pede autorização (Drive, Planilhas, Gmail e acesso externo): aceite.
+3. Na barra logo acima do código há **▶ Executar**, **Depurar** e, à direita deles, uma lista com o nome de uma função (aparece `doPost`). Abra essa lista, escolha **instalar** e clique em **▶ Executar**.
+   O Google pede autorização: **Revisar permissões** › escolha aepescalada@gmail.com › na tela "O Google não verificou este app" clique em **Avançado** › **Acessar AEP – Entrar (não seguro)** › **Permitir**. (O aviso aparece porque o script é seu e não foi publicado; é normal.)
    Isso cria no Drive a pasta **1-SITE_ACCESS** com a planilha **AEP – Acessos ao site** (abas "Acessos" e "Números AEP").
    No registro de execução aparece o link da planilha e quantos associados foram lidos.
-4. **Implantar › Nova implantação › App da Web**: executar como *Eu (aepescalada@gmail.com)*, quem pode acessar *Qualquer pessoa*. Clique em Implantar.
+4. Botão azul **Implantar** (canto superior direito) › **Nova implantação** › engrenagem ao lado de "Selecionar tipo" › **App da Web**: executar como *Eu (aepescalada@gmail.com)*, quem pode acessar *Qualquer pessoa*. Clique em Implantar.
 5. Copie a URL do app da Web (termina em `/exec`) e cole em `assets/js/data.js` → `config: { … acessoUrl: 'https://script.google.com/macros/s/…/exec' }`.
 6. Quando o site estiver no ar, preencha `SITE_URL` no script (o e-mail de quem está em dia ganha um botão "Abrir o site da AEP") e faça **Implantar › Gerenciar implantações › Editar › Nova versão**.
 
@@ -39,3 +40,54 @@ Na página Entrar aparece "Testar com alguém da planilha" (só no PC). Lembre d
 ## Para uma versão definitiva
 
 O Entrar ainda não confirma que o e-mail é da pessoa: quem souber o e-mail de um associado em dia abre os croquis digitais. O próximo passo seria pedir o número AEP recebido por e-mail nas entradas seguintes, ou usar um serviço de login como **Supabase** ou **Firebase Authentication** (login por link enviado ao e-mail).
+
+## Notícias (3 últimas publicações do Instagram @aepescalada)
+
+A página **Notícias** (`noticias/index.html`) pede as publicações ao mesmo Apps Script (`acessoUrl + ?noticias=1`).
+O Instagram não deixa sites lerem o perfil direto, então o script usa um feed JSON do **Behold** (behold.so, plano grátis):
+
+1. Em https://behold.so crie uma conta grátis e conecte o Instagram **@aepescalada** (login do Instagram). Se pedir, mude a conta para *Profissional* no app do Instagram (Configurações › Tipo de conta; é grátis).
+2. Crie um feed do tipo **JSON** e copie o endereço dele (algo como `https://feeds.behold.so/…`).
+3. Cole esse endereço em `FEED_INSTAGRAM` no script do Apps Script e salve.
+4. **Implantar › Gerenciar implantações** › lápis (Editar) › Versão: **Nova versão** › Implantar. A URL `/exec` continua a mesma.
+
+O script busca o feed no máximo a cada 3 horas e guarda a última leitura boa, então o limite de visualizações do plano grátis do Behold (1.200 por mês) nunca é atingido. O plano grátis atualiza o feed uma vez por dia.
+## Contribuições aos croquis (associados em dia)
+
+Associados com a anuidade em dia mandam sugestões pelo site:
+- **Perfil › Contribuir com croquis**: *Boulder* (só PEP Boulders e Serra do Pouso Alto; bloco da lista ou novo, coordenadas opcionais), *Via* (croquis de esportiva; setor da lista ou novo, costuras + chapas no top) e *Atualização* (busca qualquer via ou boulder e envia graduação, nome, foto ou comentário). A foto pode ter a linha desenhada no site ou já vir desenhada de outro aplicativo.
+- **Croqui digital**: botão *Sugerir atualização* em cada linha (graduação, nome e comentário).
+
+Cada envio vira uma linha na planilha **AEP – Contribuições aos croquis** (pasta 1-SITE_ACCESS do Drive de aepescalada@gmail.com), com Status **Pendente**. As fotos ficam na subpasta *Contribuições – fotos*. Limite: 10 envios por pessoa por dia.
+
+**Para revisar:** abra a planilha, veja a foto pelo link "Ver foto", corrija se precisar as colunas de texto (Bloco / setor dos novos, Nome, Graduação, Proteções, Coordenadas, Comentário, Vídeo), e mude o Status para **Aprovado** ou **Recusado**. Em até 10 minutos o croqui digital passa a mostrar o que foi aprovado (a foto aprovada vira pública por link nesse momento). Para tirar do ar, volte o Status para Pendente ou Recusado. Não edite a última coluna (escondida), que guarda os dados técnicos.
+
+**Para ligar** (uma vez): cole o `google-apps-script.gs` atualizado no projeto do Apps Script, salve, rode `instalar` uma vez (cria a planilha) e publique uma **nova versão** em Implantar › Gerenciar implantações. O endereço /exec continua o mesmo.
+
+Observação técnica: o site não altera os arquivos croqui.json; o `assets/js/contrib.js` junta as aprovadas ao croqui quando a página abre. Se um croqui for gerado de novo (live.html), mantenha a linha `<script src="../../assets/js/data.js"></script><script src="../../assets/js/contrib.js"></script>` logo depois do croqui-guard.js.
+## Entrar com nº AEP + Cadastro + Acesso de 30 dias (Pix) – 13/12/2026
+
+O Entrar agora tem duas abas:
+- **Entrar**: nome + nº AEP. O script procura o número na aba "Números AEP" e confere se o nome tem uma palavra em comum com o do cadastro. Em dia → croquis digitais; vencendo/vencida → só PDFs (e o link para renovar).
+- **Cadastro**: nome, e-mail, cidade/país, nascimento (o fluxo de antes). Associado em dia recebe o número por e-mail; quem não está na lista entra só com os PDFs.
+- Só o **Cadastro** grava na aba "Acessos" (coluna **Forma** = "Cadastro"); o Entrar não gera registro.
+- Enquanto o script novo não for implantado, o Entrar só funciona num navegador onde a pessoa já fez o Cadastro (o site lembra o número e confere a anuidade pelo e-mail).
+
+Acesso de 30 dias (página Taxas, R$ 60,00 no Pix): a pessoa paga e envia o comprovante pelo site → linha **Pendente** na aba
+"Acesso 30 dias" da planilha "AEP – Acessos ao site" + e-mail de aviso para aepescalada@gmail.com. Conferiu o Pix no extrato?
+Mude o Status para **Aprovado**: o script cria o número AEP, marca 30 dias (Início / Válido até) e manda o número por e-mail.
+Comprovantes ficam na pasta "1-SITE_ACCESS/Acesso 30 dias – comprovantes".
+
+Para ativar (uma vez):
+1. Abra o projeto do Apps Script, apague o código e cole o novo `ferramentas/google-apps-script.gs`. Salve.
+2. Escolha a função **instalar** e clique em **Executar**. Autorize (agora pede também "gatilhos"). Isso cria a aba "Acesso 30 dias" e o gatilho de aprovação.
+3. **Implantar › Gerenciar implantações › lápis › Versão: Nova versão › Implantar** (a URL continua a mesma).
+4. Em `assets/js/data.js`, preencha `pix: { chave: '...', nome: '...', cidade: '...' }` com a chave Pix da AEP (como aparece no banco).
+
+## App instalável e croquis offline – 14/12/2026
+- Arquivos: `manifest.json`, `sw.js` (raiz do site), `assets/js/offline.js`, `conta/offline.html`, ícones em `assets/img/app/`.
+- Só funciona em **https** (GitHub Pages já é) ou em **localhost**. No PC, teste no **Chrome/Edge** (o navegador embutido do Claude não aceita service worker).
+- Como testar no PC: abra `http://localhost:8080`, entre como associado em dia, abra um pico › **⬇ Baixar offline** num setor. Depois F12 › aba **Network** › marque **Offline** (ou aba Application › Service workers › Offline) e recarregue: o menu da conta mostra **Offline**, a página inicial abre direto em Minha conta › Offline e o croqui baixado abre normalmente.
+- Mudou um croqui.json/mapa.json? Nada a fazer: com internet, o app confere de 6 em 6 horas e atualiza sozinho as cópias baixadas.
+- Mudou a lista de páginas do site? Suba `VERSAO` em `sw.js` (ex.: 'v2') para renovar a cópia guardada.
+- **Pendente:** a contagem de aparelhos por número AEP (aba "Aparelhos", aviso quando passa de 3 celulares em 30 dias) já está em `google-apps-script.gs` (função `registrarAparelho`). Só passa a valer depois de colar o script novo no Apps Script e publicar uma **nova versão** da implantação.

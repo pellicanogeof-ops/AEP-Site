@@ -129,6 +129,7 @@ dialog button{position:fixed;top:12px;right:12px;min-width:44px;min-height:44px;
 </head>
 <body>
 <script src="../../assets/js/croqui-guard.js" data-mode="live" data-setor="cine"></script>
+<script src="../../assets/js/data.js"></script><script src="../../assets/js/contrib.js"></script>
 <header class="hd"><div class="wrap">
   <h1 id="ttl">Setor Cinematográfico</h1>
   <p class="sub"><span id="subt">Cocalcinhas, Parque Estadual dos Pireneus (Cocalzinho de Goiás).</span> <span id="count">Carregando o croqui…</span></p>
@@ -164,6 +165,7 @@ dialog button{position:fixed;top:12px;right:12px;min-width:44px;min-height:44px;
   <div>
     <h2>Notas da compilação</h2>
     <ul class="notes" id="cnotes">
+      <li>Atualizado em 14/12/2026 com o croqui oficial do <i>Cocal Rock Rodeio 2026</i>: as fotos do evento vêm primeiro em cada bloco, com o traçado original das linhas, e o grau da organização entrou como mais uma fonte na regra de grau. Blocos que antes só tinham planilha (sem foto) ganharam foto quando o evento os usou.</li>
       <li>Cada linha mostra só o grau final. Fontes: <i>Croqui Rockocal</i> (2012, páginas 18 a 65: mapa, fotos, nomes e graus do Cinematográfico) e a planilha <i>cine_drive_farage</i> (descrições, vídeos e muitas linhas novas).</li>
       <li>Os croquis de 2016 e 2023 não têm o Cinematográfico, então cada linha tem no máximo duas fontes.</li>
       <li>Regra de grau: se a maioria das fontes dá o grau mais baixo, fica ele; senão, fica o intervalo "menor/maior". Com duas fontes que discordam, isso sempre vira um intervalo (ex.: V4 e V3 → V3/4).</li>
@@ -370,7 +372,7 @@ Promise.all([getJ('__CROQUI','croqui.json'),getJ('__MAPA','mapa.json',true)]).th
   if(!$('subt').textContent.trim())$('subt').textContent=(d.area&&d.area.sub)||'';
   if(!$('info').innerHTML.trim()){const I=(d.area&&d.area.info)||{};const L=(h,a)=>a&&a.length?`<h2 style="font-size:24px;margin-top:18px">${esc(h)}</h2><ul class="notes">${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'';
     $('info').innerHTML=`<div>${L('Como chegar',I.acesso)}${L('Cuidados',I.cuidados)}</div><div>${L('Notas da compilação',I.notas)}</div>`}
-  if(d.conflicts&&d.conflicts.length&&$('cnotes')){const li=document.createElement('li');li.textContent='Graus diferentes entre croqui e planilha: '+d.conflicts.map(c=>`${c.name} (croqui ${c.croqui}, planilha ${c.planilha})`).join('; ')+'.';$('cnotes').appendChild(li)}
+  if(d.conflicts&&d.conflicts.length&&$('cnotes')){const li=document.createElement('li');li.textContent='Graus diferentes entre as fontes: '+d.conflicts.map(c=>`${c.name} (${[['croqui','croqui'],['planilha','planilha'],['rodeio','Rock Rodeio']].filter(([k])=>c[k]).map(([k,l])=>l+' '+c[k]).join(', ')})`).join('; ')+'.';$('cnotes').appendChild(li)}
   if(KIND==='b'){const nb=SECS.filter(s=>!s.group).length,ng=SECS.length-nb;$('count').textContent=`${nb} blocos com foto${ng?`, mais ${ng} grupos sem foto`:''}: ${n} linhas.`}
   else $('count').textContent=`${n} vias em ${SECS.length} setores.`;
   drawTools();drawStats();top();go(decodeURIComponent(location.hash.slice(1)));setTimeout(top,400);

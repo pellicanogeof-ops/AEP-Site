@@ -1,0 +1,39 @@
+{"schema":1,"area":{"id":"cidadedepedra","name":"Cidade de Pedra","sub":"Escalada esportiva a noroeste de Cocalzinho de Goiás (GO). Pedra do Elefante (vias 1 a 13) e Sentinela da Pedra (vias a, b e c).",
+"info":{
+"acesso":["De Cocalzinho de Goiás (X no mapa de acesso), são cerca de 18 km e uns 50 minutos de carro até o ponto Z, que liga os dois mapas.","Do ponto Z, siga a estrada de terra até o estacionamento (Y). O trecho final pede veículo 4x4.","Do estacionamento, siga a trilha (linha tracejada no mapa das vias) até a Pedra do Elefante e a Sentinela da Pedra.","Coordenadas das vias no croqui original: -15.712612, -48.891723. O ponto \"Cidade de Pedra\" do Google Maps fica cerca de 1,6 km ao sul delas."],
+"praticas":["Usar veículo 4x4.","Muito marimbondo.","Mosquitos suicidas.","Não perder a chave do carro."],
+"notas":["Compilado do Mini Croqui – Cidade de Pedra (ago/2018), \"desenvolvido por Climb, o gato\". Os números e as letras das vias são os do croqui.","As linhas nas fotos são estimadas a partir da posição dos números no croqui original. Confira na pedra antes de escalar.","Graus na escala brasileira, como no croqui (6sup = 6+, 7ª = 7a). As vias 8 e 9 estão sem grau (?). A via 11 aparece como 6sup (móvel?).","As vias 11, 12 e 13 não aparecem nas fotos do croqui: estão marcadas só no mapa das vias.","Escale por sua conta e risco."]}},
+"scale":"br",
+"sectors":[
+{"id":"cp-elefante","name":"Pedra do Elefante","note":"13 vias na pedra comprida a oeste. A trilha contorna a pedra pelos dois lados.",
+ "panorama":{"image":"img/mapa-vias.jpg","w":1600,"h":971,"lines":{}},
+ "routes":[],
+ "blocks":[
+ {"id":"cp-elefante-1-3","name":"Vias 1 a 3","faces":[{"image":"img/elefante-vias-1-3.jpg","w":1008,"h":756,"sourcePage":3,"lines":{}}],"nums":[1,2,3],"problems":[
+  {"id":"cp-elefante-01","n":1,"name":"La Fúria","part":"","grade":"8a","gl":"VIIIa","height":"","bolts":"","fa":"","note":"Sai do fundo do teto e vira o lábio.","line":true,"lines":[{"face":0,"d":"M590 588 L650 560 L710 520 L765 465 L800 410 L835 345 L860 280 L878 200 L875 125","start":[590,588]}]},
+  {"id":"cp-elefante-02","n":2,"name":"Sem nome","part":"","grade":"7b","gl":"VIIb","height":"","bolts":"","fa":"","note":"","line":true,"lines":[{"face":0,"d":"M552 600 L548 500 L540 400 L536 300 L546 200 L560 100","start":[552,600]}]},
+  {"id":"cp-elefante-03","n":3,"name":"Sem nome","part":"","grade":"6+","gl":"VI sup","height":"","bolts":"","fa":"","note":"","line":true,"lines":[{"face":0,"d":"M440 640 L445 540 L440 440 L426 340 L415 240 L410 120","start":[440,640]}]}]},
+ {"id":"cp-elefante-4-8","name":"Vias 4 a 8","faces":[{"image":"img/elefante-vias-4-8.jpg","w":1298,"h":726,"sourcePage":3,"lines":{}}],"nums":[4,5,6,7,8],"problems":[
+  {"id":"cp-elefante-04","n":4,"name":"Sem nome","part":"","grade":"5","gl":"V","height":"","bolts":"","fa":"","note":"","line":true,"lines":[{"face":0,"d":"M1124 470 L1118 380 L1112 290 L1120 210 L1130 150","start":[1124,470]}]},
+  {"id":"cp-elefante-05","n":5,"name":"Sem nome","part":"","grade":"6+","gl":"VI sup","height":"","bolts":"","fa":"","note":"","line":true,"lines":[{"face":0,"d":"M859 490 L862 400 L870 310 L880 230 L885 140","start":[859,490]}]},
+  {"id":"cp-elefante-06","n":6,"name":"Sem nome","part":"","grade":"7a","gl":"VIIa","height":"","bolts":"","fa":"","note":"","line":true,"lines":[{"face":0,"d":"M666 515 L678 420 L695 330 L712 240 L725 140","start":[666,515]}]},
+  {"id":"cp-elefante-07","n":7,"name":"Sem nome","part":"","grade":"7a/b","gl":"VIIa/b","height":"","bolts":"","fa":"","note":"","line":true,"lines":[{"face":0,"d":"M571 540 L585 445 L600 350 L615 260 L630 180","start":[571,540]}]},
+  {"id":"cp-elefante-08","n":8,"name":"Sem nome","part":"","grade":"?","gl":"?","height":"","bolts":"","fa":"","note":"Grau não informado no croqui.","line":true,"lines":[{"face":0,"d":"M500 565 L505 470 L505 380 L495 290 L475 200","start":[500,565]}]}]},
+ {"id":"cp-elefante-9-10","name":"Vias 9 e 10","faces":[{"image":"img/elefante-vias-9-10.jpg","w":777,"h":1036,"sourcePage":3,"lines":{}}],"nums":[9,10],"problems":[
+  {"id":"cp-elefante-09","n":9,"name":"Sem nome","part":"","grade":"?","gl":"?","height":"","bolts":"","fa":"","note":"Grau não informado no croqui.","line":true,"lines":[{"face":0,"d":"M458 830 L440 720 L420 610 L405 500 L410 380 L425 270 L440 190","start":[458,830]}]},
+  {"id":"cp-elefante-10","n":10,"name":"Sem nome","part":"","grade":"6","gl":"VI","height":"","bolts":"","fa":"","note":"","line":true,"lines":[{"face":0,"d":"M180 800 L228 760 L250 650 L268 540 L252 420 L242 320 L258 250","start":[180,800]}]}]},
+ {"id":"cp-elefante-11-13","name":"Vias 11 a 13 (só no mapa)","faces":[],"nums":[11,12,13],"problems":[
+  {"id":"cp-elefante-11","n":11,"name":"Sem nome","part":"","grade":"6+","gl":"VI sup","height":"","bolts":"","fa":"","note":"O croqui marca \"móvel?\": pode ser em proteção móvel. Sem foto, só no mapa.","line":false,"lines":[]},
+  {"id":"cp-elefante-12","n":12,"name":"Sem nome","part":"","grade":"6+","gl":"VI sup","height":"","bolts":"","fa":"","note":"Sem foto, só no mapa.","line":false,"lines":[]},
+  {"id":"cp-elefante-13","n":13,"name":"Sem nome","part":"","grade":"7b","gl":"VIIb","height":"","bolts":"","fa":"","note":"Sem foto, só no mapa.","line":false,"lines":[]}]}
+ ]},
+{"id":"cp-sentinela","name":"Sentinela da Pedra","note":"3 vias na torre a nordeste da Pedra do Elefante, no fim da trilha da direita.",
+ "panorama":{"image":"img/mapa-vias.jpg","w":1600,"h":971,"lines":{}},
+ "routes":[],
+ "blocks":[
+ {"id":"cp-sentinela-torre","name":"Torre","faces":[{"image":"img/sentinela.jpg","w":664,"h":885,"sourcePage":3,"lines":{}}],"nums":["a","b","c"],"problems":[
+  {"id":"cp-sentinela-a","n":"a","name":"Sem nome","part":"","grade":"7a","gl":"VIIa","height":"","bolts":"","fa":"","note":"","line":true,"lines":[{"face":0,"d":"M585 660 L558 560 L540 450 L535 340 L540 220 L525 100","start":[585,660]}]},
+  {"id":"cp-sentinela-b","n":"b","name":"Sem nome","part":"","grade":"6+","gl":"VI sup","height":"","bolts":"","fa":"","note":"","line":true,"lines":[{"face":0,"d":"M394 640 L398 540 L392 440 L398 330 L410 210 L405 60","start":[394,640]}]},
+  {"id":"cp-sentinela-c","n":"c","name":"Sem nome","part":"","grade":"7a","gl":"VIIa","height":"","bolts":"","fa":"","note":"","line":true,"lines":[{"face":0,"d":"M155 660 L172 560 L158 440 L112 330 L106 200 L122 110","start":[155,660]}]}]}
+ ]}
+]}

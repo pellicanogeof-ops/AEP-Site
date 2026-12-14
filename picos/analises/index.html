@@ -9,92 +9,153 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/css/style.css">
 </head>
-<body data-root="../../" data-page="picos-analises">
+<body data-root="../../" data-page="aep-analises">
 <main id="main">
-<section class="page-h"><div class="wrap"><div class="crumbs"><a href="../index.html">Picos</a> › Análises</div>
+<section class="page-h"><div class="wrap"><div class="crumbs"><a href="../../aep/index.html">AEP</a> › Análises</div>
   <h1>Análises</h1><p class="mute" style="margin:0;max-width:720px">Usuários do site e cadenas registradas pelos associados nos croquis digitais.</p></div></section>
 <div class="section"><div class="wrap">
   <div class="notice warn" id="aviso"><b>Pré-visualização.</b> Os números somam <b>dados de exemplo</b> com os registros feitos neste navegador. Com um servidor, mostrarão os dados reais de todos os usuários.
     <label style="display:flex;gap:8px;align-items:center;margin-top:8px;font-weight:600"><input type="checkbox" id="ex" checked style="width:20px;height:20px"> Incluir dados de exemplo</label></div>
 
-  <h2 id="usuarios">Número de associados x não associados</h2>
-  <div class="grid two" style="margin-top:14px">
-    <div class="card"><div class="grid" style="grid-template-columns:1fr 1fr 1fr">
-      <div><div class="stat" id="nA">0</div><div class="stat-l"><span class="sw" style="background:var(--brand)"></span>Associados</div></div>
-      <div><div class="stat" id="nN">0</div><div class="stat-l"><span class="sw" style="background:#9aa59e"></span>Não associados</div></div>
-      <div><div class="stat" id="nP">0%</div><div class="stat-l">são associados</div></div></div>
-      <div class="bar" id="uBar" style="height:22px;margin-top:22px"></div>
-      <p class="small mute" style="margin:10px 0 0">Não associado = entrou só com e-mail.</p></div>
-    <div class="card"><h3>Detalhe</h3><table class="t"><thead><tr><th>Origem</th><th class="n">Associados</th><th class="n">Não assoc.</th></tr></thead><tbody id="uTab"></tbody></table></div>
+  <h2 id="usuarios">Associados ativos, perto de expirar, vencidos e não associados</h2>
+  <div class="card" style="margin-top:14px"><div class="grid an-st">
+      <div><div class="stat" id="n0">0</div><div class="stat-l"><span class="sw" style="background:var(--brand)"></span>Associados ativos</div></div>
+      <div><div class="stat" id="n1">0</div><div class="stat-l"><span class="sw" style="background:#e0a400"></span>Perto de expirar</div></div>
+      <div><div class="stat" id="n2">0</div><div class="stat-l"><span class="sw" style="background:#c0392b"></span>Vencidos</div></div>
+      <div><div class="stat" id="n3">0</div><div class="stat-l"><span class="sw" style="background:#9aa59e"></span>Não associados</div></div></div>
+    <div class="bar" id="uBar" style="height:22px;margin-top:22px"></div>
+    <p class="small mute" style="margin:10px 0 0">Perto de expirar = anuidade vence nos próximos 30 dias. Não associado = entrou só com e-mail.</p></div>
+  <h3 style="margin-top:28px">Detalhe</h3>
+  <div class="grid two" style="margin-top:10px">
+    <div class="card"><h3>Cidade / país</h3><table class="t an-t"><thead><tr><th>Cidade / país</th><th class="n">Assoc.</th><th class="n">Não assoc.</th><th class="n">Total</th></tr></thead><tbody id="tCid"></tbody></table></div>
+    <div class="card"><h3>Idade</h3><table class="t an-t"><thead><tr><th>Faixa</th><th class="n">Assoc.</th><th class="n">Não assoc.</th><th class="n">Total</th></tr></thead><tbody id="tIda"></tbody></table>
+      <p class="small mute" style="margin:10px 0 0">Associados = ativos e perto de expirar. Não associados inclui os vencidos.</p></div>
   </div>
 
   <h2 id="cadenas" style="margin-top:48px">Registro de cadenas por pico</h2>
   <nav class="tabs" id="ptabs" aria-label="Escolher pico" style="margin-top:14px"></nav>
+  <div id="stabs" style="margin-top:10px"></div>
   <div id="pico"></div>
 </div></div>
 </main>
+<style>
+.an-st{grid-template-columns:repeat(4,1fr)}
+@media (max-width:640px){ .an-st{grid-template-columns:1fr 1fr;row-gap:18px} }
+@media (max-width:640px){ .an-t th,.an-t td{padding-left:4px;padding-right:4px;font-size:14px} .an-t th{letter-spacing:0} }
+.an-t{width:100%;table-layout:auto}
+.an-sec{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:14px}
+.an-sec .lb{font-weight:700;margin-right:4px}
+.an-sec button{min-height:38px;padding:0 14px;border-radius:19px;border:1px solid var(--line,#ddd);background:var(--card,#fff);color:inherit;font:600 15px "Source Sans 3",sans-serif;cursor:pointer}
+.an-sec button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+</style>
 <script src="../../assets/js/data.js"></script>
 <script src="../../assets/js/site.js"></script>
 <script src="../../assets/js/charts.js"></script>
 <script>
 (async function(){
 const D=AEP_DATA, A=AEP_AUTH, C=AEP_CHARTS, {esc,band}=AEP_UTIL;
-let cur = (location.hash.match(/pico=(\w+)/)||[])[1] || 'pep';
+let cur = (location.hash.match(/pico=(\w+)/)||[])[1] || 'pep', curS = '';
 const users = Object.values(A.users());
-const locA = users.filter(u=>A.isMember(u)).length, locN = users.length-locA;
 
-/* cadenas reais deste navegador, por pico */
-const local = {};
-for(const p of D.picos) local[p.id]={ total:0, peg:0, porFaixa:D.grades.map(()=>0), escaladores:0, meses:{} };
+/* situação de cada cadastro: 0 ativo, 1 perto de expirar, 2 vencido, 3 não associado */
+const dia = v => { const m=String(v||'').match(/^(\d{2})\/(\d{2})\/(\d{4})$/); const d=m?new Date(+m[3],m[2]-1,+m[1]):new Date(v); return isNaN(d)?null:d };
+function situacao(u){
+  if(u.status==='vencido') return 2;
+  if(u.status==='vencendo') return 1;
+  if(!A.isMember(u)) return 3;
+  const v=dia(u.venc); return v && (v-new Date())/864e5 <= 30 ? 1 : 0 }
+const loc=[0,0,0,0]; users.forEach(u=>loc[situacao(u)]++);
+const idade = n => { const d=dia(n); if(!d) return null; const a=Math.floor((Date.now()-d)/31557600000);
+  return a<18?'Até 17':a<25?'18 a 24':a<35?'25 a 34':a<45?'35 a 44':a<55?'45 a 54':'55 ou mais' };
+const FAIXAS_IDADE=['Até 17','18 a 24','25 a 34','35 a 44','45 a 54','55 ou mais'];
+
+/* setores de cada pico: o PEP tem um croqui por setor; os outros picos têm os setores dentro do croqui */
+const SETOR_DE = {};   // pico -> [{id, nome}]
+const chaveSetor = (s, pr) => {
+  if(D.sectors.filter(x=>x.pico===s.pico).length>1) return s.id;
+  return String(pr.bloco||'').split(' · ')[0] };
+const nProb = {};     // pico -> {setor: nº de linhas}, para repartir os dados de exemplo
+for(const s of D.sectors){
+  let cq; try{cq=await AEP_SENDS.croqui(s)}catch(e){continue}
+  const L=SETOR_DE[s.pico]=SETOR_DE[s.pico]||[], N=nProb[s.pico]=nProb[s.pico]||{};
+  for(const pr of cq.problems){ const k=chaveSetor(s,pr); if(!k) continue;
+    if(!L.some(x=>x.id===k)) L.push({id:k, nome:k===s.id?s.nome:k}); N[k]=(N[k]||0)+1 }
+}
+
+/* cadenas reais deste navegador, por pico e setor */
+const vazio = () => ({ total:0, peg:0, porFaixa:D.grades.map(()=>0), esc:new Set() });
+const local = {};   // pico -> {'' : total do pico, setor: ...}
 for(const u of users.filter(u=>A.isMember(u))){
-  const seen=new Set();
   for(const s of D.sectors){
     const S=AEP_SENDS.forUser(u,s); if(!Object.keys(S).length) continue;
     let cq; try{cq=await AEP_SENDS.croqui(s)}catch(e){continue}
-    for(const [id,v] of Object.entries(S)){const pr=cq.byId[id]; if(!pr) continue; const L=local[s.pico];
-      if(v.s==='cadena'){L.total++; const B=band(pr.grade); if(B) L.porFaixa[B.k]++; const m=(v.at||'').slice(5,7); if(m) L.meses[+m]=(L.meses[+m]||0)+1} else L.peg++;
-      seen.add(s.pico)}
+    for(const [id,v] of Object.entries(S)){const pr=cq.byId[id]; if(!pr) continue;
+      const P=local[s.pico]=local[s.pico]||{};
+      for(const k of ['', chaveSetor(s,pr)]){ const L=P[k]=P[k]||vazio();
+        if(v.s==='cadena'){ L.total++; L.esc.add(u.email); const B=band(pr.grade); if(B) L.porFaixa[B.k]++ } else L.peg++ } }
   }
-  seen.forEach(p=>local[p].escaladores++);
 }
-const MES=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+/* exemplo do pico repartido entre os setores pelo nº de linhas de cada um */
+function exemplo(pico, setor){
+  const E=D.exemplo.cadenasPorPico[pico]; if(!E) return null; if(!setor) return E;
+  const N=nProb[pico]||{}, tot=Object.values(N).reduce((a,b)=>a+b,0), f=tot?(N[setor]||0)/tot:0;
+  return { total:Math.round(E.total*f), porFaixa:E.porFaixa.map(x=>Math.round(x*f)), escaladores:Math.max(f?1:0,Math.round(E.escaladores*Math.sqrt(f))) } }
+
+function tabela(el, linhas){
+  const t=linhas.reduce((a,r)=>[a[0]+r[1],a[1]+r[2]],[0,0]);
+  document.getElementById(el).innerHTML=linhas.map(r=>`<tr><td>${esc(r[0])}</td><td class="n">${C.fmt(r[1])}</td><td class="n">${C.fmt(r[2])}</td><td class="n">${C.fmt(r[1]+r[2])}</td></tr>`).join('')+
+    `<tr><th>Total</th><th class="n">${C.fmt(t[0])}</th><th class="n">${C.fmt(t[1])}</th><th class="n">${C.fmt(t[0]+t[1])}</th></tr>` }
+function soma(base, chave){
+  const m=new Map(base.map(r=>[r[0],[r[0],r[1],r[2]]]));
+  users.forEach(u=>{ const k=chave(u); if(!k) return; const assoc=situacao(u)<2, r=m.get(k)||[k,0,0]; r[assoc?1:2]++; m.set(k,r) });
+  return [...m.values()] }
 
 function draw(){
-  const ex=document.getElementById('ex').checked, E=D.exemplo;
-  const a=(ex?E.usuarios.associados:0)+locA, n=(ex?E.usuarios.naoAssociados:0)+locN;
-  document.getElementById('nA').textContent=C.fmt(a); document.getElementById('nN').textContent=C.fmt(n);
-  document.getElementById('nP').textContent=C.pct(a,a+n)+'%';
-  document.getElementById('uBar').innerHTML=a+n?`<i style="width:${a/(a+n)*100}%;background:var(--brand)" data-tip="Associados: ${C.fmt(a)}"></i><i style="width:${n/(a+n)*100}%;background:#9aa59e" data-tip="Não associados: ${C.fmt(n)}"></i>`:'';
-  document.getElementById('uTab').innerHTML=(ex?`<tr><td>Dados de exemplo</td><td class="n">${E.usuarios.associados}</td><td class="n">${E.usuarios.naoAssociados}</td></tr>`:'')+
-    `<tr><td>Cadastros neste navegador</td><td class="n">${locA}</td><td class="n">${locN}</td></tr><tr><th>Total</th><th class="n">${a}</th><th class="n">${n}</th></tr>`;
+  const ex=document.getElementById('ex').checked, E=D.exemplo, U=E.usuarios;
+  const n=[(ex?U.ativos:0)+loc[0],(ex?U.vencendo:0)+loc[1],(ex?U.vencidos:0)+loc[2],(ex?U.naoAssociados:0)+loc[3]], tot=n.reduce((a,b)=>a+b,0);
+  const NOMES=['Associados ativos','Perto de expirar','Vencidos','Não associados'], CORES=['var(--brand)','#e0a400','#c0392b','#9aa59e'];
+  n.forEach((v,i)=>document.getElementById('n'+i).textContent=C.fmt(v));
+  document.getElementById('uBar').innerHTML=tot?n.map((v,i)=>v?`<i style="width:${v/tot*100}%;background:${CORES[i]}" data-tip="${NOMES[i]}: ${C.fmt(v)} (${C.pct(v,tot)}%)"></i>`:'').join(''):'';
+  const cidade = u => { const c=String(u.cidade||'').trim(); return c ? c.replace(/\s*,\s*/g,', ').replace(/(^|\s)\S/g,x=>x.toUpperCase()) : 'Não informado' };
+  tabela('tCid', soma(ex?E.cidades:[], cidade).sort((a,b)=>(b[1]+b[2])-(a[1]+a[2])));
+  tabela('tIda', soma(ex?E.idades:FAIXAS_IDADE.map(f=>[f,0,0]), u=>idade(u.nascimento)||'Não informado'));
 
   document.getElementById('ptabs').innerHTML=D.picos.map(p=>`<button aria-pressed="${p.id===cur}" data-p="${p.id}">${esc(p.sigla)}</button>`).join('');
-  const p=D.picos.find(x=>x.id===cur), L=local[cur], S=ex?E.cadenasPorPico[cur]:null;
-  const total=(S?S.total:0)+L.total, esc_=(S?S.escaladores:0)+L.escaladores;
+  const p=D.picos.find(x=>x.id===cur), SET=SETOR_DE[cur]||[];
+  if(curS && !SET.some(x=>x.id===curS)) curS='';
+  document.getElementById('stabs').innerHTML=SET.length>1?`<div class="an-sec" role="group" aria-label="Escolher setor"><span class="lb">Setor:</span><button data-s="" aria-pressed="${!curS}">Todos</button>${SET.map(x=>`<button data-s="${esc(x.id)}" aria-pressed="${x.id===curS}">${esc(x.nome)}</button>`).join('')}</div>`:'';
+  const L=(local[cur]||{})[curS]||vazio(), S=ex?exemplo(cur,curS):null;
+  const total=(S?S.total:0)+L.total, nEsc=(S?S.escaladores:0)+L.esc.size;
   const faixa=D.grades.map((g,i)=>({a:(S?S.porFaixa[i]:0)+L.porFaixa[i]}));
-  const hasSectors=D.sectors.some(s=>s.pico===cur);
+  const nome=curS?(SET.find(x=>x.id===curS)||{}).nome+' · '+p.sigla:p.nome;
   if(!total){
-    document.getElementById('pico').innerHTML=`<div class="placeholder" style="min-height:220px;display:grid;place-items:center;text-align:center"><div><h3>Sem registros em ${esc(p.nome)}</h3><p>${hasSectors?'Nenhuma cadena marcada ainda. Associados registram cadenas no croqui digital.':'O croqui digital deste pico está em preparação; os registros começam quando ele for publicado.'}</p></div></div>`;
+    document.getElementById('pico').innerHTML=`<div class="placeholder" style="min-height:220px;display:grid;place-items:center;text-align:center"><div><h3>Sem registros em ${esc(nome)}</h3><p>${SET.length?'Nenhuma cadena marcada ainda. Associados registram cadenas no croqui digital.':'O croqui digital deste pico está em preparação; os registros começam quando ele for publicado.'}</p></div></div>`;
     return;
   }
-  const mesesIdx=[6,7,8,9,10,11];
-  const mens=mesesIdx.map((m,i)=>((ex&&E.mensal[cur])?E.mensal[cur][i]:0)+(L.meses[m+1]||0));
+  /* tabela por setor (quando "Todos") */
+  let porSetor='';
+  if(!curS && SET.length>1){
+    const linhas=SET.map(x=>{ const l=(local[cur]||{})[x.id], e=ex?exemplo(cur,x.id):null; return [x, (e?e.total:0)+(l?l.total:0)] }).sort((a,b)=>b[1]-a[1]);
+    porSetor=`<h4 class="mute" style="font-size:14px;text-transform:uppercase;letter-spacing:.05em;margin-top:22px">Cadenas por setor</h4><table class="t"><thead><tr><th>Setor</th><th class="n">Cadenas</th><th class="n">%</th></tr></thead><tbody>
+      ${linhas.map(([x,v])=>`<tr><td><a href="#" data-s="${esc(x.id)}">${esc(x.nome)}</a></td><td class="n">${C.fmt(v)}</td><td class="n">${C.pct(v,total)}%</td></tr>`).join('')}</tbody></table>`;
+  }
   document.getElementById('pico').innerHTML=`<div class="grid two">
-    <div class="card"><h3>${esc(p.nome)}</h3><div class="grid" style="grid-template-columns:1fr 1fr 1fr;margin:8px 0 20px">
+    <div class="card"><h3>${esc(nome)}</h3><div class="grid" style="grid-template-columns:1fr 1fr 1fr;margin:8px 0 20px">
       <div><div class="stat">${C.fmt(total)}</div><div class="stat-l">cadenas</div></div>
-      <div><div class="stat">${C.fmt(esc_)}</div><div class="stat-l">escaladores</div></div>
+      <div><div class="stat">${C.fmt(nEsc)}</div><div class="stat-l">escaladores</div></div>
       <div><div class="stat">${C.fmt(L.peg)}</div><div class="stat-l">pegões (navegador)</div></div></div>
       <h4 class="mute" style="font-size:14px;text-transform:uppercase;letter-spacing:.05em">Cadenas por faixa de grau</h4>
       ${C.gradeBars(faixa,{solid:true})}</div>
-    <div class="card"><h3>Cadenas por mês</h3><p class="small mute">Últimos 6 meses</p>${C.columns(mesesIdx.map(m=>MES[m]),mens,'var(--brand)',' cadenas')}
-      <table class="t" style="margin-top:18px"><thead><tr><th>Faixa</th><th class="n">Cadenas</th><th class="n">%</th></tr></thead><tbody>
-      ${D.grades.map((g,i)=>`<tr><td><span class="sw" style="background:${g.c}"></span>${g.l}</td><td class="n">${C.fmt(faixa[i].a)}</td><td class="n">${C.pct(faixa[i].a,total)}%</td></tr>`).join('')}</tbody></table></div></div>`;
+    <div class="card"><h3>Por faixa de grau</h3><table class="t"><thead><tr><th>Faixa</th><th class="n">Cadenas</th><th class="n">%</th></tr></thead><tbody>
+      ${D.grades.map((g,i)=>`<tr><td><span class="sw" style="background:${g.c}"></span>${g.l}</td><td class="n">${C.fmt(faixa[i].a)}</td><td class="n">${C.pct(faixa[i].a,total)}%</td></tr>`).join('')}</tbody></table>${porSetor}</div></div>`;
 }
+const hash = () => history.replaceState(null,'','#cadenas&pico='+cur+(curS?'&setor='+encodeURIComponent(curS):''));
+curS = decodeURIComponent((location.hash.match(/setor=([^&]+)/)||[])[1]||'');
 document.getElementById('ex').addEventListener('change',draw);
-document.getElementById('ptabs').addEventListener('click',e=>{const b=e.target.closest('button[data-p]'); if(!b) return; cur=b.dataset.p; history.replaceState(null,'','#cadenas&pico='+cur); draw()});
+document.getElementById('ptabs').addEventListener('click',e=>{const b=e.target.closest('button[data-p]'); if(!b) return; cur=b.dataset.p; curS=''; hash(); draw()});
+document.addEventListener('click',e=>{const b=e.target.closest('#stabs [data-s], #pico a[data-s]'); if(!b) return; e.preventDefault(); curS=b.dataset.s; hash(); draw()});
 draw();
 if(location.hash.startsWith('#cadenas')) document.getElementById('cadenas').scrollIntoView();
-})();
-</script>
+})();</script>
 </body>
 </html>

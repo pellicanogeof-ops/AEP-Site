@@ -1,0 +1,1170 @@
+{
+ "schema": 1,
+ "area": {
+  "id": "cocalcinhas",
+  "name": "Cocalcinhas"
+ },
+ "sector": {
+  "id": "gol",
+  "name": "Gol",
+  "gps": [
+   -15.807224,
+   -48.8534
+  ]
+ },
+ "blocks": [
+  {
+   "id": "gl-gol",
+   "key": "gol",
+   "number": 1,
+   "name": "Gol",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/rr-p66-361.jpg",
+     "w": 701,
+     "h": 935,
+     "vb": [
+      0,
+      0,
+      701,
+      935
+     ],
+     "sourcePage": 66,
+     "note": ""
+    },
+    {
+     "image": "img/rr-p67-363.jpg",
+     "w": 549,
+     "h": 732,
+     "vb": [
+      0,
+      0,
+      549,
+      732
+     ],
+     "sourcePage": 67,
+     "note": ""
+    },
+    {
+     "image": "img/rr-p67-364.jpg",
+     "w": 549,
+     "h": 732,
+     "vb": [
+      0,
+      0,
+      549,
+      732
+     ],
+     "sourcePage": 67,
+     "note": ""
+    },
+    {
+     "image": "img/rr-p68-366.jpg",
+     "w": 1118,
+     "h": 1491,
+     "vb": [
+      0,
+      0,
+      1118,
+      1491
+     ],
+     "sourcePage": 68,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "gl-gol-cavalo-solto",
+     "name": "Cavalo Solto",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M270.1 623.3 C270.1 623.3 266.1 616.2 263.5 612.9 C260.7 609.3 258.1 606.1 253.7 602.4 C246.7 596.6 230.8 590.3 223.8 583.1 C218.5 577.4 216.3 571.2 213.2 564.7 C209.9 558 208.7 550.3 204.6 543.4 C200.1 535.6 191.7 526 186.3 520.7 C182.9 517.3 180.7 515.6 176.9 513.4 C172.4 510.8 166.6 510.1 160.7 506.9 C152.7 502.4 141.5 495.5 134.2 487.4 C126.8 479.1 120 465.5 116.7 457.6 C114.7 452.8 114.1 449.5 113.6 445.3 C113 441.1 112.8 436.9 113.2 432.3 C113.7 427.1 114.6 422.7 116.6 415.8 C120.3 403.2 130.8 374.4 136.5 364.1 C139.2 359.2 141.7 357.9 143.9 354.1 C146.5 349.5 147.6 344 150.8 338.3 C155 330.5 161.4 323.1 168.2 312.4 C178.8 295.5 198.3 265.8 207.5 246.3 C214.2 232 217.7 220.4 221.4 207.6 C225.1 195.2 225.7 182.6 230 170.6 C234.4 158.5 240.7 148.1 247.8 135.4 C256.6 119.6 271.2 98 279.4 83.7 C285.1 73.8 290.4 65.4 293 58.1 C294.8 53.1 295.6 44.9 295.6 44.9",
+       "fill": "",
+       "start": [
+        270,
+        623
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V5"
+      },
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sai dos regletes na fenda do teto, m.d. na arestinha de cima m.e. reglete aberto, indo pra esquerda",
+     "n": 1
+    },
+    {
+     "id": "gl-gol-capa-de-cavalo",
+     "name": "Capa de Cavalo",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M270 623.6 C270 623.6 265.6 614.5 262.7 610.5 C259.9 606.6 257.5 603.9 252.9 599.9 C244.7 592.9 223.5 583.2 215.9 574.7 C211 569.2 208.7 563.3 207.1 558.1 C205.9 553.9 205.8 550.6 206 546.1 C206.3 540.5 207.7 534 210 526.9 C213.1 517.3 218.6 505.9 224.7 494.5 C232 481 246.7 462.5 251.8 451.4 C254.7 445.2 255.5 440.9 256.6 435.8 C257.7 431.2 258.4 426.5 258.5 422.3 C258.7 418.7 258.5 416.8 257.8 412 C256.4 400.9 249.8 375 247 357.4 C244.3 341 244.4 325.4 241.1 309.6 C237.8 293.5 230.6 277 227.1 261.7 C224 247.9 221.5 233.3 220.7 222 C220.2 213.5 220 207.3 221.2 199.7 C222.7 191.2 226.1 183.3 229.6 173.4 C234.5 160.2 240.3 143.9 248.4 127.4 C258.3 106.9 279.1 75.5 286.6 60.7 C290.1 53.6 293.6 44.5 293.6 44.5",
+       "fill": "",
+       "start": [
+        270,
+        624
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "2",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V6"
+      },
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Sai dos regletes na fenda do teto, m.d. na arestinha de cima m.e. reglete aberto, indo reto/direita",
+     "n": 2,
+     "video": "https://www.youtube.com/shorts/aq5WapssJbw"
+    },
+    {
+     "id": "gl-gol-el-capa-de-gato",
+     "name": "El capa de gato",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M270 623.8 C270 623.8 261.9 611 260.6 607.5 C260.1 605.9 259.8 605.2 260 603.9 C260.3 602 261.3 599.5 263.2 597.5 C266.1 594.4 271.7 591.8 277.6 589.3 C285.8 586 300.8 584.2 308.5 580.9 C313.5 578.8 316.1 577.1 320.2 573.8 C325.9 569.3 333.6 562.4 338.4 555.3 C343.3 548.1 347.2 536.8 349.1 530.7 C350.2 527.3 350.6 526 350.9 522.4 C351.4 516 351.4 505.8 349.5 495.5 C346.8 480.7 338 456.2 332.6 443.2 C329.3 435 326.4 429.8 322.9 423.9 C319.7 418.6 317.2 415.1 312.5 409.3 C304.8 399.9 289.3 385.3 279.8 373.8 C271.5 363.8 263.2 353.1 257.9 344.5 C254.1 338.4 252.3 334.4 249.5 327.9 C245.7 319.2 241.7 307.2 238.1 296.8 C234.5 286.3 230.6 275.4 228 265.1 C225.5 255.6 223.7 246.4 222.4 237.4 C221.1 229 219.9 220.4 219.8 213 C219.8 206.8 220.1 202.9 221.5 196 C223.9 184.7 228 169.5 235.6 152.2 C248 124.3 295.8 47.4 295.8 47.4",
+       "fill": "",
+       "start": [
+        270,
+        624
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "3",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V10"
+      },
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "El gato vindo da saída do Capa de Cavalo. Grau passando pelo regletinho do teto",
+     "n": 3,
+     "video": "https://www.youtube.com/watch?v=JOP1_A29Qus",
+     "variant": true
+    },
+    {
+     "id": "gl-gol-gato-negro-sds",
+     "name": "Gato negro sds",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M370.2 666.1 C370.2 666.1 363.4 660 358.6 657.1 C352.1 653.2 344.1 649.8 334.2 646.1 C319.3 640.5 288.6 634.7 277.5 629 C272.2 626.2 269.9 624.1 266.9 620.7 C263.9 617.2 260 611.9 259.8 607.9 C259.6 604.5 262.1 601 264.1 598.3 C266.1 595.6 268.8 593.7 271.8 591.7 C275.3 589.3 279.1 587.5 284.3 585.4 C292.3 582.2 307.1 580.2 315.7 575.8 C322.6 572.2 329 566.5 332.9 562.5 C335.4 559.9 336.4 558.4 338 555.3 C340.5 550.6 343 543.2 345 536.6 C347.2 529.5 350 522.2 350.3 514 C350.6 504.2 347.8 492.9 345.2 481.9 C342.4 469.7 338.6 455.8 333.3 444.2 C328.3 433.2 322.5 424.3 314.6 413.9 C305 401.2 288.2 386.9 278.4 374.5 C270.4 364.4 265 356.8 258.9 345.6 C251.3 331.8 243.4 312.3 237.9 297.3 C233.3 284.8 229.9 272.8 227.1 262 C224.8 253.1 223.1 244.6 221.9 237.2 C221 231.4 220.2 227 220 221.4 C219.9 215.1 220.1 208.4 221.4 201 C222.9 191.9 225.8 182 229.9 170.9 C235.2 156.5 243.3 138.5 252 122.5 C261.3 105.5 277.3 86.7 284.3 71.8 C289.3 61.3 293.8 43.2 293.8 43.2",
+       "fill": "",
+       "start": [
+        370,
+        666
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "4",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V11"
+      },
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "El gato vindo do Capa sds. Grau passando pelo regletinho do teto",
+     "n": 4,
+     "variant": true
+    },
+    {
+     "id": "gl-gol-escanteio",
+     "name": "Escanteio",
+     "grade": "V7",
+     "line": null,
+     "face": 1,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 1,
+       "d": "M311.7 496.4 C311.7 496.4 300.9 471.5 295.4 464.1 C291.8 459.3 288.9 456.5 284.5 454 C279.7 451.2 274.5 449.9 267.1 448.6 C254.9 446.3 231.8 447.4 217.2 445.5 C205.7 444 196.8 442.5 186.6 439.3 C175.8 436 162.2 430.3 154.1 425.4 C148.6 422.2 144.7 419.1 141.3 415.3 C138.3 412 136.6 408.6 134.3 404.4 C131.5 399.3 128.2 392 126.2 386.4 C124.6 381.8 122.9 378.6 122.6 373.5 C122.3 366.3 124.9 356.8 127.1 347.1 C129.8 335.1 136.6 315.5 138.3 307.3 C139 303.7 139.1 303.3 139.4 299.5 C140.2 289.8 139.3 261.9 140.2 247 C140.9 235.8 143.1 227.4 143.3 217.7 C143.5 208.3 141.6 197.4 141.7 189.7 C141.8 184.3 143.1 180.9 143 176 C142.8 170.4 140.5 158.1 140.5 158.1",
+       "fill": "",
+       "start": [
+        312,
+        496
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "5",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V7"
+      },
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sai no pequeno módulo arredondado e vai pra esquerda até a árvore e sobe pelos regletes",
+     "n": 5,
+     "video": "https://www.youtube.com/shorts/TcZJA0ibubo"
+    },
+    {
+     "id": "gl-gol-gol",
+     "name": "Gol",
+     "grade": "V5",
+     "line": null,
+     "face": 2,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 2,
+       "d": "M278.3 471.7 C278.3 471.7 269.2 463.7 262 460.3 C250.9 454.9 227.6 452.3 216.2 446.7 C208.4 442.8 203.1 438.1 198.1 433.5 C193.9 429.5 190.5 425.4 187.6 421.1 C184.9 417.2 182.9 413.8 181.1 408.8 C178.5 401.9 175.8 390.4 174.9 382.9 C174.2 377.4 173.9 374.4 174.7 368.3 C176 357.9 182 339.1 186 326.2 C189.5 315 194.9 303.7 197.2 295.1 C198.8 289.4 198.4 285 200 280.4 C201.5 276.1 204.1 273.8 206.3 268.2 C210.4 257.5 216.2 229.1 219.7 219.6 C221.3 215.5 222 213.2 223.8 211 C225.3 209.1 227 207.9 229.3 206.8 C232.2 205.4 235.1 204.6 240.4 204.2 C253.5 203 292.5 208.7 308.8 207.7 C318 207.1 330.2 203.7 330.2 203.7",
+       "fill": "",
+       "start": [
+        278,
+        472
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "6",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V5"
+      },
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sai sentado em um agarrão e sobe reto/esquerda fazendo um bote pro final",
+     "n": 6,
+     "video": "https://www.youtube.com/watch?v=-5v9BCpqMOU"
+    },
+    {
+     "id": "gl-gol-doce-de-leite",
+     "name": "Doce de Leite",
+     "grade": "V2/3",
+     "line": null,
+     "face": 3,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 3,
+       "d": "M120.5 824.7 C120.5 824.7 214.1 818.2 238.5 813.2 C249.8 810.9 256.4 810.2 262.7 805.4 C268.9 800.8 273.1 793.4 276.3 785.3 C280.2 775.4 281.3 762.1 282.2 749.2 C283.2 734.5 284 719.1 280.7 701.7 C276.4 678.8 263.2 645 253.5 624.6 C246.5 610 239.5 600.3 231.6 589.1 C224 578.1 213.1 568.9 206.8 557.9 C201 547.7 197.3 535.4 194.8 525.6 C192.8 517.8 192.1 511 191.6 504 C191.2 497.2 190.8 491.7 192.1 484 C194 472.5 205.4 442.5 205.4 442.5",
+       "fill": "",
+       "start": [
+        121,
+        825
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "7",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V2"
+      },
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai sentado de um reglete horizontal a esquerda do 'diedro' e sobe pra direita bem pelo diedro raso",
+     "n": 7,
+     "video": "https://www.youtube.com/watch?v=k6Q5Gl4R_AA"
+    },
+    {
+     "id": "gl-gol-nano-pe",
+     "name": "Nano Pé",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sai em frente ao bloco de pedra na base, regletes pequenos e sobe reto",
+     "n": 8,
+     "video": "https://www.youtube.com/shorts/GWfn2bnCYYs"
+    },
+    {
+     "id": "gl-gol-cavalo-solto-sds",
+     "name": "Cavalo solto sds",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Sai sentado embaixo na direita da aresta do teto, m.e. batente vertical da arestinha m.d. invertida bem embaixo",
+     "n": 9,
+     "video": "https://www.youtube.com/watch?v=i-jJGh8Epas"
+    },
+    {
+     "id": "gl-gol-capa-de-cavalo-sds",
+     "name": "Capa de cavalo sds",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Sai sentado embaixo na direita da aresta do teto, m.e. batente vertical da arestinha m.d. invertida bem embaixo",
+     "n": 10,
+     "video": "https://www.youtube.com/shorts/8rF2XWBecQk"
+    },
+    {
+     "id": "gl-gol-el-gato",
+     "name": "El gato",
+     "grade": "V8/9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8/9"
+      }
+     ],
+     "desc": "sai em pé m.e. no abaulado do diedro e m.d. no regletinho do teto.",
+     "n": 11,
+     "video": "https://www.youtube.com/shorts/08Lqj3sPupg",
+     "variant": true
+    },
+    {
+     "id": "gl-gol-pele-de-cordeiro",
+     "name": "Pele de Cordeiro",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Projeto do capa saindo em pé. Terminando no monografia!",
+     "n": 12,
+     "variant": true
+    },
+    {
+     "id": "gl-gol-phd",
+     "name": "Phd",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sai sentado num batente grande e vai pra canaleta horizontal giga",
+     "n": 13,
+     "video": "https://www.youtube.com/watch?v=VASBtZ_52ws"
+    },
+    {
+     "id": "gl-gol-calouro",
+     "name": "Calouro",
+     "grade": "V4/5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4/5"
+      }
+     ],
+     "desc": "Ao lado do escanteio indo reto. sai do batente e vai reto fugindo da fenda/canaleta",
+     "n": 14,
+     "video": "https://www.youtube.com/shorts/WFVKbQOFZ_M",
+     "variant": true
+    },
+    {
+     "id": "gl-gol-monografia",
+     "name": "Monografia",
+     "grade": "V6/7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6/7"
+      }
+     ],
+     "desc": "PhD terminando a esquerda na face mais alta",
+     "n": 15,
+     "video": "https://www.youtube.com/shorts/WTWAZDHaZDA",
+     "variant": true
+    },
+    {
+     "id": "gl-gol-beck-individual",
+     "name": "Beck Individual",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Saída deitada no final do escanteio, subindo reto",
+     "n": 16,
+     "video": "https://www.youtube.com/shorts/tINav8jRH2k"
+    },
+    {
+     "id": "gl-gol-penalti",
+     "name": "Pênalti",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Sai como o escanteio e sobe reto. Era conhecido com um dos botes mais clássicos de Cocal, mas acharam um beta sem pular",
+     "n": 17,
+     "video": "https://www.youtube.com/watch?v=avxAk7qHGAE"
+    },
+    {
+     "id": "gl-gol-gol-de-falta",
+     "name": "Gol de Falta",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Saída no Gol e final no Penalti",
+     "n": 18,
+     "variant": true
+    },
+    {
+     "id": "gl-gol-camisa-10",
+     "name": "Camisa 10",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Saída no Back individual e final no Penalti",
+     "n": 19,
+     "variant": true
+    },
+    {
+     "id": "gl-gol-juiz-ladrao",
+     "name": "Juíz Ladrão",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Saída da direita no futevôlei e toca pro penalty",
+     "n": 20,
+     "variant": true
+    },
+    {
+     "id": "gl-gol-gol-de-letra",
+     "name": "Gol de letra",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Back individual + Gol.",
+     "n": 21,
+     "variant": true
+    },
+    {
+     "id": "gl-gol-rede-e-gol",
+     "name": "Rede é gol",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Faz o futvôlei atravessa e termina no bote do Gol.",
+     "n": 22,
+     "variant": true
+    },
+    {
+     "id": "gl-gol-na-trave",
+     "name": "Na trave",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai do Gol e vai pra direita nos abaulados da borda",
+     "n": 23,
+     "video": "https://www.youtube.com/watch?v=qDDD_C7jJx0"
+    },
+    {
+     "id": "gl-gol-travessao",
+     "name": "Travessão",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "sai do penalty e vai pro na trave",
+     "n": 24,
+     "variant": true
+    },
+    {
+     "id": "gl-gol-futvolei",
+     "name": "Futvolei",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai em pé de 2 invertidas e vai pra borda, logo a direita da saída do gol/Na trave",
+     "n": 25,
+     "variant": true
+    },
+    {
+     "id": "gl-gol-ai-se-sesse",
+     "name": "Ai se sesse",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai quase deitado de duas agarrinhas lado a lado e sobe reto",
+     "n": 26,
+     "video": "https://www.youtube.com/watch?v=Pmgu81NXOpM"
+    },
+    {
+     "id": "gl-gol-v1-do-gol",
+     "name": "v1 do Gol",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "na ponta direita da pedra do gol",
+     "n": 27
+    },
+    {
+     "id": "gl-gol-quatim",
+     "name": "Quatim",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "já na parte de trás da pedra novamente, sai la do chao praticamente",
+     "n": 28
+    },
+    {
+     "id": "gl-gol-no-angulo",
+     "name": "No ângulo",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "Vai saindo de lado, só agarrão. Dá uma esticado de direita, de um bloco pro outro e domina. Ficado lado oposto ao Pênalti, na face opósta do bloco.",
+     "n": 29,
+     "variant": true
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "gl-g-insolente",
+   "name": "Insolente",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "gl-g-insolente-cearassie",
+     "name": "Cearássie",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Sai sentado no meio do bloco com as mãos na aresta do tetinho, logo abaixo do mini diedro e vai reto pra cima",
+     "n": 1,
+     "video": "https://www.youtube.com/watch?v=OJMGF2rCG9E"
+    },
+    {
+     "id": "gl-g-insolente-insolente",
+     "name": "Insolente",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sai sentado no meio do bloco com as mãos na aresta do tetinho, logo abaixo do mini diedro e vai pra direita na aresta do bloco",
+     "n": 2,
+     "video": "https://www.youtube.com/watch?v=qBuGgUoYN88"
+    },
+    {
+     "id": "gl-g-insolente-insosso",
+     "name": "Insosso",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Entre o Insolente e o Cearaciai.",
+     "n": 3,
+     "variant": true
+    }
+   ]
+  },
+  {
+   "id": "gl-g-sem-bloco-definido-na-planilha",
+   "name": "Sem bloco definido na planilha",
+   "desc": "Na planilha, \"???\". Ainda sem foto.",
+   "problems": [
+    {
+     "id": "gl-g-sem-bloco-definido-na-planilha-viuva-negra",
+     "name": "Viúva Negra",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "?sai das invertida...crux são 2 primeiros moves,garrao no meio ta soltando...dominio e meio delicado",
+     "n": 1
+    },
+    {
+     "id": "gl-g-sem-bloco-definido-na-planilha-mongolizante",
+     "name": "Mongolizante",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "tetinho surpreendente a uns 150 mts a direita do Gol. Se pá v6",
+     "n": 2,
+     "video": "https://www.youtube.com/watch?v=scukO3bi3D8"
+    },
+    {
+     "id": "gl-g-sem-bloco-definido-na-planilha-craca",
+     "name": "Craca",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "na pedra do mongolizante, bould mais da direita de 2 muvs",
+     "n": 3
+    },
+    {
+     "id": "gl-g-sem-bloco-definido-na-planilha-shaefer",
+     "name": "Shaefer",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "diedrão. Chegando no Gol trilha pra direita. sai uma mão de cada lado do diedro e sobe pela borda esquerda",
+     "n": 4,
+     "video": "https://youtube.com/shorts/K6kBtC2TrQ4?si=HSCc109MVMgOK7JO"
+    },
+    {
+     "id": "gl-g-sem-bloco-definido-na-planilha-baunilha-com-canela",
+     "name": "Baunilha com canela",
+     "grade": "V7/8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7/8"
+      }
+     ],
+     "desc": "Sai sentado em frente a placa laranja, braços abertos, m.e. pinça m.d. reglete diagonal",
+     "n": 5
+    },
+    {
+     "id": "gl-g-sem-bloco-definido-na-planilha-canelinha",
+     "name": "Canelinha",
+     "grade": "V1/2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1/2"
+      }
+     ],
+     "desc": "Saída sentada a esquerda do Baunilha,",
+     "n": 6
+    },
+    {
+     "id": "gl-g-sem-bloco-definido-na-planilha-aresta-do-calango",
+     "name": "Aresta do calango",
+     "grade": "V4/5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4/5"
+      }
+     ],
+     "desc": "Saída a direita no \"buraco\"",
+     "n": 7
+    },
+    {
+     "id": "gl-g-sem-bloco-definido-na-planilha-hector-baunilha",
+     "name": "Hector Baunilha",
+     "grade": "V3/4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3/4"
+      }
+     ],
+     "desc": "Do Aresta pro Baunilha",
+     "n": 8,
+     "variant": true
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "name": "Doce de Leite",
+   "block": "Gol",
+   "rodeio": "V2",
+   "planilha": "V3",
+   "final": "V2/3"
+  }
+ ],
+ "sourcesInfo": {
+  "rodeio": "Croqui oficial Cocal Rock Rodeio 2026",
+  "planilha": "Gol_farage.xlsx"
+ }
+}

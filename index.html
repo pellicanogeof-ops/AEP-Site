@@ -9,26 +9,57 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/picos.css">
 </head>
 <body data-root="./" data-page="home">
 <main id="main">
-  <section class="hero">
-    <div class="wrap">
-      <div class="kicker">Brasília · Goiás · Planalto Central</div>
-      <h1>Escalada no Planalto Central,<br>organizada pela comunidade.</h1>
-      <p>A AEP reúne escaladores do DF e entorno para cuidar dos picos, manter croquis atualizados e defender o acesso responsável à rocha.</p>
-      <div class="row" style="margin-top:26px">
-        <a class="btn light" href="picos/index.html">Explorar os picos</a>
-        <a class="btn outline-light" href="associado/index.html">Seja associado</a>
-      </div>
+  <!-- Início em barra deslizante (Marcelo, 12/12/2026): capa verde, Notícias, Como ser Associado, Croquis digitais e Picos -->
+  <section class="hero-sl sl" data-auto="7000" aria-roledescription="carrossel" aria-label="Destaques">
+    <div class="sl-track">
+      <div class="slide verde"><div class="wrap">
+        <div class="kicker">Brasília · Goiás · Planalto Central</div>
+        <h2>Escalada no Planalto Central,<br>organizada pela comunidade.</h2>
+        <p>A AEP reúne escaladores do DF e entorno para cuidar dos picos, manter croquis atualizados e defender o acesso responsável à rocha.</p>
+        <div class="row" style="margin-top:24px"><a class="btn light" href="#picos-sec">Explorar os picos</a><a class="btn outline-light" href="associado/index.html">Seja associado</a></div>
+      </div></div>
+      <div class="slide" id="sl-noticias" style="background-image:url('assets/img/picos/fercal.jpg')"><div class="wrap">
+        <div class="kicker">Notícias</div>
+        <h2 id="sl-not-t">Novidades da AEP</h2>
+        <p id="sl-not-p">Eventos, mutirões e saídas para os picos. As publicações mais recentes do Instagram @aepescalada.</p>
+        <div class="row" style="margin-top:24px"><a class="btn light" href="noticias/index.html">Ver notícias</a><a class="btn outline-light" id="sl-not-a" href="https://www.instagram.com/aepescalada/" target="_blank" rel="noopener">Abrir no Instagram</a></div>
+      </div></div>
+      <div class="slide" style="background-image:url('assets/img/picos/pep-trespicos.jpg')"><div class="wrap">
+        <div class="kicker">Como ser associado</div>
+        <h2>Associe-se à AEP</h2>
+        <p>A anuidade ajuda a cuidar dos picos e libera os croquis digitais, onde você marca cadenas e pegões e acompanha o seu progresso.</p>
+        <div class="row" style="margin-top:24px"><a class="btn light" href="associado/index.html">Como ser associado</a><a class="btn outline-light" href="associado/taxas.html">Taxas</a></div>
+      </div></div>
+      <div class="slide" style="background-image:url('assets/img/picos/vico.jpg')"><div class="wrap">
+        <div class="kicker">Croquis digitais</div>
+        <h2>Croquis no celular, com cadenas e pegões</h2>
+        <p>Todo croqui tem o PDF original para baixar. Associados em dia também abrem a versão digital de cada setor.</p>
+        <div class="row" style="margin-top:24px"><a class="btn light" href="picos/index.html">Abrir croquis</a><a class="btn outline-light" href="conta/login.html">Entrar</a></div>
+      </div></div>
+      <div class="slide" style="background-image:url('assets/img/picos/baleia.jpg')"><div class="wrap">
+        <div class="kicker">Picos</div>
+        <h2>Escalada no Planalto Central</h2>
+        <p>Cocalzinho, Chapada dos Veadeiros, Brasília e Unaí: orientações de acesso, mapa e croquis de cada pico.</p>
+        <div class="row" style="margin-top:24px"><a class="btn light" href="#picos-sec">Explorar os picos</a></div>
+      </div></div>
     </div>
     <svg class="ridge" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90 L0 62 L120 40 L210 58 L330 18 L430 50 L520 34 L640 64 L760 22 L860 46 L960 10 L1070 52 L1180 30 L1300 60 L1440 36 L1440 90 Z" fill="#fbfaf7"/></svg>
   </section>
 
-  <section class="section"><div class="wrap">
+  <!-- Números logo abaixo da capa verde (Marcelo, 14/12/2026): vêm de dados/associados-resumo.json -->
+  <section class="faixa-num" aria-label="AEP em números"><div class="wrap">
+    <div class="fn"><div><b>2011</b><span>Fundação</span></div><div class="on"><b id="fnAtivos">–</b><span>Associados ativos</span></div><div class="off"><b id="fnInativos">–</b><span>Associados inativos</span></div></div>
+  </div></section>
+
+  <!-- Picos direto na página inicial: mapa real com todos os picos + lista (Marcelo, 13/12/2026) -->
+  <section class="section" id="picos-sec"><div class="wrap">
     <h2>Picos</h2>
-    <p class="mute">Orientações e acesso e croquis de cada área de escalada.</p>
-    <div class="grid" id="picos" style="margin-top:18px"></div>
+    <p class="mute">Escolha um pico no mapa para ver o resumo e abrir as orientações de acesso e os croquis.</p>
+    <div id="mapa" style="margin-top:18px"></div>
   </div></section>
 
   <section class="section" style="background:var(--earth)"><div class="wrap grid two">
@@ -41,12 +72,13 @@
     <div class="card">
       <h3>Quem acessa o quê</h3>
       <table class="t">
-        <thead><tr><th>Conteúdo</th><th>Sem login</th><th>E-mail</th><th>Associado AEP</th></tr></thead>
+        <thead><tr><th>Conteúdo</th><th>Sem login</th><th>Com login</th><th>Associado em dia</th></tr></thead>
         <tbody>
           <tr><td>AEP, Associado, Orientações e Acesso, Análises gerais</td><td>✓</td><td>✓</td><td>✓</td></tr>
           <tr><td>Croquis em PDF</td><td>–</td><td>✓</td><td>✓</td></tr>
           <tr><td>Croquis digitais (cadena / pegão)</td><td>–</td><td>–</td><td>✓</td></tr>
           <tr><td>Minhas análises</td><td>–</td><td>–</td><td>✓</td></tr>
+          <tr><td>Contribuições aos croquis (novo boulder, via, atualização)</td><td>–</td><td>–</td><td>✓</td></tr>
         </tbody>
       </table>
     </div>
@@ -56,16 +88,28 @@
     <a class="card link" href="aep/index.html"><span class="tag">AEP</span><h3 style="margin-top:10px">Conheça a AEP</h3><p class="mute">Quem somos, missão e diretoria.</p></a>
     <a class="card link" href="aep/codigo-de-etica.html"><span class="tag">AEP</span><h3 style="margin-top:10px">Código de Ética</h3><p class="mute">Mínimo impacto e boa convivência nos picos.</p></a>
     <a class="card link" href="associado/taxas.html"><span class="tag">Associado</span><h3 style="margin-top:10px">Taxas</h3><p class="mute">Anuidade e benefícios de ser associado.</p></a>
-    <a class="card link" href="picos/analises/index.html"><span class="tag">Picos</span><h3 style="margin-top:10px">Análises</h3><p class="mute">Associados, cadenas e atividade por pico.</p></a>
+    <a class="card link" href="picos/analises/index.html"><span class="tag">AEP</span><h3 style="margin-top:10px">Análises</h3><p class="mute">Associados, cadenas e atividade por pico.</p></a>
   </div></section>
 </main>
 <script src="assets/js/data.js"></script>
 <script src="assets/js/site.js"></script>
+<script src="assets/js/picos-mapa.js"></script>
 <script>
 {const D=AEP_DATA,e=AEP_UTIL.esc;
-document.getElementById('picos').innerHTML=AEP_AREAS.list.map(p=>{const n=AEP_AREAS.secsOf(p).length;
-  return `<a class="card link pico-card" href="picos/acesso/${p.id}.html"><div class="ph" style="background-image:url('${p.foto}')"><span class="tag dark">${e(p.aba)}</span>${n?`<span class="tag cnt">${n} croqui${n>1?'s':''}</span>`:'<span class="tag warn cnt">em preparação</span>'}</div><div class="bd"><h3 style="margin:0">${e(p.parent?p.parent.nome+' · '+p.nome:p.nome)}</h3><p class="small mute" style="margin:4px 0 0">${e(p.local)}</p></div></a>`}).join('');
-document.getElementById('grades').innerHTML=D.grades.map(g=>`<span><span class="sw" style="background:${g.c}"></span>${g.l}</span>`).join('');}
+/* Picos: só o mapa, sem a lista de cartões (Marcelo, 13/12/2026) */
+AEP_MAPA(document.getElementById('mapa'));
+document.getElementById('grades').innerHTML=D.grades.map(g=>`<span><span class="sw" style="background:${g.c}"></span>${g.l}</span>`).join('');
+AEP_UTIL.slider(document.querySelector('.hero-sl'));
+AEP_UTIL.resumo().then(s=>{ if(!s) return; document.getElementById('fnAtivos').textContent=s.ativos; document.getElementById('fnInativos').textContent=s.inativos; });
+/* slide de Notícias: usa a publicação mais recente do Instagram, se carregar */
+(async()=>{const c=D.config||{};let p=null;
+  try{ if(c.acessoUrl){const j=await (await fetch(c.acessoUrl+'?noticias=1')).json(); p=(j.posts||[])[0]} }catch(x){}
+  try{ if(!p&&c.noticiasFeed){const j=await (await fetch(c.noticiasFeed)).json(); const q=(Array.isArray(j)?j:(j.posts||[]))[0]; if(q){const sz=q.sizes||{}; p={url:q.permalink,data:q.timestamp,legenda:q.prunedCaption||q.caption||'',img:(sz.medium||sz.large||{}).mediaUrl||q.mediaUrl}}} }catch(x){}
+  if(!p) return;
+  const sl=document.getElementById('sl-noticias'); if(p.img) sl.style.backgroundImage=`url('${p.img}')`;
+  const d=new Date(p.data); if(!isNaN(d)) sl.querySelector('.kicker').textContent='Notícias · '+d.toLocaleDateString('pt-BR',{day:'2-digit',month:'long'});
+  const leg=(p.legenda||'').replace(/\s+/g,' ').trim(); if(leg) document.getElementById('sl-not-p').textContent=leg.length>140?leg.slice(0,137).replace(/\s\S*$/,'')+'…':leg;
+  if(p.url) document.getElementById('sl-not-a').href=p.url;})();}
 </script>
 </body>
 </html>

@@ -1,0 +1,961 @@
+{
+ "schema": 1,
+ "area": {
+  "id": "cocalcinhas",
+  "name": "Cocalcinhas"
+ },
+ "sector": {
+  "id": "bosque",
+  "name": "Bosque",
+  "gps": [
+   -15.801946,
+   -48.86257
+  ]
+ },
+ "blocks": [
+  {
+   "id": "bq-agora-vai",
+   "key": "agora-vai",
+   "number": 1,
+   "name": "Agora vai",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/rr-p93-429.jpg",
+     "w": 937,
+     "h": 1249,
+     "vb": [
+      0,
+      0,
+      937,
+      1249
+     ],
+     "sourcePage": 93,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "bq-agora-vai-agora-vai",
+     "name": "Agora Vai",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M514.1 940.5 C514.1 940.5 512.1 909.3 513 895.2 C513.8 882.5 516.9 875 518.3 859.4 C520.7 830.5 522.2 765.5 521.3 734.5 C520.7 716.2 518.6 709.6 517.6 690.7 C515.8 656 514.6 589.7 514.8 543.2 C514.9 501.4 515.6 459.1 517.8 424.3 C519.5 396.9 521.9 375.1 525.2 351.2 C528.4 328 534.8 301.3 537.4 282.8 C539.1 270.2 539.9 263 540.6 250.8 C541.6 234.7 542.2 210.1 541.4 194.3 C540.8 182.9 538.8 176.7 538 164.9 C536.8 147.3 537.7 116 536.6 98.8 C535.9 87.7 533.6 71.6 533.6 71.6",
+       "fill": "",
+       "start": [
+        514,
+        940
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V9"
+      },
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Sai sentado do agarrão central",
+     "n": 1,
+     "video": "https://youtu.be/Rwp9ozK5NT4?si=qvl20QmHAknSHJDW"
+    },
+    {
+     "id": "bq-agora-vai-v2-do-agora-vai-linha-da-esquerda",
+     "name": "V2 do agora vai (linha da esquerda)",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [],
+     "desc": "Agora é!",
+     "n": 2
+    },
+    {
+     "id": "bq-agora-vai-agora-foi",
+     "name": "Agora Foi",
+     "grade": "V2/3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2/3"
+      }
+     ],
+     "desc": "linha da direita / 2 tapa",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "bq-medalha",
+   "key": "medalha",
+   "number": 2,
+   "name": "Medalha",
+   "note": "",
+   "faces": [
+    {
+     "image": "img/rr-p94-431.jpg",
+     "w": 1003,
+     "h": 1337,
+     "vb": [
+      0,
+      0,
+      1003,
+      1337
+     ],
+     "sourcePage": 94,
+     "note": ""
+    },
+    {
+     "image": "img/rr-p95-433.jpg",
+     "w": 1118,
+     "h": 1491,
+     "vb": [
+      0,
+      0,
+      1118,
+      1491
+     ],
+     "sourcePage": 95,
+     "note": ""
+    }
+   ],
+   "problems": [
+    {
+     "id": "bq-medalha-medalha-de-honra",
+     "name": "Medalha de honra",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M619.6 785.6 C619.6 785.6 626.3 768.8 630.6 762.6 C634.1 757.5 637.8 756.2 642.5 750.3 C651.8 738.8 667.5 709 679.2 695.6 C687.3 686.5 691.6 683.7 702.7 675.1 C726.1 656.9 799.8 613.3 817 597.5 C823 592.1 824.4 589.9 827.5 584.8 C831.3 578.6 835.6 570.1 837.2 562.3 C838.8 554.8 838.7 547.5 837.5 539.1 C836.1 528.7 832.4 518 827.3 504.9 C819.8 485.5 804.2 451.3 794.1 435.5 C788.1 426.2 783.8 421.4 777.2 415.1 C770.3 408.5 761 402.4 753.3 397.1 C746.3 392.3 739.8 387.8 732.9 384.5 C726.5 381.5 713.2 377.8 713.2 377.8",
+       "fill": "",
+       "start": [
+        620,
+        786
+       ]
+      },
+      {
+       "face": 1,
+       "d": "M488.9 855.8 C488.9 855.8 497.5 851.4 502.8 846.1 C513.5 835.5 529.4 805 543 789.5 C554 776.9 565.5 770.5 576.3 758.3 C589.1 744 596.1 726.7 613.7 707.6 C642.4 676.4 718.4 624 740.8 596.3 C751.4 583.1 755.1 575.5 759.2 563.2 C763.8 549.4 764.7 531 765.7 516.9 C766.6 505.3 766.7 496.7 766.1 484.9 C765.3 470.1 762.8 452.6 760.2 435.2 C757.3 415.7 753.9 388.8 748.9 373.5 C745.8 363.9 743.6 360.4 738.2 351 C727.9 333 702.3 294.1 687.3 276 C677.8 264.4 671.1 258.3 661.3 249.7 C650.3 240.1 638.4 229.8 624.3 221.4 C608.2 211.9 568.8 197 568.8 197",
+       "fill": "",
+       "start": [
+        489,
+        856
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "1",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V7"
+      },
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sai em pé com m.e. regletinho vertical e m.d. regletinho invertido furado",
+     "n": 1,
+     "video": "https://www.youtube.com/shorts/DVZXfGczvH0"
+    },
+    {
+     "id": "bq-medalha-honra-ao-merito",
+     "name": "Honra ao mérito",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M555.2 834.7 C555.2 834.7 586.4 819.2 595.5 813.2 C600.5 809.8 602.4 809 606.5 804.2 C615.1 794.1 625.9 766.9 637.3 749.4 C648.6 732 656.3 717.4 674.6 699.4 C705 669.4 792.3 617.6 814.4 598.4 C822 591.9 825.4 588.5 828.6 583.9 C830.9 580.4 831.7 577.9 833.2 573.8 C835.3 567.8 838.3 558.1 839.1 551 C839.8 545 840.3 541.1 838.9 534.3 C836.5 522.4 827.2 502.6 819.9 487.5 C812.5 472.4 803.7 457.3 795 443.9 C786.9 431.4 780.9 419.1 769.6 409.3 C756.5 397.9 719.1 382.2 719.1 382.2",
+       "fill": "",
+       "start": [
+        555,
+        835
+       ]
+      },
+      {
+       "face": 1,
+       "d": "M417.7 944.4 C417.7 944.4 428.6 932.7 435.2 928.1 C442.1 923.4 451.5 920.9 458.5 916.5 C465 912.5 471 908.8 476 903.2 C481.6 897.1 485.5 889.5 489.9 880.7 C495.6 869.6 498.9 854.6 506.1 841.1 C514.6 825.3 526 807.4 539.2 792.5 C553.1 776.8 574.4 763.3 587.8 749.5 C598.8 738.4 602.8 729.8 615.2 717.2 C636.4 695.7 683.2 662.8 707.4 636.7 C726.3 616.1 744 590.2 752.3 576.3 C756.3 569.6 757.5 568.2 759.6 560.5 C764.4 542.1 769.6 492.6 767.2 463.4 C765.1 438.9 757 418.1 750.3 396.6 C743.8 375.8 738.7 356.1 727.9 336.4 C715.7 314 696.5 289.6 678.2 270.5 C661 252.5 641.7 236.6 622.1 223.9 C603.7 212 564.6 195.6 564.6 195.6",
+       "fill": "",
+       "start": [
+        418,
+        944
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "2",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V10"
+      },
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Saída sentada do Medalha, de regletes diagonais na base do diedro.",
+     "n": 2,
+     "video": "https://www.youtube.com/shorts/N0P-cu6oUpo"
+    },
+    {
+     "id": "bq-medalha-jimmy-s-problem",
+     "name": "Jimmy's Problem",
+     "grade": "V5/6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [
+      {
+       "face": 0,
+       "d": "M353.3 872.4 C353.3 872.4 350.8 853.9 351 844.6 C351.3 835.2 351.8 825.4 354.9 816.5 C358.1 807.2 364.5 798.7 370.4 789.9 C376.6 780.6 382.6 771 391.4 762.2 C401.6 751.9 416.7 741.7 429.5 733.1 C441.4 725.1 451.9 719.1 465.4 712 C481.8 703.3 508 694.1 521.5 685.6 C530 680.2 535.5 676.1 540.6 669.8 C545.6 663.6 549.2 656 551.9 648.2 C554.6 640.1 553.9 632.9 556.4 622 C560.6 602.9 571.1 562 577.5 544.7 C581 535.4 583.9 529 587.3 524.1 C589.5 520.9 590.9 519 594.1 517.2 C598.7 514.5 606.6 512.5 613.5 511.9 C621.4 511.3 627.9 512.2 638.8 514.2 C660.2 518.1 707.2 534.1 731.9 540 C748 543.9 763.4 547.5 772.3 548 C776.7 548.3 778.8 548.3 782.2 547.2 C786.6 545.9 791.4 543.2 796 539.7 C801.7 535.5 809 528.7 813.1 522.8 C816.7 517.7 819.1 512.4 820.5 507 C821.7 501.8 822.9 497.6 821.2 490.8 C817.4 476.7 793.9 444.2 783.6 430.5 C777.9 422.8 775.7 419.7 768.5 413.5 C756.3 403.2 713.5 378.5 713.5 378.5",
+       "fill": "",
+       "start": [
+        353,
+        872
+       ]
+      }
+     ],
+     "sources": [
+      "rodeio",
+      "planilha"
+     ],
+     "label": "3",
+     "onPhoto": true,
+     "gradeSrc": [
+      {
+       "src": "rodeio",
+       "g": "V6"
+      },
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sai sentado abaixo do batente horizontal de mâos juntas num cristal branco triangular e vira no final do medalha de honra",
+     "n": 3,
+     "video": "https://www.youtube.com/watch?v=Nc_ay4NKd20",
+     "variant": true
+    },
+    {
+     "id": "bq-medalha-ja-e",
+     "name": "Ja é",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Cristal da Esquerda e termina no batente do fadiga da ansiedade. / sai da ponta esquerd no fim da pedra.??",
+     "n": 4
+    },
+    {
+     "id": "bq-medalha-fadiga-da-ansiedade",
+     "name": "Fadiga da ansiedade",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai sentado na aresta rampa",
+     "n": 5,
+     "video": "https://www.youtube.com/watch?v=ePA2Hi30d50"
+    },
+    {
+     "id": "bq-medalha-bote-do-bosque",
+     "name": "Bote do Bosque",
+     "grade": "V5/6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5/6"
+      }
+     ],
+     "desc": "Sai em pé na rampa",
+     "n": 6
+    },
+    {
+     "id": "bq-medalha-cristais-do-bosque",
+     "name": "Cristais do Bosque",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai do batente horizontal grande na aresta (saindo dos regletes embaixo é v3 sólido!)",
+     "n": 7,
+     "video": "https://www.youtube.com/watch?v=_h7CkO3_448"
+    },
+    {
+     "id": "bq-medalha-merito-de-jimmy",
+     "name": "Merito de Jimmy",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Sai como o Honra ao Mérito e vai pela esquerda",
+     "n": 8,
+     "video": "https://www.youtube.com/shorts/yzHoWum8hHs",
+     "variant": true
+    },
+    {
+     "id": "bq-medalha-rockers",
+     "name": "Rockers",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai em pé com m.e. reglete de ombro m.d. reglete rampa lisa ao lado",
+     "n": 9,
+     "video": "https://www.youtube.com/watch?v=IdzqEw1BlV4"
+    },
+    {
+     "id": "bq-medalha-rockers-sds",
+     "name": "Rockers sds",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "agarra de lado",
+     "n": 10
+    },
+    {
+     "id": "bq-medalha-hey-rockers",
+     "name": "Hey Rockers",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Um mov a mais que o Rockers SDS, saindo com o mesmo reglete de direita e m.e. invertida no mini teto",
+     "n": 11
+    },
+    {
+     "id": "bq-medalha-one-drop",
+     "name": "One Drop",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Sai do rockers e vai pro New.",
+     "n": 12
+    },
+    {
+     "id": "bq-medalha-new",
+     "name": "New",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai em pé de regletes horizontais",
+     "n": 13
+    },
+    {
+     "id": "bq-medalha-raul",
+     "name": "Raul",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Ext. do New vindo do Unicornio",
+     "n": 14,
+     "variant": true
+    },
+    {
+     "id": "bq-medalha-unicornio",
+     "name": "Unicornio",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai em pé de 02 regletes lado a lado.",
+     "n": 15,
+     "video": "https://www.youtube.com/watch?v=4w7bhtAPSOs"
+    },
+    {
+     "id": "bq-medalha-unicornio-sds",
+     "name": "Unicornio sds",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Sai sentado nos abaulados ruins, 1 move antes da saída do de cima",
+     "n": 16,
+     "video": "https://www.youtube.com/shorts/OW-wvlvHn0g"
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "bq-g-vulcano",
+   "name": "Vulcano",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "bq-g-vulcano-vulcano-2l",
+     "name": "Vulcano 2L",
+     "grade": "V8/9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8/9"
+      }
+     ],
+     "desc": "Sai sentado com uma mão em cada face, m.e. batente dentro e m.d. regletinho fora",
+     "n": 1,
+     "video": "https://www.youtube.com/watch?v=K_jyDCSSGGM"
+    }
+   ]
+  },
+  {
+   "id": "bq-g-outras-linhas-do-setor",
+   "name": "Outras linhas do setor",
+   "desc": "Na planilha, \"Outros\". Ainda sem foto.",
+   "problems": [
+    {
+     "id": "bq-g-outras-linhas-do-setor-guerra-de-formigas",
+     "name": "Guerra de Formigas",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "v2 na pedra a esq do ja foi,linha de baixo da casa abelha / pedra vertical atrás dos blocos do bosque...projeto a direita será clássico...hard e highball",
+     "n": 1
+    },
+    {
+     "id": "bq-g-outras-linhas-do-setor-mosquitim-nos-olhos",
+     "name": "Mosquitim nos olhos",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "",
+     "n": 2
+    },
+    {
+     "id": "bq-g-outras-linhas-do-setor-proa",
+     "name": "Proa",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "",
+     "n": 3
+    },
+    {
+     "id": "bq-g-outras-linhas-do-setor-bombordo",
+     "name": "Bombordo",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Saindo no proa e virando pro outro lado (não sei se tem outro nome)",
+     "n": 4
+    },
+    {
+     "id": "bq-g-outras-linhas-do-setor-enquanto-seu-lobo-nao-vem",
+     "name": "Enquanto seu lobo não vem",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "boulder de virada...",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "id": "bq-g-fundos-do-bosque",
+   "name": "Fundos do bosque",
+   "desc": "Só na planilha, ainda sem foto.",
+   "problems": [
+    {
+     "id": "bq-g-fundos-do-bosque-rinoceronte-branco",
+     "name": "Rinoceronte Branco",
+     "grade": "V7/8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7/8"
+      }
+     ],
+     "desc": "Sai sentado de um batentão lé em baixo do lado direito e sobe reto terminando no agarrão a esquerda",
+     "n": 1,
+     "video": "https://www.youtube.com/watch?v=AdIsgEsq9lE"
+    },
+    {
+     "id": "bq-g-fundos-do-bosque-le-biceps",
+     "name": "Le Biceps",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "sai de 2 invertidas altas e vai reto em um regletinho cumprido / ao lado do “Rinoceronte Branco”",
+     "n": 2
+    },
+    {
+     "id": "bq-g-fundos-do-bosque-bdeu",
+     "name": "Bdeu",
+     "grade": "V4/5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4/5"
+      }
+     ],
+     "desc": "base do setor da via 7Bdeu / sai de um batentão vertical baixo e sobe reto",
+     "n": 3
+    },
+    {
+     "id": "bq-g-fundos-do-bosque-labirintite",
+     "name": "Labirintite",
+     "grade": "V3/4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3/4"
+      }
+     ],
+     "desc": "Sai em pé de 2 agarras de lado abertas e sobe reto. Boulder num mirante de pedra",
+     "n": 4
+    },
+    {
+     "id": "bq-g-fundos-do-bosque-desilusao",
+     "name": "Desilusão",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai quase deitado, m.d. batente de ombro m.e. pinça baixa e sobe pela rampa abaulada",
+     "n": 5
+    },
+    {
+     "id": "bq-g-fundos-do-bosque-infleunza",
+     "name": "Infleunza",
+     "grade": "V4/5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4/5"
+      }
+     ],
+     "desc": "Sai sentado baixo de um agarrão saltado e sobe pela proa. Na ponta direita de um bloco arredondado / pedrinha parecida com o africanitus",
+     "n": 6
+    },
+    {
+     "id": "bq-g-fundos-do-bosque-bote-do-bosque",
+     "name": "Bote do Bosque",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "??? /",
+     "n": 7
+    },
+    {
+     "id": "bq-g-fundos-do-bosque-auto-controle",
+     "name": "Auto-controle",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "arestinha no bosque à esquerda dos boldi antigos...",
+     "n": 8
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "name": "Jimmy's Problem",
+   "block": "Medalha",
+   "rodeio": "V6",
+   "planilha": "V5",
+   "final": "V5/6"
+  }
+ ],
+ "sourcesInfo": {
+  "rodeio": "Croqui oficial Cocal Rock Rodeio 2026",
+  "planilha": "Bosque_farage.xlsx"
+ }
+}
