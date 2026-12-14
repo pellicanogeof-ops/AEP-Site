@@ -89,6 +89,39 @@
     </div>
   </div></section>
 
+  <!-- Baixe o app (Marcelo, 14/12/2026): botão Instalar no Android/Chrome, passo a passo no iPhone -->
+  <section class="section" id="app"><div class="wrap">
+    <div class="app-box">
+      <div class="app-txt">
+        <div class="app-id"><img src="assets/img/app/icon-192.png" alt="" width="64" height="64"><div><span class="app-k">App AEP</span><h2>Leve os croquis no bolso</h2></div></div>
+        <p>Instale o app da AEP no celular: ele abre direto da tela inicial, como um aplicativo, e os croquis que você baixar funcionam mesmo sem sinal no pico.</p>
+        <ul class="app-lista">
+          <li><b>Croquis offline</b><span>Baixe os setores antes de sair de casa</span></li>
+          <li><b>Cadenas e pegões</b><span>Marque as linhas e veja suas análises</span></li>
+          <li><b>Sempre atualizado</b><span>Croquis novos chegam sozinhos</span></li>
+        </ul>
+        <p class="small app-nota">Grátis, sem loja de aplicativos. Croquis digitais e offline para associados em dia e acesso de 30 dias.</p>
+      </div>
+      <div class="app-inst">
+        <div class="app-ok" id="appOk" hidden><b>✓ App instalado</b><span>Você já está usando o app AEP neste aparelho.</span></div>
+        <div id="appComo">
+          <div class="app-tabs" role="tablist" aria-label="Seu celular">
+            <button type="button" role="tab" data-so="android" aria-selected="true">Android</button>
+            <button type="button" role="tab" data-so="ios" aria-selected="false">iPhone</button>
+          </div>
+          <div class="app-pn" data-pn="android">
+            <button type="button" class="btn light app-btn" id="appInstalar" hidden>⬇ Instalar o app</button>
+            <ol><li>Abra este site no <b>Chrome</b>.</li><li>Toque no menu <b>⋮</b> (canto de cima).</li><li>Escolha <b>Instalar app</b> ou <b>Adicionar à tela inicial</b>.</li></ol>
+          </div>
+          <div class="app-pn" data-pn="ios" hidden>
+            <ol><li>Abra este site no <b>Safari</b>.</li><li>Toque em <b>Compartilhar</b> <span aria-hidden="true">⬆︎</span> (barra de baixo).</li><li>Escolha <b>Adicionar à Tela de Início</b> e toque em <b>Adicionar</b>.</li></ol>
+          </div>
+          <p class="small app-pc">No computador (Chrome ou Edge): ícone de instalar na barra de endereço.</p>
+        </div>
+      </div>
+    </div>
+  </div></section>
+
   <section class="section"><div class="wrap grid">
     <a class="card link" href="aep/index.html"><span class="tag">AEP</span><h3 style="margin-top:10px">Conheça a AEP</h3><p class="mute">Quem somos, missão e diretoria.</p></a>
     <a class="card link" href="aep/codigo-de-etica.html"><span class="tag">AEP</span><h3 style="margin-top:10px">Código de Ética</h3><p class="mute">Mínimo impacto e boa convivência nos picos.</p></a>
@@ -100,6 +133,18 @@
 <script src="assets/js/site.js"></script>
 <script src="assets/js/picos-mapa.js"></script>
 <script>
+/* caixa "Baixe o app": botão Instalar quando o navegador oferece (Android/Chrome/Edge); iPhone abre na aba certa */
+{const tabs=[...document.querySelectorAll('[data-so]')], pns=[...document.querySelectorAll('[data-pn]')], bt=document.getElementById('appInstalar');
+const aba=so=>{tabs.forEach(t=>t.setAttribute('aria-selected',t.dataset.so===so)); pns.forEach(p=>p.hidden=p.dataset.pn!==so)};
+tabs.forEach(t=>t.onclick=()=>aba(t.dataset.so));
+if(/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)) aba('ios');
+const instalado=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+const pronto=()=>{document.getElementById('appOk').hidden=false; document.getElementById('appComo').hidden=true};
+if(instalado()) pronto();
+let pedido=null;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault(); pedido=e; bt.hidden=false; aba('android')});
+addEventListener('appinstalled',()=>{pedido=null; pronto()});
+bt.onclick=async()=>{ if(!pedido) return; pedido.prompt(); const r=await pedido.userChoice.catch(()=>null); pedido=null; bt.hidden=true; if(r&&r.outcome==='accepted') pronto() };}
 {const D=AEP_DATA,e=AEP_UTIL.esc;
 /* Picos: só o mapa, sem a lista de cartões (Marcelo, 13/12/2026) */
 AEP_MAPA(document.getElementById('mapa'));
