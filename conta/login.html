@@ -110,9 +110,11 @@ fe.addEventListener('submit',async e=>{e.preventDefault(); const err=document.ge
   if(!nome){err.textContent='Informe o seu nome.'; fe.nome.focus(); return}
   if(!aep){err.textContent='Informe o número AEP (ex.: AEP-0124).'; fe.aep.focus(); return}
   ok.disabled=true; ok.textContent='Conferindo…';
+  /* a primeira conferência do dia no Google pode levar até ~1 minuto (a lista de associados é lida de novo) */
+  const lento=setTimeout(()=>{err.textContent='Conferindo a lista de associados… na primeira vez do dia pode levar até 1 minuto.'},6000);
   const r=await A.verificar({acao:'entrar', nome, aep});
+  clearTimeout(lento); err.textContent='';
   ok.disabled=false; ok.textContent='Entrar';
-  if(r && r.erro==='email') return show('soon','<span class="d">i</span><div><b>O Entrar com número ainda está sendo ativado.</b><div class="small">Por enquanto use a aba <a href="#" data-ir2="cadastro">Cadastro</a>.</div></div>');
   if(r && r.status==='numero-nao-encontrado') { err.textContent='Não encontramos este número AEP. Confira o número no e-mail da AEP ou use a aba Cadastro.'; fe.aep.focus(); return }
   if(r && r.status==='nome-nao-confere') { err.textContent='O nome não confere com o deste número AEP. Use o nome do seu cadastro na AEP.'; fe.nome.focus(); return }
   if(!r || !['ok','vencendo','vencido','sem-data'].includes(r.status) || !r.email) return semServidor();
@@ -129,7 +131,9 @@ fc.addEventListener('submit',async e=>{e.preventDefault(); const err=document.ge
   if(!d.cidade){err.textContent='Informe a sua cidade e país (ex.: Brasília/Brasil).'; fc.cidade.focus(); return}
   if(!dataOk(d.nascimento)){err.textContent='Informe a data de nascimento no formato dd/mm/aaaa.'; nasc.focus(); return}
   ok.disabled=true; ok.textContent='Conferindo…';
+  const lento=setTimeout(()=>{err.textContent='Conferindo a lista de associados… na primeira vez do dia pode levar até 1 minuto.'},6000);
   const r=await A.verificar({...d, acao:'cadastro'});
+  clearTimeout(lento); err.textContent='';
   ok.disabled=false; ok.textContent='Cadastrar';
   if(!r || !['ok','vencendo','vencido','sem-data','nao-associado'].includes(r.status)) return semServidor();
   resultado(r, d, fc, false);

@@ -263,7 +263,7 @@ function entrarNumero(d) {
   if ((out.status === 'vencendo' || out.status === 'vencido') && r.plano !== '30 dias' && podeEnviar(email, out.status)) enviarEmail(email, out.nome, r, '');
   return out;
 }
-/* ---------------- Aparelhos por número AEP (app/offline, 14/12/2026; PENDENTE: colar esta versão e implantar) ----------------
+/* ---------------- Aparelhos por número AEP (app/offline, 14/12/2026; implantado por Marcelo em 14/12/2026) ----------------
    O site manda um identificador aleatório por aparelho (localStorage "aep:dispositivo"; não identifica a pessoa).
    Aba "Aparelhos" em "AEP – Acessos ao site": uma linha por número + aparelho, com o primeiro e o último uso.
    Se o mesmo número foi usado em mais de LIMITE_APARELHOS aparelhos nos últimos 30 dias, a coluna "Alerta" marca as linhas

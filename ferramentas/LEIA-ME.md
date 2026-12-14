@@ -71,7 +71,7 @@ O Entrar agora tem duas abas:
 - **Entrar**: nome + nº AEP. O script procura o número na aba "Números AEP" e confere se o nome tem uma palavra em comum com o do cadastro. Em dia → croquis digitais; vencendo/vencida → só PDFs (e o link para renovar).
 - **Cadastro**: nome, e-mail, cidade/país, nascimento (o fluxo de antes). Associado em dia recebe o número por e-mail; quem não está na lista entra só com os PDFs.
 - Só o **Cadastro** grava na aba "Acessos" (coluna **Forma** = "Cadastro"); o Entrar não gera registro.
-- Enquanto o script novo não for implantado, o Entrar só funciona num navegador onde a pessoa já fez o Cadastro (o site lembra o número e confere a anuidade pelo e-mail).
+- Script novo implantado em 14/12/2026: o Entrar funciona em qualquer aparelho. (Se o Google não achar o número, o site ainda tenta pelo cadastro guardado neste navegador.)
 
 Acesso de 30 dias (página Taxas, R$ 60,00 no Pix): a pessoa paga e envia o comprovante pelo site → linha **Pendente** na aba
 "Acesso 30 dias" da planilha "AEP – Acessos ao site" + e-mail de aviso para aepescalada@gmail.com. Conferiu o Pix no extrato?
@@ -90,4 +90,4 @@ Para ativar (uma vez):
 - Como testar no PC: abra `http://localhost:8080`, entre como associado em dia, abra um pico › **⬇ Baixar offline** num setor. Depois F12 › aba **Network** › marque **Offline** (ou aba Application › Service workers › Offline) e recarregue: o menu da conta mostra **Offline**, a página inicial abre direto em Minha conta › Offline e o croqui baixado abre normalmente.
 - Mudou um croqui.json/mapa.json? Nada a fazer: com internet, o app confere de 6 em 6 horas e atualiza sozinho as cópias baixadas.
 - Mudou a lista de páginas do site? Suba `VERSAO` em `sw.js` (ex.: 'v2') para renovar a cópia guardada.
-- **Pendente:** a contagem de aparelhos por número AEP (aba "Aparelhos", aviso quando passa de 3 celulares em 30 dias) já está em `google-apps-script.gs` (função `registrarAparelho`). Só passa a valer depois de colar o script novo no Apps Script e publicar uma **nova versão** da implantação.
+- **Ativo desde 14/12/2026:** contagem de aparelhos por número AEP (aba "Aparelhos", aviso quando passa de 3 celulares em 30 dias), função `registrarAparelho`.
