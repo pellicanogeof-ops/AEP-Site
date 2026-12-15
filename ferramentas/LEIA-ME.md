@@ -109,6 +109,9 @@ Não precisa rodar `instalar` de novo.
 
 **Atualização 15/12/2026:** cada aparelho (site no PC, app no celular) agora também BAIXA as marcações do próprio associado (POST `acao:'minhas'`), então app e site mostram as mesmas cadenas e pegões. Cole o script e publique uma **Nova versão** (não precisa rodar `instalar`).
 
-## AEP – Acessos ao app (15/12/2026)
-Cada vez que alguém abre o **app instalado** (celular ou PC), entra uma linha na planilha **AEP – Acessos ao app**, criada sozinha na pasta 1-SITE_ACCESS na primeira abertura: Data e hora, Nome, E-mail, Nº AEP, Situação, Sistema (Android/iPhone/Windows), Versão do app, Aberto sem sinal, Página, Aparelho, Recebido em. Uma linha por abertura; sem sinal o celular guarda e envia depois. O site no navegador (sem instalar) não entra aqui, continua só em Acessos ao site.
-**Para ligar:** cole o script, salve e publique uma **Nova versão** (Implantar › Gerenciar implantações › lápis). Não precisa rodar instalar.
+## AEP – Acessos ao app e AEP – Marcações (15/12/2026, v2)
+- **AEP – Acessos ao app** (pasta 1-SITE_ACCESS, criada sozinha): só o **Cadastro** e o **Entrar** feitos dentro do app instalado (não cada abertura). Mesmas colunas da "AEP – Acessos ao site" + Sistema e Aparelho. Cadastro feito no navegador continua indo para a "AEP – Acessos ao site". A página Análises soma as duas.
+- **E-mails automáticos** (já funcionavam, sem mudança): Cadastro de associado em dia → e-mail de aepescalada@gmail.com com o número AEP (sequencial, a partir de AEP-0124; o mesmo número para sempre). Vencendo ou vencida → a tela do Cadastro mostra a situação com o botão "Renovar a anuidade", a pessoa continua logada (PDFs) e recebe também um e-mail com o link de renovação. Não associado → sem e-mail.
+- **AEP – Marcações** (pasta 1-SITE_ACCESS, criada sozinha): uma **aba por croqui** + aba "Croquis" (índice). Cada aba: Nº AEP, Nº e nome da linha, Bloco / setor, Grau, Tipo (Cadena/Pegão; vazio = desmarcado), Data, Atualizado em. As abas são protegidas: aparece um aviso antes de qualquer edição à mão (só o script grava). Para mostrar a alguém, compartilhe como **Leitor**. Na primeira vez, as marcações da aba antiga "Marcações" (na planilha de acessos) são copiadas e a aba antiga é renomeada. Cada aparelho reenvia uma vez suas marcações com nome e grau.
+
+**Para ligar:** cole o script, salve, rode **instalar** uma vez (cria as duas planilhas e copia as marcações) e publique uma **Nova versão** (Implantar › Gerenciar implantações › lápis).

@@ -15,6 +15,23 @@ if(window.AEP_MARCAS) return;
 const D = () => window.AEP_DATA || {};
 const API = () => (D().config || {}).acessoUrl || '';
 const SUF = '-sends-v1';
+const ROOT = ((document.currentScript || {}).src || '').replace(/assets\/js\/marcas\.js.*$/, '');
+/* nome do croqui e, de cada linha, nome, grau e bloco/setor: vão junto para a planilha "AEP – Marcações" ficar legível */
+const CQ = {};
+function infoCroqui(lk){
+  const s = (D().sectors || []).find(x => x.lk === lk);
+  if(!s || !ROOT) return Promise.resolve({nome:'', m:{}});
+  return CQ[lk] = CQ[lk] || (async () => {
+    const m = {};
+    try{
+      const j = await (await fetch(ROOT + 'croquis/' + s.id + '/croqui.json')).json();
+      const pega = (b, nb) => (b.problems || []).forEach(p => m[p.id] = {n:(p.n != null ? p.n + '. ' : '') + (p.name || ''), g:p.grade || '', b:nb});
+      (j.blocks || []).concat(j.groups || []).forEach(b => pega(b, b.name || ''));
+      (j.sectors || []).forEach(se => (se.blocks || []).forEach(b => pega(b, se.name + (b.name && b.name !== se.name ? ' · ' + b.name : ''))));
+    }catch(e){}
+    return {nome:s.nome, m};
+  })();
+}
 
 function usuario(){
   try{ const e = localStorage.getItem('aep:session'); if(!e) return null;
@@ -64,6 +81,8 @@ async function baixar(u, url){
   } finally { clearTimeout(t) }
   if(!j || !j.ok || !Array.isArray(j.itens)) return 0;   // script antigo ou não associado: só envia
   const pre = 'aep:' + u.email + ':', env = ler(chaveEnv(u)) || {}, remoto = {};
+  /* proteção: servidor vazio mas este aparelho já tinha enviado marcações → não apaga nada daqui (planilha trocada ou com problema) */
+  if(!j.itens.length && Object.keys(env).length) return 0;
   j.itens.forEach(([lk, id, s, at]) => { (remoto[lk] = remoto[lk] || {})[id] = s + '|' + (at || '') });
   const agora = atuais(u);
   let mudou = 0;
@@ -103,15 +122,22 @@ async function sincronizar(puxar){
       if(!u || !url || !navigator.onLine) return {ok:false};
       if(sessionStorage.getItem('aep:marcas-recusado') === u.email) return {ok:false};
       if(puxar === true) try{ await baixar(u, url) }catch(e){}
-      const itens = diferenca(u); if(!itens.length) return {ok:true, enviadas:0};
-      let n = 0;
+      let itens = diferenca(u);
+      /* uma vez por aparelho (15/12/2026): reenvia todas as marcações com nome, grau e bloco para a planilha nova "AEP – Marcações" */
+      const kNomes = 'aep:' + u.email + ':marcas-nomes';
+      if(!localStorage.getItem(kNomes)){
+        const A = atuais(u), ja = new Set(itens.map(x => x.lk + '|' + x.id));
+        Object.keys(A).forEach(lk => Object.keys(A[lk]).forEach(id => { if(ja.has(lk + '|' + id)) return; const [s, at] = A[lk][id].split('|'); itens.push({lk, id, s, at, v:A[lk][id]}) }));
+      }
+      if(!itens.length) return {ok:true, enviadas:0};
+      let n = 0, v2 = false;
       for(let i = 0; i < itens.length; i += 400){
         const lote = itens.slice(i, i + 400);
         const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 60000);
         let j;
         try{
           const r = await fetch(url, {method:'POST', signal:ctl.signal, headers:{'Content-Type':'text/plain;charset=utf-8'},
-            body:JSON.stringify({acao:'marcas', aep:u.aep || '', email:u.email, itens:lote.map(({lk, id, s, at}) => ({lk, id, s, at}))})});
+            body:JSON.stringify({acao:'marcas', aep:u.aep || '', email:u.email, itens:await Promise.all(lote.map(async ({lk, id, s, at}) => { const I = await infoCroqui(lk), L = I.m[id] || {}; return {lk, id, s, at, croqui:I.nome, nome:L.n || '', grau:L.g || '', bloco:L.b || ''} }))})});
           j = await r.json();
         } finally { clearTimeout(t) }
         if(!j || !j.ok){
@@ -119,11 +145,13 @@ async function sincronizar(puxar){
           sessionStorage.setItem('aep:marcas-recusado', u.email);
           return {ok:false, erro:j && j.erro};
         }
+        v2 = v2 || j.v >= 2;
         const env = ler(chaveEnv(u)) || {};
         lote.forEach(x => { const m = env[x.lk] = env[x.lk] || {}; if(x.v) m[x.id] = x.v; else delete m[x.id]; if(!Object.keys(m).length) delete env[x.lk] });
         localStorage.setItem(chaveEnv(u), JSON.stringify(env));
         n += lote.length;
       }
+      if(v2) setItem.call(localStorage, kNomes, '1');
       document.dispatchEvent(new CustomEvent('aep:marcas', {detail:{enviadas:n}}));
       return {ok:true, enviadas:n};
     }catch(e){ return {ok:false, rede:true} }

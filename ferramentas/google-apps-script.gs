@@ -31,7 +31,6 @@ function doPost(e) {
     if (d.acao === 'entrar') return json(entrarNumero(d));
     if (d.acao === 'marcas') return json(receberMarcas(d));
     if (d.acao === 'minhas') return json(minhasMarcas(d));
-    if (d.acao === 'app') return json(registrarApp(d));
     const email = String(d.email || '').trim().toLowerCase();
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return json({ status: 'erro', erro: 'email' });
     if (d.acao === 'contrib') return json(receberContribuicao(d, email));
@@ -49,10 +48,13 @@ function doPost(e) {
       enviado = 'sim';
     }
     out.email = enviado === 'sim';
-    planilhaAcessos().getSheetByName('Acessos').appendRow([
+    const linha = [
       new Date(), limpar(nome), email, limpar(d.cidade), limpar(d.nascimento),
       { ok: 'Em dia', vencendo: 'Vencendo', vencido: 'Vencida', 'sem-data': 'Sem data', 'nao-associado': 'Não associado' }[r.status] || r.status,
-      r.plano || '', r.venc ? r.venc.split('-').reverse().join('/') : '', out.aep || '', enviado, 'Cadastro']);
+      r.plano || '', r.venc ? r.venc.split('-').reverse().join('/') : '', out.aep || '', enviado, 'Cadastro'];
+    /* cadastro feito no app instalado → "AEP – Acessos ao app"; no navegador → "AEP – Acessos ao site" */
+    if (d.origem === 'app') registrarNoApp(linha, d);
+    else planilhaAcessos().getSheetByName('Acessos').appendRow(linha);
     try { CacheService.getScriptCache().remove('an-usuarios'); PropertiesService.getScriptProperties().setProperty('an-usuarios', JSON.stringify(usuariosAnalise())); } catch (e) { console.error(e); }   // Análises já mostra o novo cadastro
     return json(out);
   } catch (err) {
@@ -277,6 +279,7 @@ function entrarNumero(d) {
   const r = situacao(email);
   const out = { status: r.status, plano: r.plano || '', venc: r.venc || '', dias: r.dias, email: email, nome: (p && p.nome) || nomeLista || nome };
   if (r.status === 'ok') { out.aep = n; registrarAparelho(n, d.dispositivo); }
+  if (d.origem === 'app') try { registrarNoApp([new Date(), limpar(out.nome), email, '', '', { ok: 'Em dia', vencendo: 'Vencendo', vencido: 'Vencida', 'sem-data': 'Sem data', 'nao-associado': 'Vencida' }[out.status] || out.status, out.plano || '', out.venc ? out.venc.split('-').reverse().join('/') : '', out.aep || '', 'não', 'Entrar'], d); } catch (e) { console.error(e); }   // login pelo app
   else if (r.status === 'nao-associado') out.status = 'vencido';   // tem número mas saiu da lista
   // Entrar não grava na aba "Acessos" (Marcelo, 13/12/2026: registro só no Cadastro)
   if ((out.status === 'vencendo' || out.status === 'vencido') && r.plano !== '30 dias' && podeEnviar(email, out.status)) enviarEmail(email, out.nome, r, '');
@@ -407,6 +410,7 @@ function instalar() {
   const ss = planilhaAcessos();
   if (!ScriptApp.getProjectTriggers().some(t => t.getHandlerFunction() === 'aoEditar'))
     ScriptApp.newTrigger('aoEditar').forSpreadsheet(ss).onEdit().create();
+  planilhaMarcas(); planilhaApp();   // cria (e na 1ª vez copia as marcações antigas)
   garantirGatilhoAnalises(); atualizarAnalises();
   console.log('Planilha de contribuições: ' + planilhaContrib().getUrl());
   const n = Object.keys(associados()).length;
@@ -536,17 +540,66 @@ function limpar(s) { s = String(s || '').slice(0, 200); return /^[=+\-@]/.test(s
 function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
 function json(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }
 
-/* ---------------- Cadenas e pegões + página AEP › Análises (14/12/2026) ----------------
-   O site manda POST { acao:'marcas', aep, itens:[{lk, id, s:'cadena'|'pegao'|'', at:'aaaa-mm-dd'}] }
+/* ---------------- Cadenas e pegões + página AEP › Análises (14/12/2026; planilha própria por croqui 15/12/2026) ----------------
+   O site manda POST { acao:'marcas', aep, itens:[{lk, id, s:'cadena'|'pegao'|'', at, croqui, nome, grau, bloco}] }
    sempre que um associado marca, troca ou desmarca uma linha no croqui digital (sem sinal, o celular guarda e manda depois).
-   Fica na aba "Marcações" da planilha "AEP – Acessos ao site": uma linha por associado + croqui + linha.
-   Desmarcar deixa o Tipo vazio. GET ?analises=1 devolve os totais para a página Análises. */
-const ABA_MARCAS = 'Marcações';
-const COLS_MARCAS = ['Nº AEP', 'Croqui', 'Linha', 'Tipo', 'Data', 'Atualizado em'];
-function abaMarcas() {
-  const ss = planilhaAcessos(); let sh = ss.getSheetByName(ABA_MARCAS);
-  if (!sh) { sh = aba(ss, ABA_MARCAS, COLS_MARCAS); sh.getRange('B:C').setNumberFormat('@'); sh.getRange('E:E').setNumberFormat('@'); }
-  return sh;
+   Planilha "AEP – Marcações" na pasta 1-SITE_ACCESS (criada sozinha): uma ABA POR CROQUI + aba "Croquis" (índice).
+   Em cada aba, uma linha por associado + linha do croqui. Desmarcar deixa o Tipo vazio.
+   As abas são protegidas (aviso antes de editar à mão): só o script grava. Para mostrar a alguém, compartilhe como "Leitor".
+   Na primeira vez, o que estava na aba antiga "Marcações" (planilha de acessos) é copiado para cá.
+   GET ?analises=1 devolve os totais para a página Análises. */
+const ARQ_MARCAS = 'AEP – Marcações';
+const COLS_MARCAS = ['Nº AEP', 'Linha (id)', 'Nº e nome', 'Bloco / setor', 'Grau', 'Tipo', 'Data', 'Atualizado em'];
+function planilhaMarcas() {
+  const props = PropertiesService.getScriptProperties();
+  let id = props.getProperty('planilhaMarcas'), ss = null;
+  if (id) try { ss = SpreadsheetApp.openById(id); } catch (e) { ss = null; }
+  if (!ss) {
+    const pasta = pastaSite(), arqs = pasta.getFilesByName(ARQ_MARCAS);
+    if (arqs.hasNext()) ss = SpreadsheetApp.openById(arqs.next().getId());
+    else { ss = SpreadsheetApp.create(ARQ_MARCAS); DriveApp.getFileById(ss.getId()).moveTo(pasta); }
+    props.setProperty('planilhaMarcas', ss.getId());
+  }
+  if (!ss.getSheetByName('Croquis')) {
+    const ix = aba(ss, 'Croquis', ['Croqui', 'Aba', 'Chave no site (não mudar)']);
+    ix.protect().setDescription('Índice das abas: só o script grava').setWarningOnly(true);
+    const p1 = ss.getSheetByName('Página1') || ss.getSheetByName('Sheet1'); if (p1) ss.deleteSheet(p1);
+  }
+  if (!props.getProperty('marcasMigradas')) migrarMarcacoes(ss);
+  return ss;
+}
+/* { chave do croqui (lk): aba } */
+function indiceMarcas(ss) {
+  const ix = ss.getSheetByName('Croquis'), n = ix.getLastRow(), out = {};
+  if (n > 1) ix.getRange(2, 1, n - 1, 3).getValues().forEach(r => { const sh = ss.getSheetByName(String(r[1])); if (sh && r[2]) out[String(r[2])] = sh; });
+  return out;
+}
+function abaCroqui(ss, idx, lk, nome) {
+  if (idx[lk]) return idx[lk];
+  let base = String(nome || lk).replace(/[\[\]*?:\/\\']/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 90) || lk, t = base, k = 2;
+  while (ss.getSheetByName(t)) t = base + ' (' + (k++) + ')';
+  const sh = aba(ss, t, COLS_MARCAS);
+  sh.getRange('B:B').setNumberFormat('@'); sh.getRange('G:G').setNumberFormat('@'); sh.getRange('H:H').setNumberFormat('dd/MM/yyyy HH:mm');
+  sh.setColumnWidth(3, 220); sh.setColumnWidth(4, 180); sh.hideColumns(2);
+  sh.protect().setDescription('Marcações dos associados: só o script grava').setWarningOnly(true);
+  ss.getSheetByName('Croquis').appendRow([limpar(nome || lk), t, lk]);
+  return idx[lk] = sh;
+}
+function migrarMarcacoes(ss) {
+  const props = PropertiesService.getScriptProperties();
+  props.setProperty('marcasMigradas', 'sim');
+  const velha = planilhaAcessos().getSheetByName('Marcações'); if (!velha || velha.getLastRow() < 2) return;
+  const nomes = { 'croqui-sends-v1': 'Setor Jurássico' };
+  const grupos = {};
+  velha.getRange(2, 1, velha.getLastRow() - 1, 6).getValues().forEach(r => { if (r[3]) (grupos[r[1]] = grupos[r[1]] || []).push(r); });
+  const idx = indiceMarcas(ss);
+  Object.keys(grupos).forEach(lk => {
+    const nome = nomes[lk] || String(lk).replace(/^croqui-/, '').replace(/-sends-v1$/, '');
+    const sh = abaCroqui(ss, idx, lk, nome);
+    const linhas = grupos[lk].map(r => [String(r[0]), String(r[2]), '', '', '', r[3], r[4] instanceof Date ? Utilities.formatDate(r[4], FUSO, 'yyyy-MM-dd') : String(r[4] || ''), r[5] || new Date()]);
+    sh.getRange(sh.getLastRow() + 1, 1, linhas.length, COLS_MARCAS.length).setValues(linhas);
+  });
+  velha.setName('Marcações (antigo, copiado para AEP – Marcações)');
 }
 function receberMarcas(d) {
   let aep = String(d.aep || '').trim().toUpperCase();
@@ -555,20 +608,36 @@ function receberMarcas(d) {
   if (!aep) return { ok: false, erro: 'nao-associado' };
   const ok = s => typeof s === 'string' && s.length > 0 && s.length <= 80 && /^[\w]/.test(s) && s.indexOf('|') < 0;
   const itens = (Array.isArray(d.itens) ? d.itens : []).slice(0, 1000).filter(x => x && ok(x.lk) && ok(String(x.id)));
-  const sh = abaMarcas(), n = sh.getLastRow();
-  const v = n > 1 ? sh.getRange(2, 1, n - 1, 3).getValues() : [], linha = {};
-  v.forEach((r, i) => linha[String(r[0]) + '|' + r[1] + '|' + r[2]] = i + 2);
-  const novas = [], agora = new Date();
-  itens.forEach(x => {
-    const tipo = x.s === 'cadena' ? 'Cadena' : x.s === 'pegao' ? 'Pegão' : '';
-    const data = /^\d{4}-\d{2}-\d{2}$/.test(String(x.at || '')) ? x.at : '';
-    const k = aep + '|' + x.lk + '|' + x.id, r = linha[k];
-    if (r > 0) sh.getRange(r, 4, 1, 3).setValues([[tipo, data, agora]]);
-    else if (r === undefined && tipo) { novas.push([aep, x.lk, String(x.id), tipo, data, agora]); linha[k] = -1; }
+  const ss = planilhaMarcas(), idx = indiceMarcas(ss), agora = new Date(), grupos = {};
+  itens.forEach(x => (grupos[x.lk] = grupos[x.lk] || []).push(x));
+  Object.keys(grupos).forEach(lk => {
+    const sh = abaCroqui(ss, idx, lk, grupos[lk][0].croqui), n = sh.getLastRow();
+    const v = n > 1 ? sh.getRange(2, 1, n - 1, 5).getValues() : [], linha = {};
+    v.forEach((r, i) => linha[String(r[0]) + '|' + r[1]] = { r: i + 2, nome: r[2], bloco: r[3], grau: r[4] });
+    const novas = [];
+    grupos[lk].forEach(x => {
+      const tipo = x.s === 'cadena' ? 'Cadena' : x.s === 'pegao' ? 'Pegão' : '';
+      const data = /^\d{4}-\d{2}-\d{2}$/.test(String(x.at || '')) ? x.at : '';
+      const k = aep + '|' + x.id, L = linha[k];
+      const nome = limpar(x.nome) || (L && L.nome) || '', bloco = limpar(x.bloco) || (L && L.bloco) || '', grau = limpar(x.grau) || (L && L.grau) || '';
+      if (L && L.r > 0) sh.getRange(L.r, 3, 1, 6).setValues([[nome, bloco, grau, tipo, data, agora]]);
+      else if (!L && tipo) { novas.push([aep, String(x.id), nome, bloco, grau, tipo, data, agora]); linha[k] = { r: -1 }; }
+    });
+    if (novas.length) sh.getRange(sh.getLastRow() + 1, 1, novas.length, COLS_MARCAS.length).setValues(novas);
   });
-  if (novas.length) sh.getRange(sh.getLastRow() + 1, 1, novas.length, COLS_MARCAS.length).setValues(novas);
   CacheService.getScriptCache().remove('an-marcas');
-  return { ok: true, gravadas: itens.length };
+  return { ok: true, gravadas: itens.length, v: 2 };   // v2 = planilha por croqui (o site reenvia tudo uma vez com os nomes)
+}
+/* percorre todas as abas: fn(lk, nºAEP, linha, 'cadena'|'pegao', data) */
+function cadaMarca(fn) {
+  const ss = planilhaMarcas(), idx = indiceMarcas(ss);
+  Object.keys(idx).forEach(lk => {
+    const sh = idx[lk], n = sh.getLastRow(); if (n < 2) return;
+    sh.getRange(2, 1, n - 1, 7).getValues().forEach(r => {
+      const s = r[5] === 'Cadena' ? 'cadena' : r[5] === 'Pegão' ? 'pegao' : ''; if (!s) return;
+      fn(lk, String(r[0]).toUpperCase(), String(r[1]), s, r[6] instanceof Date ? Utilities.formatDate(r[6], FUSO, 'yyyy-MM-dd') : String(r[6] || ''));
+    });
+  });
 }
 /* as marcações do próprio associado, para o app e o site mostrarem as mesmas (cada aparelho guarda as suas no celular).
    POST { acao:'minhas', aep, email } → { ok, itens:[[croqui, linha, 'cadena'|'pegao', data]] }.
@@ -578,14 +647,11 @@ function minhasMarcas(d) {
   if (!aep) return { ok: false, erro: 'nao-associado' };
   const dado = String(d.aep || '').trim().toUpperCase();
   if (dado && dado !== aep && numeroValido(dado)) return { ok: false, erro: 'numero' };
-  const sh = abaMarcas(), n = sh.getLastRow(), itens = [];
-  if (n > 1) sh.getRange(2, 1, n - 1, 5).getValues().forEach(r => {
-    if (String(r[0]).toUpperCase() !== aep) return;
-    const s = r[3] === 'Cadena' ? 'cadena' : r[3] === 'Pegão' ? 'pegao' : '';
-    if (s) itens.push([String(r[1]), String(r[2]), s, r[4] instanceof Date ? Utilities.formatDate(r[4], FUSO, 'yyyy-MM-dd') : String(r[4] || '')]);
-  });
+  const itens = [];
+  cadaMarca((lk, a, id, s, data) => { if (a === aep) itens.push([lk, id, s, data]); });
   return { ok: true, aep: aep, itens: itens };
-}/* número AEP de um e-mail: aba "Números AEP"; se ainda não tem e está na planilha de associados, cria */
+}
+/* número AEP de um e-mail: aba "Números AEP"; se ainda não tem e está na planilha de associados, cria */
 function numeroPorEmail(email) {
   if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return '';
   const v = planilhaAcessos().getSheetByName('Números AEP').getDataRange().getValues();
@@ -633,19 +699,16 @@ function garantirGatilhoAnalises() {
 }
 /* marcas: { croqui: [[linha, 1 cadena | 2 pegão, escalador]] }. O escalador é um número de ordem, nunca o nº AEP. */
 function marcasAnalise() {
-  const sh = abaMarcas(), n = sh.getLastRow(), out = {}, quem = {};
-  if (n > 1) sh.getRange(2, 1, n - 1, 4).getValues().forEach(r => {
-    const s = r[3] === 'Cadena' ? 1 : r[3] === 'Pegão' ? 2 : 0; if (!s) return;
-    const a = String(r[0]); if (!(a in quem)) quem[a] = Object.keys(quem).length + 1;
-    (out[r[1]] = out[r[1]] || []).push([String(r[2]), s, quem[a]]);
-  });
+  const out = {}, quem = {};
+  cadaMarca((lk, a, id, s) => { if (!(a in quem)) quem[a] = Object.keys(quem).length + 1; (out[lk] = out[lk] || []).push([id, s === 'cadena' ? 1 : 2, quem[a]]); });
   try { CacheService.getScriptCache().put('an-marcas', JSON.stringify(out), 3600); } catch (e) {}
   return out;
 }
 /* associados (planilha Controle de Associados) + quem se cadastrou no site (aba Acessos): cidade e idade */
 function usuariosAnalise() {
   const r = resumoAssociados(), L = associados();
-  const v = planilhaAcessos().getSheetByName('Acessos').getDataRange().getValues().slice(1);
+  let v = planilhaAcessos().getSheetByName('Acessos').getDataRange().getValues().slice(1);
+  try { v = v.concat(planilhaApp().getSheetByName('Acessos').getDataRange().getValues().slice(1)).sort((a, b) => new Date(a[0]) - new Date(b[0])); } catch (e) { console.error(e); }   // cadastros do app também
   const pessoa = {};   // último cadastro de cada e-mail
   v.forEach(x => { const e = String(x[2] || '').trim().toLowerCase(); if (e && /@/.test(e)) pessoa[e] = Object.assign([], pessoa[e] || [], x.map((c, i) => c === '' && pessoa[e] ? pessoa[e][i] : c)); });   // todas as linhas; vazio não apaga o que a pessoa já tinha informado
   const FAIXAS = ['Até 17', '18 a 24', '25 a 34', '35 a 44', '45 a 54', '55 ou mais'];
@@ -676,24 +739,13 @@ function faixaIdade(n) {
 }
 
 /* ---------------- AEP – Acessos ao app (Marcelo, 15/12/2026) ----------------
-   Cada vez que alguém abre o app instalado (celular ou PC), o site manda POST { acao:'app', itens:[...] }.
-   Uma linha por abertura na planilha "AEP – Acessos ao app" (pasta 1-SITE_ACCESS, criada sozinha na primeira vez).
-   Sem sinal, o celular guarda as aberturas e manda depois (a coluna "Data e hora" é a hora em que o app foi aberto). */
+   Só Cadastro e Entrar feitos DENTRO do app instalado (não cada abertura do app). O site manda origem:'app'.
+   Planilha "AEP – Acessos ao app" na pasta 1-SITE_ACCESS (criada sozinha), aba "Acessos": as mesmas colunas da
+   "AEP – Acessos ao site" + Sistema (Android/iPhone/Windows) e Aparelho (identificador aleatório). */
 const ARQ_APP = 'AEP – Acessos ao app';
-const COLS_APP = ['Data e hora', 'Nome', 'E-mail', 'Nº AEP', 'Situação', 'Sistema', 'Versão do app', 'Aberto sem sinal', 'Página', 'Aparelho', 'Recebido em'];
-function registrarApp(d) {
-  const SIT = { ok: 'Em dia', vencendo: 'Vencendo', vencido: 'Vencida', 'nao-associado': 'Não associado', 'sem-data': 'Sem data' };
-  const itens = (Array.isArray(d.itens) ? d.itens : []).slice(0, 50).filter(x => x && typeof x === 'object');
-  const agora = new Date();
-  const linhas = itens.map(x => {
-    let q = new Date(x.quando); if (isNaN(q) || q > agora || agora - q > 60 * 864e5) q = agora;
-    return [q, limpar(x.nome), limpar(String(x.email || '').toLowerCase()), limpar(String(x.aep || '').toUpperCase()), limpar(SIT[x.status] || x.status),
-      limpar(x.sistema), limpar(x.versao), x.semSinal ? 'sim' : 'não', limpar(x.pagina), limpar(String(x.aparelho || '').replace(/[^\w-]/g, '').slice(0, 64)), agora];
-  });
-  if (!linhas.length) return { ok: true, gravadas: 0 };
-  const sh = planilhaApp().getSheetByName('Acessos ao app');
-  sh.getRange(sh.getLastRow() + 1, 1, linhas.length, COLS_APP.length).setValues(linhas);
-  return { ok: true, gravadas: linhas.length };
+const COLS_APP = ['Data e hora', 'Nome', 'E-mail', 'Cidade/País', 'Data de nascimento', 'Situação da anuidade', 'Plano', 'Vencimento', 'Nº AEP', 'E-mail enviado', 'Forma', 'Sistema', 'Aparelho'];
+function registrarNoApp(linha, d) {
+  planilhaApp().getSheetByName('Acessos').appendRow(linha.concat([limpar(d.sistema), limpar(String(d.dispositivo || '').replace(/[^\w-]/g, '').slice(0, 64))]));
 }
 function planilhaApp() {
   const props = PropertiesService.getScriptProperties();
@@ -705,10 +757,8 @@ function planilhaApp() {
     else { ss = SpreadsheetApp.create(ARQ_APP); DriveApp.getFileById(ss.getId()).moveTo(pasta); }
     props.setProperty('planilhaApp', ss.getId());
   }
-  if (!ss.getSheetByName('Acessos ao app')) {
-    const sh = aba(ss, 'Acessos ao app', COLS_APP);
-    sh.getRange('A:A').setNumberFormat('dd/MM/yyyy HH:mm:ss'); sh.getRange('K:K').setNumberFormat('dd/MM/yyyy HH:mm:ss');
-    sh.setColumnWidth(1, 150); sh.setColumnWidth(11, 150);
+  if (!ss.getSheetByName('Acessos')) {
+    aba(ss, 'Acessos', COLS_APP);
     const p1 = ss.getSheetByName('Página1') || ss.getSheetByName('Sheet1'); if (p1) ss.deleteSheet(p1);
   }
   return ss;

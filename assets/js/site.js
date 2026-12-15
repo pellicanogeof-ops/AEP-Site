@@ -78,7 +78,10 @@ const Auth = {
     if(!id){ id=(crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(36)+Math.random().toString(36).slice(2)+Math.random().toString(36).slice(2)); localStorage.setItem('aep:dispositivo', id) }
     return id },
   async verificar(d){
-    d = { ...d, dispositivo:this.dispositivo() };
+    /* origem: 'app' quando o app instalado está aberto → o Cadastro/Entrar vai para a planilha "AEP – Acessos ao app" */
+    const app = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true, ua = navigator.userAgent;
+    const sistema = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? 'iPhone/iPad' : /Android/.test(ua) ? 'Android' : /Windows/.test(ua) ? 'Windows' : /Mac/.test(ua) ? 'Mac' : 'Outro';
+    d = { ...d, dispositivo:this.dispositivo(), origem: app ? 'app' : 'site', sistema };
     const local = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
     /* Apps Script configurado → vale também no PC (envia e-mail de verdade); senão, no PC, o serve.ps1 */
     const url = (D.config||{}).acessoUrl || (local ? ROOT+'api/acesso' : '');
