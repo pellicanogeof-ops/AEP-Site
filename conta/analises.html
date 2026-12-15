@@ -15,6 +15,7 @@
 <script src="../assets/js/site.js"></script>
 <script src="../assets/js/charts.js"></script>
 <script src="../assets/js/export.js"></script>
+<script src="../assets/js/grau-grafico.js"></script>
 <script>
 (async function(){
 const A=AEP_AUTH, D=AEP_DATA, {esc}=AEP_UTIL, C=AEP_CHARTS, m=document.getElementById('main');
@@ -53,12 +54,10 @@ ${env?'':`<div class="notice">Você ainda não marcou nenhuma linha. Abra um <a 
   <div class="card"><div class="stat" style="color:#b08a00">${st.peg}</div><div class="stat-l">pegões</div></div>
   <div class="card"><div class="stat">${C.pct(env,tot)}%</div><div class="stat-l">das ${C.fmt(tot)} linhas com croqui</div></div>
   <div class="card"><div class="stat">${st.setores.filter(x=>x.c+x.p).length}</div><div class="stat-l">setores com envios</div></div></div>
-<div class="grid two" style="align-items:start">
-  <div class="card"><h3>Por faixa de grau</h3><div class="legend" style="margin:6px 0 14px"><span><span class="sw" style="background:var(--cad)"></span>Cadena</span><span><span class="sw" style="background:var(--peg)"></span>Pegão</span><span class="mute">número = enviadas / total da faixa</span></div>
-    ${C.gradeBars(st.faixa,{of:st.total, max:Math.max(...st.total,1)})}</div>
-  <div class="card"><h3>Por pico</h3>${porPico}</div>
-</div><div id="relatorio" style="margin-top:22px"></div></div></div>`;
+<div class="card" style="margin-bottom:22px"><h3>Por grau</h3><div id="porGrau"><p class="mute">Carregando…</p></div></div>
+<div class="card"><h3>Por pico</h3>${porPico}</div><div id="relatorio" style="margin-top:22px"></div></div></div>`;
 X.perfil(document.getElementById('relatorio'), u);
+AEP_GRAU(document.getElementById('porGrau'), u);
 m.querySelectorAll('.pk-row[data-i]').forEach(b=>b.onclick=()=>{const s=document.getElementById('pk-s'+b.dataset.i), ab=s.hidden;
   s.hidden=!ab; b.setAttribute('aria-expanded',ab); b.classList.toggle('open',ab)});
 })();
