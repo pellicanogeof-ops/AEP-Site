@@ -490,7 +490,8 @@ const ARQ_CONTRIB = 'AEP - Contribuições aos Croquis';
 const PASTA_FOTOS = 'Contribuições – fotos';
 const LIMITE_CONTRIB_DIA = 10;     // por e-mail
 const COLS = ['ID', 'Recebida em', 'Status', 'Tipo', 'Croqui', 'Bloco / setor', 'Nome', 'Graduação', 'Nome atual', 'Graduação atual',
-  'Proteções (costuras+top)', 'Coordenadas', 'Comentário', 'Vídeo', 'Foto', 'Enviado por', 'E-mail', 'Nº AEP', 'Observação da revisão', 'Publicada em', 'Dados técnicos (não editar)'];
+  'Proteções (costuras+top)', 'Coordenadas', 'Comentário', 'Vídeo', 'Foto', 'Enviado por', 'E-mail', 'Nº AEP', 'Observação da revisão', 'Publicada em', 'Dados técnicos (não editar)',
+  'Nº no croqui', 'Parte da via (nº)'];   // as duas últimas: posição escolhida pela AEP na revisão (15/12/2026)
 const C = {}; COLS.forEach((n, i) => C[n] = i);   // índice de cada coluna (base 0)
 const TIPOS = { boulder: 'Boulder', via: 'Via', atualizacao: 'Atualização' };
 
@@ -559,7 +560,7 @@ function contribuicoesAprovadas(setor) {
     const it = { id: col('ID'), tipo: tipo, setor: tec.setor, bloco: tec.bloco, linhaId: tec.linhaId,
       blocoNome: col('Bloco / setor').replace(/\s*\((bloco|setor) novo\)\s*$/, ''), nome: col('Nome'), grau: col('Graduação'),
       protecoes: col('Proteções (costuras+top)'), coords: col('Coordenadas'),
-      comentario: col('Comentário'), video: col('Vídeo'), autor: col('Enviado por').split(' ')[0],
+      comentario: col('Comentário'), video: col('Vídeo'), autor: col('Enviado por').split(' ')[0], numero: col('Nº no croqui'), parteDe: col('Parte da via (nº)'),
       data: L[C['Recebida em']] instanceof Date ? Utilities.formatDate(L[C['Recebida em']], FUSO, 'dd/MM/yyyy') : '' };
     if (tec.foto) {
       if (!L[pub]) {   // na primeira leitura depois de aprovada: deixa a foto visível para quem tem o link
@@ -591,8 +592,15 @@ function planilhaContrib() {
     const regra = (txt, cor) => SpreadsheetApp.newConditionalFormatRule().whenTextEqualTo(txt).setBackground(cor).setRanges([st]).build();
     sh.setConditionalFormatRules([regra('Pendente', '#fff3c4'), regra('Aprovado', '#d7efcf'), regra('Recusado', '#f6d3cf')]);
     sh.getRange('C1').setNote('Mude para "Aprovado" para publicar no croqui digital (aparece em até 10 minutos), ou "Recusado".\nAntes de aprovar, dá para corrigir Bloco / setor (só os novos), Nome, Graduação, Proteções, Coordenadas, Comentário e Vídeo.');
-    sh.setColumnWidths(1, 2, 130); sh.setColumnWidth(C['Comentário'] + 1, 260); sh.hideColumns(COLS.length);
+    sh.setColumnWidths(1, 2, 130); sh.setColumnWidth(C['Comentário'] + 1, 260); sh.hideColumns(C['Dados técnicos (não editar)'] + 1);
     const p1 = ss.getSheetByName('Página1') || ss.getSheetByName('Sheet1'); if (p1) ss.deleteSheet(p1);
+  }
+  /* colunas de posição (15/12/2026): criadas também na planilha que já existe */
+  const shC = ss.getSheetByName('Contribuições'), cn = C['Nº no croqui'] + 1;
+  if (shC.getRange(1, cn).getValue() !== 'Nº no croqui') {
+    shC.getRange(1, cn, 1, 2).setValues([['Nº no croqui', 'Parte da via (nº)']]).setFontWeight('bold');
+    shC.getRange(1, cn).setNote('Opcional. Número da linha nova no croqui (ex.: 11a). Ela entra na lista antes da primeira via de número maior. Vazio = no fim da lista.');
+    shC.getRange(1, cn + 1).setNote('Opcional. Número da via da qual a linha nova é uma parte (ex.: Sagatinha é a primeira parte de Sagat, nº 11). Ela entra com o mesmo número, logo antes dessa via, e a linha da via inteira aparece dividida em partes.');
   }
   return ss;
 }

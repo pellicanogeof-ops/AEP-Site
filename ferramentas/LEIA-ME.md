@@ -121,3 +121,9 @@ Não precisa rodar `instalar` de novo.
 ## Associados sem e-mail na planilha (15/12/2026)
 Quem está no Controle de Associados **sem e-mail** (ex.: Jade Rocha Nobre) é achado no Cadastro pelo **nome completo** (sem acento/maiúscula; todas as palavras iguais). O e-mail digitado fica ligado a essa pessoa (propriedade "vinculos" do script) e daí em diante vale como se estivesse na planilha: número AEP, e-mail automático, Entrar, contribuições, Análises. Cada pessoa da planilha só se liga a **um** e-mail. Solução definitiva: preencher o e-mail dela na planilha (o da planilha sempre vale primeiro).
 Depois de implantar, rode **revisarNaoAssociados** uma vez: corrige as linhas "Não associado" das planilhas de acesso que agora batem pelo nome, cria o número AEP e manda o e-mail automático.
+
+## Posição das contribuições novas (15/12/2026)
+A planilha de contribuições ganhou duas colunas opcionais, preenchidas pela AEP antes ou depois de aprovar:
+- **Parte da via (nº)**: a linha nova é uma parte dessa via (ex.: Sagatinha = 11, parte de Sagat). Entra com o mesmo número, logo antes dela, como "parte de Sagat", e, se a via inteira tiver linha desenhada, a linha aparece dividida em partes coloridas.
+- **Nº no croqui**: número da linha nova (ex.: 11a). Entra antes da primeira via de número maior.
+Vazias = a linha nova vai para o fim da lista, como antes. A mudança aparece em até 10 minutos.

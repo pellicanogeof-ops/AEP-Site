@@ -173,10 +173,15 @@ const RM=matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth';
 
 /* vias em partes (ex.: Dreadbull 1ª parte, 2ª parte e linha completa, Marcelo 15/12/2026): sem linha própria, a parte k de N
    usa a linha da via completa, desenhada do início até k/N do comprimento (pathLength=1 + stroke-dasharray) */
-function partes(secs){secs.forEach(s=>{const G={};s.routes.forEach(p=>{const k=p.n+'|'+norm(p.name);(G[k]=G[k]||[]).push(p)});
+function partes(secs){secs.forEach(s=>{const G={},byId={};
+  s.routes.forEach(p=>{p._g=p.n+'|'+norm(p.name);byId[p.id]=p});
+  s.routes.forEach(p=>{if(p.parteDe&&byId[p.parteDe])p._g=byId[p.parteDe]._g});   /* contribuição "parte da via nº" (nome diferente, ex.: Sagatinha › Sagat) */
+  s.routes.forEach(p=>(G[p._g]=G[p._g]||[]).push(p));
   Object.values(G).forEach(g=>{if(g.length<2||!g.some(p=>p.part))return;
-    const full=g.find(p=>!p.part&&p.marks.some(m=>m.d))||[...g].reverse().find(p=>p.marks.some(m=>m.d));if(!full)return;
-    const N=g.length;g.forEach((p,i)=>{if(p===full||(p.lines||[]).some(L=>L.d))return;p.marks=p.marks.filter(m=>!m.d).concat(full.marks.filter(m=>m.d).map(m=>({face:m.face,d:m.d,start:m.start,frac:Math.min(1,(i+1)/N)})))})})});
+    const full=g.find(p=>!p.part&&p.marks.some(m=>m.d))||(g.every(p=>p.part)?[...g].reverse().find(p=>p.marks.some(m=>m.d)):null);if(!full)return;
+    const fm=full.marks.filter(m=>m.d),fd=new Set(fm.map(m=>m.face+'|'+m.d)),N=g.length;
+    g.forEach((p,i)=>{if(p===full)return;const mk=p.marks.filter(m=>!(m.d&&fd.has(m.face+'|'+m.d))),own=new Set(mk.filter(m=>m.d).map(m=>m.face));
+      p.marks=mk.concat(fm.filter(m=>!own.has(m.face)).map(m=>({face:m.face,d:m.d,start:m.start,frac:Math.min(1,(i+1)/N)})))})})});
   return secs}
 const dash=m=>m.frac&&m.frac<1?` pathLength="1" stroke-dasharray="${m.frac} 9"`:'';/* Junta os dois formatos de croqui.json (esportiva por setor e boulder por bloco) num só: setores com fotos e vias marcadas */
 function build(d,m){

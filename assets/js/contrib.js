@@ -78,6 +78,19 @@ function juntar(d, itens){
   const poeFoto = (b, c) => { if(!c.foto || !c.foto.url) return null; b.faces = b.faces || [];
     b.faces.push({image:c.foto.url, w:c.foto.w, h:c.foto.h, vb:[0, 0, c.foto.w, c.foto.h], note:''});
     const fi = b.faces.length - 1; return c.linha && c.linha.d ? [{face:fi, d:c.linha.d, fill:'', start:c.linha.start}] : [] };
+  /* posição escolhida pela AEP na revisão (Marcelo, 15/12/2026), colunas da planilha:
+     "Parte da via (nº)": entra com o mesmo número dessa via, logo antes dela, como uma parte dela (ex.: Sagatinha, parte de Sagat);
+     "Nº no croqui": entra com esse número (pode ser 11a), antes da primeira via de número maior. Devolve o bloco onde entrou. */
+  const posicionar = (bs, p, c) => {
+    const todas = bs.flatMap(b => (b.problems || []).map(q => [b, q]));
+    const pd = String(c.parteDe || '').trim(), num = String(c.numero || '').trim();
+    if(pd){ const cand = todas.filter(([, q]) => String(q.n) === pd), f = cand.find(([, q]) => !q.part) || cand[cand.length - 1];
+      if(f){ const [b, q] = f; p.n = q.n; p.part = 'parte de ' + q.name; p.parteDe = q.id; b.problems.splice(b.problems.indexOf(q), 0, p); return b } }
+    if(num && bs.length){ const k = parseFloat(num); p.n = /^\d+$/.test(num) ? +num : num;
+      const f = todas.find(([, q]) => parseFloat(q.n) > k);
+      if(f){ const [b, q] = f; b.problems.splice(b.problems.indexOf(q), 0, p); return b }
+      const b = bs[bs.length - 1]; b.problems.push(p); return b }
+    return null };
   itens.forEach(c => { try{
     if(c.tipo === 'correcao' || c.tipo === 'atualizacao'){
       L.forEach(x => x.b.problems.forEach(p => { if(p.id !== c.linhaId) return;
@@ -92,7 +105,8 @@ function juntar(d, itens){
       video:c.video || '', lines:[], sources:['contribuição']};
     if(c.tipo === 'boulder' && d.blocks){
       const x = L.find(x => x.b.id === c.bloco);
-      if(x && !x.grupo){ p.n = linhaNum(x); p.lines = poeFoto(x.b, c) || []; x.b.problems.push(p); return }
+      if(x && !x.grupo){ if(posicionar([x.b], p, c)){ p.lines = poeFoto(x.b, c) || []; return }
+        p.n = linhaNum(x); p.lines = poeFoto(x.b, c) || []; x.b.problems.push(p); return }
       const num = Math.max(0, ...d.blocks.map(b => +b.number || 0)) + 1, b = {id:'ct-b-' + c.id, number:num, name:c.blocoNome || (x ? x.b.name : 'Bloco novo'), note:'Bloco novo: ' + autor(c) + '.', faces:[], problems:[]};
       p.n = 1; p.lines = poeFoto(b, c) || []; b.problems.push(p); d.blocks.push(b); return }
     if(c.tipo === 'via' && d.sectors){
@@ -100,6 +114,8 @@ function juntar(d, itens){
       let s = d.sectors.find(s => s.id === c.bloco);
       if(!s){ s = {id:'ct-s-' + c.id, name:c.blocoNome || 'Setor novo', note:'Setor novo: ' + autor(c) + '.', routes:[], blocks:[]}; d.sectors.push(s) }
       p.n = Math.max(0, ...s.blocks.flatMap(b => b.problems).map(q => +q.n || 0)) + 1; p.bolts = c.protecoes || '';
+      const alvo = posicionar(s.blocks, p, c);
+      if(alvo){ p.lines = poeFoto(alvo, c) || []; (s.routes = s.routes || []).push({n:p.n, name:p.name, block:alvo.id}); return }
       const b = {id:'ct-b-' + c.id, name:p.name, faces:[], problems:[p]}; p.lines = poeFoto(b, c) || [];
       s.blocks.push(b); (s.routes = s.routes || []).push({n:p.n, name:p.name, block:b.id}) }
   }catch(e){ console.warn('Contribuição ' + c.id + ' não aplicada', e) } });
