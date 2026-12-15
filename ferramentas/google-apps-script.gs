@@ -544,7 +544,7 @@ function json(o) { return ContentService.createTextOutput(JSON.stringify(o)).set
    O site manda POST { acao:'marcas', aep, itens:[{lk, id, s:'cadena'|'pegao'|'', at, croqui, nome, grau, bloco}] }
    sempre que um associado marca, troca ou desmarca uma linha no croqui digital (sem sinal, o celular guarda e manda depois).
    Planilha "AEP – Marcações" na pasta 1-SITE_ACCESS (criada sozinha): uma ABA POR CROQUI + aba "Croquis" (índice).
-   Em cada aba, uma linha por associado + linha do croqui. Desmarcar deixa o Tipo vazio.
+   Em cada aba, uma linha por associado + linha do croqui. Desmarcar APAGA a linha (Marcelo, 15/12/2026: sem histórico).
    As abas são protegidas (aviso antes de editar à mão): só o script grava. Para mostrar a alguém, compartilhe como "Leitor".
    Na primeira vez, o que estava na aba antiga "Marcações" (planilha de acessos) é copiado para cá.
    GET ?analises=1 devolve os totais para a página Análises. */
@@ -612,18 +612,20 @@ function receberMarcas(d) {
   itens.forEach(x => (grupos[x.lk] = grupos[x.lk] || []).push(x));
   Object.keys(grupos).forEach(lk => {
     const sh = abaCroqui(ss, idx, lk, grupos[lk][0].croqui), n = sh.getLastRow();
-    const v = n > 1 ? sh.getRange(2, 1, n - 1, 5).getValues() : [], linha = {};
-    v.forEach((r, i) => linha[String(r[0]) + '|' + r[1]] = { r: i + 2, nome: r[2], bloco: r[3], grau: r[4] });
+    const v = n > 1 ? sh.getRange(2, 1, n - 1, 6).getValues() : [], linha = {}, apagar = [];
+    v.forEach((r, i) => { if (!r[5]) apagar.push(i + 2); else linha[String(r[0]) + '|' + r[1]] = { r: i + 2, nome: r[2], bloco: r[3], grau: r[4] }; });   // linhas vazias antigas também saem
     const novas = [];
     grupos[lk].forEach(x => {
       const tipo = x.s === 'cadena' ? 'Cadena' : x.s === 'pegao' ? 'Pegão' : '';
       const data = /^\d{4}-\d{2}-\d{2}$/.test(String(x.at || '')) ? x.at : '';
       const k = aep + '|' + x.id, L = linha[k];
       const nome = limpar(x.nome) || (L && L.nome) || '', bloco = limpar(x.bloco) || (L && L.bloco) || '', grau = limpar(x.grau) || (L && L.grau) || '';
-      if (L && L.r > 0) sh.getRange(L.r, 3, 1, 6).setValues([[nome, bloco, grau, tipo, data, agora]]);
+      if (L && L.r > 0) { if (tipo) sh.getRange(L.r, 3, 1, 6).setValues([[nome, bloco, grau, tipo, data, agora]]); else { apagar.push(L.r); delete linha[k]; } }   // desmarcou: a linha sai da planilha
       else if (!L && tipo) { novas.push([aep, String(x.id), nome, bloco, grau, tipo, data, agora]); linha[k] = { r: -1 }; }
     });
     if (novas.length) sh.getRange(sh.getLastRow() + 1, 1, novas.length, COLS_MARCAS.length).setValues(novas);
+    /* apaga de baixo para cima, juntando linhas vizinhas num só comando */
+    apagar.sort((a, b) => b - a).forEach((r, i, a) => { if (i && a[i - 1] === r + 1) return; let q = 1; while (a.indexOf(r - q) >= 0) q++; sh.deleteRows(r - q + 1, q); });
   });
   CacheService.getScriptCache().remove('an-marcas');
   return { ok: true, gravadas: itens.length, v: 2 };   // v2 = planilha por croqui (o site reenvia tudo uma vez com os nomes)
