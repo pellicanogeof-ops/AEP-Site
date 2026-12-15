@@ -13,7 +13,7 @@ const carrega=()=>window.L?Promise.resolve():carregando||(carregando=new Promise
   const s=document.createElement('script');s.src=LJS;s.onload=ok;s.onerror=erro;document.head.appendChild(s)}));
 
 /* nome curto no ponto do mapa */
-const CURTO={'pousoalto':'Pouso Alto','baleia':'Morro da Baleia','belquior':'Belquior','fercal':'Fercal',
+const CURTO={'pousoalto':'Pouso Alto','baleia':'Morro da Baleia','belquior':'Belchior','fercal':'Fercal',
   'pep-trespicos':'PEP Três Picos','macaco':'Macaco','pep-boulders':'PEP Boulders','vico':'Vico','cidadedepedra':'Cidade de Pedra'};
 const COR=['#3f7f2a','#2c6e8f','#b8741a','#a4472f'];
 

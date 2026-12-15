@@ -87,14 +87,14 @@ window.AEP_DATA = {
         'Do estacionamento, siga a trilha até a Pedra do Elefante e a Sentinela da Pedra. Coordenadas das vias: -15.712612, -48.891723 (cerca de 1,6 km ao norte do ponto "Cidade de Pedra" do Google Maps).'
       ],
       pdfs:[['Mini Croqui Cidade de Pedra (2018)','cidade-de-pedra.pdf']] },
-    { id:'belquior', sigla:'Belquior', nome:'Belchior', rotulo:'Belquior', local:'Água Fria de Goiás (GO)',
+    { id:'belquior', sigla:'Belchior', nome:'Belchior', rotulo:'Belchior', local:'Água Fria de Goiás (GO)',
       distancia:'≈ 125 km de Brasília (1h40)', estilo:'Escalada esportiva em calcário',
       resumo:'Salões e cavernas de calcário com mais de 200 vias esportivas em 12 setores, do Parque de Diversões ao Avacir.',
       /* Localização e regras (Marcelo, 12/12/2026) */
       mapa:{lat:-15.1300377, lon:-47.7586275, zoom:15, nome:'Falésia Belchior', link:'https://maps.app.goo.gl/QxQCRV4WP84Qen9N9'},
       regrasTitulo:'Regras',
       regras:[
-        'Cadeado de acesso da fazenda Belquior, senha: **\*6546**.',
+        'Cadeado de acesso da fazenda Belchior, senha: **\*6546**.',
         'Mantenha a porteira sempre fechada e trancada.',
         'Wi-Fi Belchior: rede **HughesNet_30**, senha **HNF70CC2**.'
       ],
