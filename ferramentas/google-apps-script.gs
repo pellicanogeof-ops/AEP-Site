@@ -30,6 +30,7 @@ function doPost(e) {
     const d = JSON.parse((e.postData && e.postData.contents) || '{}');
     if (d.acao === 'entrar') return json(entrarNumero(d));
     if (d.acao === 'marcas') return json(receberMarcas(d));
+    if (d.acao === 'minhas') return json(minhasMarcas(d));
     const email = String(d.email || '').trim().toLowerCase();
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return json({ status: 'erro', erro: 'email' });
     if (d.acao === 'contrib') return json(receberContribuicao(d, email));
@@ -568,7 +569,22 @@ function receberMarcas(d) {
   CacheService.getScriptCache().remove('an-marcas');
   return { ok: true, gravadas: itens.length };
 }
-/* número AEP de um e-mail: aba "Números AEP"; se ainda não tem e está na planilha de associados, cria */
+/* as marcações do próprio associado, para o app e o site mostrarem as mesmas (cada aparelho guarda as suas no celular).
+   POST { acao:'minhas', aep, email } → { ok, itens:[[croqui, linha, 'cadena'|'pegao', data]] }.
+   O número vem do e-mail; um número de OUTRA pessoa no aparelho é recusado. */
+function minhasMarcas(d) {
+  const email = String(d.email || '').trim().toLowerCase(), aep = numeroPorEmail(email);
+  if (!aep) return { ok: false, erro: 'nao-associado' };
+  const dado = String(d.aep || '').trim().toUpperCase();
+  if (dado && dado !== aep && numeroValido(dado)) return { ok: false, erro: 'numero' };
+  const sh = abaMarcas(), n = sh.getLastRow(), itens = [];
+  if (n > 1) sh.getRange(2, 1, n - 1, 5).getValues().forEach(r => {
+    if (String(r[0]).toUpperCase() !== aep) return;
+    const s = r[3] === 'Cadena' ? 'cadena' : r[3] === 'Pegão' ? 'pegao' : '';
+    if (s) itens.push([String(r[1]), String(r[2]), s, r[4] instanceof Date ? Utilities.formatDate(r[4], FUSO, 'yyyy-MM-dd') : String(r[4] || '')]);
+  });
+  return { ok: true, aep: aep, itens: itens };
+}/* número AEP de um e-mail: aba "Números AEP"; se ainda não tem e está na planilha de associados, cria */
 function numeroPorEmail(email) {
   if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return '';
   const v = planilhaAcessos().getSheetByName('Números AEP').getDataRange().getValues();

@@ -50,14 +50,59 @@ function diferenca(u){
 }
 function pendentes(){ const u = usuario(); return u ? diferenca(u).length : 0 }
 
+/* traz as marcações deste associado que estão no servidor (feitas em outro aparelho, no app ou no site).
+   Junta em 3 vias, com a "foto" do que já foi enviado como base:
+   - linha que NÃO mudou neste aparelho desde o último envio → fica como está no servidor (marcada, trocada ou desmarcada em outro lugar);
+   - linha que mudou aqui e ainda não subiu → vale a daqui (sobe em seguida). */
+async function baixar(u, url){
+  const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 60000);
+  let j;
+  try{
+    const r = await fetch(url, {method:'POST', signal:ctl.signal, headers:{'Content-Type':'text/plain;charset=utf-8'},
+      body:JSON.stringify({acao:'minhas', aep:u.aep || '', email:u.email})});
+    j = await r.json();
+  } finally { clearTimeout(t) }
+  if(!j || !j.ok || !Array.isArray(j.itens)) return 0;   // script antigo ou não associado: só envia
+  const pre = 'aep:' + u.email + ':', env = ler(chaveEnv(u)) || {}, remoto = {};
+  j.itens.forEach(([lk, id, s, at]) => { (remoto[lk] = remoto[lk] || {})[id] = s + '|' + (at || '') });
+  const agora = atuais(u);
+  let mudou = 0;
+  new Set([...Object.keys(remoto), ...Object.keys(env), ...Object.keys(agora)]).forEach(lk => {
+    const R = remoto[lk] || {}, E = env[lk] || {}, A = agora[lk] || {};
+    let S = null, novoE = {};
+    new Set([...Object.keys(R), ...Object.keys(E), ...Object.keys(A)]).forEach(id => {
+      const r = R[id] || '', e = E[id] || '', a = A[id] || '';
+      if(a === e){                       // não mudou aqui: segue o servidor
+        if(r !== a){ S = S || (ler(pre + lk) || {}); if(r){ const [s, at] = r.split('|'); S[id] = {s, at} } else delete S[id]; mudou++ }
+        if(r) novoE[id] = r;
+      } else if(a === r){ if(r) novoE[id] = r }   // mudou aqui do mesmo jeito que no servidor
+      else if(e) novoE[id] = e;           // mudou aqui: base antiga, a diferença sobe depois
+    });
+    if(S) setItem.call(localStorage, pre + lk, JSON.stringify(S));
+    if(Object.keys(novoE).length) env[lk] = novoE; else delete env[lk];
+  });
+  setItem.call(localStorage, chaveEnv(u), JSON.stringify(env));
+  if(mudou){
+    document.dispatchEvent(new CustomEvent('aep:marcas-baixadas', {detail:{mudou}}));
+    /* páginas que já desenharam as marcações (croqui digital, Minhas análises, Perfil): recarrega uma vez */
+    const k = 'aep:marcas-recarregou:' + location.pathname;
+    if((window.AEP_LK_PREFIX || /conta\/(analises|perfil)\.html/.test(location.pathname)) && !sessionStorage.getItem(k)){
+      sessionStorage.setItem(k, '1'); location.reload() }
+  }
+  return mudou;
+}
+
 let rodando = null;
-async function sincronizar(){
+async function sincronizar(puxar){
   if(rodando) return rodando;
-  return rodando = (async () => {
+  /* await antes de tudo: sem ele, um retorno imediato limparia 'rodando' antes de ser preenchido e travaria as próximas */
+  const p = rodando = (async () => {
+    await null;
     try{
       const u = usuario(), url = API();
       if(!u || !url || !navigator.onLine) return {ok:false};
       if(sessionStorage.getItem('aep:marcas-recusado') === u.email) return {ok:false};
+      if(puxar === true) try{ await baixar(u, url) }catch(e){}
       const itens = diferenca(u); if(!itens.length) return {ok:true, enviadas:0};
       let n = 0;
       for(let i = 0; i < itens.length; i += 400){
@@ -82,8 +127,8 @@ async function sincronizar(){
       document.dispatchEvent(new CustomEvent('aep:marcas', {detail:{enviadas:n}}));
       return {ok:true, enviadas:n};
     }catch(e){ return {ok:false, rede:true} }
-    finally{ rodando = null }
   })();
+  try{ return await p } finally { if(rodando === p) rodando = null }
 }
 
 /* o croqui digital salva com localStorage.setItem(...-sends-v1): 2 s depois de cada toque, sincroniza */
@@ -93,9 +138,9 @@ Storage.prototype.setItem = function(k, v){
   setItem.call(this, k, v);
   if(this === localStorage && typeof k === 'string' && k.endsWith(SUF)){ clearTimeout(espera); espera = setTimeout(sincronizar, 2000) }
 };
-addEventListener('online', () => setTimeout(sincronizar, 1500));
-document.addEventListener('visibilitychange', () => { if(document.visibilityState === 'hidden') sincronizar() });
-setTimeout(sincronizar, 1500);
+addEventListener('online', () => setTimeout(() => sincronizar(true), 1500));
+document.addEventListener('visibilitychange', () => { if(document.visibilityState === 'hidden') sincronizar(); else sincronizar(true) });
+setTimeout(() => sincronizar(true), 1500);
 
 window.AEP_MARCAS = { sincronizar, pendentes };
 })();

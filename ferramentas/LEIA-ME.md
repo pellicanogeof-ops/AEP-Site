@@ -106,3 +106,5 @@ A página **AEP › Análises** agora mostra os dados reais de todos, e não mai
 Não precisa rodar `instalar` de novo.
 
 **Atualização 14/12/2026 (noite):** depois de colar o script e publicar a nova versão, escolha a função `instalar` no menu do editor e clique **Executar** uma vez. Ela cria o gatilho `atualizarAnalises` (a cada 10 min), que deixa os totais prontos: a página Análises abre em 1 a 2 segundos em vez de até 1 minuto.
+
+**Atualização 15/12/2026:** cada aparelho (site no PC, app no celular) agora também BAIXA as marcações do próprio associado (POST `acao:'minhas'`), então app e site mostram as mesmas cadenas e pegões. Cole o script e publique uma **Nova versão** (não precisa rodar `instalar`).
