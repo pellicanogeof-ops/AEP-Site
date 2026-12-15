@@ -788,22 +788,45 @@ function usuariosAnalise() {
   const pessoa = {};   // último cadastro de cada e-mail
   v.forEach(x => { const e = String(x[2] || '').trim().toLowerCase(); if (e && /@/.test(e)) pessoa[e] = Object.assign([], pessoa[e] || [], x.map((c, i) => c === '' && pessoa[e] ? pessoa[e][i] : c)); });   // todas as linhas; vazio não apaga o que a pessoa já tinha informado
   const FAIXAS = ['Até 17', '18 a 24', '25 a 34', '35 a 44', '45 a 54', '55 ou mais'];
-  const cid = {}, ida = {}; FAIXAS.concat('Não informado').forEach(f => ida[f] = [0, 0]);
+  const cid = {}, ida = {}, nomes = {}; FAIXAS.concat('Não informado').forEach(f => ida[f] = [0, 0]);
   let nao = 0;
   Object.keys(pessoa).forEach(e => {
     const x = pessoa[e], p = L[e], st = p ? situacaoAssociado(p).status : 'nao-associado';
     const assoc = st === 'ok' || st === 'vencendo' ? 0 : 1;
     if (!p) nao++;
-    let c = String(x[3] || '').trim().replace(/\s*,\s*/g, ', ').replace(/\s+/g, ' ').toLowerCase().replace(/(^|[\s,\/-])\S/g, s => s.toUpperCase()) || 'Não informado';
+    const lg = lugar(x[3]), c = lg ? lg.k : 'Não informado';   // mesma cidade escrita de jeitos diferentes conta uma vez só
+    if (lg) (nomes[c] = nomes[c] || {})[lg.nome] = (nomes[c][lg.nome] || 0) + 1;
     (cid[c] = cid[c] || [0, 0])[assoc]++;
     const f = faixaIdade(x[4]); ida[f || 'Não informado'][assoc]++;
   });
-  let cidades = Object.keys(cid).map(k => [k, cid[k][0], cid[k][1]]).sort((a, b) => (b[1] + b[2]) - (a[1] + a[2]));
+  const rotulo = k => { const n = nomes[k]; if (!n) return k; return Object.keys(n).sort((a, b) => (/[^\x00-\x7f]/.test(b) - /[^\x00-\x7f]/.test(a)) || (n[b] - n[a]))[0]; };   // a grafia com acento, senão a mais usada
+  let cidades = Object.keys(cid).map(k => [rotulo(k), cid[k][0], cid[k][1]]).sort((a, b) => (b[1] + b[2]) - (a[1] + a[2]));
   if (cidades.length > 15) { const resto = cidades.slice(15).reduce((t, c) => [t[0] + c[1], t[1] + c[2]], [0, 0]); cidades = cidades.slice(0, 15).concat([['Outras', resto[0], resto[1]]]); }
   const idades = Object.keys(ida).map(k => [k, ida[k][0], ida[k][1]]).filter(x => x[0] !== 'Não informado' || x[1] + x[2]);
   const out = { ativos: r.ativos, vencendo: r.vencendo, vencidos: r.vencidos, naoAssociados: nao, cadastros: Object.keys(pessoa).length, cidades, idades };
   try { CacheService.getScriptCache().put('an-usuarios', JSON.stringify(out), 600); } catch (e) {}
   return out;
+}
+/* Cidade/País digitado no cadastro → chave única + nome bonito (Marcelo, 15/12/2026).
+   "Brasília/ Brasil", "brasilia - DF", "Brasilia", "BSB" → "Brasília, Brasil". Estado (sigla ou nome) e país vazio = Brasil. */
+const UF_BR = 'ac al ap am ba ce df es go ma mt ms mg pa pb pr pe pi rj rn rs ro rr sc sp se to'.split(' ');
+const ESTADOS_BR = ['acre', 'alagoas', 'amapa', 'amazonas', 'bahia', 'ceara', 'distrito federal', 'espirito santo', 'goias', 'maranhao', 'mato grosso', 'mato grosso do sul',
+  'minas gerais', 'para', 'paraiba', 'parana', 'pernambuco', 'piaui', 'rio de janeiro', 'rio grande do norte', 'rio grande do sul', 'rondonia', 'roraima', 'santa catarina', 'sao paulo', 'sergipe', 'tocantins'];
+const APELIDOS_CIDADE = { bsb: 'brasilia', 'df': 'brasilia', 'distrito federal': 'brasilia', 'plano piloto': 'brasilia', goiania: 'goiania', 'sp': 'sao paulo', 'rj': 'rio de janeiro', 'bh': 'belo horizonte' };
+function lugar(s) {
+  const t = String(s || '').replace(/\s+/g, ' ').trim().replace(/-\s*([A-Za-z]{2})$/, ', $1'); if (!t) return null;   // Águas Claras-DF
+  const k = x => String(x).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+  const partes = t.split(/\s*[,\/;|()–—]\s*|\s+-\s*|\s*-\s+/).map(x => x.trim()).filter(x => k(x));
+  if (!partes.length) return null;
+  const brasil = q => !q || UF_BR.indexOf(q) >= 0 || ESTADOS_BR.indexOf(q) >= 0 || /^(brasil|brazil|br|bra)$/.test(q);
+  let cid = partes[0], kc = k(cid); kc = APELIDOS_CIDADE[kc] || kc;
+  const outro = partes.slice(1).find(p => !brasil(k(p)));
+  const kp = outro ? k(outro) : 'brasil';
+  const bonito = x => x.toLowerCase().replace(/(^|\s)(\S)/g, (m, a, b) => a + b.toUpperCase()).replace(/\s(De|Da|Do|Das|Dos|E)(?=\s)/g, m => m.toLowerCase());
+  const COM_ACENTO = { brasilia: 'Brasília', goiania: 'Goiânia', anapolis: 'Anápolis', pirenopolis: 'Pirenópolis', 'sao paulo': 'São Paulo', 'rio de janeiro': 'Rio de Janeiro', 'belo horizonte': 'Belo Horizonte',
+    'alto paraiso de goias': 'Alto Paraíso de Goiás', 'cocalzinho de goias': 'Cocalzinho de Goiás', 'aguas claras': 'Águas Claras', 'aguas lindas de goias': 'Águas Lindas de Goiás', 'sao sebastiao': 'São Sebastião' };
+  const nomeCid = COM_ACENTO[kc] || (APELIDOS_CIDADE[k(cid)] ? bonito(kc) : bonito(cid));
+  return { k: kc + '|' + kp, nome: nomeCid + ', ' + (outro ? bonito(outro) : 'Brasil') };
 }
 function faixaIdade(n) {
   let d = null;
