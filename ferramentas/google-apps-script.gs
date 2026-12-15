@@ -15,8 +15,8 @@
  * silencioso = true: o site só está conferindo uma sessão já aberta (sem e-mail e sem nova linha na planilha).
  */
 const PLANILHA_ASSOCIADOS = '1JL9HHG6QtGEpCQbom9zNy9Qs4WiFTyiC';  // Controle de Associados
-const PASTA = '1-SITE_ACCESS';
-const ARQUIVO = 'AEP – Acessos ao site';
+const PASTA_ANTIGA = '1-SITE_ACCESS';   // até 15/12/2026; organizarPastas() leva tudo para 1-WEBSITE
+const ARQUIVO = 'AEP - Acesso ao site';
 const LINK_RENOVAR = 'https://docs.google.com/forms/d/e/1FAIpQLSd4h1lokAIYbH77uzdewSRfDnBc67HDL4qIfmXUzHtwbqYYGQ/viewform';
 const SITE_URL = 'https://aepescalada.org.br/';   // endereço do site (botões dos e-mails)
 const DIAS_AVISO = 30;             // "vencendo" = faltam até 30 dias
@@ -194,9 +194,7 @@ function planilhaAcessos() {
   let id = props.getProperty('planilhaAcessos'), ss = null;
   if (id) try { ss = SpreadsheetApp.openById(id); } catch (e) { ss = null; }
   if (!ss) {
-    const pastas = DriveApp.getFoldersByName(PASTA);
-    const pasta = pastas.hasNext() ? pastas.next() : DriveApp.createFolder(PASTA);
-    const arqs = pasta.getFilesByName(ARQUIVO);
+    const pasta = pastaDe('acesso'), arqs = pasta.getFilesByName(ARQUIVO);
     if (arqs.hasNext()) ss = SpreadsheetApp.openById(arqs.next().getId());
     else { ss = SpreadsheetApp.create(ARQUIVO); DriveApp.getFileById(ss.getId()).moveTo(pasta); }
     props.setProperty('planilhaAcessos', ss.getId());
@@ -343,7 +341,7 @@ function pedidoPix(d, email) {
   if (n >= 3) return { ok: false, erro: 'limite' };
   props.setProperty(ch, JSON.stringify({ d: hoje, n: n + 1 }));
   const id = 'P' + Utilities.formatDate(new Date(), FUSO, 'yyMMdd-HHmmss') + '-' + Math.floor(Math.random() * 900 + 100);
-  const s = pastaSite(), pp = s.getFoldersByName(PASTA_COMPROVANTES), pasta = pp.hasNext() ? pp.next() : s.createFolder(PASTA_COMPROVANTES);
+  const pasta = subpasta('acesso', PASTA_COMPROVANTES, 'pasta:comprovantes');
   const ext = tipo === 'application/pdf' ? '.pdf' : tipo === 'image/png' ? '.png' : tipo === 'image/webp' ? '.webp' : '.jpg';
   const arq = pasta.createFile(Utilities.newBlob(Utilities.base64Decode(String(d.comprovante)), tipo, id + ext));
   const L = COLS_30.map(() => '');
@@ -423,7 +421,7 @@ function instalar() {
    Cada envio vira uma linha na planilha "AEP – Contribuições aos croquis" (pasta 1-SITE_ACCESS), com Status "Pendente".
    A AEP revisa e muda para "Aprovado" ou "Recusado". O croqui digital lê as aprovadas (?contrib=1&setor=...) e as mostra
    sozinho; pode levar até 10 minutos depois da aprovação. Dá para corrigir as colunas de texto antes de aprovar. */
-const ARQ_CONTRIB = 'AEP – Contribuições aos croquis';
+const ARQ_CONTRIB = 'AEP - Contribuições aos Croquis';
 const PASTA_FOTOS = 'Contribuições – fotos';
 const LIMITE_CONTRIB_DIA = 10;     // por e-mail
 const COLS = ['ID', 'Recebida em', 'Status', 'Tipo', 'Croqui', 'Bloco / setor', 'Nome', 'Graduação', 'Nome atual', 'Graduação atual',
@@ -516,7 +514,7 @@ function planilhaContrib() {
   let id = props.getProperty('planilhaContrib'), ss = null;
   if (id) try { ss = SpreadsheetApp.openById(id); } catch (e) { ss = null; }
   if (!ss) {
-    const pasta = pastaSite(), arqs = pasta.getFilesByName(ARQ_CONTRIB);
+    const pasta = pastaDe('contrib'), arqs = pasta.getFilesByName(ARQ_CONTRIB);
     if (arqs.hasNext()) ss = SpreadsheetApp.openById(arqs.next().getId());
     else { ss = SpreadsheetApp.create(ARQ_CONTRIB); DriveApp.getFileById(ss.getId()).moveTo(pasta); }
     props.setProperty('planilhaContrib', ss.getId());
@@ -533,8 +531,7 @@ function planilhaContrib() {
   }
   return ss;
 }
-function pastaSite() { const p = DriveApp.getFoldersByName(PASTA); return p.hasNext() ? p.next() : DriveApp.createFolder(PASTA); }
-function pastaFotos() { const s = pastaSite(), p = s.getFoldersByName(PASTA_FOTOS); return p.hasNext() ? p.next() : s.createFolder(PASTA_FOTOS); }
+function pastaFotos() { return subpasta('contrib', PASTA_FOTOS, 'pasta:fotos'); }
 
 function limpar(s) { s = String(s || '').slice(0, 200); return /^[=+\-@]/.test(s) ? "'" + s : s; }   // evita fórmulas
 function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
@@ -548,14 +545,14 @@ function json(o) { return ContentService.createTextOutput(JSON.stringify(o)).set
    As abas são protegidas (aviso antes de editar à mão): só o script grava. Para mostrar a alguém, compartilhe como "Leitor".
    Na primeira vez, o que estava na aba antiga "Marcações" (planilha de acessos) é copiado para cá.
    GET ?analises=1 devolve os totais para a página Análises. */
-const ARQ_MARCAS = 'AEP – Marcações';
+const ARQ_MARCAS = 'AEP - Marcações';
 const COLS_MARCAS = ['Nº AEP', 'Linha (id)', 'Nº e nome', 'Bloco / setor', 'Grau', 'Tipo', 'Data', 'Atualizado em'];
 function planilhaMarcas() {
   const props = PropertiesService.getScriptProperties();
   let id = props.getProperty('planilhaMarcas'), ss = null;
   if (id) try { ss = SpreadsheetApp.openById(id); } catch (e) { ss = null; }
   if (!ss) {
-    const pasta = pastaSite(), arqs = pasta.getFilesByName(ARQ_MARCAS);
+    const pasta = pastaDe('marcas'), arqs = pasta.getFilesByName(ARQ_MARCAS);
     if (arqs.hasNext()) ss = SpreadsheetApp.openById(arqs.next().getId());
     else { ss = SpreadsheetApp.create(ARQ_MARCAS); DriveApp.getFileById(ss.getId()).moveTo(pasta); }
     props.setProperty('planilhaMarcas', ss.getId());
@@ -744,7 +741,7 @@ function faixaIdade(n) {
    Só Cadastro e Entrar feitos DENTRO do app instalado (não cada abertura do app). O site manda origem:'app'.
    Planilha "AEP – Acessos ao app" na pasta 1-SITE_ACCESS (criada sozinha), aba "Acessos": as mesmas colunas da
    "AEP – Acessos ao site" + Sistema (Android/iPhone/Windows) e Aparelho (identificador aleatório). */
-const ARQ_APP = 'AEP – Acessos ao app';
+const ARQ_APP = 'AEP - Acesso ao app';
 const COLS_APP = ['Data e hora', 'Nome', 'E-mail', 'Cidade/País', 'Data de nascimento', 'Situação da anuidade', 'Plano', 'Vencimento', 'Nº AEP', 'E-mail enviado', 'Forma', 'Sistema', 'Aparelho'];
 function registrarNoApp(linha, d) {
   planilhaApp().getSheetByName('Acessos').appendRow(linha.concat([limpar(d.sistema), limpar(String(d.dispositivo || '').replace(/[^\w-]/g, '').slice(0, 64))]));
@@ -754,7 +751,7 @@ function planilhaApp() {
   let id = props.getProperty('planilhaApp'), ss = null;
   if (id) try { ss = SpreadsheetApp.openById(id); } catch (e) { ss = null; }
   if (!ss) {
-    const pasta = pastaSite(), arqs = pasta.getFilesByName(ARQ_APP);
+    const pasta = pastaDe('acesso'), arqs = pasta.getFilesByName(ARQ_APP);
     if (arqs.hasNext()) ss = SpreadsheetApp.openById(arqs.next().getId());
     else { ss = SpreadsheetApp.create(ARQ_APP); DriveApp.getFileById(ss.getId()).moveTo(pasta); }
     props.setProperty('planilhaApp', ss.getId());
@@ -764,4 +761,49 @@ function planilhaApp() {
     const p1 = ss.getSheetByName('Página1') || ss.getSheetByName('Sheet1'); if (p1) ss.deleteSheet(p1);
   }
   return ss;
+}
+/* ---------------- Pastas no Drive (Marcelo, 15/12/2026) ----------------
+   1-WEBSITE / 1.1 ACESSO (AEP - Acesso ao site, AEP - Acesso ao app, comprovantes do acesso de 30 dias)
+             / 1.2 CONTRIBUICAO (AEP - Contribuições aos Croquis, fotos)
+             / 1.3 LOG MARCAÇÕES (AEP - Marcações)
+   O script guarda o ID de cada pasta e planilha: dá para renomear ou mover à vontade depois, nada se perde. */
+const PASTAS = { raiz: '1-WEBSITE', acesso: '1.1 ACESSO', contrib: '1.2 CONTRIBUICAO', marcas: '1.3 LOG MARCAÇÕES' };
+function porId(prop) {
+  const id = PropertiesService.getScriptProperties().getProperty(prop);
+  if (id) try { const f = DriveApp.getFolderById(id); if (!f.isTrashed()) return f; } catch (e) {}
+  return null;
+}
+function pastaDe(chave) {
+  const prop = 'pasta:' + chave, achada = porId(prop); if (achada) return achada;
+  const pai = chave === 'raiz' ? null : pastaDe('raiz');
+  const it = pai ? pai.getFoldersByName(PASTAS[chave]) : DriveApp.getFoldersByName(PASTAS[chave]);
+  const f = it.hasNext() ? it.next() : pai ? pai.createFolder(PASTAS[chave]) : DriveApp.createFolder(PASTAS[chave]);
+  PropertiesService.getScriptProperties().setProperty(prop, f.getId());
+  return f;
+}
+function subpasta(chave, nome, prop) {
+  const achada = porId(prop); if (achada) return achada;
+  const pai = pastaDe(chave), it = pai.getFoldersByName(nome), f = it.hasNext() ? it.next() : pai.createFolder(nome);
+  PropertiesService.getScriptProperties().setProperty(prop, f.getId());
+  return f;
+}
+/* rode UMA vez no editor (Executar): cria 1-WEBSITE e as subpastas, move e renomeia as 4 planilhas e as pastas de fotos
+   e comprovantes, e manda a pasta antiga 1-SITE_ACCESS para a lixeira se ela ficar vazia. */
+function organizarPastas() {
+  const props = PropertiesService.getScriptProperties();
+  planilhaAcessos(); planilhaApp(); planilhaContrib(); planilhaMarcas();   // garante que as 4 existem (IDs guardados)
+  [['planilhaAcessos', 'acesso', ARQUIVO], ['planilhaApp', 'acesso', ARQ_APP], ['planilhaContrib', 'contrib', ARQ_CONTRIB], ['planilhaMarcas', 'marcas', ARQ_MARCAS]].forEach(([p, chave, nome]) => {
+    const f = DriveApp.getFileById(props.getProperty(p)); f.setName(nome); f.moveTo(pastaDe(chave));
+    console.log(nome + ' → ' + PASTAS.raiz + ' / ' + PASTAS[chave]);
+  });
+  const antigas = DriveApp.getFoldersByName(PASTA_ANTIGA);
+  while (antigas.hasNext()) {
+    const velha = antigas.next();
+    [[PASTA_FOTOS, 'contrib', 'pasta:fotos'], [PASTA_COMPROVANTES, 'acesso', 'pasta:comprovantes']].forEach(([nome, chave, prop]) => {
+      const it = velha.getFoldersByName(nome);
+      while (it.hasNext()) { const sub = it.next(); sub.moveTo(pastaDe(chave)); if (!porId(prop)) props.setProperty(prop, sub.getId()); console.log(nome + ' → ' + PASTAS[chave]); }
+    });
+    if (!velha.getFiles().hasNext() && !velha.getFolders().hasNext()) { velha.setTrashed(true); console.log(PASTA_ANTIGA + ' vazia: foi para a lixeira'); }
+    else console.log(PASTA_ANTIGA + ' ainda tem arquivos: confira e apague à mão se quiser');
+  }
 }
