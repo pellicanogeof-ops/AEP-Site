@@ -53,7 +53,7 @@
     '<a href="'+ROOT+'conta/offline.html" data-offline-link'+(navigator.onLine?' hidden':'')+'>Offline</a>'+
     pdf+
     '<span data-off="'+setor+'"></span>'+
-    '<span class="sp">Marcações salvas para '+(u.nome||u.email).replace(/[<>&]/g,'')+(u.aep?' · AEP nº '+String(u.aep).replace(/[<>&]/g,''):'')+'</span>';
+    '<span class="sp">Marcações salvas para '+(u.nome||u.email).replace(/[<>&]/g,'')+'</span>';
   document.body.prepend(bar);
   /* app instalável, "Baixar offline" e fila de contribuições */
   var off = document.createElement('script'); off.src = ROOT+'assets/js/offline.js'; document.head.appendChild(off);

@@ -260,7 +260,7 @@ function header(){
   };
   const acct = u
     ? `<li class="acct"><button class="top" aria-expanded="false">${avatarHtml(u)}${esc(u.nome.split(' ')[0])} <span class="car" aria-hidden="true"></span></button>
-        <div class="dd"><div class="small mute" style="padding:6px 12px">${Auth.isMember(u)?'Associado AEP nº '+esc(u.aep):(u.status==='vencido'?'Anuidade vencida (só PDFs)':u.status==='vencendo'?'Anuidade vencendo (só PDFs)':'Acesso aos PDFs')}</div>
+        <div class="dd"><div class="small mute" style="padding:6px 12px">${Auth.isMember(u)?'Associado AEP em dia':(u.status==='vencido'?'Anuidade vencida (só PDFs)':u.status==='vencendo'?'Anuidade vencendo (só PDFs)':'Acesso aos PDFs')}</div>
         <a href="${ROOT}conta/offline.html" data-offline-link${navigator.onLine?' hidden':''}>Offline</a><a href="${ROOT}conta/perfil.html">Perfil</a><a href="${ROOT}conta/analises.html">Minhas análises</a><a href="#" data-logout>Sair</a></div></li>`
     : `<li class="acct"><a class="top" href="${ROOT}conta/login.html">Entrar</a></li>`;
   const h = document.createElement('header'); h.className='site-h';
@@ -358,7 +358,7 @@ function croquisBody(p){
   let gate='';
   if(!u) gate = `<div class="notice"><b>Entre para abrir os croquis.</b> Basta nome, e-mail, cidade/país e data de nascimento: todos baixam os croquis originais em PDF, e o associado com a anuidade em dia também abre o croqui digital de cada setor, onde marca cadenas e pegões e acompanha suas análises.<div class="row" style="margin-top:12px"><a class="btn" href="${ROOT}conta/login.html?next=${next}">Entrar</a></div></div>`;
   else if(!mem) gate = `<div class="notice">${u.status==='vencido'||u.status==='vencendo'?`Sua anuidade ${u.status==='vencido'?'está vencida':'está vencendo'}: os croquis em PDF estão liberados; o croqui digital volta com a renovação. <a href="${ROOT}conta/perfil.html">Ver anuidade</a>`:`Os croquis em PDF estão liberados para baixar. O croqui digital (marcar cadenas e ver análises) é exclusivo para associados com a anuidade em dia. <a href="${ROOT}associado/index.html">Como se associar</a>`}</div>`;
-  else gate = `<div class="notice">Associado AEP nº ${esc(u.aep)}: croquis digitais e PDFs liberados. Suas marcações aparecem em <a href="${ROOT}conta/analises.html">Minhas análises</a>.</div>`;
+  else gate = `<div class="notice">Associado AEP em dia: croquis digitais e PDFs liberados. Suas marcações aparecem em <a href="${ROOT}conta/analises.html">Minhas análises</a>.</div>`;
   const pdfUrl = f => ROOT+'croquis/pdf/'+encodeURIComponent(f);
   /* caixa 'Croquis originais (PDF)' removida a pedido do Marcelo (09/12/2026); cada setor mantém o botão Baixar PDF */
   const pdfs = '' && (p.pdfs||[]).length ? `<div class="card" style="margin-top:22px"><h3 style="margin-top:0">Croquis originais (PDF)</h3><p class="small mute">Os arquivos originais, sem alteração, para baixar, ler e imprimir.</p><ul class="clean">${p.pdfs.map(([t,f])=>`<li>${u?`<a href="${pdfUrl(f)}" download>⬇ ${esc(t)}</a>`:`<span class="mute">🔒 ${esc(t)}</span>`}</li>`).join('')}</ul>${u?'':`<a class="btn" href="${ROOT}conta/login.html?next=${next}">Entrar para baixar</a>`}</div>` : '';

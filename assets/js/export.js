@@ -93,7 +93,7 @@ async function pdf(u, L){
   doc.setFont('helvetica', 'bold'); doc.setFontSize(16); doc.setTextColor(...VERDE);
   doc.text('Associação de Escalada do Planalto Central', x, 18);
   doc.setFont('helvetica', 'normal'); doc.setFontSize(11); doc.setTextColor(40);
-  doc.text('Cadenas e pegões de ' + (u.nome || u.email) + (u.aep ? '  ·  nº ' + u.aep : ''), x, 25);
+  doc.text('Cadenas e pegões de ' + (u.nome || u.email), x, 25);
   doc.setFontSize(9); doc.setTextColor(110);
   doc.text('Gerado em ' + new Date().toLocaleDateString('pt-BR') + ' a partir das marcações no croqui digital', x, 30);
   doc.setDrawColor(...VERDE); doc.setLineWidth(.6); doc.line(M, 35, W - M, 35);

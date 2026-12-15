@@ -22,7 +22,7 @@ const A=AEP_AUTH, D=AEP_DATA, {esc}=AEP_UTIL, C=AEP_CHARTS, m=document.getElemen
 const u=A.current();
 if(!u){ location.replace('login.html?next=conta/analises.html'); return }
 const head=`<section class="page-h"><div class="wrap"><div class="crumbs"><a href="perfil.html">Perfil</a> › Minhas análises</div><h1>Minhas análises</h1>
-  <p class="mute" style="margin:0">${esc(u.nome)}${A.isMember(u)?' · Associado AEP nº '+esc(u.aep):''}</p></div></section>`;
+  <p class="mute" style="margin:0">${esc(u.nome)}${A.isMember(u)?' · Associado AEP':''}</p></div></section>`;
 if(!A.isMember(u)){ m.innerHTML=head+`<div class="section"><div class="wrap"><div class="notice">As análises pessoais são exclusivas de associados AEP. <a href="perfil.html">Informe seu número AEP</a> ou <a href="../associado/index.html">veja como se associar</a>.</div></div></div>`; return }
 const st=await C.userStats(u), tot=st.total.reduce((a,b)=>a+b,0), env=st.cad+st.peg;
 const X=AEP_EXPORT;
