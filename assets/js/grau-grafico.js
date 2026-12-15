@@ -2,7 +2,8 @@
    Gráfico de barras: eixo x = graus (só os que existem nos croquis escolhidos), eixo y = nº de cadenas e/ou pegões.
    Boulders | Vias; árvore para escolher croquis e setores/blocos (Vias: pico › setor; Boulders: setor › bloco);
    Cadenas | Pegões | Ambos (empilhado). Graus com faixa (V4/5, 7a/b) contam no menor; Projeto e "?" ficam de fora.
-   Uso: AEP_GRAU(el, u)  — lê as marcações do usuário neste aparelho (AEP_SENDS) e os croqui.json. */
+   Uso: AEP_GRAU(el, u)     — marcações do usuário neste aparelho (Minhas análises);
+        AEP_GRAU(el, fonte) — fonte(setor) → {idDaLinha: [{s:'cadena'|'pegao', q:escalador}]} (AEP › Análises, todos). */
 (function(){
 const D = window.AEP_DATA, U = window.AEP_UTIL, X = window.AEP_EXPORT, esc = U.esc;
 const fmt = n => Number(n).toLocaleString('pt-BR');
@@ -16,11 +17,12 @@ function grau(g, via){
 }
 
 async function montar(el, u){
+  const fonte = typeof u === 'function' ? u : sec => { const S = AEP_SENDS.forUser(u, sec), o = {}; for(const id in S) o[id] = [{s:S[id] && S[id].s}]; return o };
   /* árvore: grupos (pico ou setor) › folhas (setor ou bloco), cada folha com as linhas e as marcações */
   const arv = {true:[], false:[]};
   for(const sec of D.sectors){
     let cq; try{ cq = await AEP_SENDS.croqui(sec) }catch(e){ continue }
-    const via = !!sec.sport, S = AEP_SENDS.forUser(u, sec), j = cq.data;
+    const via = !!sec.sport, F = fonte(sec) || {}, j = cq.data;
     const nomeG = via && X ? X.picoNome(sec) : sec.nome, pos = X ? X.posicao(sec) : 0;
     let G = arv[via].find(g => g.nome === nomeG);
     if(!G){ G = {nome:nomeG, pos, folhas:[]}; arv[via].push(G) }
@@ -29,7 +31,7 @@ async function montar(el, u){
     for(const [nome, ps] of partes){
       const linhas = [], marcas = [];
       ps.forEach(p => { const g = grau(p.grade, via); if(!g) return; linhas.push(g);
-        const v = S[p.id]; if(v && (v.s === 'cadena' || v.s === 'pegao')) marcas.push({g, s:v.s}) });
+        (F[p.id] || []).forEach(v => { if(v && (v.s === 'cadena' || v.s === 'pegao')) marcas.push({g, s:v.s, q:v.q}) }) });
       if(linhas.length) G.folhas.push({nome, linhas, marcas});
     }
   }
@@ -62,10 +64,10 @@ async function montar(el, u){
   }
 
   function grafico(){
-    const via = st.via, sel = st.sel[via], escala = new Map(), c = new Map(), p = new Map();
+    const via = st.via, sel = st.sel[via], escala = new Map(), c = new Map(), p = new Map(), quem = new Set();
     arv[via].forEach((g, gi) => g.folhas.forEach((f, fi) => { if(!sel.has(gi + '|' + fi)) return;
       f.linhas.forEach(x => escala.set(x.k, x.l));
-      f.marcas.forEach(m => { const M = m.s === 'cadena' ? c : p; M.set(m.g.k, (M.get(m.g.k) || 0) + 1) }) }));
+      f.marcas.forEach(m => { const M = m.s === 'cadena' ? c : p; M.set(m.g.k, (M.get(m.g.k) || 0) + 1); if(m.q != null && (st.modo === 'ambos' || st.modo === m.s)) quem.add(m.q) }) }));
     const ks = [...escala.keys()].sort((a, b) => a - b);
     if(!ks.length){ $('.gg-chart').innerHTML = '<div class="gg-vazio">Escolha ao menos um croqui ou setor na lista.</div>'; return }
     const mc = st.modo !== 'pegao', mp = st.modo !== 'cadena';
@@ -87,7 +89,7 @@ async function montar(el, u){
       svg += `<text x="${x + w / 2}" y="${T + H + 22}" text-anchor="middle" class="gg-tx">${esc(lb)}</text>`;
     });
     svg += `<line x1="${L}" x2="${W - 6}" y1="${T + H}" y2="${T + H}" class="gg-ax"/><text x="${L + (W - L) / 2}" y="${T + H + B - 2}" text-anchor="middle" class="gg-ty">grau</text>`;
-    const leg = [mc ? `<span><span class="sw" style="background:var(--cad)"></span>Cadenas <b>${fmt(tc)}</b></span>` : '', mp ? `<span><span class="sw" style="background:var(--peg)"></span>Pegões <b>${fmt(tp)}</b></span>` : ''].join('');
+    const leg = [mc ? `<span><span class="sw" style="background:var(--cad)"></span>Cadenas <b>${fmt(tc)}</b></span>` : '', mp ? `<span><span class="sw" style="background:var(--peg)"></span>Pegões <b>${fmt(tp)}</b></span>` : '', typeof u === 'function' ? `<span>Escaladores <b>${fmt(quem.size)}</b></span>` : ''].join('');
     $('.gg-chart').innerHTML = `<div class="legend gg-leg">${leg}</div><div class="gg-sc"><svg viewBox="0 0 ${W} ${T + H + B}" width="${W}" height="${T + H + B}" role="img" aria-label="Envios por grau">${svg}</svg></div>
       ${tc + tp ? '' : `<p class="mute small" style="margin:8px 0 0">Nenhum envio nos croquis escolhidos.</p>`}`;
   }

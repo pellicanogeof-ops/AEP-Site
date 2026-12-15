@@ -31,66 +31,46 @@
       <p class="small mute" style="margin:10px 0 0">Associados = ativos e perto de expirar. Não associados inclui os vencidos.</p></div>
   </div>
 
-  <h2 id="cadenas" style="margin-top:48px">Registro de cadenas por pico</h2>
+  <h2 id="cadenas" style="margin-top:48px">Cadenas e pegões dos associados</h2>
   <p class="mute" style="margin:6px 0 0;max-width:720px">Soma das cadenas e pegões que os associados marcam nos croquis digitais. Cada marcação entra aqui sozinha (sem sinal, ela sai do celular quando a internet voltar).</p>
-  <nav class="tabs" id="ptabs" aria-label="Escolher pico" style="margin-top:14px"></nav>
-  <div id="stabs" style="margin-top:10px"></div>
-  <div id="pico"></div>
-</div></div>
+  <div class="card" style="margin-top:14px"><div class="grid an-st">
+      <div><div class="stat" id="tC" style="color:var(--cad)">–</div><div class="stat-l">cadenas</div></div>
+      <div><div class="stat" id="tP" style="color:#b08a00">–</div><div class="stat-l">pegões</div></div>
+      <div><div class="stat" id="tE">–</div><div class="stat-l">escaladores</div></div>
+      <div><div class="stat" id="tL">–</div><div class="stat-l">linhas com envios</div></div></div></div>
+  <div class="card" style="margin-top:18px"><h3>Por grau</h3><div id="porGrau"><p class="mute">Carregando…</p></div></div></div></div>
 </main>
 <style>
 .an-st{grid-template-columns:repeat(4,1fr)}
 @media (max-width:640px){ .an-st{grid-template-columns:1fr 1fr;row-gap:18px} }
 @media (max-width:640px){ .an-t th,.an-t td{padding-left:4px;padding-right:4px;font-size:14px} .an-t th{letter-spacing:0} }
 .an-t{width:100%;table-layout:auto}
-.an-sec{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:14px}
-.an-sec .lb{font-weight:700;margin-right:4px}
-.an-sec button{min-height:38px;padding:0 14px;border-radius:19px;border:1px solid var(--line,#ddd);background:var(--card,#fff);color:inherit;font:600 15px "Source Sans 3",sans-serif;cursor:pointer}
-.an-sec button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
 </style>
 <script src="../../assets/js/data.js"></script>
 <script src="../../assets/js/site.js"></script>
 <script src="../../assets/js/charts.js"></script>
+<script src="../../assets/js/export.js"></script>
+<script src="../../assets/js/grau-grafico.js"></script>
 <script src="../../assets/js/marcas.js"></script>
 <script>
-/* Dados reais (14/12/2026): o Google Apps Script (config.acessoUrl, ?analises=1) devolve
+/* Dados reais (14/12/2026; gráfico Por grau 15/12/2026): o Google Apps Script (config.acessoUrl, ?analises=1) devolve
    - usuarios: associados ativos / perto de expirar / vencidos (planilha Controle de Associados),
-     não associados, cidade e idade de quem se cadastrou no site;
+     não associados, cidade e idade de quem se cadastrou (site e app);
    - marcas: cadenas e pegões de todos os associados, {croqui(lk): [[linha, 1 cadena|2 pegão, escalador]]}.
    Cada toque no croqui digital é enviado por assets/js/marcas.js. A última leitura fica guardada no aparelho. */
 (async function(){
-const D=AEP_DATA, C=AEP_CHARTS, {esc,band}=AEP_UTIL, API=(D.config||{}).acessoUrl||'';
-let cur = (location.hash.match(/pico=(\w+)/)||[])[1] || 'pep', curS = decodeURIComponent((location.hash.match(/setor=([^&]+)/)||[])[1]||'');
-let R = null;   // resposta do servidor
+const D=AEP_DATA, C=AEP_CHARTS, {esc}=AEP_UTIL, API=(D.config||{}).acessoUrl||'';
+let R = null;
 try{ R=JSON.parse(localStorage.getItem('aep:analises')||'null') }catch(e){}
 const aviso = (h, cls='') => { const a=document.getElementById('aviso'); a.className='notice '+cls; a.innerHTML=h };
 const hora = iso => { const d=new Date(iso); return isNaN(d)?'':d.toLocaleDateString('pt-BR')+' às '+d.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'}) };
-
-/* setores de cada pico: o PEP tem um croqui por setor; os outros picos têm os setores dentro do croqui */
-const SETOR_DE = {}, CQ = {};
-const chaveSetor = (s, pr) => D.sectors.filter(x=>x.pico===s.pico).length>1 ? s.id : String(pr.bloco||'').split(' · ')[0];
-await Promise.all(D.sectors.map(async s=>{ try{ CQ[s.id]=await AEP_SENDS.croqui(s) }catch(e){} }));
-for(const s of D.sectors){ const cq=CQ[s.id]; if(!cq) continue;
-  const L=SETOR_DE[s.pico]=SETOR_DE[s.pico]||[];
-  for(const pr of cq.problems){ const k=chaveSetor(s,pr); if(k && !L.some(x=>x.id===k)) L.push({id:k, nome:k===s.id?s.nome:k}) } }
-
-/* soma as marcações do servidor por pico e setor */
-const vazio = () => ({ total:0, peg:0, porFaixa:D.grades.map(()=>0), esc:new Set() });
-let soma = {};
-function somar(){
-  soma = {}; const M=(R&&R.marcas)||{};
-  for(const s of D.sectors){ const cq=CQ[s.id], lista=M[s.lk]; if(!cq||!lista) continue;
-    for(const [id,st,quem] of lista){ const pr=cq.byId[id]; if(!pr) continue;
-      const P=soma[s.pico]=soma[s.pico]||{};
-      for(const k of ['', chaveSetor(s,pr)]){ const L=P[k]=P[k]||vazio(); L.esc.add(quem);
-        if(st===1){ L.total++; const B=band(pr.grade); if(B) L.porFaixa[B.k]++ } else if(st===2) L.peg++ } } }
-}
 
 function tabela(el, linhas){
   const t=linhas.reduce((a,r)=>[a[0]+r[1],a[1]+r[2]],[0,0]);
   document.getElementById(el).innerHTML=(linhas.length?linhas:[['Ainda sem cadastros',0,0]]).map(r=>`<tr><td>${esc(r[0])}</td><td class="n">${C.fmt(r[1])}</td><td class="n">${C.fmt(r[2])}</td><td class="n">${C.fmt(r[1]+r[2])}</td></tr>`).join('')+
     `<tr><th>Total</th><th class="n">${C.fmt(t[0])}</th><th class="n">${C.fmt(t[1])}</th><th class="n">${C.fmt(t[0]+t[1])}</th></tr>` }
 
+let grafico = '';
 function draw(){
   const U=(R&&R.usuarios)||{};
   const n=[U.ativos||0,U.vencendo||0,U.vencidos||0,U.naoAssociados||0], tot=n.reduce((a,b)=>a+b,0);
@@ -100,34 +80,14 @@ function draw(){
   document.getElementById('nCad').textContent=U.cadastros!=null?'· '+C.fmt(U.cadastros)+' pessoas':'';
   tabela('tCid', U.cidades||[]);
   tabela('tIda', U.idades||[]);
-
-  document.getElementById('ptabs').innerHTML=D.picos.map(p=>`<button aria-pressed="${p.id===cur}" data-p="${p.id}">${esc(p.sigla)}</button>`).join('');
-  const p=D.picos.find(x=>x.id===cur)||D.picos[0], SET=SETOR_DE[cur]||[];
-  if(curS && !SET.some(x=>x.id===curS)) curS='';
-  document.getElementById('stabs').innerHTML=SET.length>1?`<div class="an-sec" role="group" aria-label="Escolher setor"><span class="lb">Setor:</span><button data-s="" aria-pressed="${!curS}">Todos</button>${SET.map(x=>`<button data-s="${esc(x.id)}" aria-pressed="${x.id===curS}">${esc(x.nome)}</button>`).join('')}</div>`:'';
-  const L=(soma[cur]||{})[curS]||vazio(), total=L.total;
-  const faixa=D.grades.map((g,i)=>({a:L.porFaixa[i]}));
-  const nome=curS?(SET.find(x=>x.id===curS)||{}).nome+' · '+p.sigla:p.nome;
-  if(!R){ document.getElementById('pico').innerHTML='<div class="placeholder" style="min-height:160px;display:grid;place-items:center;text-align:center"><p>Carregando as cadenas e pegões…</p></div>'; return }
-  if(!total && !L.peg){
-    document.getElementById('pico').innerHTML=`<div class="placeholder" style="min-height:220px;display:grid;place-items:center;text-align:center"><div><h3>Sem registros em ${esc(nome)}</h3><p>${SET.length?'Nenhuma cadena marcada ainda. Associados registram cadenas no croqui digital.':'O croqui digital deste pico está em preparação; os registros começam quando ele for publicado.'}</p></div></div>`;
-    return;
-  }
-  let porSetor='';
-  if(!curS && SET.length>1){
-    const linhas=SET.map(x=>{ const l=(soma[cur]||{})[x.id]; return [x, l?l.total:0, l?l.peg:0] }).filter(r=>r[1]||r[2]).sort((a,b)=>b[1]-a[1]||b[2]-a[2]);
-    porSetor=`<h4 class="mute" style="font-size:14px;text-transform:uppercase;letter-spacing:.05em;margin-top:22px">Por setor</h4><table class="t"><thead><tr><th>Setor</th><th class="n">Cadenas</th><th class="n">Pegões</th><th class="n">% cadenas</th></tr></thead><tbody>
-      ${linhas.map(([x,v,g])=>`<tr><td><a href="#" data-s="${esc(x.id)}">${esc(x.nome)}</a></td><td class="n">${C.fmt(v)}</td><td class="n">${C.fmt(g)}</td><td class="n">${C.pct(v,total)}%</td></tr>`).join('')}</tbody></table>`;
-  }
-  document.getElementById('pico').innerHTML=`<div class="grid two">
-    <div class="card"><h3>${esc(nome)}</h3><div class="grid" style="grid-template-columns:1fr 1fr 1fr;margin:8px 0 20px">
-      <div><div class="stat">${C.fmt(total)}</div><div class="stat-l">cadenas</div></div>
-      <div><div class="stat">${C.fmt(L.peg)}</div><div class="stat-l">pegões</div></div>
-      <div><div class="stat">${C.fmt(L.esc.size)}</div><div class="stat-l">escaladores</div></div></div>
-      <h4 class="mute" style="font-size:14px;text-transform:uppercase;letter-spacing:.05em">Cadenas por faixa de grau</h4>
-      ${C.gradeBars(faixa,{solid:true})}</div>
-    <div class="card"><h3>Por faixa de grau</h3><table class="t"><thead><tr><th>Faixa</th><th class="n">Cadenas</th><th class="n">%</th></tr></thead><tbody>
-      ${D.grades.map((g,i)=>`<tr><td><span class="sw" style="background:${g.c}"></span>${g.l}</td><td class="n">${C.fmt(faixa[i].a)}</td><td class="n">${C.pct(faixa[i].a,total)}%</td></tr>`).join('')}</tbody></table>${porSetor}</div></div>`;
+  if(!R) return;
+  /* totais de cadenas e pegões */
+  const M=R.marcas||{}; let c=0,p=0; const q=new Set(), lin=new Set();
+  for(const lk in M) M[lk].forEach(([id,st,quem])=>{ st===1?c++:p++; q.add(quem); lin.add(lk+'|'+id) });
+  [['tC',c],['tP',p],['tE',q.size],['tL',lin.size]].forEach(([id,v])=>document.getElementById(id).textContent=C.fmt(v));
+  /* gráfico Por grau (mesmo de Minhas análises), com as marcações de todos */
+  const chave=JSON.stringify(M); if(chave===grafico) return; grafico=chave;
+  AEP_GRAU(document.getElementById('porGrau'), sec => { const o={}; (M[sec.lk]||[]).forEach(([id,st,quem])=>(o[id]=o[id]||[]).push({s:st===1?'cadena':'pegao', q:quem})); return o });
 }
 
 /* lê o servidor: primeiro manda as marcações pendentes deste aparelho, depois busca os totais */
@@ -145,17 +105,12 @@ async function carregar(){
     aviso(`<b>Dados reais</b> de todos os associados, atualizados em ${hora(j.atualizado)}. <a href="#" id="atu">Atualizar</a>`,'ok');
   }catch(e){
     aviso(R ? `Sem conexão com o servidor agora: mostrando os dados de ${hora(R.atualizado)}. <a href="#" id="atu">Tentar de novo</a>`
-            : 'Não foi possível ler os dados agora (o servidor pode levar até 1 minuto na primeira leitura do dia). <a href="#" id="atu">Tentar de novo</a>','warn');
+            : 'Não foi possível ler os dados agora. <a href="#" id="atu">Tentar de novo</a>','warn');
   }
-  lendo=false; somar(); draw();
+  lendo=false; draw();
 }
-
-const hash = () => history.replaceState(null,'','#cadenas&pico='+cur+(curS?'&setor='+encodeURIComponent(curS):''));
-document.getElementById('ptabs').addEventListener('click',e=>{const b=e.target.closest('button[data-p]'); if(!b) return; cur=b.dataset.p; curS=''; hash(); draw()});
-document.addEventListener('click',e=>{
-  if(e.target.closest('#atu')){ e.preventDefault(); carregar(); return }
-  const b=e.target.closest('#stabs [data-s], #pico a[data-s]'); if(!b) return; e.preventDefault(); curS=b.dataset.s; hash(); draw()});
-somar(); draw();
+document.addEventListener('click',e=>{ if(e.target.closest('#atu')){ e.preventDefault(); carregar() } });
+draw();
 if(location.hash.startsWith('#cadenas')) document.getElementById('cadenas').scrollIntoView();
 carregar();
 })();</script>
