@@ -117,3 +117,7 @@ Não precisa rodar `instalar` de novo.
 **Para ligar:** cole o script, salve, rode **instalar** uma vez (cria as duas planilhas e copia as marcações) e publique uma **Nova versão** (Implantar › Gerenciar implantações › lápis).
 ## Pastas no Drive: 1-WEBSITE (15/12/2026)
 1-WEBSITE / **1.1 ACESSO** (AEP - Acesso ao site, AEP - Acesso ao app, pasta de comprovantes do acesso de 30 dias) / **1.2 CONTRIBUICAO** (AEP - Contribuições aos Croquis, pasta de fotos) / **1.3 LOG MARCAÇÕES** (AEP - Marcações). Feito pela função `organizarPastas` (rodar uma vez no editor). O script guarda o ID de cada pasta e planilha, então depois disso dá para renomear ou mover sem quebrar nada.
+
+## Associados sem e-mail na planilha (15/12/2026)
+Quem está no Controle de Associados **sem e-mail** (ex.: Jade Rocha Nobre) é achado no Cadastro pelo **nome completo** (sem acento/maiúscula; todas as palavras iguais). O e-mail digitado fica ligado a essa pessoa (propriedade "vinculos" do script) e daí em diante vale como se estivesse na planilha: número AEP, e-mail automático, Entrar, contribuições, Análises. Cada pessoa da planilha só se liga a **um** e-mail. Solução definitiva: preencher o e-mail dela na planilha (o da planilha sempre vale primeiro).
+Depois de implantar, rode **revisarNaoAssociados** uma vez: corrige as linhas "Não associado" das planilhas de acesso que agora batem pelo nome, cria o número AEP e manda o e-mail automático.

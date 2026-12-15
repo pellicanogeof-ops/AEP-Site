@@ -36,6 +36,7 @@ function doPost(e) {
     if (d.acao === 'contrib') return json(receberContribuicao(d, email));
     if (d.acao === 'pix') return json(pedidoPix(d, email));
     const nome = String(d.nome || '').trim().slice(0, 120);
+    if (nome) try { vincularPorNome(email, nome); } catch (e) { console.error(e); }   // associado sem e-mail na planilha: acha pelo nome completo
     const r = situacao(email);
     const out = { status: r.status, plano: r.plano || '', venc: r.venc || '', dias: r.dias };
     if (r.status === 'ok') out.aep = numeroAep(email, r.nome || nome);
@@ -121,8 +122,12 @@ function situacaoAssociado(p) {
 }
 /* lê a planilha (é um .xlsx no Drive: baixa e lê as abas Anual e Mensal). Guarda 10 minutos em cache. */
 function associados() {
-  const c = CacheService.getScriptCache().get('assoc');
-  return c ? JSON.parse(c) : lerAssociados().L;
+  const cache = CacheService.getScriptCache(), c = cache.get('assoc'), cn = cache.get('assoc-nome');
+  let L, N;
+  if (c && cn) { L = JSON.parse(c); N = JSON.parse(cn); } else { const x = lerAssociados(); L = x.L; N = x.N; }
+  const vin = vinculos();   // e-mails ligados pelo nome a associados sem e-mail na planilha
+  Object.keys(vin).forEach(e => { if (!L[e] && N[vin[e]]) L[e] = N[vin[e]]; });
+  return L;
 }
 /* contagem da página Análises: uma pessoa por e-mail (ou nome, quando não tem e-mail) */
 function resumoAssociados() {
@@ -161,8 +166,13 @@ function lerAssociados() {
     if ((m = v.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/))) return m[3] + '-' + ('0' + m[2]).slice(-2) + '-' + ('0' + m[1]).slice(-2);
     return '';
   };
-  const hoje = Utilities.formatDate(new Date(), FUSO, 'yyyy-MM-dd'), L = {};
-  const por = (email, p) => { if (!email) return; const o = L[email]; if (!o || (ativo(p) && !ativo(o))) L[email] = p; };
+  const hoje = Utilities.formatDate(new Date(), FUSO, 'yyyy-MM-dd'), L = {}, N = {};
+  const por = (email, p) => {
+    if (!email) {   // sem e-mail na planilha: guardado pelo nome completo, para o cadastro achar a pessoa pelo nome
+      const k = chaveNome(p.nome); if (k.split(' ').length < 2) return;
+      const o = N[k]; if (!o || (ativo(p) && !ativo(o))) N[k] = p; return;
+    }
+    const o = L[email]; if (!o || (ativo(p) && !ativo(o))) L[email] = p; };
   const ativo = p => p.plano === 'mensal' ? p.ativo : !!p.venc && p.venc >= hoje;
   const P = {};   // todas as pessoas (também as sem e-mail), para a contagem
   const pessoa = (email, p) => { const k = email || 'nome:' + String(p.nome).toLowerCase().replace(/\s+/g, ' '); const o = P[k]; if (!o || (ativo(p) && !ativo(o))) P[k] = p; };
@@ -173,7 +183,62 @@ function lerAssociados() {
     if (s === 'ok') resumo.ativos++; else if (s === 'vencendo') resumo.vencendo++; else if (s === 'vencido') resumo.vencidos++; });
   try { cache.put('assoc', JSON.stringify(L), 600); } catch (e) {}
   try { cache.put('assoc-resumo', JSON.stringify(resumo), 600); } catch (e) {}
-  return { L, resumo };
+  try { cache.put('assoc-nome', JSON.stringify(N), 600); } catch (e) {}
+  return { L, N, resumo };
+}
+
+/* ---------------- associados sem e-mail na planilha (15/12/2026) ----------------
+   Quem não tem e-mail no Controle de Associados é achado pelo NOME COMPLETO digitado no Cadastro
+   (sem acento, maiúscula ou espaço extra; todas as palavras iguais). O e-mail do cadastro fica ligado
+   a essa pessoa (propriedade "vinculos" do script) e daí em diante vale como se estivesse na planilha.
+   Cada pessoa da planilha só pode ser ligada a UM e-mail. Se a AEP preencher o e-mail na planilha, vale o da planilha. */
+function chaveNome(s) {
+  return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z]+/g, ' ').trim();
+}
+function semEmail() {
+  const c = CacheService.getScriptCache().get('assoc-nome');
+  return c ? JSON.parse(c) : lerAssociados().N;
+}
+function vinculos() {
+  return JSON.parse(PropertiesService.getScriptProperties().getProperty('vinculos') || '{}');
+}
+/* liga o e-mail ao associado sem e-mail que tem exatamente este nome. Devolve true se ligou agora ou já estava ligado. */
+function vincularPorNome(email, nome) {
+  if (associados()[email]) return true;
+  const k = chaveNome(nome); if (k.split(' ').length < 2) return false;
+  if (!semEmail()[k]) return false;
+  const vin = vinculos();
+  if (Object.keys(vin).some(e => e !== email && vin[e] === k)) { console.warn('Nome "' + nome + '" já ligado a outro e-mail; ' + email + ' não foi ligado'); return false; }
+  vin[email] = k;
+  PropertiesService.getScriptProperties().setProperty('vinculos', JSON.stringify(vin));
+  console.log('Associado sem e-mail na planilha ligado pelo nome: ' + nome + ' → ' + email);
+  return true;
+}
+/* Rode UMA VEZ no editor depois de implantar: revê os cadastros "Não associado" das planilhas de acesso (site e app).
+   Quem agora é achado pelo nome ganha situação, número AEP e o e-mail automático, e a linha é corrigida. */
+function revisarNaoAssociados() {
+  const ST = { ok: 'Em dia', vencendo: 'Vencendo', vencido: 'Vencida', 'sem-data': 'Sem data', 'nao-associado': 'Não associado' };
+  const folhas = [planilhaAcessos().getSheetByName('Acessos')];
+  try { folhas.push(planilhaApp().getSheetByName('Acessos')); } catch (e) { console.error(e); }
+  let n = 0;
+  folhas.forEach(sh => {
+    const v = sh.getDataRange().getValues();
+    for (let i = 1; i < v.length; i++) {
+      const nome = String(v[i][1] || ''), email = String(v[i][2] || '').trim().toLowerCase();
+      if (String(v[i][5]) !== 'Não associado' || !email || !vincularPorNome(email, nome)) continue;
+      const r = situacao(email);
+      if (r.status === 'nao-associado') continue;
+      const aep = r.status === 'ok' ? numeroAep(email, r.nome || nome) : '';
+      let enviado = String(v[i][9] || 'não');
+      if ((r.plano !== '30 dias' || r.status === 'ok') && podeEnviar(email, r.status)) { enviarEmail(email, r.nome || nome, r, aep); enviado = 'sim'; }
+      sh.getRange(i + 1, 6, 1, 5).setValues([[ST[r.status] || r.status, r.plano || '', r.venc ? r.venc.split('-').reverse().join('/') : '', aep, enviado]]);
+      console.log('Corrigido: ' + nome + ' (' + email + ') → ' + (ST[r.status] || r.status) + (aep ? ' · ' + aep : '') + ' · e-mail ' + enviado);
+      n++;
+    }
+  });
+  CacheService.getScriptCache().remove('numeros');
+  try { atualizarAnalises(); } catch (e) { console.error(e); }
+  console.log(n + ' cadastro(s) corrigido(s).');
 }
 
 /* ---------------- número AEP: um por e-mail, fixo, guardado na aba "Números AEP" ---------------- */
