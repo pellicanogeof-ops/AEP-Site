@@ -33,7 +33,15 @@
       <p class="small mute" style="margin:0">Primeira vez no site? Faça o cadastro. Se o seu e-mail estiver na lista de associados, enviamos o seu número AEP.</p>
       <label class="l">Nome<input class="i" name="nome" autocomplete="name" required placeholder="Seu nome completo"></label>
       <label class="l">E-mail<small>O mesmo e-mail do seu cadastro na AEP, se for associado.</small><input class="i" name="email" type="email" autocomplete="email" required placeholder="voce@exemplo.com"></label>
-      <label class="l">Cidade/País<input class="i" name="cidade" autocomplete="address-level2" required placeholder="Ex.: Brasília/Brasil"></label>
+      <label class="l">Cidade/País<select class="i" name="cidadeSel" id="cidSel" required>
+        <option value="">Escolha…</option>
+        <option>Brasília - DF / Brasil</option>
+        <option>Cocalzinho de Goiás - GO / Brasil</option>
+        <option>Anápolis - GO / Brasil</option>
+        <option>Goiânia - GO / Brasil</option>
+        <option>Alto Paraíso - GO / Brasil</option>
+        <option value="Outros">Outros</option></select></label>
+      <label class="l" id="cidOutraL" hidden>Qual cidade e país? <small>Opcional.</small><input class="i" name="cidadeOutra" id="cidOutra" autocomplete="address-level2" maxlength="80" placeholder="Ex.: Pirenópolis - GO / Brasil"></label>
       <label class="l">Data de nascimento<input class="i" name="nascimento" id="nasc" inputmode="numeric" autocomplete="bday" required placeholder="dd/mm/aaaa" maxlength="10"></label>
       <div class="err" id="errc" role="alert"></div>
       <div class="row"><button class="btn" type="submit" id="okc">Cadastrar</button></div>
@@ -121,14 +129,17 @@ fe.addEventListener('submit',async e=>{e.preventDefault(); const err=document.ge
   resultado(r, {nome:r.nome||nome, email:r.email}, fe, true);
 });
 
-/* CADASTRO: nome, e-mail, cidade/país, nascimento */
+/* CADASTRO: nome, e-mail, cidade/país, nascimento. Cidade/País: lista com as cidades mais comuns + Outros (texto opcional) (Marcelo, 15/12/2026) */
+const cidSel=document.getElementById('cidSel'), cidOutraL=document.getElementById('cidOutraL');
+cidSel.addEventListener('change',()=>{cidOutraL.hidden=cidSel.value!=='Outros'; if(!cidOutraL.hidden) document.getElementById('cidOutra').focus()});
 fc.addEventListener('submit',async e=>{e.preventDefault(); const err=document.getElementById('errc'), ok=document.getElementById('okc'); err.textContent=''; msg.hidden=true;
   const d=Object.fromEntries(new FormData(fc));
+  d.cidade = d.cidadeSel==='Outros' ? (String(d.cidadeOutra||'').trim() || 'Outros') : (d.cidadeSel||''); delete d.cidadeSel; delete d.cidadeOutra;
   for(const k of ['nome','email','cidade','nascimento']) d[k]=String(d[k]||'').trim();
   d.email=d.email.toLowerCase();
   if(!d.nome){err.textContent='Informe o seu nome.'; fc.nome.focus(); return}
   if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)){err.textContent='Informe um e-mail válido.'; fc.email.focus(); return}
-  if(!d.cidade){err.textContent='Informe a sua cidade e país (ex.: Brasília/Brasil).'; fc.cidade.focus(); return}
+  if(!d.cidade){err.textContent='Escolha a sua cidade (ou Outros).'; cidSel.focus(); return}
   if(!dataOk(d.nascimento)){err.textContent='Informe a data de nascimento no formato dd/mm/aaaa.'; nasc.focus(); return}
   ok.disabled=true; ok.textContent='Conferindo…';
   const lento=setTimeout(()=>{err.textContent='Conferindo a lista de associados… na primeira vez do dia pode levar até 1 minuto.'},6000);

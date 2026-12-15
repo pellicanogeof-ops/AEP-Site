@@ -812,7 +812,7 @@ function usuariosAnalise() {
 const UF_BR = 'ac al ap am ba ce df es go ma mt ms mg pa pb pr pe pi rj rn rs ro rr sc sp se to'.split(' ');
 const ESTADOS_BR = ['acre', 'alagoas', 'amapa', 'amazonas', 'bahia', 'ceara', 'distrito federal', 'espirito santo', 'goias', 'maranhao', 'mato grosso', 'mato grosso do sul',
   'minas gerais', 'para', 'paraiba', 'parana', 'pernambuco', 'piaui', 'rio de janeiro', 'rio grande do norte', 'rio grande do sul', 'rondonia', 'roraima', 'santa catarina', 'sao paulo', 'sergipe', 'tocantins'];
-const APELIDOS_CIDADE = { bsb: 'brasilia', 'df': 'brasilia', 'distrito federal': 'brasilia', 'plano piloto': 'brasilia', goiania: 'goiania', 'sp': 'sao paulo', 'rj': 'rio de janeiro', 'bh': 'belo horizonte' };
+const APELIDOS_CIDADE = { bsb: 'brasilia', 'df': 'brasilia', 'distrito federal': 'brasilia', 'plano piloto': 'brasilia', goiania: 'goiania', 'sp': 'sao paulo', 'rj': 'rio de janeiro', 'bh': 'belo horizonte', 'alto paraiso de goias': 'alto paraiso', cocalzinho: 'cocalzinho de goias' };
 function lugar(s) {
   const t = String(s || '').replace(/\s+/g, ' ').trim().replace(/-\s*([A-Za-z]{2})$/, ', $1'); if (!t) return null;   // Águas Claras-DF
   const k = x => String(x).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
@@ -820,11 +820,12 @@ function lugar(s) {
   if (!partes.length) return null;
   const brasil = q => !q || UF_BR.indexOf(q) >= 0 || ESTADOS_BR.indexOf(q) >= 0 || /^(brasil|brazil|br|bra)$/.test(q);
   let cid = partes[0], kc = k(cid); kc = APELIDOS_CIDADE[kc] || kc;
+  if (/^outr[oa]s?$/.test(kc)) return { k: 'outros', nome: 'Outros' };   // opção Outros do cadastro, sem cidade digitada
   const outro = partes.slice(1).find(p => !brasil(k(p)));
   const kp = outro ? k(outro) : 'brasil';
   const bonito = x => x.toLowerCase().replace(/(^|\s)(\S)/g, (m, a, b) => a + b.toUpperCase()).replace(/\s(De|Da|Do|Das|Dos|E)(?=\s)/g, m => m.toLowerCase());
   const COM_ACENTO = { brasilia: 'Brasília', goiania: 'Goiânia', anapolis: 'Anápolis', pirenopolis: 'Pirenópolis', 'sao paulo': 'São Paulo', 'rio de janeiro': 'Rio de Janeiro', 'belo horizonte': 'Belo Horizonte',
-    'alto paraiso de goias': 'Alto Paraíso de Goiás', 'cocalzinho de goias': 'Cocalzinho de Goiás', 'aguas claras': 'Águas Claras', 'aguas lindas de goias': 'Águas Lindas de Goiás', 'sao sebastiao': 'São Sebastião' };
+    'alto paraiso': 'Alto Paraíso', 'cocalzinho de goias': 'Cocalzinho de Goiás', 'aguas claras': 'Águas Claras', 'aguas lindas de goias': 'Águas Lindas de Goiás', 'sao sebastiao': 'São Sebastião' };
   const nomeCid = COM_ACENTO[kc] || (APELIDOS_CIDADE[k(cid)] ? bonito(kc) : bonito(cid));
   return { k: kc + '|' + kp, nome: nomeCid + ', ' + (outro ? bonito(outro) : 'Brasil') };
 }
