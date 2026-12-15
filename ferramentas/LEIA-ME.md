@@ -108,3 +108,7 @@ Não precisa rodar `instalar` de novo.
 **Atualização 14/12/2026 (noite):** depois de colar o script e publicar a nova versão, escolha a função `instalar` no menu do editor e clique **Executar** uma vez. Ela cria o gatilho `atualizarAnalises` (a cada 10 min), que deixa os totais prontos: a página Análises abre em 1 a 2 segundos em vez de até 1 minuto.
 
 **Atualização 15/12/2026:** cada aparelho (site no PC, app no celular) agora também BAIXA as marcações do próprio associado (POST `acao:'minhas'`), então app e site mostram as mesmas cadenas e pegões. Cole o script e publique uma **Nova versão** (não precisa rodar `instalar`).
+
+## AEP – Acessos ao app (15/12/2026)
+Cada vez que alguém abre o **app instalado** (celular ou PC), entra uma linha na planilha **AEP – Acessos ao app**, criada sozinha na pasta 1-SITE_ACCESS na primeira abertura: Data e hora, Nome, E-mail, Nº AEP, Situação, Sistema (Android/iPhone/Windows), Versão do app, Aberto sem sinal, Página, Aparelho, Recebido em. Uma linha por abertura; sem sinal o celular guarda e envia depois. O site no navegador (sem instalar) não entra aqui, continua só em Acessos ao site.
+**Para ligar:** cole o script, salve e publique uma **Nova versão** (Implantar › Gerenciar implantações › lápis). Não precisa rodar instalar.

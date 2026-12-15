@@ -18,7 +18,7 @@ const PLANILHA_ASSOCIADOS = '1JL9HHG6QtGEpCQbom9zNy9Qs4WiFTyiC';  // Controle de
 const PASTA = '1-SITE_ACCESS';
 const ARQUIVO = 'AEP – Acessos ao site';
 const LINK_RENOVAR = 'https://docs.google.com/forms/d/e/1FAIpQLSd4h1lokAIYbH77uzdewSRfDnBc67HDL4qIfmXUzHtwbqYYGQ/viewform';
-const SITE_URL = '';               // endereço do site quando estiver no ar (ex.: https://usuario.github.io/aep/)
+const SITE_URL = 'https://aepescalada.org.br/';   // endereço do site (botões dos e-mails)
 const DIAS_AVISO = 30;             // "vencendo" = faltam até 30 dias
 const LIMITE_EMAILS_POR_DIA = 80;  // a conta Gmail gratuita envia até 100 por dia
 const PRIMEIRO_NUMERO = 124;       // AEP-0123 é o usuário de demonstração do site
@@ -31,6 +31,7 @@ function doPost(e) {
     if (d.acao === 'entrar') return json(entrarNumero(d));
     if (d.acao === 'marcas') return json(receberMarcas(d));
     if (d.acao === 'minhas') return json(minhasMarcas(d));
+    if (d.acao === 'app') return json(registrarApp(d));
     const email = String(d.email || '').trim().toLowerCase();
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return json({ status: 'erro', erro: 'email' });
     if (d.acao === 'contrib') return json(receberContribuicao(d, email));
@@ -672,4 +673,43 @@ function faixaIdade(n) {
   if (!d || isNaN(d)) return null;
   const a = Math.floor((Date.now() - d) / 31557600000); if (a < 5 || a > 100) return null;
   return a < 18 ? 'Até 17' : a < 25 ? '18 a 24' : a < 35 ? '25 a 34' : a < 45 ? '35 a 44' : a < 55 ? '45 a 54' : '55 ou mais';
+}
+
+/* ---------------- AEP – Acessos ao app (Marcelo, 15/12/2026) ----------------
+   Cada vez que alguém abre o app instalado (celular ou PC), o site manda POST { acao:'app', itens:[...] }.
+   Uma linha por abertura na planilha "AEP – Acessos ao app" (pasta 1-SITE_ACCESS, criada sozinha na primeira vez).
+   Sem sinal, o celular guarda as aberturas e manda depois (a coluna "Data e hora" é a hora em que o app foi aberto). */
+const ARQ_APP = 'AEP – Acessos ao app';
+const COLS_APP = ['Data e hora', 'Nome', 'E-mail', 'Nº AEP', 'Situação', 'Sistema', 'Versão do app', 'Aberto sem sinal', 'Página', 'Aparelho', 'Recebido em'];
+function registrarApp(d) {
+  const SIT = { ok: 'Em dia', vencendo: 'Vencendo', vencido: 'Vencida', 'nao-associado': 'Não associado', 'sem-data': 'Sem data' };
+  const itens = (Array.isArray(d.itens) ? d.itens : []).slice(0, 50).filter(x => x && typeof x === 'object');
+  const agora = new Date();
+  const linhas = itens.map(x => {
+    let q = new Date(x.quando); if (isNaN(q) || q > agora || agora - q > 60 * 864e5) q = agora;
+    return [q, limpar(x.nome), limpar(String(x.email || '').toLowerCase()), limpar(String(x.aep || '').toUpperCase()), limpar(SIT[x.status] || x.status),
+      limpar(x.sistema), limpar(x.versao), x.semSinal ? 'sim' : 'não', limpar(x.pagina), limpar(String(x.aparelho || '').replace(/[^\w-]/g, '').slice(0, 64)), agora];
+  });
+  if (!linhas.length) return { ok: true, gravadas: 0 };
+  const sh = planilhaApp().getSheetByName('Acessos ao app');
+  sh.getRange(sh.getLastRow() + 1, 1, linhas.length, COLS_APP.length).setValues(linhas);
+  return { ok: true, gravadas: linhas.length };
+}
+function planilhaApp() {
+  const props = PropertiesService.getScriptProperties();
+  let id = props.getProperty('planilhaApp'), ss = null;
+  if (id) try { ss = SpreadsheetApp.openById(id); } catch (e) { ss = null; }
+  if (!ss) {
+    const pasta = pastaSite(), arqs = pasta.getFilesByName(ARQ_APP);
+    if (arqs.hasNext()) ss = SpreadsheetApp.openById(arqs.next().getId());
+    else { ss = SpreadsheetApp.create(ARQ_APP); DriveApp.getFileById(ss.getId()).moveTo(pasta); }
+    props.setProperty('planilhaApp', ss.getId());
+  }
+  if (!ss.getSheetByName('Acessos ao app')) {
+    const sh = aba(ss, 'Acessos ao app', COLS_APP);
+    sh.getRange('A:A').setNumberFormat('dd/MM/yyyy HH:mm:ss'); sh.getRange('K:K').setNumberFormat('dd/MM/yyyy HH:mm:ss');
+    sh.setColumnWidth(1, 150); sh.setColumnWidth(11, 150);
+    const p1 = ss.getSheetByName('Página1') || ss.getSheetByName('Sheet1'); if (p1) ss.deleteSheet(p1);
+  }
+  return ss;
 }

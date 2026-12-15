@@ -342,6 +342,38 @@ window.AEP_OFF = { ROOT, suporta, baixar, remover, lista, montar, fila, liberado
 sinal(); banner();
 if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => { montar(); banner() }); else montar();
 if(navigator.onLine){ setTimeout(() => { fila.enviar(); verificarVersoes() }, 2500) }
+/* AEP – Acessos ao app (15/12/2026): cada abertura do app instalado vira uma linha na planilha do Drive (1-SITE_ACCESS).
+   Uma vez por abertura (sessionStorage); sem sinal fica em aep:app-fila e sai quando a internet voltar. */
+const FILA_APP = 'aep:app-fila';
+const lerJ = (k, d) => { try{ return JSON.parse(localStorage.getItem(k) || 'null') || d }catch(e){ return d } };
+let enviandoApp = false;
+async function enviarApp(){
+  const API = (D().config || {}).acessoUrl, F = lerJ(FILA_APP, []);
+  if(enviandoApp || !API || !navigator.onLine || !F.length) return;
+  enviandoApp = true;
+  try{
+    const r = await fetch(API, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify({acao:'app', itens:F})});
+    const j = await r.json();
+    if(j && j.ok) localStorage.setItem(FILA_APP, JSON.stringify(lerJ(FILA_APP, []).slice(F.length)));
+  }catch(e){} finally { enviandoApp = false }
+}
+async function registrarApp(){
+  if(!instalado() || sessionStorage.getItem('aep:app-aberto')) return;
+  sessionStorage.setItem('aep:app-aberto', '1');
+  const e = localStorage.getItem('aep:session'), u = e ? (lerJ('aep:users', {})[e] || null) : null, v = u ? null : lerJ('aep:visitante', null);
+  const ua = navigator.userAgent;
+  const sistema = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? 'iPhone/iPad' : /Android/.test(ua) ? 'Android' : /Windows/.test(ua) ? 'Windows' : /Mac/.test(ua) ? 'Mac' : 'Outro';
+  let versao = ''; try{ versao = ((await caches.keys()).find(k => k.startsWith('aep-shell-')) || '').replace('aep-shell-', '') }catch(x){}
+  const p = u || v || {};
+  const F = lerJ(FILA_APP, []);
+  F.push({quando:new Date().toISOString(), nome:p.nome || '', email:p.email || '', aep:(u && u.aep) || '', status:u ? (u.status || '') : v ? 'Visitante' : 'Sem login',
+    sistema, versao, semSinal:!navigator.onLine, pagina:location.href.slice(ROOT.length).split(/[?#]/)[0] || 'index.html', aparelho:localStorage.getItem('aep:dispositivo') || ''});
+  localStorage.setItem(FILA_APP, JSON.stringify(F.slice(-50)));
+  enviarApp();
+}
+setTimeout(registrarApp, 3000);
+addEventListener('online', () => setTimeout(enviarApp, 2000));
+
 /* cadenas e pegões → servidor (página AEP › Análises) */
 if(!window.AEP_MARCAS && !document.querySelector('script[src*="marcas.js"]')){ const m = document.createElement('script'); m.src = ROOT + 'assets/js/marcas.js'; document.head.appendChild(m) }
 })();
