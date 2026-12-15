@@ -171,16 +171,23 @@ const sec=id=>SECS.find(s=>s.id===id);
 const route=(s,id)=>s&&s.routes.find(p=>p.id===id);
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth';
 
-/* Junta os dois formatos de croqui.json (esportiva por setor e boulder por bloco) num só: setores com fotos e vias marcadas */
+/* vias em partes (ex.: Dreadbull 1ª parte, 2ª parte e linha completa, Marcelo 15/12/2026): sem linha própria, a parte k de N
+   usa a linha da via completa, desenhada do início até k/N do comprimento (pathLength=1 + stroke-dasharray) */
+function partes(secs){secs.forEach(s=>{const G={};s.routes.forEach(p=>{const k=p.n+'|'+norm(p.name);(G[k]=G[k]||[]).push(p)});
+  Object.values(G).forEach(g=>{if(g.length<2||!g.some(p=>p.part))return;
+    const full=g.find(p=>!p.part&&p.marks.some(m=>m.d))||[...g].reverse().find(p=>p.marks.some(m=>m.d));if(!full)return;
+    const N=g.length;g.forEach((p,i)=>{if(p===full||(p.lines||[]).some(L=>L.d))return;p.marks=p.marks.filter(m=>!m.d).concat(full.marks.filter(m=>m.d).map(m=>({face:m.face,d:m.d,start:m.start,frac:Math.min(1,(i+1)/N)})))})})});
+  return secs}
+const dash=m=>m.frac&&m.frac<1?` pathLength="1" stroke-dasharray="${m.frac} 9"`:'';/* Junta os dois formatos de croqui.json (esportiva por setor e boulder por bloco) num só: setores com fotos e vias marcadas */
 function build(d,m){
   if(d.blocks){KIND='b';BANDS=BOULD;
     const out=d.blocks.map(b=>({id:b.id,num:b.number,name:b.name,label:new RegExp('^(bloco|pedra|setor)\\s*'+b.number+'\\b','i').test(b.name)?b.name:`${b.number} · ${b.name}`,note:b.note||'',pos:b.map||null,
       faces:b.faces.map((f,i)=>({image:f.image,w:f.w,h:f.h,vb:f.vb||[0,0,f.w,f.h],cap:b.faces.length>1?`Foto ${i+1}`:'Foto',page:f.sourcePage})),
       routes:b.problems.map(p=>({...p,marks:(p.lines||[]).map(L=>({face:L.face||0,d:L.d,fill:L.fill,start:L.start}))}))}));
     (d.groups||[]).forEach(g=>out.push({id:g.id,name:g.name,label:'? · '+g.name,note:g.desc||'',group:true,faces:[],routes:g.problems.map(p=>({...p,marks:[]}))}));
-    return out}
+    return partes(out)}
   KIND='s';BANDS=SPORT;
-  return d.sectors.map(s=>{const faces=[],idx={};
+  return partes(d.sectors.map(s=>{const faces=[],idx={};
     const add=(f,cap)=>{if(!f||!f.image)return -1;if(idx[f.image]==null){idx[f.image]=faces.length;faces.push({image:f.image,w:f.w,h:f.h,vb:f.vb||[0,0,f.w,f.h],cap,page:f.sourcePage})}return idx[f.image]};
     if(s.panorama)add(s.panorama,'Mapa do setor');
     const mp=(m&&m.sectors&&m.sectors[s.id])||{},pts=mp.pts||{},paths=mp.paths||{},pl=(s.panorama&&s.panorama.lines)||{};
@@ -195,7 +202,7 @@ function build(d,m){
     /* marcas em outras fotos do setor: mapa.json sectors[id].img[arquivo].pts / paths */
     Object.entries(mp.img||{}).forEach(([im,o])=>{const fi=idx[im];if(fi==null)return;
       routes.forEach(p=>{const n=String(p.n);if(o.pts&&o.pts[n])p.marks.push({face:fi,pt:o.pts[n]});if(o.paths&&o.paths[n])p.marks.push({face:fi,d:o.paths[n]})})});
-    return {id:s.id,name:s.name,label:s.name,note:s.note||'',faces,routes}});
+    return {id:s.id,name:s.name,label:s.name,note:s.note||'',faces,routes}}));
 }
 /* busca: nome, número, grau, conquistador, descrição (sem acento); número puro = número exato da via */
 const match=(p,s)=>{const B=band(p.grade);
@@ -234,23 +241,23 @@ function row(s,p){const B=band(p.grade),st=S[p.id]?.s||'',has=p.marks.length>0;
 /* foto ou mapa com as vias marcadas */
 const kOf=f=>{const [,,W,H]=f.vb;return KIND==='b'?Math.max(W,H)/520:W/1100};
 function faceSvg(s,fi){const f=s.faces[fi];if(!f)return '';const [x0,y0,W,H]=f.vb,k=kOf(f);
-  const g=s.routes.flatMap(p=>p.marks.filter(m=>m.face===fi).map(m=>{const B=band(p.grade),o=B.k===4&&KIND==='b'?'#fff':'#000';let h='';
+  const g=s.routes.flatMap(p=>p.marks.filter(m=>m.face===fi).map(m=>[m.frac||1,p,m])).sort((a,b)=>b[0]-a[0]).map(([,p,m])=>{const B=band(p.grade),o=B.k===4&&KIND==='b'?'#fff':'#000';let h='';
     if(m.fill)h+=`<path d="${esc(m.fill)}" style="fill:${B.hex};fill-opacity:.4;stroke:${o};stroke-width:${k}"/>`;
-    if(m.d)h+=`<path class="ln" d="${esc(m.d)}" style="stroke:${o};stroke-width:${10*k};opacity:.5"/><path class="ln" d="${esc(m.d)}" style="stroke:${B.hex};stroke-width:${6*k}"/><path class="hp" d="${esc(m.d)}" style="stroke-width:${34*k}"/>`;
-    if(m.d&&m.start){const lab=KIND==='b'?`${p.n}`:`${p.n}`,wd=KIND==='b'?32+String(p.grade).length*8.5:26+String(p.n).length*7;
+    if(m.d)h+=`<path class="ln" d="${esc(m.d)}"${dash(m)} style="stroke:${o};stroke-width:${10*k};opacity:.5"/><path class="ln" d="${esc(m.d)}"${dash(m)} style="stroke:${B.hex};stroke-width:${6*k}"/><path class="hp" d="${esc(m.d)}"${dash(m)} style="stroke-width:${34*k}"/>`;
+    if(m.d&&m.start&&!m.frac){const lab=KIND==='b'?`${p.n}`:`${p.n}`,wd=KIND==='b'?32+String(p.grade).length*8.5:26+String(p.n).length*7;
       h+=`<g class="lb" transform="translate(${m.start[0]},${m.start[1]}) scale(${k})"><rect x="-13" y="-13" height="26" rx="13" width="${wd}" style="fill:${B.hex};stroke:${o};stroke-width:1.5"/><text x="${KIND==='b'?0:wd/2-13}" dy="5" style="fill:${B.fg}">${esc(lab)}</text>${KIND==='b'?`<text x="12" dy="5" style="fill:${B.fg};text-anchor:start;font-size:13px">${esc(p.grade)}</text>`:''}</g>`}
     if(m.pt)h+=`<circle class="hit" cx="${m.pt[0]}" cy="${m.pt[1]}" r="${30*k}"/>`;
-    return `<g class="mk" data-p="${esc(p.id)}">${h}</g>`})).join('');
+    return `<g class="mk" data-p="${esc(p.id)}">${h}</g>`}).join('');
   return `<svg id="msvg" viewBox="${f.vb.join(' ')}" role="img" aria-label="${esc(s.name)}: ${esc(f.cap||'foto')}, com as ${UNIT()} marcadas"><image href="${esc(f.image)}" x="${x0}" y="${y0}" width="${W}" height="${H}" preserveAspectRatio="none"/><g id="dim"></g>${g}<g id="hl"></g></svg>`}
 function drawHl(){const svg=$('msvg'),g=$('hl'),dm=$('dim');if(!g)return;const s=sec(cur),p=route(s,act),f=s&&s.faces[face];
   svg.classList.toggle('act',!!p);svg.querySelectorAll('.mk').forEach(e=>e.classList.toggle('on',!!p&&e.dataset.p===p.id));
   const ms=p?p.marks.filter(m=>m.face===face):[];if(!ms.length){g.innerHTML='';dm.innerHTML='';svg.classList.remove('act');return}
   const [x0,y0,W,H]=f.vb,k=kOf(f),B=band(p.grade),col=B.hex,px=W/((svg.getBoundingClientRect().width)||W);
-  dm.innerHTML=`<defs><mask id="mh"><rect x="${x0}" y="${y0}" width="${W}" height="${H}" fill="#fff"/>${ms.map(m=>m.pt?`<circle cx="${m.pt[0]}" cy="${m.pt[1]}" r="${36*k}" fill="#000"/>`:(m.fill?`<path d="${m.fill}" fill="#000"/>`:'')+(m.d?`<path d="${m.d}" stroke="#000" stroke-width="${44*k}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`:'')).join('')}</mask></defs><rect class="dim" x="${x0}" y="${y0}" width="${W}" height="${H}" mask="url(#mh)"/>`;
+  dm.innerHTML=`<defs><mask id="mh"><rect x="${x0}" y="${y0}" width="${W}" height="${H}" fill="#fff"/>${ms.map(m=>m.pt?`<circle cx="${m.pt[0]}" cy="${m.pt[1]}" r="${36*k}" fill="#000"/>`:(m.fill?`<path d="${m.fill}" fill="#000"/>`:'')+(m.d?`<path d="${m.d}"${dash(m)} stroke="#000" stroke-width="${44*k}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`:'')).join('')}</mask></defs><rect class="dim" x="${x0}" y="${y0}" width="${W}" height="${H}" mask="url(#mh)"/>`;
   let h='';let ax=null,ay=null;
   ms.forEach(m=>{if(m.pt){const [x,y]=m.pt;ax=ax??x;ay=ay??y;
       h+=`<circle class="ring pulse" cx="${x}" cy="${y}" r="${32*k}" style="stroke:${col};stroke-width:${Math.max(6*k,3*px)}"/><circle class="ring" cx="${x}" cy="${y}" r="${33*k}" style="stroke:#fff;stroke-width:${Math.max(11*k,6*px)}"/><circle class="ring" cx="${x}" cy="${y}" r="${33*k}" style="stroke:${col};stroke-width:${Math.max(7*k,3.5*px)}"/>`}
-    if(m.d){h+=`<path class="ln" d="${m.d}" style="stroke:#fff;stroke-width:${Math.max(15*k,7*px)}"/><path class="ln" d="${m.d}" style="stroke:${col};stroke-width:${Math.max(9*k,4*px)}"/>`;if(m.start&&ax==null){ax=m.start[0];ay=m.start[1]}}});
+    if(m.d){h+=`<path class="ln" d="${m.d}"${dash(m)} style="stroke:#fff;stroke-width:${Math.max(15*k,7*px)}"/><path class="ln" d="${m.d}"${dash(m)} style="stroke:${col};stroke-width:${Math.max(9*k,4*px)}"/>`;if(m.start&&ax==null){ax=m.start[0];ay=m.start[1]}}});
   h+=[...svg.querySelectorAll(`.mk[data-p="${CSS.escape(p.id)}"] .lb`)].filter(e=>e.closest('svg')===svg&&!e.closest('#hl')).map(e=>e.outerHTML).join('');
   if(ax!=null){const lab=`${p.n!=null?p.n+'. ':''}${p.name} · ${p.gl||p.grade}`,fs=15*px,tw=Math.min(lab.length*fs*.56+fs*1.4,W*.9),th=fs*1.9;
     let tx=ax+42*k,ty=ay-th/2;if(tx+tw>x0+W-6)tx=ax-42*k-tw;if(tx<x0+6){tx=Math.max(x0+6,Math.min(x0+W-tw-6,ax-tw/2));ty=ay-th-44*k;if(ty<y0+6)ty=ay+44*k}ty=Math.max(y0+6,Math.min(y0+H-th-6,ty));
