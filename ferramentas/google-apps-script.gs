@@ -491,7 +491,7 @@ const PASTA_FOTOS = 'Contribuições – fotos';
 const LIMITE_CONTRIB_DIA = 10;     // por e-mail
 const COLS = ['ID', 'Recebida em', 'Status', 'Tipo', 'Croqui', 'Bloco / setor', 'Nome', 'Graduação', 'Nome atual', 'Graduação atual',
   'Proteções (costuras+top)', 'Coordenadas', 'Comentário', 'Vídeo', 'Foto', 'Enviado por', 'E-mail', 'Nº AEP', 'Observação da revisão', 'Publicada em', 'Dados técnicos (não editar)',
-  'Nº no croqui', 'Parte da via (nº)'];   // as duas últimas: posição escolhida pela AEP na revisão (15/12/2026)
+  'Nº no croqui', 'Parte nº'];   // as duas últimas: posição escolhida pela AEP na revisão (15/12/2026)
 const C = {}; COLS.forEach((n, i) => C[n] = i);   // índice de cada coluna (base 0)
 const TIPOS = { boulder: 'Boulder', via: 'Via', atualizacao: 'Atualização' };
 
@@ -537,6 +537,10 @@ function receberContribuicao(d, email) {
   L[C['Comentário']] = limpar(d.comentario).slice(0, 150); L[C['Vídeo']] = video;
   L[C['Enviado por']] = limpar(d.nome); L[C['E-mail']] = email; L[C['Nº AEP']] = limpar(d.aep);
   L[C['Dados técnicos (não editar)']] = JSON.stringify(tec);
+  if (tipo === 'via' && /^\d{1,3}[a-z]?$/i.test(String(d.numero || '').trim())) {   // posição opcional do formulário Via
+    L[C['Nº no croqui']] = String(d.numero).trim();
+    if (/^[1-9]$/.test(String(d.parte || '').trim())) L[C['Parte nº']] = Number(d.parte);
+  }
   const sh = planilhaContrib().getSheetByName('Contribuições');
   sh.appendRow(L);
   if (link) sh.getRange(sh.getLastRow(), C['Foto'] + 1).setRichTextValue(SpreadsheetApp.newRichTextValue().setText('Ver foto').setLinkUrl(link).build());
@@ -560,7 +564,7 @@ function contribuicoesAprovadas(setor) {
     const it = { id: col('ID'), tipo: tipo, setor: tec.setor, bloco: tec.bloco, linhaId: tec.linhaId,
       blocoNome: col('Bloco / setor').replace(/\s*\((bloco|setor) novo\)\s*$/, ''), nome: col('Nome'), grau: col('Graduação'),
       protecoes: col('Proteções (costuras+top)'), coords: col('Coordenadas'),
-      comentario: col('Comentário'), video: col('Vídeo'), autor: col('Enviado por').split(' ')[0], numero: col('Nº no croqui'), parteDe: col('Parte da via (nº)'),
+      comentario: col('Comentário'), video: col('Vídeo'), autor: col('Enviado por').split(' ')[0], numero: col('Nº no croqui'), parte: col('Parte nº'),
       data: L[C['Recebida em']] instanceof Date ? Utilities.formatDate(L[C['Recebida em']], FUSO, 'dd/MM/yyyy') : '' };
     if (tec.foto) {
       if (!L[pub]) {   // na primeira leitura depois de aprovada: deixa a foto visível para quem tem o link
@@ -597,10 +601,10 @@ function planilhaContrib() {
   }
   /* colunas de posição (15/12/2026): criadas também na planilha que já existe */
   const shC = ss.getSheetByName('Contribuições'), cn = C['Nº no croqui'] + 1;
-  if (shC.getRange(1, cn).getValue() !== 'Nº no croqui') {
-    shC.getRange(1, cn, 1, 2).setValues([['Nº no croqui', 'Parte da via (nº)']]).setFontWeight('bold');
-    shC.getRange(1, cn).setNote('Opcional. Número da linha nova no croqui (ex.: 11a). Ela entra na lista antes da primeira via de número maior. Vazio = no fim da lista.');
-    shC.getRange(1, cn + 1).setNote('Opcional. Número da via da qual a linha nova é uma parte (ex.: Sagatinha é a primeira parte de Sagat, nº 11). Ela entra com o mesmo número, logo antes dessa via, e a linha da via inteira aparece dividida em partes.');
+  if (shC.getRange(1, cn + 1).getValue() !== 'Parte nº') {
+    shC.getRange(1, cn, 1, 2).setValues([['Nº no croqui', 'Parte nº']]).setFontWeight('bold');
+    shC.getRange(1, cn).setNote('Opcional. Número da via no croqui (ex.: 11 ou 11a). Sozinho: a via nova entra com esse número, antes da primeira via de número maior. Vazio = no fim da lista.');
+    shC.getRange(1, cn + 1).setNote('Opcional, junto com o Nº no croqui. Qual parte (1, 2, 3…) da via que tem esse número. Ex.: Sagatinha é a primeira parte de Sagat (nº 11): Nº no croqui 11, Parte nº 1. Ela entra logo antes de Sagat, como \u0022Primeira parte de Sagat\u0022.');
   }
   return ss;
 }

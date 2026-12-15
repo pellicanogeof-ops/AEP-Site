@@ -123,7 +123,7 @@ Quem está no Controle de Associados **sem e-mail** (ex.: Jade Rocha Nobre) é a
 Depois de implantar, rode **revisarNaoAssociados** uma vez: corrige as linhas "Não associado" das planilhas de acesso que agora batem pelo nome, cria o número AEP e manda o e-mail automático.
 
 ## Posição das contribuições novas (15/12/2026)
-A planilha de contribuições ganhou duas colunas opcionais, preenchidas pela AEP antes ou depois de aprovar:
-- **Parte da via (nº)**: a linha nova é uma parte dessa via (ex.: Sagatinha = 11, parte de Sagat). Entra com o mesmo número, logo antes dela, como "parte de Sagat", e, se a via inteira tiver linha desenhada, a linha aparece dividida em partes coloridas.
-- **Nº no croqui**: número da linha nova (ex.: 11a). Entra antes da primeira via de número maior.
-Vazias = a linha nova vai para o fim da lista, como antes. A mudança aparece em até 10 minutos.
+Duas colunas opcionais na planilha de contribuições (o formulário Via também tem esses dois campos):
+- **Nº no croqui**: número da via (ex.: 11 ou 11a). Sozinho, a via nova entra com esse número, antes da primeira via de número maior.
+- **Parte nº**: junto com o Nº, diz qual parte (1, 2, 3…) ela é da via que tem esse número. Ex.: Sagatinha = Nº 11, Parte 1 → "Primeira parte de Sagat", logo antes de Sagat; se Sagat tiver linha desenhada, ela aparece dividida em partes coloridas.
+Vazias = a via nova vai para o fim da lista. A mudança aparece em até 10 minutos.

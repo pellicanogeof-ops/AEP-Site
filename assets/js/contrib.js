@@ -78,19 +78,27 @@ function juntar(d, itens){
   const poeFoto = (b, c) => { if(!c.foto || !c.foto.url) return null; b.faces = b.faces || [];
     b.faces.push({image:c.foto.url, w:c.foto.w, h:c.foto.h, vb:[0, 0, c.foto.w, c.foto.h], note:''});
     const fi = b.faces.length - 1; return c.linha && c.linha.d ? [{face:fi, d:c.linha.d, fill:'', start:c.linha.start}] : [] };
-  /* posição escolhida pela AEP na revisão (Marcelo, 15/12/2026), colunas da planilha:
-     "Parte da via (nº)": entra com o mesmo número dessa via, logo antes dela, como uma parte dela (ex.: Sagatinha, parte de Sagat);
-     "Nº no croqui": entra com esse número (pode ser 11a), antes da primeira via de número maior. Devolve o bloco onde entrou. */
+  /* posição (Marcelo, 15/12/2026): colunas "Nº no croqui" e "Parte nº" da planilha (ou campos do formulário Via).
+     Só Nº: a linha nova entra com esse número (pode ser 11a), antes da primeira via de número maior.
+     Nº + Parte: é a parte 1, 2, 3… da via que tem esse número (ex.: Sagatinha = Nº 11, Parte 1 → primeira parte de Sagat).
+     Entra logo antes da via inteira e a linha dela aparece dividida em partes. Devolve o bloco onde entrou. */
+  const ORD = ['', 'Primeira', 'Segunda', 'Terceira', 'Quarta', 'Quinta', 'Sexta', 'Sétima', 'Oitava', 'Nona'];
+  const ordem = q => q.parteNum || Math.max(0, ORD.findIndex((o, i) => i && new RegExp('^' + o, 'i').test(String(q.part || ''))));
   const posicionar = (bs, p, c) => {
     const todas = bs.flatMap(b => (b.problems || []).map(q => [b, q]));
-    const pd = String(c.parteDe || '').trim(), num = String(c.numero || '').trim();
-    if(pd){ const cand = todas.filter(([, q]) => String(q.n) === pd), f = cand.find(([, q]) => !q.part) || cand[cand.length - 1];
-      if(f){ const [b, q] = f; p.n = q.n; p.part = 'parte de ' + q.name; p.parteDe = q.id; b.problems.splice(b.problems.indexOf(q), 0, p); return b } }
-    if(num && bs.length){ const k = parseFloat(num); p.n = /^\d+$/.test(num) ? +num : num;
-      const f = todas.find(([, q]) => parseFloat(q.n) > k);
-      if(f){ const [b, q] = f; b.problems.splice(b.problems.indexOf(q), 0, p); return b }
-      const b = bs[bs.length - 1]; b.problems.push(p); return b }
-    return null };
+    const num = String(c.numero ?? '').trim(), pt = parseInt(c.parte, 10) || 0;
+    if(!num) return null;
+    if(pt){ const cand = todas.filter(([, q]) => String(q.n) === num), full = cand.find(([, q]) => !q.part);
+      if(cand.length){ const [b0, q0] = full || cand[cand.length - 1];
+        p.n = q0.n; p.parteNum = pt; p.part = (ORD[pt] || pt + 'ª') + ' parte' + (full ? ' de ' + full[1].name : ''); if(full) p.parteDe = full[1].id;
+        const f = cand.find(([, q]) => !q.part || ordem(q) > pt);
+        if(f){ const [b, q] = f; b.problems.splice(b.problems.indexOf(q), 0, p); return b }
+        b0.problems.splice(b0.problems.indexOf(q0) + 1, 0, p); return b0 } }
+    if(!bs.length) return null;
+    const k = parseFloat(num); p.n = /^\d+$/.test(num) ? +num : num;
+    const f = todas.find(([, q]) => parseFloat(q.n) > k);
+    if(f){ const [b, q] = f; b.problems.splice(b.problems.indexOf(q), 0, p); return b }
+    const b = bs[bs.length - 1]; b.problems.push(p); return b };
   itens.forEach(c => { try{
     if(c.tipo === 'correcao' || c.tipo === 'atualizacao'){
       L.forEach(x => x.b.problems.forEach(p => { if(p.id !== c.linhaId) return;
@@ -282,6 +290,10 @@ function perfil(alvo, tipo0, msg0){
       <div data-em="via"><span class="lab req">Proteções</span><div class="ct-dois">
         <label><span class="ct-sub">Nº de costuras</span><input type="number" id="ct-prot" min="0" max="99" inputmode="numeric"></label>
         <label><span class="ct-sub">Chapas no top</span><input type="number" id="ct-top" min="0" max="9" inputmode="numeric"></label></div></div>
+      <div data-em="via"><span class="lab">Posição no croqui <span class="ct-sub">(opcional)</span></span><div class="ct-dois">
+        <label><span class="ct-sub">Nº no croqui</span><input type="text" id="ct-num" maxlength="4" inputmode="numeric" placeholder="ex.: 11"></label>
+        <label><span class="ct-sub">Parte nº (se for parte da via com esse nº)</span><input type="number" id="ct-parte" min="1" max="9" inputmode="numeric" placeholder="ex.: 1"></label></div>
+        <span class="ct-hint">Ex.: Sagatinha é a primeira parte de Sagat (nº 11): Nº 11, Parte 1. Vazio: a via entra no fim da lista.</span></div>
       <div id="ct-w-foto"><span class="lab" id="ct-foto-t">Foto com a linha</span><div id="ct-foto"></div></div>
       <div data-em="boulder via"><label><span>Localização (coordenadas)</span><input type="text" id="ct-coord" maxlength="60" placeholder="-15.8001, -48.8137"></label>
         <div class="ct-drawbar"><button type="button" class="ct-btn gh" id="ct-gps">Usar minha localização</button><a class="ct-hint" id="ct-mapa" target="_blank" rel="noopener" hidden>Ver no mapa ↗</a></div></div>
@@ -345,6 +357,8 @@ function perfil(alvo, tipo0, msg0){
     if(!v('ct-nome')) f.push('nome');
     if(!st.grau) f.push('graduação');
     if(t === 'via' && (v('ct-prot') === '' || v('ct-top') === '')) f.push('proteções e top');
+    if(t === 'via' && v('ct-num') && !/^\d{1,3}[a-z]?$/i.test(v('ct-num'))) f.push('nº no croqui válido (ex.: 11 ou 11a)');
+    if(t === 'via' && v('ct-parte') && (!v('ct-num') || !/^[1-9]$/.test(v('ct-parte')))) f.push(v('ct-num') ? 'parte nº de 1 a 9' : 'nº no croqui da via da qual ela é parte');
     if(foto.falta()) f.push(foto.falta());
     if((t === 'boulder' || t === 'via') && !coordOk(v('ct-coord'))) f.push('coordenadas válidas (ex.: -15.8001, -48.8137)');
     if(t === 'boulder' && !videoOk(v('ct-video'))) f.push('link do vídeo válido (começa com https://)');
@@ -356,7 +370,7 @@ function perfil(alvo, tipo0, msg0){
     st.tipo = t; st.setor = ''; st.d = null; st.bloco = ''; st.grau = ''; st.sel = null;
     alvo.querySelectorAll('.guia-tabs [data-t]').forEach(x => x.setAttribute('aria-selected', x.dataset.t === t));
     $('ct-setor').innerHTML = t === 'via' ? lista(b => !b) : lista(b => b);
-    ['ct-nome', 'ct-bnome', 'ct-com', 'ct-video', 'ct-coord', 'ct-prot', 'ct-top', 'ct-busca'].forEach(id => $(id).value = '');
+    ['ct-nome', 'ct-bnome', 'ct-com', 'ct-video', 'ct-coord', 'ct-prot', 'ct-top', 'ct-busca', 'ct-num', 'ct-parte'].forEach(id => $(id).value = '');
     $('ct-com').dispatchEvent(new Event('input')); $('ct-res').innerHTML = ''; $('ct-sel').innerHTML = ''; $('ct-aviso').innerHTML = ''; $('ct-msg').innerHTML = '';
     novaFoto(); graus(); mostrar();
   }
@@ -388,7 +402,7 @@ function perfil(alvo, tipo0, msg0){
     $('ct-gps').textContent = 'Buscando…';
     navigator.geolocation.getCurrentPosition(p => { $('ct-coord').value = p.coords.latitude.toFixed(6) + ', ' + p.coords.longitude.toFixed(6); $('ct-gps').textContent = 'Usar minha localização'; checar() },
       () => { $('ct-gps').textContent = 'Usar minha localização'; alert('Não foi possível pegar a localização. Confira se o site tem permissão.') }, {enableHighAccuracy:true, timeout:15000}) };
-  ['ct-nome', 'ct-bnome', 'ct-video', 'ct-coord', 'ct-prot', 'ct-top', 'ct-com'].forEach(id => $(id).addEventListener('input', checar));
+  ['ct-nome', 'ct-bnome', 'ct-video', 'ct-coord', 'ct-prot', 'ct-top', 'ct-com', 'ct-num', 'ct-parte'].forEach(id => $(id).addEventListener('input', checar));
   $('ct-form').onsubmit = async e => {
     e.preventDefault(); if(faltas().length) return;
     const b = $('ct-env'), t = st.tipo;
@@ -401,7 +415,7 @@ function perfil(alvo, tipo0, msg0){
       const L = t === 'via' ? (st.d.sectors || []).map(s => ({id:s.id, label:s.name})) : blocos(st.d).map(x => ({id:x.b.id, label:x.label}));
       Object.assign(dados, {setor:st.setor, setorNome:nomeSetor(st.setor), bloco:ehNovo() ? '' : st.bloco,
         blocoNome:ehNovo() ? v('ct-bnome') : ((L.find(x => x.id === st.bloco) || {}).label || ''), nomeLinha:v('ct-nome'), grau:st.grau});
-      if(t === 'via'){ dados.protecoes = (+v('ct-prot')) + '+' + (+v('ct-top')); dados.coords = coordFmt(v('ct-coord')) }
+      if(t === 'via'){ dados.protecoes = (+v('ct-prot')) + '+' + (+v('ct-top')); dados.coords = coordFmt(v('ct-coord')); dados.numero = v('ct-num'); dados.parte = v('ct-parte') }
       if(t === 'boulder'){ dados.video = v('ct-video'); dados.coords = coordFmt(v('ct-coord')) }
     }
     Object.assign(dados, foto.dados());
