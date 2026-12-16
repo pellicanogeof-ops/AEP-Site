@@ -244,6 +244,9 @@ const NAV = [
   { t:'Picos', id:'picos', mega:
     (D.regioes || [{nome:'Picos', areas:AREAS.map(a=>a.id)}]).map(r => ({ h:r.nome,
       areas: r.areas.map(id => AREAS.find(a=>a.id===id)).filter(Boolean).map(a => ({ id:a.id, t:a.parent?a.parent.sigla+' '+a.nome:(a.rotulo||a.nome), href:areaHref(a.id) })) })) },
+  /* Escalada: Indoor e Competição (Marcelo, 16/12/2026) */
+  { t:'Escalada', id:'escalada', items:[
+    ['Indoor','escalada/indoor.html'], ['Competição','escalada/competicao.html'] ]},
   { t:'AEP', id:'aep', items:[
     ['Conheça a AEP','aep/index.html'], ['Estatuto','aep/estatuto.html'],
     ['Código de Ética','aep/codigo-de-etica.html'], ['Análises','picos/analises/index.html'],
