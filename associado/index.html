@@ -8,6 +8,23 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/style.css">
+<style>
+/* Benefícios + destaque do Instagram (16/12/2026) */
+#beneficios{padding:0;overflow:hidden}
+#beneficios .bhd{padding:20px 22px 16px;background:linear-gradient(135deg,var(--brand),var(--brand-dk));color:#fff}
+#beneficios .bhd h3{margin:0;color:#fff}
+#beneficios .bhd p{margin:4px 0 0;font-size:14px;opacity:.9}
+#beneficios .bbd{padding:18px 22px 22px}
+#beneficios .bene{margin-top:0}
+.ig-hl{display:flex;align-items:center;gap:14px;padding:14px;margin:0 0 18px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:inherit;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.ig-hl:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.08)}
+.ig-hl .ring{flex:none;width:64px;height:64px;border-radius:50%;padding:3px;background:conic-gradient(from 200deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5,#feda75)}
+.ig-hl .ring span{display:block;width:100%;height:100%;border-radius:50%;border:3px solid #fff;background:#fff url('../assets/img/logo.png') center/70% no-repeat}
+.ig-hl b{display:block;font:700 16px Archivo,sans-serif;color:var(--brand-dk)}
+.ig-hl small{display:block;color:var(--mute);font-size:13px;line-height:1.35}
+.ig-hl .mais{margin-left:auto;font-weight:700;color:var(--brand-dk);white-space:nowrap}
+@media(max-width:480px){.ig-hl .mais{display:none}}
+</style>
 </head>
 <body data-root="../" data-page="associado">
 <main id="main">
@@ -19,16 +36,23 @@
 <li>Preencha a <a href="https://docs.google.com/forms/d/e/1FAIpQLSd4h1lokAIYbH77uzdewSRfDnBc67HDL4qIfmXUzHtwbqYYGQ/viewform" target="_blank" rel="noopener">ficha de inscrição</a> (formulário do Google).</li>
 <li>Pague a anuidade (veja <a href="taxas.html">Taxas</a>).</li>
 <li>Você recebe seu <b>número de associado AEP</b>.</li>
-<li>No site, entre com seu e-mail e o número AEP para liberar os croquis digitais.</li></ol>
+<li>No site, entre com seu e-mail e o número AEP para acesso de croquis digitais e muito mais.</li></ol>
 </div>
 <!-- Benefícios associados (Marcelo, 14/12/2026) -->
-<div class="card" id="beneficios"><h3>Benefícios associados</h3><ul class="bene">
+<div class="card" id="beneficios">
+<div class="bhd"><h3>Benefícios associados</h3><p>O que você ganha ao se associar à AEP.</p></div>
+<div class="bbd">
+<a class="ig-hl" href="https://www.instagram.com/stories/highlights/17867020836608769/" target="_blank" rel="noopener">
+<div class="ring"><span></span></div>
+<div><b>Benefícios AEP</b><small>Destaque no Instagram @aepescalada</small></div>
+<span class="mais">Ver no Instagram →</span></a>
+<ul class="bene">
 <li><b>Cadenas e Pegões</b><span>Marque cada linha nos croquis digitais e acompanhe seu progresso.</span></li>
 <li><b>Relatório em PDF e CSV</b><span>Suas cadenas e pegões por grau e por pico, prontos para baixar.</span></li>
 <li><b>Contribuição aos Croquis</b><span>Envie boulders e vias novas, fotos com a linha e correções de grau.</span></li>
 <li><b>Croquis Digitais Offline</b><span>Baixe os setores e use no pico, mesmo sem sinal.</span></li>
 <li><b>AEP App</b><span>Instale o site como app no celular e tenha tudo à mão.</span></li></ul>
-<div class="row"><a class="btn" href="../conta/login.html">Já sou associado: entrar</a></div></div>
+<div class="row"><a class="btn" href="../conta/login.html">Já sou associado: entrar</a></div></div></div>
 </div></div>
 </main>
 <script src="../assets/js/data.js"></script>
