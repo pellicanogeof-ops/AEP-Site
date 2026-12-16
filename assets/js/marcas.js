@@ -103,9 +103,10 @@ async function baixar(u, url){
   setItem.call(localStorage, chaveEnv(u), JSON.stringify(env));
   if(mudou){
     document.dispatchEvent(new CustomEvent('aep:marcas-baixadas', {detail:{mudou}}));
-    /* páginas que já desenharam as marcações (croqui digital, Minhas análises, Perfil): recarrega uma vez */
+    /* páginas que já desenharam as marcações (Minhas análises, Perfil): recarrega uma vez.
+       O croqui digital não recarrega mais (16/12/2026): ele ouve "aep:marcas-baixadas" e redesenha os botões na hora. */
     const k = 'aep:marcas-recarregou:' + location.pathname;
-    if((window.AEP_LK_PREFIX || /conta\/(analises|perfil)\.html/.test(location.pathname)) && !sessionStorage.getItem(k)){
+    if(/conta\/(analises|perfil)\.html/.test(location.pathname) && !sessionStorage.getItem(k)){
       sessionStorage.setItem(k, '1'); location.reload() }
   }
   return mudou;

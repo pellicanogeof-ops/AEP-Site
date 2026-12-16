@@ -153,13 +153,17 @@ AEP_UTIL.slider(document.querySelector('.hero-sl'));
 AEP_UTIL.resumo().then(s=>{ if(!s) return; document.getElementById('fnAtivos').textContent=s.ativos; document.getElementById('fnInativos').textContent=s.inativos; });
 /* slide de Notícias: usa a publicação mais recente do Instagram, se carregar */
 (async()=>{const c=D.config||{};let p=null;
-  try{ if(c.acessoUrl){const j=await (await fetch(c.acessoUrl+'?noticias=1')).json(); p=(j.posts||[])[0]} }catch(x){}
-  try{ if(!p&&c.noticiasFeed){const j=await (await fetch(c.noticiasFeed)).json(); const q=(Array.isArray(j)?j:(j.posts||[]))[0]; if(q){const sz=q.sizes||{}; p={url:q.permalink,data:q.timestamp,legenda:q.prunedCaption||q.caption||'',img:(sz.medium||sz.large||{}).mediaUrl||q.mediaUrl}}} }catch(x){}
-  if(!p) return;
+  const mostrar=p=>{
   const sl=document.getElementById('sl-noticias'); if(p.img) sl.style.backgroundImage=`url('${p.img}')`;
   const d=new Date(p.data); if(!isNaN(d)) sl.querySelector('.kicker').textContent='Notícias · '+d.toLocaleDateString('pt-BR',{day:'2-digit',month:'long'});
   const leg=(p.legenda||'').replace(/\s+/g,' ').trim(); if(leg) document.getElementById('sl-not-p').textContent=leg.length>140?leg.slice(0,137).replace(/\s\S*$/,'')+'…':leg;
-  if(p.url) document.getElementById('sl-not-a').href=p.url;})();}
+  if(p.url) document.getElementById('sl-not-a').href=p.url;};
+  /* velocidade (16/12/2026): mostra na hora a última publicação guardada no aparelho e atualiza quando o servidor responder */
+  let g=null; try{ g=(JSON.parse(localStorage.getItem('aep:noticias')||'null')||{}).posts }catch(x){}
+  if(g&&g[0]) mostrar(g[0]);
+  try{ if(c.acessoUrl){const j=await (await fetch(c.acessoUrl+'?noticias=1')).json(); p=(j.posts||[])[0]; if(p) try{localStorage.setItem('aep:noticias',JSON.stringify({t:Date.now(),posts:j.posts.slice(0,3)}))}catch(x){} } }catch(x){}
+  try{ if(!p&&!(g&&g[0])&&c.noticiasFeed){const j=await (await fetch(c.noticiasFeed)).json(); const q=(Array.isArray(j)?j:(j.posts||[]))[0]; if(q){const sz=q.sizes||{}; p={url:q.permalink,data:q.timestamp,legenda:q.prunedCaption||q.caption||'',img:(sz.medium||sz.large||{}).mediaUrl||q.mediaUrl}}} }catch(x){}
+  if(p) mostrar(p);})();}
 </script>
 </body>
 </html>

@@ -131,14 +131,26 @@ const Sends = {
     try{ return JSON.parse(localStorage.getItem(Auth.prefix(u)+sector.lk)||'{}')||{} }catch(e){ return {} }
   },
   cache:{},
-  async croqui(sector){
-    if(this.cache[sector.id]) return this.cache[sector.id];
-    const r = await fetch(ROOT+'croquis/'+sector.id+'/croqui.json'); const j = await r.json();
+  /* Velocidade (16/12/2026): Perfil, Minhas análises e Análises leem os 23 croquis. Antes baixava um por vez (até ~7 s);
+     agora pede todos de uma vez e guarda uma cópia no aparelho (cache "aep-vias"): da 2ª visita em diante abre na hora
+     com a cópia e atualiza a cópia por trás (vale na visita seguinte). */
+  croqui(sector){
+    if(!this.cache[sector.id]) (D.sectors||[]).concat([sector]).forEach(s=>{ if(!this.cache[s.id]) this.cache[s.id]=this.ler(s).catch(e=>{ delete this.cache[s.id]; throw e }) });
+    return this.cache[sector.id];
+  },
+  async ler(sector){
+    const url = new URL(ROOT+'croquis/'+sector.id+'/croqui.json', location.href).href;
+    let cx = null; try{ if(window.caches) cx = await caches.open('aep-vias') }catch(e){}
+    const rede = fetch(url).then(async r=>{ if(!r.ok) throw new Error('croqui'); const t = await r.text();
+      if(cx) cx.put(url, new Response(t,{headers:{'Content-Type':'application/json'}})).catch(()=>{}); return t });
+    let t = null; try{ const c = cx && await cx.match(url); if(c) t = await c.text() }catch(e){}
+    if(t) rede.catch(()=>{}); else t = await rede;
+    const j = JSON.parse(t);
     /* boulder: j.blocks/j.groups; esportiva: j.sectors[].blocks[] */
     const blocks = (j.blocks||[]).concat(j.groups||[]).map(b=>[b.name,b])
       .concat((j.sectors||[]).flatMap(s=>(s.blocks||[]).map(b=>[s.name+' · '+b.name,b])));
     const all = blocks.flatMap(([nm,b])=>(b.problems||[]).map(p=>({...p, bloco:nm})));
-    return this.cache[sector.id] = { data:j, problems:all, byId:Object.fromEntries(all.map(p=>[p.id,p])) };
+    return { data:j, problems:all, byId:Object.fromEntries(all.map(p=>[p.id,p])) };
   }
 };
 window.AEP_SENDS = Sends;

@@ -25,12 +25,17 @@ const PRIMEIRO_NUMERO = 124;       // AEP-0123 é o usuário de demonstração d
 const FUSO = 'America/Sao_Paulo';
 
 function doPost(e) {
+  /* velocidade (16/12/2026): "minhas" (puxar as marcações do associado, a cada página aberta) só LÊ a planilha,
+     então não entra na fila. Antes esperava atrás de todo cadastro, login e envio de marcações de qualquer pessoa. */
+  let d;
+  try { d = JSON.parse((e.postData && e.postData.contents) || '{}'); } catch (err) { return json({ status: 'erro', erro: 'dados' }); }
+  if (d.acao === 'minhas') {
+    try { return json(minhasMarcas(d)); } catch (err) { console.error(err); return json({ ok: false, erro: String(err) }); }
+  }
   const lock = LockService.getScriptLock(); lock.waitLock(20000);
   try {
-    const d = JSON.parse((e.postData && e.postData.contents) || '{}');
     if (d.acao === 'entrar') return json(entrarNumero(d));
     if (d.acao === 'marcas') return json(receberMarcas(d));
-    if (d.acao === 'minhas') return json(minhasMarcas(d));
     const email = String(d.email || '').trim().toLowerCase();
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return json({ status: 'erro', erro: 'email' });
     if (d.acao === 'contrib') return json(receberContribuicao(d, email));
@@ -719,7 +724,12 @@ function cadaMarca(fn) {
    POST { acao:'minhas', aep, email } → { ok, itens:[[croqui, linha, 'cadena'|'pegao', data]] }.
    O número vem do e-mail; um número de OUTRA pessoa no aparelho é recusado. */
 function minhasMarcas(d) {
-  const email = String(d.email || '').trim().toLowerCase(), aep = numeroPorEmail(email);
+  const email = String(d.email || '').trim().toLowerCase();
+  let aep = numeroLido(email);
+  if (!aep) {   // ainda sem número: criar um número grava na planilha, então só aqui entra na fila
+    const lock = LockService.getScriptLock(); lock.waitLock(20000);
+    try { aep = numeroPorEmail(email); } finally { lock.releaseLock(); }
+  }
   if (!aep) return { ok: false, erro: 'nao-associado' };
   const dado = String(d.aep || '').trim().toUpperCase();
   if (dado && dado !== aep && numeroValido(dado)) return { ok: false, erro: 'numero' };
@@ -728,10 +738,16 @@ function minhasMarcas(d) {
   return { ok: true, aep: aep, itens: itens };
 }
 /* número AEP de um e-mail: aba "Números AEP"; se ainda não tem e está na planilha de associados, cria */
-function numeroPorEmail(email) {
+/* só lê: número AEP já guardado para este e-mail ('' se não tem) */
+function numeroLido(email) {
   if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return '';
   const v = planilhaAcessos().getSheetByName('Números AEP').getDataRange().getValues();
   for (let i = 1; i < v.length; i++) if (String(v[i][1]).toLowerCase() === email) return String(v[i][0]).toUpperCase();
+  return '';
+}
+function numeroPorEmail(email) {
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return '';
+  const n = numeroLido(email); if (n) return n;
   const p = associados()[email];
   if (!p) return '';
   CacheService.getScriptCache().remove('numeros');

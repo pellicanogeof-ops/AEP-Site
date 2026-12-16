@@ -164,6 +164,8 @@ const LK=(window.AEP_LK_PREFIX||'')+CFG.lk;
 let RAW=null,M=null,SECS=[],S={},cur='',face=0,act=null,filt=new Set(),todo=false,q='';
 try{S=JSON.parse(localStorage.getItem(LK)||'{}')||{}}catch(e){S={}}
 const saveLocal=()=>{try{localStorage.setItem(LK,JSON.stringify(S))}catch(e){}};
+/* marcações de outro aparelho chegaram (assets/js/marcas.js): relê e redesenha, sem recarregar a página (16/12/2026) */
+document.addEventListener('aep:marcas-baixadas',()=>{try{S=JSON.parse(localStorage.getItem(LK)||'{}')||{}}catch(e){}if(SECS.length)refresh()});
 const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
 const $=id=>document.getElementById(id);
 const UNIT=()=>KIND==='b'?'linhas':'vias';

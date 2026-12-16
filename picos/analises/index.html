@@ -97,10 +97,13 @@ async function carregar(){
   if(!API){ aviso('<b>Servidor não configurado.</b> As análises precisam do Google Apps Script (config.acessoUrl).','warn'); lendo=false; return }
   if(R) aviso(`Dados de ${hora(R.atualizado)}. Atualizando…`);
   try{
-    if(window.AEP_MARCAS) await AEP_MARCAS.sincronizar();
-    const ctl=new AbortController(), t=setTimeout(()=>ctl.abort(),150000);
-    const r=await fetch(API+'?analises=1&t='+Date.now(),{signal:ctl.signal}); clearTimeout(t);
-    const j=await r.json(); if(!j||!j.ok) throw new Error('script');
+    /* velocidade (16/12/2026): envia as marcações e pede os números AO MESMO TEMPO (antes um esperava o outro).
+       Se o envio levou marcações novas, pede os números mais uma vez, em silêncio, para elas entrarem nas contas. */
+    const sinc=window.AEP_MARCAS ? AEP_MARCAS.sincronizar().catch(()=>null) : Promise.resolve(null);
+    const pedir=async()=>{ const ctl=new AbortController(), t=setTimeout(()=>ctl.abort(),150000);
+      try{ const r=await fetch(API+'?analises=1&t='+Date.now(),{signal:ctl.signal}); const j=await r.json(); if(!j||!j.ok) throw new Error('script'); return j } finally { clearTimeout(t) } };
+    let j=await pedir();
+    sinc.then(s=>{ if(s&&s.enviadas>0) pedir().then(j2=>{ R=j2; try{ localStorage.setItem('aep:analises', JSON.stringify(j2)) }catch(e){} draw() }).catch(()=>{}) });
     R=j; try{ localStorage.setItem('aep:analises', JSON.stringify(j)) }catch(e){}
     aviso(`<b>Dados reais</b> de todos os associados, atualizados em ${hora(j.atualizado)}. <a href="#" id="atu">Atualizar</a>`,'ok');
   }catch(e){
