@@ -25,91 +25,12 @@
 <div class="card tx"><span class="tag">Mensal</span><h3>Associado</h3><div class="stat">R$ 15,00</div><p class="stat-l">por mês</p><p class="small"><b>Pagamento:</b> cartão de crédito, boleto ou débito recorrente</p><ul class="small"><li>Mesmos benefícios do plano anual</li></ul>
   <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSd4h1lokAIYbH77uzdewSRfDnBc67HDL4qIfmXUzHtwbqYYGQ/viewform" target="_blank" rel="noopener">Pagamento</a></div>
 <div class="card tx"><span class="tag">Mensal</span><h3>Não associado</h3><div class="stat">R$ 60,00</div><p class="stat-l">por 30 dias</p><p class="small"><b>Pagamento:</b> Pix</p><ul class="small"><li>Número AEP válido por 30 dias</li><li>Croquis digitais e em PDF</li><li>Minhas análises</li></ul>
-  <a class="btn" href="#acesso30">Pagamento</a></div>
+  <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSd4h1lokAIYbH77uzdewSRfDnBc67HDL4qIfmXUzHtwbqYYGQ/viewform" target="_blank" rel="noopener">Pagamento</a></div>
 </div>
-<p style="margin-top:28px">Associado: o botão <b>Pagamento</b> abre a <a href="https://docs.google.com/forms/d/e/1FAIpQLSd4h1lokAIYbH77uzdewSRfDnBc67HDL4qIfmXUzHtwbqYYGQ/viewform" target="_blank" rel="noopener">ficha de inscrição</a>, com as formas de pagamento. Depois da confirmação do pagamento você recebe seu número de associado AEP. Não associado: pague o Pix e envie o comprovante logo abaixo.</p>
-
-<section id="acesso30" class="card pix" style="margin-top:34px">
-  <h2 style="margin-top:0">Pagamento · Não associado · R$ 60,00 no Pix</h2>
-  <p class="mute" style="margin-top:0">Para quem não é associado e quer usar todas as ferramentas do site por 30 dias: croquis digitais, cadenas e pegões, análises e PDFs.</p>
-  <div class="grid two" style="align-items:start">
-    <div>
-      <h3>1. Pague o Pix</h3>
-      <div id="pixSem" class="notice warn" hidden>A chave Pix da AEP será publicada aqui em breve.</div>
-      <div id="pixCom" hidden>
-        <div id="qr" class="pix-qr" aria-label="QR Code do Pix de R$ 60,00"></div>
-        <label class="l" style="margin-top:12px">Pix copia e cola<textarea class="i" id="pixCod" rows="3" readonly style="font:13px/1.4 monospace;resize:none"></textarea></label>
-        <div class="row" style="margin-top:8px"><button class="btn ghost" type="button" id="copiar">Copiar código</button></div>
-        <p class="small mute" style="margin:10px 0 0">Chave Pix: <b id="pixChave"></b> · Recebedor: <span id="pixNome"></span> · Valor: R$ 60,00</p>
-      </div>
-    </div>
-    <div>
-      <h3>2. Envie o comprovante</h3>
-      <form class="f" id="fp" novalidate>
-        <label class="l">Nome<input class="i" name="nome" autocomplete="name" required placeholder="Seu nome completo"></label>
-        <label class="l">E-mail<small>O número AEP vai para este e-mail.</small><input class="i" name="email" type="email" autocomplete="email" required placeholder="voce@exemplo.com"></label>
-        <label class="l">Cidade/País<input class="i" name="cidade" autocomplete="address-level2" required placeholder="Ex.: Brasília/Brasil"></label>
-        <label class="l">Data de nascimento<input class="i" name="nascimento" id="nasc" inputmode="numeric" autocomplete="bday" required placeholder="dd/mm/aaaa" maxlength="10"></label>
-        <label class="l">Comprovante do Pix<small>Foto, print ou PDF (até 5 MB).</small><input class="i" name="arq" id="arq" type="file" accept="image/jpeg,image/png,image/webp,application/pdf" required></label>
-        <div class="err" id="err" role="alert"></div>
-        <div class="row"><button class="btn" type="submit" id="ok">Enviar comprovante</button></div>
-      </form>
-      <div id="msg" hidden></div>
-    </div>
-  </div>
-  <h3 style="margin-top:22px">3. Receba o seu número AEP</h3>
-  <p class="small" style="margin:0">A AEP confere o Pix e envia por e-mail um <b>número AEP válido por 30 dias</b> a partir da aprovação (normalmente em até 1 dia útil). Depois é só ir em <a href="../conta/login.html">Entrar</a> e usar o seu nome e o número. Para renovar, pague de novo: os 30 dias novos começam quando os atuais acabarem.</p>
-</section>
+<p style="margin-top:28px">O botão <b>Pagamento</b> abre a <a href="https://docs.google.com/forms/d/e/1FAIpQLSd4h1lokAIYbH77uzdewSRfDnBc67HDL4qIfmXUzHtwbqYYGQ/viewform" target="_blank" rel="noopener">ficha de inscrição</a>, com as formas de pagamento. Depois da confirmação do pagamento você recebe o seu número AEP.</p>
 </div></div>
 </main>
 <script src="../assets/js/data.js"></script>
 <script src="../assets/js/site.js"></script>
-<script>
-{const A=AEP_AUTH, esc=AEP_UTIL.esc, P=(AEP_DATA.config||{}).pix||{};
-/* ---- Pix "copia e cola" (padrão EMV do Banco Central) + QR Code ---- */
-const sem=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^A-Za-z0-9 ]/g,'').toUpperCase().trim();
-const campo=(id,v)=>id+String(v.length).padStart(2,'0')+v;
-function crc16(s){let c=0xFFFF; for(let i=0;i<s.length;i++){c^=s.charCodeAt(i)<<8; for(let k=0;k<8;k++) c=c&0x8000?((c<<1)^0x1021)&0xFFFF:(c<<1)&0xFFFF} return c.toString(16).toUpperCase().padStart(4,'0')}
-function pixCodigo(){
-  const p=campo('00','01')+campo('26',campo('00','br.gov.bcb.pix')+campo('01',P.chave.trim()))+campo('52','0000')+campo('53','986')+
-    campo('54',Number(P.valor||60).toFixed(2))+campo('58','BR')+campo('59',sem(P.nome||'AEP').slice(0,25))+campo('60',sem(P.cidade||'BRASILIA').slice(0,15))+
-    campo('62',campo('05','AEP30DIAS'))+'6304';
-  return p+crc16(p);
-}
-if(!P.chave) document.getElementById('pixSem').hidden=false;
-else {
-  const cod=pixCodigo(); document.getElementById('pixCom').hidden=false;
-  document.getElementById('pixCod').value=cod; document.getElementById('pixChave').textContent=P.chave; document.getElementById('pixNome').textContent=P.nome||'AEP';
-  document.getElementById('copiar').onclick=async e=>{ try{ await navigator.clipboard.writeText(cod) }catch(x){ const t=document.getElementById('pixCod'); t.select(); document.execCommand('copy') } e.target.textContent='Copiado ✓'; setTimeout(()=>e.target.textContent='Copiar código',2000) };
-  const s=document.createElement('script'); s.src='https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js';
-  s.onload=()=>{ const q=qrcode(0,'M'); q.addData(cod); q.make(); document.getElementById('qr').innerHTML=q.createSvgTag({cellSize:5,margin:2,scalable:true}) };
-  document.head.appendChild(s);
-}
-/* ---- formulário do comprovante: vai para o Google Apps Script (online) ou para o serve.ps1 (PC) ---- */
-const f=document.getElementById('fp'), err=document.getElementById('err'), ok=document.getElementById('ok'), msg=document.getElementById('msg'), nasc=document.getElementById('nasc');
-const u=A.current(); if(u){ f.nome.value=u.nome||''; if(!/@aep\.local$/.test(u.email)) f.email.value=u.email||''; f.cidade.value=u.cidade||''; nasc.value=u.nascimento||'' }
-nasc.addEventListener('input',()=>{const d=nasc.value.replace(/\D/g,'').slice(0,8); nasc.value=d.length>4?d.slice(0,2)+'/'+d.slice(2,4)+'/'+d.slice(4):d.length>2?d.slice(0,2)+'/'+d.slice(2):d});
-const dataOk=v=>{const m=String(v).match(/^(\d{2})\/(\d{2})\/(\d{4})$/); if(!m) return false; const d=new Date(+m[3],m[2]-1,+m[1]);
-  return d.getDate()==+m[1] && d.getMonth()==m[2]-1 && +m[3]>=1900 && d<new Date()};
-const base64=file=>new Promise((res,rej)=>{const r=new FileReader(); r.onload=()=>res(String(r.result).split(',')[1]); r.onerror=rej; r.readAsDataURL(file)});
-f.addEventListener('submit',async e=>{e.preventDefault(); err.textContent='';
-  const d=Object.fromEntries(['nome','email','cidade','nascimento'].map(k=>[k,String(f[k].value||'').trim()])); d.email=d.email.toLowerCase();
-  const arq=f.arq.files[0];
-  if(!d.nome){err.textContent='Informe o seu nome.'; f.nome.focus(); return}
-  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)){err.textContent='Informe um e-mail válido.'; f.email.focus(); return}
-  if(!d.cidade){err.textContent='Informe a sua cidade e país (ex.: Brasília/Brasil).'; f.cidade.focus(); return}
-  if(!dataOk(d.nascimento)){err.textContent='Informe a data de nascimento no formato dd/mm/aaaa.'; nasc.focus(); return}
-  if(!arq){err.textContent='Anexe o comprovante do Pix.'; f.arq.focus(); return}
-  if(!/^(image\/(jpeg|png|webp)|application\/pdf)$/.test(arq.type)){err.textContent='O comprovante precisa ser uma imagem (JPG, PNG) ou PDF.'; return}
-  if(arq.size>5*1024*1024){err.textContent='O arquivo passa de 5 MB. Envie um print ou uma foto menor.'; return}
-  ok.disabled=true; ok.textContent='Enviando…';
-  const r=await A.verificar({...d, acao:'pix', tipo:arq.type, comprovante:await base64(arq)});
-  ok.disabled=false; ok.textContent='Enviar comprovante';
-  if(!r || !r.ok){ err.textContent = r&&r.erro==='limite' ? 'Muitos envios hoje com este e-mail. Tente de novo amanhã ou fale com a AEP.' : 'Não foi possível enviar agora. Tente de novo em instantes.'; return }
-  f.hidden=true; msg.hidden=false;
-  msg.innerHTML=`<div class="venc ok"><span class="d">✓</span><div><b>Comprovante enviado</b><div class="small">A AEP vai conferir o Pix e enviar o seu número AEP de 30 dias para <b>${esc(d.email)}</b>. Depois é só <a href="../conta/login.html">entrar</a> com o seu nome e o número.</div></div></div>`;
-});
-}
-</script>
 </body>
 </html>
