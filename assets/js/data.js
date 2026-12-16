@@ -65,7 +65,7 @@ window.AEP_DATA = {
       ] },
     { id:'macaco', sigla:'Macaco', nome:'Morro do Macaco', local:'Entre Cocalzinho de Goiás e Pirenópolis (GO)',
       distancia:'≈ 130 km de Brasília', estilo:'Escalada esportiva',
-      resumo:'Paredes de escalada esportiva divididas em três patamares (Primeiro, Segundo e Terceiro), com croqui digital completo.',
+      resumo:'Três diferentes setores de escalada esportiva em Quartzito e Xisto com centenas de vias para serem apreciadas.',
       /* Localização e boas práticas extras (Marcelo, 12/12/2026) */
       mapa:{lat:-15.7786345, lon:-48.935639, zoom:15, nome:'Acampamento do Morro do Macaco', link:'https://maps.app.goo.gl/EEKmaTibVcAXPWyD8'},
       praticas:['Trilha de acesso de ~1,7 km.','Utilize roupas e sapatos adequados.','Mantenha-se hidratado.','Respeite os moradores da propriedade.','Compre produtos produzidos localmente.'],
@@ -89,7 +89,7 @@ window.AEP_DATA = {
       pdfs:[['Mini Croqui Cidade de Pedra (2018)','cidade-de-pedra.pdf']] },
     { id:'belquior', sigla:'Belchior', nome:'Belchior', rotulo:'Belchior', local:'Água Fria de Goiás (GO)',
       distancia:'≈ 125 km de Brasília (1h40)', estilo:'Escalada esportiva em calcário',
-      resumo:'Salões e cavernas de calcário com mais de 200 vias esportivas em 12 setores, do Parque de Diversões ao Avacir.',
+      resumo:'Região com a presença de salões e cavernas de calcário com mais de 200 vias esportivas em 12 setores na Fazenda Belchior.',
       /* Localização e regras (Marcelo, 12/12/2026) */
       mapa:{lat:-15.1300377, lon:-47.7586275, zoom:15, nome:'Falésia Belchior', link:'https://maps.app.goo.gl/QxQCRV4WP84Qen9N9'},
       regrasTitulo:'Regras',
