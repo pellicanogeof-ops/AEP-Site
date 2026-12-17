@@ -19,7 +19,7 @@ window.AEP_DATA = {
         'Siga as placas do Parque Estadual dos Pireneus; o acesso final é em estrada de terra.',
         'Respeite as regras do parque: é proibido acampar fora das áreas autorizadas e entrar com animais domésticos.'
       ],
-      pdfs:[['Croqui Cocalcinhas 2023','pep-cocalcinhas-2023.pdf'],['Croqui Cocalcinhas 2023 (versão para abrir)','pep-cocalcinhas-2023-abrir.pdf'],['Croqui Setor Jurássico (2016)','pep-cocalcinhas-setor-jurassico-2016.pdf'],['Croqui Jurassic v2','pep-jurassic-v2.pdf'],['Croqui Rockocal','pep-rockocal.pdf'],['Mini Guia Três Picos','pep-tres-picos-mini-guia.pdf']],
+      pdfs:[['Croqui Cocalcinhas 2023','pep-cocalcinhas-2023.pdf'],['Croqui Cocalcinhas 2023 (versão para abrir)','pep-cocalcinhas-2023-abrir.pdf'],['Croqui Setor Jurassi (2016)','pep-cocalcinhas-setor-jurassico-2016.pdf'],['Croqui Jurassic v2','pep-jurassic-v2.pdf'],['Croqui Rockocal','pep-rockocal.pdf'],['Mini Guia Três Picos','pep-tres-picos-mini-guia.pdf']],
       placeholder:true,
       /* Regras da PEP (texto do Marcelo, 12/12/2026), valem para Boulders e Três Picos; **texto** sai em negrito */
       regrasTitulo:'Regras da PEP',
@@ -40,7 +40,7 @@ window.AEP_DATA = {
              as coordenadas são do estacionamento de cada setor; de leste para oeste a partir da Guarita Leste (zonas 1 a 6 do croqui do Rock Rodeio 2026) */
           zonas:[
             /* 17/12/2026: setores novos (planilhas + KML de estacionamentos do Marcelo) entram na zona mais perto; Carrapatos ganhou zona própria */
-            { nome:'Jurássico e Alta Tensão', setores:['altatensao','caminhodoleite','jurassico'] },
+            { nome:'Jurassi e Alta Tensão', setores:['altatensao','caminhodoleite','jurassico'] },
             { nome:'Enforcados e Aerolitos', setores:['bocadefumo','enforcados','aerolitos'] },
             { nome:'Ecovila, Saci e Pista', setores:['ecovila','fyaburn','mesa','saci','pista'] },
             { nome:'Carrapatos',            setores:['carrapatos','cidadecenografica'] },
@@ -50,7 +50,7 @@ window.AEP_DATA = {
             { nome:'Casa da Cobra',         setores:['salaodeguerra','vizinhodacobra','casacobra'] } ],
           /* Localização: Guarita Leste do PEP (Marcelo, 12/12/2026) */
           mapa:{lat:-15.8001009, lon:-48.8137401, zoom:15, nome:'Guarita Leste do Parque Estadual dos Pireneus', link:'https://maps.app.goo.gl/ANzJfgdFhAEbdFzq5'},
-          pdfs:[['Croqui Cocalcinhas 2023','pep-cocalcinhas-2023.pdf'],['Croqui Cocalcinhas 2023 (versão para abrir)','pep-cocalcinhas-2023-abrir.pdf'],['Croqui Setor Jurássico (2016)','pep-cocalcinhas-setor-jurassico-2016.pdf'],['Croqui Jurassic v2','pep-jurassic-v2.pdf'],['Croqui Rockocal','pep-rockocal.pdf'],['Croqui Cocal Rock Rodeio 2026','pep-rock-rodeio-2026.pdf']] },
+          pdfs:[['Croqui Cocalcinhas 2023','pep-cocalcinhas-2023.pdf'],['Croqui Cocalcinhas 2023 (versão para abrir)','pep-cocalcinhas-2023-abrir.pdf'],['Croqui Setor Jurassi (2016)','pep-cocalcinhas-setor-jurassico-2016.pdf'],['Croqui Jurassic v2','pep-jurassic-v2.pdf'],['Croqui Rockocal','pep-rockocal.pdf'],['Croqui Cocal Rock Rodeio 2026','pep-rock-rodeio-2026.pdf']] },
         { id:'trespicos', nome:'Três Picos', estilo:'Escalada esportiva', distancia:'≈ 125 km de Brasília',
           resumo:'Vias esportivas nos Três Picos, no Teto do estacionamento e na clássica Rolling Stones.',
           setores:['trespicos'],
@@ -184,7 +184,7 @@ window.AEP_DATA = {
     pix: { chave: '', nome: 'AEP ESCALADA', cidade: 'BRASILIA', valor: 60 } },
   /* setores com croqui digital pronto (pasta croquis/<id>/) */
   sectors: [
-    { id:'jurassico', pico:'pep',    nome:'Setor Jurássico',            area:'', lk:'croqui-sends-v1',           thumb:'img/b01-p26.jpg', pdf:'pep-jurassic-v2.pdf', mapa:{lat:-15.807896, lon:-48.815828} },
+    { id:'jurassico', pico:'pep',    nome:'Setor Jurassi',              area:'', lk:'croqui-sends-v1',           thumb:'img/b01-p26.jpg', pdf:'pep-jurassic-v2.pdf', mapa:{lat:-15.807896, lon:-48.815828} },
     { id:'casacobra', pico:'pep',    nome:'Casa de Cobra / Florestinha', area:'', lk:'croqui-casacobra-sends-v1', thumb:'img/b01-p10-0.jpg', pdf:'pep-cocalcinhas-2023.pdf', mapa:{lat:-15.8044593, lon:-48.8752203} },
     { id:'saci',      pico:'pep',    nome:'Saci',                       area:'', lk:'croqui-saci-sends-v1',      thumb:'img/b01-p5-0.jpg', pdf:'pep-cocalcinhas-2023.pdf', mapa:{lat:-15.803212, lon:-48.837597} },
     { id:'cine',      pico:'pep',    nome:'Setor Cinematográfico',      area:'', lk:'croqui-cine-sends-v1',      thumb:'img/b01-p18.jpg', pdf:'pep-cocalcinhas-2023.pdf', mapa:{lat:-15.808757, lon:-48.853253} },

@@ -15,7 +15,7 @@ const carrega=()=>window.L?Promise.resolve():carregando||(carregando=new Promise
   const s=document.createElement('script');s.src=LJS;s.onload=ok;s.onerror=erro;document.head.appendChild(s)}));
 
 /* nome curto no ponto */
-const CURTO={jurassico:'Jurássico',casacobra:'Casa da Cobra',cine:'Cine',ecovila:'Ecovila',expedicao:'Expedição',
+const CURTO={jurassico:'Jurassi',casacobra:'Casa da Cobra',cine:'Cine',ecovila:'Ecovila',expedicao:'Expedição',
   vizinhodacobra:'Vizinho da Cobra',salaodeguerra:'Salão de Guerra',valeencantado:'Vale Encantado',fyaburn:'29 e Fya Burn'};
 const COR=['#3f7f2a','#2c6e8f','#b8741a','#a4472f','#6b4c9a','#1f8a7a','#8a5a1f','#3a5f8f'];
 
