@@ -1,0 +1,523 @@
+{
+ "schema": 1,
+ "area": {
+  "id": "cocalcinhas",
+  "name": "Cocalcinhas"
+ },
+ "sector": {
+  "id": "valedasmutucas",
+  "name": "Vale das Mutucas",
+  "gps": [
+   -15.801846,
+   -48.860008
+  ],
+  "estacionamento": {
+   "lat": -15.801846,
+   "lon": -48.860008
+  }
+ },
+ "blocks": [],
+ "groups": [
+  {
+   "id": "valedasmutucas-grupo-1-sem-nome-de-bloco-na-planilha",
+   "name": "Grupo 1 (sem nome de bloco na planilha)",
+   "desc": "",
+   "problems": [
+    {
+     "id": "valedasmutucas-grupo-1-sem-nome-de-bloco-na-planilha-rasta-cuica",
+     "name": "Rasta cuica",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "saindo lá da direita do tetinho",
+     "n": 1
+    },
+    {
+     "id": "valedasmutucas-grupo-1-sem-nome-de-bloco-na-planilha-rasta-cuica-pelo-meio",
+     "name": "Rasta cuica pelo meio",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "saindo lá da direita do tetinho, indo pelo meio do teto, usando a chorreira.",
+     "n": 2
+    },
+    {
+     "id": "valedasmutucas-grupo-1-sem-nome-de-bloco-na-planilha-dalsin-cruzado",
+     "name": "Dalsin Cruzado",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Saída do rasta cuíca e final do alquimista / sai do dalsin, cruza no reglete de esquerda e domina pra direita da pedra",
+     "n": 3
+    },
+    {
+     "id": "valedasmutucas-grupo-1-sem-nome-de-bloco-na-planilha-dalsin-cruzado-pelo-meio",
+     "name": "Dalsin Cruzado pelo meio",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Dalsin cruzado indo pelo meio do teto, usando a chorreira.",
+     "n": 4
+    },
+    {
+     "id": "valedasmutucas-grupo-1-sem-nome-de-bloco-na-planilha-yoga-fire",
+     "name": "Yoga Fire",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Sai do meio do teto, abaixo do centro da churreira, vai pra borda da direita até a virada, passando perto da pedra da frente",
+     "n": 5
+    },
+    {
+     "id": "valedasmutucas-grupo-1-sem-nome-de-bloco-na-planilha-yoga-flame",
+     "name": "Yoga Flame",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "extensão do Yoga Fire",
+     "n": 6
+    },
+    {
+     "id": "valedasmutucas-grupo-1-sem-nome-de-bloco-na-planilha-alquimista",
+     "name": "Alquimista",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "travessia irada...e sem dab... / Nao consigo usar o tall",
+     "n": 7
+    },
+    {
+     "id": "valedasmutucas-grupo-1-sem-nome-de-bloco-na-planilha-alquimista-louco",
+     "name": "Alquimista Louco",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "faz o alquimista e atravessa indo pro final do rastacuica, dominando na esquerda.",
+     "n": 8
+    },
+    {
+     "id": "valedasmutucas-grupo-1-sem-nome-de-bloco-na-planilha-dalsin",
+     "name": "Dalsin",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "domina pra esquerda, sem cruzar no reglete ... / varios entalamentos... foots e toes. o pelo meio é a linha clássica.",
+     "n": 9
+    },
+    {
+     "id": "valedasmutucas-grupo-1-sem-nome-de-bloco-na-planilha-dalsin-pelo-meio",
+     "name": "Dalsin pelo meio",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Dalsin indo pelo meio do teto, usando a chorreira.",
+     "n": 10
+    },
+    {
+     "id": "valedasmutucas-grupo-1-sem-nome-de-bloco-na-planilha-rasta-cuica-sds",
+     "name": "Rasta cuica sds",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "",
+     "n": 11
+    },
+    {
+     "id": "valedasmutucas-grupo-1-sem-nome-de-bloco-na-planilha-zona-de-impacto",
+     "name": "Zona de Impacto",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "abaulados e foot xarope !!!",
+     "n": 12
+    },
+    {
+     "id": "valedasmutucas-grupo-1-sem-nome-de-bloco-na-planilha-zona-de-impacto-upgrade",
+     "name": "Zona de Impacto upgrade",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "saindo dos 2 regletinhos ...",
+     "n": 13
+    },
+    {
+     "id": "valedasmutucas-grupo-1-sem-nome-de-bloco-na-planilha-humiliation",
+     "name": "Humiliation",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "",
+     "n": 14
+    },
+    {
+     "id": "valedasmutucas-grupo-1-sem-nome-de-bloco-na-planilha-berne",
+     "name": "Berne",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "v4/5...bouldim stile... Quero ver neguim fazer sem arrastar o pé...",
+     "n": 15
+    },
+    {
+     "id": "valedasmutucas-grupo-1-sem-nome-de-bloco-na-planilha-berne-sds",
+     "name": "Berne sds",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "sai c dir em baixo e as esq num filete branco...pé entalado... o crux é \"não arrastar o pé no chão\"",
+     "n": 16
+    },
+    {
+     "id": "valedasmutucas-grupo-1-sem-nome-de-bloco-na-planilha-escaleburro",
+     "name": "Escaleburro",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "adreninha no hi boldi",
+     "n": 17
+    },
+    {
+     "id": "valedasmutucas-grupo-1-sem-nome-de-bloco-na-planilha-ate-o-fundo-do-poco",
+     "name": "Até o fundo do poço",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "v1 num tetinho perto do escale burro....",
+     "n": 18
+    }
+   ]
+  },
+  {
+   "id": "valedasmutucas-grupo-2-sem-nome-de-bloco-na-planilha",
+   "name": "Grupo 2 (sem nome de bloco na planilha)",
+   "desc": "",
+   "problems": [
+    {
+     "id": "valedasmutucas-grupo-2-sem-nome-de-bloco-na-planilha-bengala",
+     "name": "Bengala",
+     "grade": "V6/7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6/7"
+      }
+     ],
+     "desc": "sai em pé de 2 regletes lado a lado e faz um dinâmico pra borda",
+     "n": 1
+    },
+    {
+     "id": "valedasmutucas-grupo-2-sem-nome-de-bloco-na-planilha-bengala-sds",
+     "name": "Bengala sds",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Sai a esquerda da pedra de 2 regletes lado a lado e o 1o mov vai para a face da direita antes do dinâmico",
+     "n": 2
+    },
+    {
+     "id": "valedasmutucas-grupo-2-sem-nome-de-bloco-na-planilha-voo-pra-napoles",
+     "name": "Vôo pra Nápoles",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "",
+     "n": 3
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "sourcesInfo": {
+  "planilha": "valedasmutucas_farage.xlsx"
+ }
+}

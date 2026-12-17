@@ -1,0 +1,985 @@
+{
+ "schema": 1,
+ "area": {
+  "id": "cocalcinhas",
+  "name": "Cocalcinhas"
+ },
+ "sector": {
+  "id": "aerolitos",
+  "name": "Aerolitos",
+  "gps": [
+   -15.803694,
+   -48.826636
+  ],
+  "estacionamento": {
+   "lat": -15.803694,
+   "lon": -48.826636,
+   "compartilhado": [
+    "Enforcados"
+   ]
+  }
+ },
+ "blocks": [],
+ "groups": [
+  {
+   "id": "aerolitos-principal",
+   "name": "Principal",
+   "desc": "Na planilha, zona \"29 Saci Pista\".",
+   "problems": [
+    {
+     "id": "aerolitos-principal-meia-lua",
+     "name": "Meia Lua",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Saída alta do Lua Cheia, duas mãos no garrão da ponta direita e faz o cruxinho final subindo reto",
+     "n": 1
+    },
+    {
+     "id": "aerolitos-principal-lua-cheia",
+     "name": "Lua Cheia",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai sentado de um agarrão no fundo/meio do bloco e sai pela esquerda. (VIDEO COM NOME ERRADO)",
+     "n": 2,
+     "video": "https://www.youtube.com/watch?v=_R8eDNtELQ4"
+    },
+    {
+     "id": "aerolitos-principal-poeira-cosmica",
+     "name": "Poeira Cósmica",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Saindo à direita do Lua Cheia no início do teto com um bidedo e monodedo e indo pro Lua Cheia",
+     "n": 3,
+     "variant": true
+    },
+    {
+     "id": "aerolitos-principal-super-lua",
+     "name": "Super Lua",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Sai como o Lua Cheia e cruza o bloco pra direita pelo meio terminando no Aerolitos",
+     "n": 4
+    },
+    {
+     "id": "aerolitos-principal-super-meteorito",
+     "name": "Super Meteorito",
+     "grade": "V12",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V12"
+      }
+     ],
+     "desc": "Sai do Lua Cheia e termina no Meteorito (Super Lua + Meteorito)",
+     "n": 5,
+     "video": "https://www.youtube.com/watch?v=ZBZIyBscbps",
+     "variant": true
+    },
+    {
+     "id": "aerolitos-principal-eclipse",
+     "name": "Eclipse",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Volta do Super Lua, saindo dos 2 chifres.",
+     "n": 6
+    },
+    {
+     "id": "aerolitos-principal-eclipse-total",
+     "name": "Eclipse Total",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Eclipse saindo do Aerolitos (alguns movs mais baixo)",
+     "n": 7
+    },
+    {
+     "id": "aerolitos-principal-aerolitos",
+     "name": "Aerolitos",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sai de uma agarrona horizontal a direita da placa desgastada e sobe terminando pra direita na quina superior do bloco",
+     "n": 8,
+     "video": "https://youtu.be/5e3iDVWqkEg?si=3pWWtL3abn-pIO7p&t=35"
+    },
+    {
+     "id": "aerolitos-principal-meteorito",
+     "name": "Meteorito",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Saída alta de 2 regletes-pinças finos, logo abaixo do fim do Aerolitos",
+     "n": 9
+    },
+    {
+     "id": "aerolitos-principal-escopeta",
+     "name": "Escopeta",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sai em pé, m.e. regelte horizontal e m.d. invertida, lance direto pra borda, mais abaixo da saída do Meteorito",
+     "n": 10,
+     "video": "https://www.youtube.com/shorts/v64g6CX6XDE"
+    },
+    {
+     "id": "aerolitos-principal-meteoro",
+     "name": "Meteoro",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Extensão do escopeta saindo do Aerolitos",
+     "n": 11,
+     "variant": true
+    },
+    {
+     "id": "aerolitos-principal-lobo-velho",
+     "name": "Lobo Velho",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "V5 ou mais. Agarras quebraram. Saindo com as mãos nas pinças e indo pro agarrão na borda.",
+     "n": 12
+    },
+    {
+     "id": "aerolitos-principal-chuva-de-aerolitos",
+     "name": "Chuva de Aerolitos",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Extensão do Aerolitos vindo do Lobo Velho. EXISTE AGARRA AINDA??",
+     "n": 13,
+     "variant": true
+    },
+    {
+     "id": "aerolitos-principal-chuva-de-meteorito",
+     "name": "Chuva de meteorito",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Meteorito saindo do lobo velho. AGARRA??",
+     "n": 14,
+     "variant": true
+    },
+    {
+     "id": "aerolitos-principal-chuva-de-meteoro",
+     "name": "Chuva de meteoro",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Escopeta saindo do lobo velho. AGARRAS QUEBRADAS?",
+     "n": 15,
+     "video": "https://www.youtube.com/watch?v=LPm9o3ZvvU4",
+     "variant": true
+    },
+    {
+     "id": "aerolitos-principal-cometa-janley",
+     "name": "Cometa Janley",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sai do aerólitos e vira lá no lobo",
+     "n": 16,
+     "variant": true
+    },
+    {
+     "id": "aerolitos-principal-calendario-maia",
+     "name": "Calendário Maia",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "trav saindo da esuqerda e terminando no velho lobo.",
+     "n": 17,
+     "variant": true
+    },
+    {
+     "id": "aerolitos-principal-lobo-novo",
+     "name": "Lobo Novo",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "sds do lobo velho, 3 muvs de apertaanciaa! EXISTE AGARRA LÁ AINDA???",
+     "n": 18,
+     "variant": true
+    },
+    {
+     "id": "aerolitos-principal-aneis-de-saturno",
+     "name": "Anéis de Saturno",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "travessia por toda a aresta do bloco e terminando na virada do aerolitos.",
+     "n": 19
+    },
+    {
+     "id": "aerolitos-principal-empilhadeira",
+     "name": "Empilhadeira",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Saida bem alta precisando empilhar crash pra alcançar. No alto da pedra de dois regletes nas manchas brancas, lance dinâmico reto pra cima.",
+     "n": 20
+    },
+    {
+     "id": "aerolitos-principal-aerolutas",
+     "name": "Aerolutas",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Aerolitos no empilhadeira",
+     "n": 21
+    },
+    {
+     "id": "aerolitos-principal-asteroide",
+     "name": "Asteróide",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Travessia completa começando na esquerda!! Betas incríveis!! Talvez v10",
+     "n": 22
+    }
+   ]
+  },
+  {
+   "id": "aerolitos-bloquinho-da-frente",
+   "name": "Bloquinho da frente",
+   "desc": "Na planilha, zona \"Enforcados e Aerolitos\".",
+   "problems": [
+    {
+     "id": "aerolitos-bloquinho-da-frente-spirulina",
+     "name": "Spirulina",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Bloco perto Aerólitos, boulder com a mesma saída do herbalife",
+     "n": 1
+    },
+    {
+     "id": "aerolitos-bloquinho-da-frente-os-lunaticos",
+     "name": "Os lunáticos",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "começa a direita do ispirudirow e vai tudo pra direita.",
+     "n": 2
+    },
+    {
+     "id": "aerolitos-bloquinho-da-frente-canela-cinzenta",
+     "name": "Canela Cinzenta",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "deite down start do Boulder do mesquita / Pedra do \"Canela Cinzenta\" indo pelo meio.????",
+     "n": 3
+    },
+    {
+     "id": "aerolitos-bloquinho-da-frente-terceirao",
+     "name": "Terceirão",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Ponta direita do bloco do Canela Cinzenta.",
+     "n": 4
+    },
+    {
+     "id": "aerolitos-bloquinho-da-frente-desavisado",
+     "name": "Desavisado",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Bloquinho logo a esquerda qd chega no aerolitos, saída de abaolados.",
+     "n": 5
+    },
+    {
+     "id": "aerolitos-bloquinho-da-frente-ta-na-escuta",
+     "name": "Tá na escuta?",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Viradinha crux!",
+     "n": 6
+    }
+   ]
+  },
+  {
+   "id": "aerolitos-pedra-lascada",
+   "name": "Pedra Lascada",
+   "desc": "Na planilha, zona \"Enforcados e Aerolitos\".",
+   "problems": [
+    {
+     "id": "aerolitos-pedra-lascada-rudimentar",
+     "name": "Rudimentar",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Saindo mais baixo na lateral e tocando pra aresta esquerda",
+     "n": 1
+    },
+    {
+     "id": "aerolitos-pedra-lascada-rudimentar-sds",
+     "name": "Rudimentar sds",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "",
+     "n": 2
+    },
+    {
+     "id": "aerolitos-pedra-lascada-sapiens",
+     "name": "Sapiens",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "mesma saida do Rudimentar, tocando reto pela arvore",
+     "n": 3
+    },
+    {
+     "id": "aerolitos-pedra-lascada-pedra-polida",
+     "name": "Pedra Polida",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "",
+     "n": 4
+    },
+    {
+     "id": "aerolitos-pedra-lascada-pedra-polida-sds",
+     "name": "Pedra Polida sds",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "",
+     "n": 5
+    },
+    {
+     "id": "aerolitos-pedra-lascada-idade-da-pedra",
+     "name": "Idade da Pedra",
+     "grade": "V5/8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5/8"
+      }
+     ],
+     "desc": "Grau muda se usar ou não um agarrão óbvio. SAÍDA??",
+     "n": 6,
+     "variant": true
+    },
+    {
+     "id": "aerolitos-pedra-lascada-pedra-lascada",
+     "name": "Pedra Lascada",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sai do lacão e toca pra esquerda terminando no Rudimentar.",
+     "n": 7
+    },
+    {
+     "id": "aerolitos-pedra-lascada-mestre-dos-magros",
+     "name": "Mestre dos Magros",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Saída do reglete de direita e copinho de esquerda embaixo do lacão, termina no Rudimentar.",
+     "n": 8
+    },
+    {
+     "id": "aerolitos-pedra-lascada-homo-sapiens",
+     "name": "Homo Sapiens",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sai do meio do teto (copinho de esquerda e reglete de direita) indo p laca, terminando no Sapiens",
+     "n": 9
+    },
+    {
+     "id": "aerolitos-pedra-lascada-sapiencia",
+     "name": "Sapiência",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "sai do idade da pedra, terminando no Sapiens",
+     "n": 10
+    },
+    {
+     "id": "aerolitos-pedra-lascada-australopitecos",
+     "name": "Australopitecos",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Sai da aresta do Rudimentar voltando ate a laca do meio, terminando tipo o pedra polida",
+     "n": 11
+    },
+    {
+     "id": "aerolitos-pedra-lascada-australopideko",
+     "name": "Australopideko",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Mesma saída do Pedra Polida sds mas abrindo total pra direita. V4/5.",
+     "n": 12
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "sourcesInfo": {
+  "planilha": "Aerolitos_cocal.xlsx"
+ }
+}

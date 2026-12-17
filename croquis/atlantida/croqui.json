@@ -1,0 +1,1115 @@
+{
+ "schema": 1,
+ "area": {
+  "id": "cocalcinhas",
+  "name": "Cocalcinhas"
+ },
+ "sector": {
+  "id": "atlantida",
+  "name": "Atlântida"
+ },
+ "blocks": [],
+ "groups": [
+  {
+   "id": "atlantida-principal",
+   "name": "Principal",
+   "desc": "",
+   "problems": [
+    {
+     "id": "atlantida-principal-muscle-up",
+     "name": "Muscle-Up",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Bloquinho em frente ao Crossfit. Sai das invertidas e vai pra borda",
+     "n": 1
+    },
+    {
+     "id": "atlantida-principal-crossfit-rural",
+     "name": "Crossfit Rural",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Classico da aresta. Saida do batente a esquerda.",
+     "n": 2,
+     "video": "https://www.youtube.com/shorts/_jiLEBKAFL4"
+    },
+    {
+     "id": "atlantida-principal-crossfit-rural-sds",
+     "name": "Crossfit Rural sds",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Saindo com a m.e. na agarra boa q usa como pé do de cima e m.d. em um pequeno reglete, próximo a invertida.",
+     "n": 3
+    },
+    {
+     "id": "atlantida-principal-levantamento-terra",
+     "name": "Levantamento Terra",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sai do Soco Inglês (esq regletinho cavado e dir batente de lado) e vai pro Crossfit Rural",
+     "n": 4,
+     "video": "https://www.youtube.com/watch?v=W9s0DKpsAzA"
+    },
+    {
+     "id": "atlantida-principal-levantamento-olimpico",
+     "name": "Levantamento Olímpico",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Saída mais embaixo do Levantamento Terra. M.e. em um reglete bem pequeno lateral e m.d. em um reglete invertido bem ao fundo da pedra. Ergue, vai de esquerda primeiro, e depois trás a direita na saída do Levantamento Terra/ Soco Inglês.",
+     "n": 5
+    },
+    {
+     "id": "atlantida-principal-tabefe",
+     "name": "Tabefe",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Sai em pé m.e. invertida e m.d. batente",
+     "n": 6
+    },
+    {
+     "id": "atlantida-principal-soco-ingles",
+     "name": "Soco Inglês",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Saída sentado do Tabefe, m.e regletinho cavado de lado e m.d. batente de lado na outra face",
+     "n": 7
+    },
+    {
+     "id": "atlantida-principal-chapolim-colorado",
+     "name": "Chapolim Colorado",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Sai alto de duas invertidas batentes abertas bem na aresta do bloco. Dobrar crash pra chegar",
+     "n": 8
+    },
+    {
+     "id": "atlantida-principal-atlantida",
+     "name": "Atlântida",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Saída em pé m.d. reglete de lado m.e. reglete horizontal levemente aberto",
+     "n": 9
+    },
+    {
+     "id": "atlantida-principal-kriptonita",
+     "name": "Kriptonita",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Em frente ao Atlântida, saindo do batente mais da esquerda",
+     "n": 10
+    },
+    {
+     "id": "atlantida-principal-rota-de-fuga",
+     "name": "Rota de Fuga",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "Boulder da proa. Sai em pé dos buracos",
+     "n": 11
+    },
+    {
+     "id": "atlantida-principal-rota-de-fuga-sds",
+     "name": "Rota de Fuga sds",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Saída sentada de pinças no tetinho",
+     "n": 12
+    },
+    {
+     "id": "atlantida-principal-eject",
+     "name": "Eject",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai em pé de braços abertos em laterais opostas. Face positiva",
+     "n": 13,
+     "video": "https://www.youtube.com/shorts/aIAYJvl6yV4"
+    },
+    {
+     "id": "atlantida-principal-play",
+     "name": "Play",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Saída alternativa do Eject vindo um pouco da direita na invertida.",
+     "n": 14,
+     "variant": true
+    },
+    {
+     "id": "atlantida-principal-mamadeira",
+     "name": "Mamadeira",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai do Eject e toca pela direita na aresta até chegar em um agarrão no topo",
+     "n": 15,
+     "variant": true
+    },
+    {
+     "id": "atlantida-principal-cha-de-fralda",
+     "name": "Cha de Fralda",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "??? CANALETA?",
+     "n": 16
+    },
+    {
+     "id": "atlantida-principal-foge-da-bruxa",
+     "name": "Foge da Bruxa",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sai do chá de fraldas e sobre reto, nem pela canaleta nem pela bruxa 71.",
+     "n": 17,
+     "variant": true
+    },
+    {
+     "id": "atlantida-principal-kiko",
+     "name": "Kiko",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sai do Tesouro e conecta no Chá de Fraldas",
+     "n": 18,
+     "variant": true
+    },
+    {
+     "id": "atlantida-principal-bruxa-do-71",
+     "name": "Bruxa do 71",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "sai sentado m.e. invertida m.d. pinça um pouco mais alta",
+     "n": 19
+    },
+    {
+     "id": "atlantida-principal-dona-clotildes",
+     "name": "Dona Clotildes",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Bruxa do 71 saindo do Tesouro / A mesma coisa só que diferente,",
+     "n": 20,
+     "variant": true
+    },
+    {
+     "id": "atlantida-principal-tesouro",
+     "name": "Tesouro",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Saída nas 2 pinças mais baixas passando entre as 2 pedras sem dar dab. Em frente ao Tabefe",
+     "n": 21,
+     "video": "https://www.youtube.com/shorts/0TtfF7UfxBY"
+    },
+    {
+     "id": "atlantida-principal-gentalha",
+     "name": "Gentalha",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "sai do Chá de Fraldas e vira no Tesouro",
+     "n": 22,
+     "variant": true
+    },
+    {
+     "id": "atlantida-principal-professor-girafales",
+     "name": "Professor Girafales",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "sai de duas agarras de lado m.e. de ombro e sobe pra direita em uma pedra toda marcada de cupim",
+     "n": 23,
+     "video": "https://www.youtube.com/shorts/_uxeJ5cIq8I"
+    }
+   ]
+  },
+  {
+   "id": "atlantida-grupo-1-sem-nome-de-bloco-na-planilha",
+   "name": "Grupo 1 (sem nome de bloco na planilha)",
+   "desc": "",
+   "problems": [
+    {
+     "id": "atlantida-grupo-1-sem-nome-de-bloco-na-planilha-maori",
+     "name": "Maori",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Primeira pedrona após o salão principal. Em cima do platô, sai da lateral laranja e toca pra esquerda/cima",
+     "n": 1
+    },
+    {
+     "id": "atlantida-grupo-1-sem-nome-de-bloco-na-planilha-inca",
+     "name": "Inca",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Saida sds do Maori V3. Direita no reglete quinado e esquerda na lateral",
+     "n": 2
+    },
+    {
+     "id": "atlantida-grupo-1-sem-nome-de-bloco-na-planilha-asteca",
+     "name": "Asteca",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sds do Maori, saindo a esquerda de um reglete pequeno invertido e direita em uma lateral laranja.",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "atlantida-grupo-2-sem-nome-de-bloco-na-planilha",
+   "name": "Grupo 2 (sem nome de bloco na planilha)",
+   "desc": "",
+   "problems": [
+    {
+     "id": "atlantida-grupo-2-sem-nome-de-bloco-na-planilha-calabouco",
+     "name": "Calabouço",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Boulder no buraco logo após descer a pedra depois do salão principal. Sai no agarrão vai na pega são jorge de direita e vira.",
+     "n": 1
+    },
+    {
+     "id": "atlantida-grupo-2-sem-nome-de-bloco-na-planilha-tonico",
+     "name": "Tonico",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Parceiro do Ivanor, logo a esquerda porém um pouco mais baixo",
+     "n": 2
+    },
+    {
+     "id": "atlantida-grupo-2-sem-nome-de-bloco-na-planilha-ivanor",
+     "name": "Ivanor",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "embaixo da pedra estava escrito de carvão: IVANOR 22-9-89.",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "atlantida-sem-bloco-definido-na-planilha",
+   "name": "Sem bloco definido na planilha",
+   "desc": "",
+   "problems": [
+    {
+     "id": "atlantida-sem-bloco-definido-na-planilha-pai-manak",
+     "name": "Pai Manak",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "",
+     "n": 1
+    },
+    {
+     "id": "atlantida-sem-bloco-definido-na-planilha-stop",
+     "name": "Stop",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "tecnico e alto",
+     "n": 2
+    },
+    {
+     "id": "atlantida-sem-bloco-definido-na-planilha-unha-de-gato",
+     "name": "Unha de gato",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "",
+     "n": 3
+    },
+    {
+     "id": "atlantida-sem-bloco-definido-na-planilha-dignidade",
+     "name": "Dignidade",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "Pedra à esquerda do Capitão dinamite, tinha mais terra do que boulder. Boulder da aresta que tem uma fenda. Sai de um regletão de esquerda e invertida baixa de direita, sobe reto e vira na face da fenda",
+     "n": 4
+    },
+    {
+     "id": "atlantida-sem-bloco-definido-na-planilha-nao-da-trabalho-nao",
+     "name": "Não dá trabalho não",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Mesma pedra do Dignidade, boulder na face da esquerda. Sai de cima de um platozinho com abismo 360º. V3 soft, só não pode cair. Saída dos regletes mais baixos de esquerda e direita, faz dois movs pro agarrão e vai na fé!",
+     "n": 5
+    },
+    {
+     "id": "atlantida-sem-bloco-definido-na-planilha-capitao-dinamite",
+     "name": "Capitão Dinamite",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Chegando na pedra do Atlântida, vira a direita subindo até a próxima pedra.",
+     "n": 6
+    },
+    {
+     "id": "atlantida-sem-bloco-definido-na-planilha-coronel-pacoca",
+     "name": "Coronel Paçoca",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Chegando na pedra do Atlântida, vira a direita subindo até a próxima pedra. SDS saindo do mesmo lugar do Capitão dinamite (reglete de esquerda e pinça de direita) e faz a diagonal pra direita da pedra.",
+     "n": 7
+    },
+    {
+     "id": "atlantida-sem-bloco-definido-na-planilha-nemo",
+     "name": "Nemo",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "Passando pela direita do Rota de Fuga, é a segunda pedra. Sai sentado com a mão no agarrão mais baixo e vai pelos agarrões óbvios até a aresta.",
+     "n": 8
+    },
+    {
+     "id": "atlantida-sem-bloco-definido-na-planilha-corrente-leste-australiana",
+     "name": "Corrente Leste Australiana",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Passando pela direita do Rota de Fuga, é a primeira pedra. Sai sentado nas agarras boas dentro da caverninha, vira e segue na aresta.",
+     "n": 9
+    },
+    {
+     "id": "atlantida-sem-bloco-definido-na-planilha-robson-crusoe",
+     "name": "Robson Crusoe",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Pouco antes de chegar no Atlântida, quebra para a esquerda da trilha até chegar em uma pedra maior. Boulder da face \"externa\" da pedra que passa por uma fenda e aresta. Sai sentado e vira pela aresta/direita.",
+     "n": 10
+    },
+    {
+     "id": "atlantida-sem-bloco-definido-na-planilha-descobridor-dos-sete-mares",
+     "name": "Descobridor dos sete mares",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Pedra do Robinson Crusoe, na face de dentro. Sai de duas invertidas no teto e segue reto no highball desconfortável. Só pinças e agarrões com cracas.",
+     "n": 11
+    },
+    {
+     "id": "atlantida-sem-bloco-definido-na-planilha-wilson",
+     "name": "Wilson",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "É o \"jorge\" da toca do Robinson Crusoe.",
+     "n": 12
+    },
+    {
+     "id": "atlantida-sem-bloco-definido-na-planilha-perna-de-pau",
+     "name": "Perna de pau",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Lowball psicodélico em frente ao Robinson Crusoe.",
+     "n": 13
+    },
+    {
+     "id": "atlantida-sem-bloco-definido-na-planilha-vem-ca",
+     "name": "Vem Cá",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "",
+     "n": 14
+    },
+    {
+     "id": "atlantida-sem-bloco-definido-na-planilha-vai-la",
+     "name": "Vai Lá",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "",
+     "n": 15
+    },
+    {
+     "id": "atlantida-sem-bloco-definido-na-planilha-tridente",
+     "name": "Tridente",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "",
+     "n": 16
+    },
+    {
+     "id": "atlantida-sem-bloco-definido-na-planilha-marmota",
+     "name": "Marmota",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "",
+     "n": 17
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "sourcesInfo": {
+  "planilha": "Atlandida_farage.xlsx"
+ }
+}

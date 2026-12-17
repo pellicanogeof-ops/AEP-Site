@@ -33,18 +33,20 @@ window.AEP_DATA = {
       /* o PEP tem duas páginas no menu: Boulders (Cocalcinhas) e Três Picos (esportiva) */
       subs:[
         { id:'boulders', nome:'Boulders', estilo:'Boulder',
-          resumo:'A formação rochosa do Parque Estadual dos Pirineus (ou Cocal) é composta por quartzitos com cristais de cianita de tons azulados, trazendo imensa beleza ao pico. Até agora estão registradas {linhas} linhas, retiradas de 15 croquis digitais. Atualizações ao croqui podem ser realizadas pela comunidade, ao enviarem novas linhas, fotos e correções.',
+          resumo:'A formação rochosa do Parque Estadual dos Pirineus (ou Cocal) é composta por quartzitos com cristais de cianita de tons azulados, trazendo imensa beleza ao pico. Até agora estão registradas {linhas} linhas, retiradas de {croquis} croquis digitais. Atualizações ao croqui podem ser realizadas pela comunidade, ao enviarem novas linhas, fotos e correções.',
           /* 10 setores novos do croqui do Cocal Rock Rodeio 2026 (Marcelo, 14/12/2026) */
-          setores:['jurassico','casacobra','saci','cine','ecovila','enforcados','vizinhodacobra','salaodeguerra','expedicao','moco','valeencantado','gol','fyaburn','pista','bosque'],
+          setores:['jurassico','casacobra','saci','cine','ecovila','enforcados','vizinhodacobra','salaodeguerra','expedicao','moco','valeencantado','gol','fyaburn','pista','bosque','altatensao','caminhodoleite','bocadefumo','aerolitos','mesa','carrapatos','cidadecenografica','valedasmutucas','valedolobo','atlantida'],
           /* mapa dos setores (Marcelo, 14/12/2026): coordenadas em sectors[].mapa; zonas = chips do mapa,
              as coordenadas são do estacionamento de cada setor; de leste para oeste a partir da Guarita Leste (zonas 1 a 6 do croqui do Rock Rodeio 2026) */
           zonas:[
-            { nome:'Jurássico',             setores:['jurassico'] },
-            { nome:'Enforcados',            setores:['enforcados'] },
-            { nome:'Ecovila, Saci e Pista', setores:['ecovila','fyaburn','saci','pista'] },
+            /* 17/12/2026: setores novos (planilhas + KML de estacionamentos do Marcelo) entram na zona mais perto; Carrapatos ganhou zona própria */
+            { nome:'Jurássico e Alta Tensão', setores:['altatensao','caminhodoleite','jurassico'] },
+            { nome:'Enforcados e Aerolitos', setores:['bocadefumo','enforcados','aerolitos'] },
+            { nome:'Ecovila, Saci e Pista', setores:['ecovila','fyaburn','mesa','saci','pista'] },
+            { nome:'Carrapatos',            setores:['carrapatos','cidadecenografica'] },
             { nome:'Cine e Mocó',           setores:['cine','moco'] },
             { nome:'Gol e Vale Encantado',  setores:['gol','valeencantado'] },
-            { nome:'Bosque',                setores:['bosque'] },
+            { nome:'Bosque',                setores:['valedasmutucas','bosque'] },
             { nome:'Casa da Cobra',         setores:['salaodeguerra','vizinhodacobra','casacobra'] } ],
           /* Localização: Guarita Leste do PEP (Marcelo, 12/12/2026) */
           mapa:{lat:-15.8001009, lon:-48.8137401, zoom:15, nome:'Guarita Leste do Parque Estadual dos Pireneus', link:'https://maps.app.goo.gl/ANzJfgdFhAEbdFzq5'},
@@ -197,6 +199,18 @@ window.AEP_DATA = {
     { id:'fyaburn',        pico:'pep', nome:'29 e Fya Burn',       area:'', lk:'croqui-fyaburn-sends-v1',        thumb:'img/rr-p76-386.jpg', pdf:'pep-rock-rodeio-2026.pdf', mapa:{lat:-15.802886, lon:-48.836364} },
     { id:'pista',          pico:'pep', nome:'Pista',               area:'', lk:'croqui-pista-sends-v1',          thumb:'img/rr-p80-396.jpg', pdf:'pep-rock-rodeio-2026.pdf', mapa:{lat:-15.803170, lon:-48.838420} },
     { id:'bosque',         pico:'pep', nome:'Bosque',              area:'', lk:'croqui-bosque-sends-v1',         thumb:'img/rr-p93-429.jpg', pdf:'pep-rock-rodeio-2026.pdf', mapa:{lat:-15.801946, lon:-48.862570} },
+    /* 10 setores novos (Marcelo, 17/12/2026): só das planilhas *_farage, ainda sem fotos (a comunidade manda pelas contribuições), sem PDF original;
+       mapa = estacionamento do KML Setores_Boulder_Cocal_Estacionamentos. Vale do Lobo e Atlântida: estacionamento a confirmar (fora do mapa). */
+    { id:'altatensao',        pico:'pep', nome:'Alta Tensão',        area:'', lk:'croqui-altatensao-sends-v1',        thumb:'../../assets/img/setor-sem-foto.svg', mapa:{lat:-15.810800, lon:-48.809363} },
+    { id:'caminhodoleite',    pico:'pep', nome:'Caminho do Leite',   area:'', lk:'croqui-caminhodoleite-sends-v1',    thumb:'../../assets/img/setor-sem-foto.svg', mapa:{lat:-15.808939, lon:-48.812200} },
+    { id:'bocadefumo',        pico:'pep', nome:'Boca de Fumo',       area:'', lk:'croqui-bocadefumo-sends-v1',        thumb:'../../assets/img/setor-sem-foto.svg', mapa:{lat:-15.801488, lon:-48.823002} },
+    { id:'aerolitos',         pico:'pep', nome:'Aerolitos',          area:'', lk:'croqui-aerolitos-sends-v1',         thumb:'../../assets/img/setor-sem-foto.svg', mapa:{lat:-15.803694, lon:-48.826636} },
+    { id:'mesa',              pico:'pep', nome:'Mesa',               area:'', lk:'croqui-mesa-sends-v1',              thumb:'../../assets/img/setor-sem-foto.svg', mapa:{lat:-15.791071, lon:-48.837000} },
+    { id:'carrapatos',        pico:'pep', nome:'Carrapatos',         area:'', lk:'croqui-carrapatos-sends-v1',        thumb:'../../assets/img/setor-sem-foto.svg', mapa:{lat:-15.807044, lon:-48.845978} },
+    { id:'cidadecenografica', pico:'pep', nome:'Cidade Cenográfica', area:'', lk:'croqui-cidadecenografica-sends-v1', thumb:'../../assets/img/setor-sem-foto.svg', mapa:{lat:-15.806907, lon:-48.849569} },
+    { id:'valedasmutucas',    pico:'pep', nome:'Vale das Mutucas',   area:'', lk:'croqui-valedasmutucas-sends-v1',    thumb:'../../assets/img/setor-sem-foto.svg', mapa:{lat:-15.801846, lon:-48.860008} },
+    { id:'valedolobo',        pico:'pep', nome:'Vale do Lobo',       area:'', lk:'croqui-valedolobo-sends-v1',        thumb:'../../assets/img/setor-sem-foto.svg' },
+    { id:'atlantida',         pico:'pep', nome:'Atlântida',          area:'', lk:'croqui-atlantida-sends-v1',         thumb:'../../assets/img/setor-sem-foto.svg' },
     { id:'trespicos', pico:'pep',    nome:'Três Picos',                 area:'Escalada esportiva no PEP', lk:'croqui-trespicos-sends-v1', thumb:'img/tres-picos-panorama.jpg', pdf:'pep-tres-picos-mini-guia.pdf', sport:true },
     { id:'macaco',    pico:'macaco', nome:'Morro do Macaco',            area:'Primeiro, Segundo e Terceiro patamar', lk:'croqui-macaco-sends-v1', thumb:'img/primeiro-panorama.jpg', pdf:'macaco.pdf', sport:true },
     { id:'cidadedepedra', pico:'cidadedepedra', nome:'Cidade de Pedra',    area:'Pedra do Elefante e Sentinela da Pedra', lk:'croqui-cidadedepedra-sends-v1', thumb:'img/elefante-vias-1-3.jpg', pdf:'cidade-de-pedra.pdf', sport:true },

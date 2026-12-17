@@ -1,0 +1,295 @@
+{
+ "schema": 1,
+ "area": {
+  "id": "cocalcinhas",
+  "name": "Cocalcinhas"
+ },
+ "sector": {
+  "id": "cidadecenografica",
+  "name": "Cidade Cenográfica",
+  "gps": [
+   -15.806907,
+   -48.849569
+  ],
+  "estacionamento": {
+   "lat": -15.806907,
+   "lon": -48.849569
+  }
+ },
+ "blocks": [],
+ "groups": [
+  {
+   "id": "cidadecenografica-principal",
+   "name": "Principal",
+   "desc": "",
+   "problems": [
+    {
+     "id": "cidadecenografica-principal-kimura",
+     "name": "Kimura",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "M.e. no baulado m.d. na de lado. Boulder mais da esquerda do bloco.",
+     "n": 1,
+     "video": "https://www.youtube.com/watch?v=FtTUy7dOeLU"
+    },
+    {
+     "id": "cidadecenografica-principal-ippon",
+     "name": "Ippon",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai em pé m.e. pinça triangulo e m.d. reglete branco e indo pra esquerda terminando igual kimura.",
+     "n": 2
+    },
+    {
+     "id": "cidadecenografica-principal-ippon-sds",
+     "name": "Ippon sds",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Na aresta. M.e. no reglete de 3 dedos e m.d. no regletão baixo. Uma em cada face.",
+     "n": 3,
+     "video": "https://www.youtube.com/watch?v=9r7-AK4H8-c"
+    },
+    {
+     "id": "cidadecenografica-principal-tomoe-nage",
+     "name": "Tomoe Nage",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Extensão do Ippon. Sai do agarrão baixo e vai pro Ippon.",
+     "n": 4,
+     "variant": true
+    },
+    {
+     "id": "cidadecenografica-principal-wazari",
+     "name": "Wazari",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Saindo da agarra de esquerda da aresta e reglete abaolado de direita e domina na aresta/face virada pra estrada",
+     "n": 5
+    },
+    {
+     "id": "cidadecenografica-principal-akuma-no-mi",
+     "name": "Akuma no Mi",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Ext. do Wazari. Sai no garrão na face principal toca por baixo pro ippon mas domina na face reta.",
+     "n": 6,
+     "variant": true
+    },
+    {
+     "id": "cidadecenografica-principal-luz-camera-acao",
+     "name": "Luz, Câmera, Ação",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Saída em pé da face virada pra pista. Saindo dos regletes altos, pertos, pouco acima da cabeça, e subindo reto.",
+     "n": 7,
+     "video": "https://www.youtube.com/watch?v=QmJ2MqvZ0d4"
+    },
+    {
+     "id": "cidadecenografica-principal-bollywood",
+     "name": "Bollywood",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Saindo deitado no garrão e subindo reto pelos regletes da face preta virada pra pista.",
+     "n": 8,
+     "video": "https://www.youtube.com/watch?v=Ml8XhI7mjTo"
+    },
+    {
+     "id": "cidadecenografica-principal-magnitsky",
+     "name": "Magnitsky",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sai baixo na aresta esquerda de 2 regletes betentes rampa lado a lado",
+     "n": 9,
+     "video": "https://www.youtube.com/shorts/KDWAnwsLbzE"
+    },
+    {
+     "id": "cidadecenografica-principal-visto-cancelado",
+     "name": "Visto cancelado",
+     "grade": "V5/6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5/6"
+      }
+     ],
+     "desc": "",
+     "n": 10,
+     "video": "https://www.youtube.com/shorts/SW34nda4Gqk"
+    },
+    {
+     "id": "cidadecenografica-principal-sancionado",
+     "name": "Sancionado",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai baixo m.e. pinça vertical m.d. batentinho horizontal",
+     "n": 11,
+     "video": "https://www.youtube.com/shorts/unxNtNx-sPg"
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "sourcesInfo": {
+  "planilha": "Cidade_Cenografica_farage.xlsx"
+ }
+}

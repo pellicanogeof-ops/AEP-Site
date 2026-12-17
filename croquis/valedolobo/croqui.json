@@ -1,0 +1,826 @@
+{
+ "schema": 1,
+ "area": {
+  "id": "cocalcinhas",
+  "name": "Cocalcinhas"
+ },
+ "sector": {
+  "id": "valedolobo",
+  "name": "Vale do Lobo"
+ },
+ "blocks": [],
+ "groups": [
+  {
+   "id": "valedolobo-subida",
+   "name": "Subida",
+   "desc": "",
+   "problems": [
+    {
+     "id": "valedolobo-subida-na-hora",
+     "name": "Na Hora",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "Bloco pequeno a esquerda da trilha antes de subir. Linha mais óbvia do bloco saindo de um tridedo de esquerda e batente de direita tocando reto",
+     "n": 1
+    },
+    {
+     "id": "valedolobo-subida-swinga-india-ext",
+     "name": "Swinga Índia Ext",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Bloco pequeno a esquerda da trilha antes de subir",
+     "n": 2
+    },
+    {
+     "id": "valedolobo-subida-bobo-da-corte",
+     "name": "Bobo da corte",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Stand do Terapia do Rei. SAÍDA??",
+     "n": 3
+    },
+    {
+     "id": "valedolobo-subida-terapia-do-rei",
+     "name": "Terapia do Rei",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Teto clássico",
+     "n": 4
+    },
+    {
+     "id": "valedolobo-subida-beleza-pura",
+     "name": "Beleza pura",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Mesma saida do bobo da corte!",
+     "n": 5
+    },
+    {
+     "id": "valedolobo-subida-totalmente-demais",
+     "name": "Totalmente demais",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "Esse é pra dar boas vindas ao setor.",
+     "n": 6
+    },
+    {
+     "id": "valedolobo-subida-totalmente-beleza",
+     "name": "Totalmente beleza",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "Saindo do Totalmente demais e fazendo o beleza pura",
+     "n": 7,
+     "variant": true
+    },
+    {
+     "id": "valedolobo-subida-pos-trauma",
+     "name": "Pós-trauma",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Linha completa do blocão do Totalmente Demais terminando bem a direita,",
+     "n": 8
+    },
+    {
+     "id": "valedolobo-subida-cama-de-gato",
+     "name": "Cama de gato",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Highballzin saindo do pós trauma até metade,indo p esquerda",
+     "n": 9
+    }
+   ]
+  },
+  {
+   "id": "valedolobo-principal",
+   "name": "Principal",
+   "desc": "",
+   "problems": [
+    {
+     "id": "valedolobo-principal-jiboia",
+     "name": "Jibóia",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "??? Calcanha direito encrustadeichon,",
+     "n": 1
+    },
+    {
+     "id": "valedolobo-principal-jiboia-sds",
+     "name": "Jibóia sds",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Saída no reglete de esquerda baixo e no reglete de direita logo ao lado.",
+     "n": 2
+    },
+    {
+     "id": "valedolobo-principal-peconha",
+     "name": "Peçonha",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Saída na rampa abaulada e vai pra esquerda. Jararaca de cima.",
+     "n": 3
+    },
+    {
+     "id": "valedolobo-principal-jararaca",
+     "name": "Jararaca",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Cascavel sds indo pra esquerda tudo pelos abaulados lisos",
+     "n": 4
+    },
+    {
+     "id": "valedolobo-principal-jararacujunior",
+     "name": "Jararacujunior",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Bote entre cascavel e Jararaca, Sai dos abaulados do Peçonha e da um bote reto",
+     "n": 5,
+     "variant": true
+    },
+    {
+     "id": "valedolobo-principal-jararacucu",
+     "name": "Jararacuçu",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Cascavel sds indo pro bote (jararacojunior)",
+     "n": 6,
+     "variant": true
+    },
+    {
+     "id": "valedolobo-principal-cascavel",
+     "name": "Cascavel",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sai alto, m.e. batente na aresta m.d. reglete de ombro, na aresta",
+     "n": 7
+    },
+    {
+     "id": "valedolobo-principal-cascavel-sds",
+     "name": "Cascavel sds",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Sai sentado na aresta da pedra, m.d. regletinho m.e. reglete na aresta",
+     "n": 8
+    },
+    {
+     "id": "valedolobo-principal-sucuri",
+     "name": "Sucuri",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Mesma saida do cascavel stand mas toca pra direita ate o Ameixa.",
+     "n": 9,
+     "variant": true
+    },
+    {
+     "id": "valedolobo-principal-anaconda",
+     "name": "Anaconda",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Sucuri sds",
+     "n": 10,
+     "variant": true
+    },
+    {
+     "id": "valedolobo-principal-coral",
+     "name": "Coral",
+     "grade": "V12",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V12"
+      }
+     ],
+     "desc": "Anaconda + Baby dont hurt me",
+     "n": 11,
+     "variant": true
+    },
+    {
+     "id": "valedolobo-principal-ameixa",
+     "name": "Ameixa",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Saindo em pé de regletes logo a direita/abaixo da agarrona central da pedra. reglete esquerdo é o debaixo do batentão",
+     "n": 12
+    },
+    {
+     "id": "valedolobo-principal-ameixa-sds",
+     "name": "Ameixa sds",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "sai de dois regletes em frente ao bloco de pedra, à esquerda/baixo da agarrona central",
+     "n": 13
+    },
+    {
+     "id": "valedolobo-principal-damasco",
+     "name": "Damasco",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sai do Ameixa, dá o tapão no agarrão, cruza p esquerda e termina no Cascavel",
+     "n": 14,
+     "variant": true
+    },
+    {
+     "id": "valedolobo-principal-damasco-sds",
+     "name": "Damasco sds",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Ameixa sds + Damasco",
+     "n": 15,
+     "variant": true
+    },
+    {
+     "id": "valedolobo-principal-black-mamba",
+     "name": "Black Mamba",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Sai do Ameixa sds e vai para o Cascavel por baixo",
+     "n": 16,
+     "variant": true
+    },
+    {
+     "id": "valedolobo-principal-naja",
+     "name": "Naja",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Sai do Ameixa sds e termina no Jararaca passando por baixo",
+     "n": 17,
+     "variant": true
+    },
+    {
+     "id": "valedolobo-principal-baby-don-t-cry",
+     "name": "Baby don't cry",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Grau depende do beta. Saindo dos regletes do ameixa e terminando pela direita",
+     "n": 18
+    },
+    {
+     "id": "valedolobo-principal-baby-don-t-hurt-me",
+     "name": "Baby don't hurt me",
+     "grade": "V6/9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6/9"
+      }
+     ],
+     "desc": "Grau depende do beta. Sai do agarrona central da pedra (que usa no Ameixa) e vira no Baby dont cry (a direita)",
+     "n": 19,
+     "variant": true
+    },
+    {
+     "id": "valedolobo-principal-please-don-t-go",
+     "name": "Please don't go",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Ameixa sds + Baby don't hurt me",
+     "n": 20,
+     "variant": true
+    },
+    {
+     "id": "valedolobo-principal-bear-grylls",
+     "name": "Bear Grylls",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Pockets de saida, / Agarrões, pinça, regletão, abaolado, monodedo bom",
+     "n": 21
+    },
+    {
+     "id": "valedolobo-principal-urso-grelhado",
+     "name": "Urso Grelhado",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Variante do Bear Grills. Sai da direita sentado e faz o final do bear grills.",
+     "n": 22
+    },
+    {
+     "id": "valedolobo-principal-a-prova-de-tudo",
+     "name": "À Prova de Tudo",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Mesmo início do Bear Grylls e termina pra direita seguindo a linha de agarrões!",
+     "n": 23
+    },
+    {
+     "id": "valedolobo-principal-fenda-do-bear-grylls",
+     "name": "Fenda do Bear Grylls",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "",
+     "n": 24
+    },
+    {
+     "id": "valedolobo-principal-virado-pra-lua",
+     "name": "Virado pra Lua",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Highball incrível!",
+     "n": 25
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "sourcesInfo": {
+  "planilha": "Valedolobo_farage.xlsx"
+ }
+}

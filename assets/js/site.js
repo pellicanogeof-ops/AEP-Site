@@ -190,7 +190,8 @@ const resumo = () => fetch(ROOT+'dados/associados-resumo.json?v='+Date.now()).th
    Nos resumos de data.js, {linhas} vira a soma das linhas dos croquis do pico, ex.: 1.920 (Marcelo, 14/12/2026). */
 let contagemP=null;
 const contagem = () => contagemP || (contagemP = fetch(ROOT+'dados/contagem.json').then(r=>r.ok?r.json():null).catch(()=>null));
-const textoResumo = (a, el) => { const t=a.resumo||''; if(!t.includes('{linhas}')) return t;
+/* {croquis} = número de croquis digitais do pico (17/12/2026), {linhas} = soma de dados/contagem.json */
+const textoResumo = (a, el) => { const t=(a.resumo||'').replace('{croquis}', secsOf(a).length); if(!t.includes('{linhas}')) return t;
   contagem().then(c=>{ if(!c||!el||!el.isConnected) return; const n=secsOf(a).reduce((s,x)=>s+(c.setores[x.id]||0),0);
     if(n) el.textContent=t.replace('{linhas}', n.toLocaleString('pt-BR')) });
   return t.replace('{linhas}', '…') };
@@ -394,9 +395,11 @@ function croquisBody(p){
     montaSetores.pend = { secs:noMapa, zonas:p.zonas||[], acts, root:ROOT, guarita:p.mapa&&{lat:p.mapa.lat,lon:p.mapa.lon,nome:'Guarita Leste do parque'} };
     /* setores sem coordenadas (ex.: Expedição, local secreto) ficam num cartão logo abaixo do mapa */
     montaSetores.pend.fora = resto.length;
+    /* motivo de estar fora do mapa: local secreto (Expedição) ou estacionamento ainda sem coordenada (Vale do Lobo, Atlântida; 17/12/2026) */
+    const sec=resto.filter(s=>s.secreto).length; montaSetores.pend.foraPor = !resto.length ? '' : sec===resto.length ? 'local secreto' : sec ? 'local secreto ou estacionamento a confirmar' : 'estacionamento a confirmar';
     return gate + `<div id="setores-mapa" style="margin-top:22px"></div>` + (resto.length?`<h3 id="fora-mapa" style="margin:34px 0 14px">Fora do mapa</h3><div class="grid">${resto.map(card).join('')}</div>`:'');
   }
-  function card(s){ return `<div class="card sector"><div class="thumb" style="background-image:url('${ROOT+'croquis/'+s.id+'/'+s.thumb}')"></div><div><h3>${esc(s.nome)}</h3>${s.secreto?`<p class="small mute" style="margin:0">🤫 Local secreto: ainda sem localização</p>`:''}${s.area?`<p class="small mute" style="margin:0">${esc(s.area)}</p>`:''}</div><div class="acts">${acts(s)}</div></div>` }
+  function card(s){ return `<div class="card sector"><div class="thumb" style="background-image:url('${ROOT+'croquis/'+s.id+'/'+s.thumb}')"></div><div><h3>${esc(s.nome)}</h3>${s.secreto?`<p class="small mute" style="margin:0">🤫 Local secreto: ainda sem localização</p>`:!(s.mapa&&s.mapa.lat!=null)&&secs.some(x=>x.mapa)?`<p class="small mute" style="margin:0">🅿 Estacionamento a confirmar</p>`:''}${s.area?`<p class="small mute" style="margin:0">${esc(s.area)}</p>`:''}</div><div class="acts">${acts(s)}</div></div>` }
   return gate + lg + `<div class="grid">${secs.map(card).join('')}</div>`;
 }
 /* carrega o CSS e o JS do mapa só nas páginas que usam (picos.css é o mesmo do mapa dos picos) */

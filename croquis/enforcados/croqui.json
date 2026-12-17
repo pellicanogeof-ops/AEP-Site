@@ -10,7 +10,14 @@
   "gps": [
    -15.803694,
    -48.826636
-  ]
+  ],
+  "estacionamento": {
+   "lat": -15.803694,
+   "lon": -48.826636,
+   "compartilhado": [
+    "Aerolitos"
+   ]
+  }
  },
  "blocks": [
   {

@@ -6,7 +6,14 @@
  },
  "sector": {
   "id": "ecovila",
-  "name": "Ecovila"
+  "name": "Ecovila",
+  "estacionamento": {
+   "lat": -15.802886,
+   "lon": -48.836364,
+   "compartilhado": [
+    "29 e Fya Burn"
+   ]
+  }
  },
  "blocks": [
   {

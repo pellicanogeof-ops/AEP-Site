@@ -1,0 +1,622 @@
+{
+ "schema": 1,
+ "area": {
+  "id": "cocalcinhas",
+  "name": "Cocalcinhas"
+ },
+ "sector": {
+  "id": "bocadefumo",
+  "name": "Boca de Fumo",
+  "gps": [
+   -15.801488,
+   -48.823002
+  ],
+  "estacionamento": {
+   "lat": -15.801488,
+   "lon": -48.823002
+  }
+ },
+ "blocks": [],
+ "groups": [
+  {
+   "id": "bocadefumo-tetao",
+   "name": "Tetão",
+   "desc": "",
+   "problems": [
+    {
+     "id": "bocadefumo-tetao-veneno-da-lata",
+     "name": "Veneno da lata",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Saída em pé de um agarrão batente tijolo e termina pela lateral esquerda do tetão.",
+     "n": 1
+    },
+    {
+     "id": "bocadefumo-tetao-ruderalis",
+     "name": "Ruderalis",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Mesma saída do Veneno da Lata, mas terminando no lado esquerdo do tetão",
+     "n": 2,
+     "video": "https://www.youtube.com/watch?v=22Ul1PB9Kro"
+    },
+    {
+     "id": "bocadefumo-tetao-skunk",
+     "name": "Skunk",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Mesma saída do Veneno e Ruderalis, mas terminando pelo meio do teto em um mov longo e exposto.",
+     "n": 3
+    },
+    {
+     "id": "bocadefumo-tetao-skunk-interessante",
+     "name": "Skunk interessante",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Sai do Skunk e atravessa toda a fenda do meio do tetão pra direita, terminando no Manga Rosa",
+     "n": 4,
+     "variant": true
+    },
+    {
+     "id": "bocadefumo-tetao-veneno-da-lata-sds",
+     "name": "Veneno da lata sds",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sai sentado mais a esquerda em um agarrão na base da pedra e passa pelo agarrão fenda do teto",
+     "n": 5
+    },
+    {
+     "id": "bocadefumo-tetao-ruderalis-sds",
+     "name": "Ruderalis SDS",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Mesma saída sentada do veneno da lata sds",
+     "n": 6,
+     "video": "https://www.youtube.com/watch?v=4hL_Mi28OgU"
+    },
+    {
+     "id": "bocadefumo-tetao-skunk-sds",
+     "name": "Skunk SDS",
+     "grade": "V10/11",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10/11"
+      }
+     ],
+     "desc": "Mesma saída do Veneno sds e Ruderalis sds, terminando no Skunk. (vídeo começa um mov a frente)",
+     "n": 7,
+     "video": "https://www.youtube.com/watch?v=0DfaXuqK8O0"
+    },
+    {
+     "id": "bocadefumo-tetao-manga-rosa-sds",
+     "name": "Manga Rosa SDS",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai do agarrão a esquerda na base da pedra (mesma saída dos sds) e atravessa pela direita terminando no Manga Rosa",
+     "n": 8
+    },
+    {
+     "id": "bocadefumo-tetao-manga-rosa",
+     "name": "Manga Rosa",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai do agarrão rampa no teto (um lance a frente do RachaAchado e ext.) e atravessa pela direita terminando na face da frente.",
+     "n": 9,
+     "video": "https://www.youtube.com/watch?v=PqSYxf4VrnI"
+    },
+    {
+     "id": "bocadefumo-tetao-veneno-da-lata-ext",
+     "name": "Veneno da lata ext",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Saindo mais a direita no teto baixo de um agarrão fenda. Mesma saída do RachaAchado e Fogueteiros",
+     "n": 10,
+     "video": "https://www.youtube.com/watch?v=-3xDV38Gmvc"
+    },
+    {
+     "id": "bocadefumo-tetao-ruderalis-verdinho",
+     "name": "Ruderalis verdinho",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Sai do RachaAchado e vai pro Ruderalis pela fenda da base do tetão.",
+     "n": 11
+    },
+    {
+     "id": "bocadefumo-tetao-rabo-de-raposa",
+     "name": "Rabo de Raposa",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai do RachaAchado (no teto baixo)e termina no Manga Rosa.",
+     "n": 12
+    },
+    {
+     "id": "bocadefumo-tetao-rachaachado",
+     "name": "RachaAchado",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Saindo mais a direita no teto baixo de uma agarrona fenda abaulada/pinça e atravessa o teto alto pela fenda alta do meio.",
+     "n": 13
+    },
+    {
+     "id": "bocadefumo-tetao-marroco",
+     "name": "Marroco",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Começa no RachaAchado e termina no Skunk",
+     "n": 14,
+     "variant": true
+    },
+    {
+     "id": "bocadefumo-tetao-fogueteiros",
+     "name": "Fogueteiros",
+     "grade": "V9/10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9/10"
+      }
+     ],
+     "desc": "Saindo mais a direita no teto baixo de um agarrão fenda e atravessa para face externa pelo teto baixo.",
+     "n": 15,
+     "video": "https://www.youtube.com/watch?v=BUoE_a5CVkg"
+    },
+    {
+     "id": "bocadefumo-tetao-o-rappa",
+     "name": "O Rappa",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Extensão do Fogueteiros, saindo do Ruderalis SDS e passando por baixo em um teto de agarrões para conectar.",
+     "n": 16,
+     "variant": true
+    },
+    {
+     "id": "bocadefumo-tetao-opio",
+     "name": "Ópio",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Fogueteiros + Veneno da Lata (por baixo)",
+     "n": 17,
+     "variant": true
+    },
+    {
+     "id": "bocadefumo-tetao-moonshine-rocket-fuel",
+     "name": "Moonshine Rocket Fuel",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Fogueteiros + Ruderalis (por baixo)",
+     "n": 18,
+     "variant": true
+    },
+    {
+     "id": "bocadefumo-tetao-isolator",
+     "name": "Isolator",
+     "grade": "V12",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V12"
+      }
+     ],
+     "desc": "Fogueteiros + RachaAchado",
+     "n": 19,
+     "variant": true
+    },
+    {
+     "id": "bocadefumo-tetao-hibrido",
+     "name": "Híbrido",
+     "grade": "V12",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V12"
+      }
+     ],
+     "desc": "Fogueteiros + rachaachado + skunk...",
+     "n": 20,
+     "variant": true
+    },
+    {
+     "id": "bocadefumo-tetao-ganancia",
+     "name": "Ganancia",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "aquele la da direita?? abelha???",
+     "n": 21,
+     "unsure": true
+    },
+    {
+     "id": "bocadefumo-tetao-toalete",
+     "name": "Toalete",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "mais ao lado",
+     "n": 22
+    },
+    {
+     "id": "bocadefumo-tetao-skunk-mineiro",
+     "name": "Skunk Mineiro",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "abaolado irado no teto...",
+     "n": 23
+    },
+    {
+     "id": "bocadefumo-tetao-generico",
+     "name": "Genérico",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "",
+     "n": 24
+    },
+    {
+     "id": "bocadefumo-tetao-generico-sds",
+     "name": "Genérico SDS",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "",
+     "n": 25
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "sourcesInfo": {
+  "planilha": "bocadefumo_farage.xlsx"
+ }
+}

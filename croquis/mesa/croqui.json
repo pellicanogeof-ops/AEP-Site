@@ -1,0 +1,852 @@
+{
+ "schema": 1,
+ "area": {
+  "id": "cocalcinhas",
+  "name": "Cocalcinhas"
+ },
+ "sector": {
+  "id": "mesa",
+  "name": "Mesa",
+  "gps": [
+   -15.791071,
+   -48.837
+  ],
+  "estacionamento": {
+   "lat": -15.791071,
+   "lon": -48.837
+  }
+ },
+ "blocks": [],
+ "groups": [
+  {
+   "id": "mesa-principal",
+   "name": "Principal",
+   "desc": "",
+   "problems": [
+    {
+     "id": "mesa-principal-james-bonder",
+     "name": "James Bonder",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "saída nos micro regletes",
+     "n": 1
+    },
+    {
+     "id": "mesa-principal-james-bonder-sds",
+     "name": "James Bonder sds",
+     "grade": "V7/8",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7/8"
+      }
+     ],
+     "desc": "Achava que estava fazendo o boulder de Cassan, porem o dele sai mais de cima. Talvez v8",
+     "n": 2
+    },
+    {
+     "id": "mesa-principal-senhor-roots",
+     "name": "Senhor Roots",
+     "grade": "V3/4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3/4"
+      }
+     ],
+     "desc": "tapao do bao... / regletes no estilo",
+     "n": 3,
+     "aka": [
+      "Luzes on the blitz"
+     ]
+    },
+    {
+     "id": "mesa-principal-rootzera",
+     "name": "Rootzera",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "sai do sr roots e vai pro gladiators",
+     "n": 4,
+     "variant": true
+    },
+    {
+     "id": "mesa-principal-escudo-de-pedra",
+     "name": "Escudo de Pedra",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "do lado do Senhor roots.",
+     "n": 5
+    },
+    {
+     "id": "mesa-principal-gladiators",
+     "name": "Gladiators",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Final do Misty. Misty morning isolado",
+     "n": 6
+    },
+    {
+     "id": "mesa-principal-morning-roots",
+     "name": "Morning Roots",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Sai do the gladiators e vai pro Senhor roots",
+     "n": 7,
+     "variant": true
+    },
+    {
+     "id": "mesa-principal-misty-morning",
+     "name": "Misty Morning",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Saída sentado e atravessa pra esquerda nos agarrões em direção a aresta",
+     "n": 8
+    },
+    {
+     "id": "mesa-principal-misty-roots",
+     "name": "Misty Roots",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Do Misty Morning terminando no Senhor Roots???",
+     "n": 9
+    },
+    {
+     "id": "mesa-principal-verdon",
+     "name": "Verdon",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "SAÍDA DO MISTY?? Indo pra direita, antes da aresta. Highball",
+     "n": 10
+    },
+    {
+     "id": "mesa-principal-mesa-quebrada",
+     "name": "Mesa Quebrada",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Mesma saída do Mesa Trucada mas domina mais pra esquerda, pela canaleta.",
+     "n": 11
+    },
+    {
+     "id": "mesa-principal-mesa-trucada",
+     "name": "Mesa Trucada",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Na aresta esquerda da pedra, sai com a mão na invertida.",
+     "n": 12
+    },
+    {
+     "id": "mesa-principal-mesa-virada",
+     "name": "Mesa Virada",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Highball de responsa! Entaladas aéreas, o crux são os 3 últimos muvs.",
+     "n": 13
+    },
+    {
+     "id": "mesa-principal-esmaga",
+     "name": "Esmaga",
+     "grade": "V14",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V14"
+      }
+     ],
+     "desc": "Sai com as mãos juntas em um reglete diagonal e sobe pra esqueda/reto",
+     "n": 14,
+     "video": "https://youtu.be/J3pvOqT0pc4?si=Ne9hYbmGcurXjsQF"
+    },
+    {
+     "id": "mesa-principal-amuleto",
+     "name": "Amuleto",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "",
+     "n": 15
+    },
+    {
+     "id": "mesa-principal-amuleto-nut",
+     "name": "Amuleto Nut",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Um mov a mais que o amuleto, com a m.e. na fenda embaixo",
+     "n": 16
+    },
+    {
+     "id": "mesa-principal-ta-na-mesa",
+     "name": "Ta na mesa",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Saída com as duas mãos invertidas, subindo reto.",
+     "n": 17
+    },
+    {
+     "id": "mesa-principal-trabalho-em-grupo",
+     "name": "Trabalho em grupo",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Sai em pé com m.e. invertida m.d. reglete",
+     "n": 18
+    },
+    {
+     "id": "mesa-principal-ta-no-grupo",
+     "name": "Tá no grupo",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Trabalho em grupo começando com as duas mãos invertidas, igual a saída do Ta na mesa",
+     "n": 19
+    },
+    {
+     "id": "mesa-principal-mesa-posta",
+     "name": "Mesa Posta",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai em pé da fendinha logo que termina o teto / boulder da fenda saindo em pe",
+     "n": 20
+    },
+    {
+     "id": "mesa-principal-mesa-posta-sds",
+     "name": "Mesa Posta SDS",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Saindo sentado da fenda",
+     "n": 21
+    },
+    {
+     "id": "mesa-principal-cartas-na-mesa",
+     "name": "Cartas na mesa",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Sai alto de 2 regletes logo abaixo da mancha preta e sobe indo pra direita. Face da frente do teto.",
+     "n": 22
+    },
+    {
+     "id": "mesa-principal-capitao-jack",
+     "name": "Capitão Jack",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Cartas na mesa indo reto",
+     "n": 23,
+     "variant": true
+    },
+    {
+     "id": "mesa-principal-carta-na-manga",
+     "name": "Carta na Manga",
+     "grade": "V13",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V13"
+      }
+     ],
+     "desc": "Extesão do Cartas na mesa saindo à esquerda na rampa",
+     "n": 24
+    },
+    {
+     "id": "mesa-principal-tavola-redonda",
+     "name": "Távola Redonda",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Sai em pé em uma fenda vertical no diedro do fundo do teto e atravessa a fenda de abaulados até o final, terminado pela aresta esquerda da face",
+     "n": 25
+    },
+    {
+     "id": "mesa-principal-mesa-redonda",
+     "name": "Mesa Redonda",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Travessia tecnica de abaolados!!!",
+     "n": 26
+    },
+    {
+     "id": "mesa-principal-quina-da-mesa",
+     "name": "Quina da Mesa",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "V2 chatinho, dói a mão.",
+     "n": 27
+    },
+    {
+     "id": "mesa-principal-por-debaixo-da-mesa",
+     "name": "Por debaixo da mesa",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Invertidas e pow! Extensão do quina da mesa!",
+     "n": 28
+    },
+    {
+     "id": "mesa-principal-mesa-trincada",
+     "name": "Mesa trincada",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Bastante atenção no final tem uma agarra trincada",
+     "n": 29
+    },
+    {
+     "id": "mesa-principal-pe-de-mesa",
+     "name": "Pé de Mesa",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "saída do quina da mesa SDS tocando direto linha reta terminando no mesa trincada",
+     "n": 30
+    },
+    {
+     "id": "mesa-principal-fenda-da-mesa",
+     "name": "Fenda da Mesa",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Na parte de tras da mesa... fendão highbal mor..",
+     "n": 31
+    },
+    {
+     "id": "mesa-principal-perna-da-mesa",
+     "name": "Perna da Mesa",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Passadas de abalado pra quem gosta!",
+     "n": 32
+    }
+   ]
+  },
+  {
+   "id": "mesa-sem-bloco-definido-na-planilha",
+   "name": "Sem bloco definido na planilha",
+   "desc": "",
+   "problems": [
+    {
+     "id": "mesa-sem-bloco-definido-na-planilha-cinderela",
+     "name": "Cinderela",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "bouldim maneiro.",
+     "n": 1
+    },
+    {
+     "id": "mesa-sem-bloco-definido-na-planilha-branca-de-neve",
+     "name": "Branca de neve",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "",
+     "n": 2
+    },
+    {
+     "id": "mesa-sem-bloco-definido-na-planilha-jogo-de-domino",
+     "name": "Jogo de Dominó",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "",
+     "n": 3
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "sourcesInfo": {
+  "planilha": "mesa_farage.xlsx"
+ }
+}

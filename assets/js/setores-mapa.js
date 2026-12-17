@@ -17,7 +17,7 @@ const carrega=()=>window.L?Promise.resolve():carregando||(carregando=new Promise
 /* nome curto no ponto */
 const CURTO={jurassico:'Jurássico',casacobra:'Casa da Cobra',cine:'Cine',ecovila:'Ecovila',expedicao:'Expedição',
   vizinhodacobra:'Vizinho da Cobra',salaodeguerra:'Salão de Guerra',valeencantado:'Vale Encantado',fyaburn:'29 e Fya Burn'};
-const COR=['#3f7f2a','#2c6e8f','#b8741a','#a4472f','#6b4c9a','#1f8a7a','#8a5a1f'];
+const COR=['#3f7f2a','#2c6e8f','#b8741a','#a4472f','#6b4c9a','#1f8a7a','#8a5a1f','#3a5f8f'];
 
 /* resumo de cada setor a partir do croqui.json: blocos, linhas e faixa de grau */
 const resumos={};
@@ -26,7 +26,8 @@ const resumo=(R,s)=>resumos[s.id]||(resumos[s.id]=fetch(R+'croquis/'+s.id+'/croq
   /* groups = linhas sem foto do setor: também contam */
   const ps=bl.concat(j.groups||[]).flatMap(b=>b.problems||[]);
   const g=ps.map(p=>/V(\d+)/i.exec(p.grade||'')).filter(Boolean).map(m=>+m[1]);
-  return {blocos:bl.length,linhas:ps.length,min:g.length?Math.min(...g):null,max:g.length?Math.max(...g):null}}).catch(()=>null));
+  /* setor ainda sem fotos (17/12/2026): os blocos são os grupos da planilha */
+  return {blocos:bl.length||(j.groups||[]).length,linhas:ps.length,min:g.length?Math.min(...g):null,max:g.length?Math.max(...g):null}}).catch(()=>null));
 
 window.AEP_SETORES=function(box,opt){
   const e=AEP_UTIL.esc,R=opt.root||'./';
@@ -54,7 +55,7 @@ window.AEP_SETORES=function(box,opt){
     <h3 style="margin-top:12px">Setores de boulder</h3>
     <p class="mute">Cada ponto é um setor, no estacionamento de onde se chega a ele. ${toque?'Toque':'Passe o mouse'} num ponto para ver o resumo e abrir o croqui, ou escolha uma zona para aproximar.</p>
     ${opt.guarita?`<p class="small mute">O ponto <b class="pm-p">P</b> é a ${e(opt.guarita.nome||'entrada')}.</p>`:''}
-    ${opt.fora?`<p class="small mute"><a href="#fora-mapa">${opt.fora===1?'1 setor':opt.fora+' setores'} fora do mapa</a> (local secreto).</p>`:''}
+    ${opt.fora?`<p class="small mute"><a href="#fora-mapa">${opt.fora===1?'1 setor':opt.fora+' setores'} fora do mapa</a> (${e(opt.foraPor||'local secreto')}).</p>`:''}
     <div class="acts"><button class="btn" type="button" data-go="0">Começar por ${e(curto(ORD[0]))}</button></div>`};
 
   const show=(id,mover)=>{const i=ORD.findIndex(s=>s.id===id);if(i<0)return;const s=ORD[i],z=zonaDe(id);cur=id;

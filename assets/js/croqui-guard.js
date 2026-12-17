@@ -14,6 +14,9 @@
     enforcados:['pep-boulders','pep-rock-rodeio-2026.pdf'], vizinhodacobra:['pep-boulders','pep-rock-rodeio-2026.pdf'], salaodeguerra:['pep-boulders','pep-rock-rodeio-2026.pdf'],
     expedicao:['pep-boulders','pep-rock-rodeio-2026.pdf'], moco:['pep-boulders','pep-rock-rodeio-2026.pdf'], valeencantado:['pep-boulders','pep-rock-rodeio-2026.pdf'],
     gol:['pep-boulders','pep-rock-rodeio-2026.pdf'], fyaburn:['pep-boulders','pep-rock-rodeio-2026.pdf'], pista:['pep-boulders','pep-rock-rodeio-2026.pdf'], bosque:['pep-boulders','pep-rock-rodeio-2026.pdf'],
+    /* setores novos de 17/12/2026: sem PDF original */
+    altatensao:['pep-boulders',''], caminhodoleite:['pep-boulders',''], bocadefumo:['pep-boulders',''], aerolitos:['pep-boulders',''], mesa:['pep-boulders',''],
+    carrapatos:['pep-boulders',''], cidadecenografica:['pep-boulders',''], valedasmutucas:['pep-boulders',''], valedolobo:['pep-boulders',''], atlantida:['pep-boulders',''],
     trespicos:['pep-trespicos','pep-tres-picos-mini-guia.pdf'], macaco:['macaco','macaco.pdf'],
     belquior:['belquior','belchior-guia.pdf'], fercal:['fercal','fercal-guia.pdf'],
     vico:['vico','vico-guia.pdf'], baleia:['baleia','baleia-guia.pdf'], pousoalto:['pousoalto','pouso-alto-guia.pdf'],

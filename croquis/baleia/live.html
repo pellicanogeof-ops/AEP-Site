@@ -88,6 +88,7 @@ ul.pr{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid
 .ck{width:44px;height:44px;border-radius:50%;border:2.5px solid var(--mute);background:transparent;color:var(--ink);font:800 16px Archivo,sans-serif;cursor:pointer;padding:0;flex:none;display:grid;place-items:center}
 .ck[data-s=cadena]{background:var(--cad);border-color:var(--cad);color:#fff}
 .ck[data-s=pegao]{background:var(--peg);border-color:var(--peg);color:#1b1b00}
+.semfoto{margin-top:12px;padding:12px 14px;border:1px dashed var(--trail);border-radius:14px;background:var(--hi);font-size:15px;max-width:70ch}
 .empty{padding:26px;text-align:center;color:var(--mute);background:var(--card);border:1px dashed var(--line);border-radius:14px}
 .ov{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px;align-items:start}
 .ov.one{grid-template-columns:minmax(0,1fr)}
@@ -133,6 +134,7 @@ dialog button{position:fixed;top:12px;right:12px;min-width:44px;min-height:44px;
 <header class="hd"><div class="wrap">
   <h1 id="ttl">Morro da Baleia</h1>
   <p class="sub"><span id="subt"></span> <span id="count">Carregando o croqui…</span></p>
+  <p class="sub" id="park" hidden></p>
   <div class="prog" id="prog">
     <div class="big"><span id="pct">0</span><small>%</small></div>
     <div class="bar" id="allbar" role="img" aria-label="Progresso geral"></div>
@@ -192,7 +194,8 @@ function build(d,m){
     const out=d.blocks.map(b=>({id:b.id,num:b.number,name:b.name,label:new RegExp('^(bloco|pedra|setor)\\s*'+b.number+'\\b','i').test(b.name)?b.name:`${b.number} · ${b.name}`,note:b.note||'',pos:b.map||null,
       faces:b.faces.map((f,i)=>({image:f.image,w:f.w,h:f.h,vb:f.vb||[0,0,f.w,f.h],cap:b.faces.length>1?`Foto ${i+1}`:'Foto',page:f.sourcePage})),
       routes:b.problems.map(p=>({...p,marks:(p.lines||[]).map(L=>({face:L.face||0,d:L.d,fill:L.fill,start:L.start})).concat((p.pts||[]).map(P=>({face:P.face||0,pt:P.pt,badge:true})))}))}));
-    (d.groups||[]).forEach(g=>out.push({id:g.id,name:g.name,label:'? · '+g.name,note:g.desc||'',group:true,faces:[],routes:g.problems.map(p=>({...p,marks:[]}))}));
+    /* grupos = linhas sem foto; num setor sem nenhum bloco com foto ficam numerados (1 · nome); foto vinda de contribuição aparece no grupo (17/12/2026) */
+    const nf=out.length;(d.groups||[]).forEach((g,gi)=>{const fs=g.faces||[];out.push({id:g.id,num:nf?null:gi+1,name:g.name,label:(nf?'?':gi+1)+' · '+g.name,note:g.desc||'',group:!fs.length,faces:fs.map((f,i)=>({image:f.image,w:f.w,h:f.h,vb:f.vb||[0,0,f.w,f.h],cap:fs.length>1?`Foto ${i+1}`:'Foto',page:f.sourcePage})),routes:g.problems.map(p=>({...p,marks:(p.lines||[]).map(L=>({face:L.face||0,d:L.d,fill:L.fill,start:L.start}))}))})});
     return partes(out)}
   KIND='s';BANDS=SPORT;
   return partes(d.sectors.map(s=>{const faces=[],idx={};
@@ -301,11 +304,11 @@ function drawView(){
     if(KIND==='b'&&CFG.ov)fig=`<figure>${ovSvg('')}<figcaption>${esc(CFG.ov.note||'Toque num número para abrir o bloco.')}</figcaption></figure>`;
     else if(o)fig=`<figure><button class="zoom" data-img="${esc(o.image)}" style="all:unset;cursor:zoom-in;display:block"><img src="${esc(o.image)}" alt="${esc(o.caption)}"></button><figcaption>${esc(o.caption)}</figcaption></figure>`+(o.extra&&o.extra.length?`<div class="ovx">${o.extra.map(e=>`<figure><button class="zoom" data-img="${esc(e.image)}" style="all:unset;cursor:zoom-in;display:block"><img src="${esc(e.image)}" alt="${esc(e.caption)}" loading="lazy"></button><figcaption>${esc(e.caption)}</figcaption></figure>`).join('')}</div>`:'');
     const what=KIND==='b'?'Blocos':'Setores';
-    v.innerHTML=`<div class="ov${fig?'':' one'}">${fig?`<div class="ovl">${fig}</div>`:''}<div><h2>${what}</h2><p class="mute" style="margin:4px 0 12px">Escolha um ${KIND==='b'?'bloco':'setor'} para ver a foto e a lista. Toque numa ${KIND==='b'?'linha':'via'} para destacá-la na foto.</p><div class="cards">${cardsHtml()}</div></div></div>`;return}
+    v.innerHTML=`<div class="ov${fig?'':' one'}">${fig?`<div class="ovl">${fig}</div>`:''}<div><h2>${what}</h2><p class="mute" style="margin:4px 0 12px">${SECS.some(s=>s.faces.length)?`Escolha um ${KIND==='b'?'bloco':'setor'} para ver a foto e a lista. Toque numa ${KIND==='b'?'linha':'via'} para destacá-la na foto.`:'Escolha um bloco para ver a lista de linhas. Este setor ainda não tem fotos.'}</p><div class="cards">${cardsHtml()}</div></div></div>`;return}
   const s=sec(cur),l=visible(s);if(face>=s.faces.length)face=0;
   const list=`<div><div class="sech"><h2>${esc(s.label)}</h2><span class="mute">${s.routes.length} ${UNIT()}</span></div>${s.note?`<p class="secnote">${esc(s.note)}</p>`:'<div style="height:12px"></div>'}
     ${l.length?`<ul class="pr">${l.map(p=>row(s,p)).join('')}</ul>`:'<div class="empty">Nada deste '+(KIND==='b'?'bloco':'setor')+' com esse filtro.</div>'}</div>`;
-  if(!s.faces.length){v.innerHTML=`<div>${list}${s.group?'<p class="mute small" style="margin-top:10px">Estas linhas ainda não têm foto nem posição no mapa. Dá para marcar cadena e pegão nelas também.</p>':''}</div>`;return}
+  if(!s.faces.length){v.innerHTML=`<div>${list}${s.group?`<div class="semfoto"><b>Este bloco ainda não tem foto.</b> Tem uma foto com a linha? Mande pelo botão <i>Sugerir atualização</i> da linha ou em ${window.AEP_DATA?'<a href="../../conta/perfil.html#contrib">Perfil › Contribuir com croquis</a>':'<b>Perfil › Contribuir com croquis</b>'} (associados em dia). A AEP confere e a foto entra no croqui para todo mundo. Já dá para marcar cadena e pegão nestas linhas.</div>`:''}</div>`;return}
   v.innerHTML=`<div class="split"><div class="mapcol"><div class="ftabs" id="ftabs"></div><div class="mapbox" id="mbox"></div><p class="maphint" id="fcap"></p>
     ${KIND==='b'&&CFG.ov&&s.pos?`<div class="where"><h3>Onde fica</h3>${ovSvg(s.id)}</div>`:''}</div>${list}</div>`;
   drawFace();
@@ -355,7 +358,9 @@ Promise.all([getJ('__CROQUI','croqui.json'),getJ('__MAPA','mapa.json',true)]).th
   if(!$('info').innerHTML.trim()){const I=(d.area&&d.area.info)||{};const L=(h,a)=>a&&a.length?`<h2 style="font-size:24px;margin-top:18px">${esc(h)}</h2><ul class="notes">${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'';
     $('info').innerHTML=`<div>${L('Como chegar',I.acesso)}${L('Cuidados',I.cuidados)}</div><div>${L('Notas da compilação',I.notas)}</div>`}
   if(d.conflicts&&d.conflicts.length&&$('cnotes')){const li=document.createElement('li');li.textContent='Graus diferentes entre croqui e planilha: '+d.conflicts.map(c=>`${c.name} (croqui ${c.croqui}, planilha ${c.planilha})`).join('; ')+'.';$('cnotes').appendChild(li)}
-  if(KIND==='b'){const nb=SECS.filter(s=>!s.group).length,ng=SECS.length-nb;$('count').textContent=`${nb} blocos com foto${ng?`, mais ${ng} grupos sem foto`:''}: ${n} linhas.`}
+  /* estacionamento do setor (croqui.json sector.estacionamento, KML do Marcelo 17/12/2026) */
+  const E=d.sector&&d.sector.estacionamento;if(E&&$('park')){const ll=(+E.lat).toFixed(6)+', '+(+E.lon).toFixed(6);$('park').innerHTML=`<a href="https://www.google.com/maps/dir/?api=1&destination=${E.lat},${E.lon}" target="_blank" rel="noopener" title="Rota até o estacionamento no Google Maps">🅿 Estacionamento: ${ll}</a>`+(E.compartilhado&&E.compartilhado.length?` <span class="small">· compartilhado com ${esc(E.compartilhado.join(', '))}</span>`:'');$('park').hidden=false}
+  if(KIND==='b'){const nb=SECS.filter(s=>s.faces.length).length,ng=SECS.length-nb;$('count').textContent=nb?`${nb} ${nb>1?'blocos':'bloco'} com foto${ng?`, mais ${ng} grupos sem foto`:''}: ${n} linhas.`:`${ng} ${ng>1?'blocos':'bloco'} ainda sem foto: ${n} linhas.`}
   else $('count').textContent=`${n} vias em ${SECS.length} setores.`;
   drawTools();drawStats();top();go(decodeURIComponent(location.hash.slice(1)));setTimeout(top,400);
 }).catch(()=>{$('count').textContent='Não foi possível carregar os dados do croqui.'});

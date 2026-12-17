@@ -1,0 +1,2948 @@
+{
+ "schema": 1,
+ "area": {
+  "id": "cocalcinhas",
+  "name": "Cocalcinhas"
+ },
+ "sector": {
+  "id": "altatensao",
+  "name": "Alta Tensão",
+  "gps": [
+   -15.8108,
+   -48.809363
+  ],
+  "estacionamento": {
+   "lat": -15.8108,
+   "lon": -48.809363
+  }
+ },
+ "blocks": [],
+ "groups": [
+  {
+   "id": "altatensao-antena",
+   "name": "Antena",
+   "desc": "",
+   "problems": [
+    {
+     "id": "altatensao-antena-gambiarra",
+     "name": "Gambiarra",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Mesma saída e toca pra esquerda , uma gana a mais! / v2zin de aquece do pedrão",
+     "n": 1
+    },
+    {
+     "id": "altatensao-antena-220-volts",
+     "name": "220 volts",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai do gambiarra e vai pra direita e vira no choque elétrico",
+     "n": 2,
+     "variant": true
+    },
+    {
+     "id": "altatensao-antena-ligacao-direta",
+     "name": "Ligação direta",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "v4 à esquerda do bloco, saindo igual gambiarra e sobe com a pedra atrás dando medinho",
+     "n": 3
+    },
+    {
+     "id": "altatensao-antena-baixa-voltagem",
+     "name": "Baixa voltagem",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "v3 de bote! Irado! Stand do alta voltagem.",
+     "n": 4
+    },
+    {
+     "id": "altatensao-antena-alta-voltagem",
+     "name": "Alta Voltagem",
+     "grade": "V4/5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4/5"
+      }
+     ],
+     "desc": "Sai do agarrão a direita da pedra e vai pra esquerda terminando no Baixa Voltagem",
+     "n": 5
+    },
+    {
+     "id": "altatensao-antena-bivolt",
+     "name": "Bivolt",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "saída sds no alta voltagem e final no parabólica.",
+     "n": 6,
+     "variant": true
+    },
+    {
+     "id": "altatensao-antena-parabolica",
+     "name": "Parabólica",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "",
+     "n": 7
+    },
+    {
+     "id": "altatensao-antena-choque-eletrico",
+     "name": "Choque elétrico",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai alto em 2 regletes lado a lado e vai pra borda",
+     "n": 8
+    },
+    {
+     "id": "altatensao-antena-cadeira-eletrica",
+     "name": "Cadeira elétrica",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Saída baixa do choque elétrico. Mesma do alta tensão e sobe reto/esquerdinha",
+     "n": 9
+    },
+    {
+     "id": "altatensao-antena-baixa-tensao",
+     "name": "Baixa tensão",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Fim do alta tensão, m.e. na agarra boa m.d. no regletin.",
+     "n": 10
+    },
+    {
+     "id": "altatensao-antena-alta-tensao",
+     "name": "Alta tensão",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sai do agarrão a direita da pedra e vai pra direita sem usar o jorge. Em frente a árvore",
+     "n": 11
+    },
+    {
+     "id": "altatensao-antena-chocante",
+     "name": "Chocante",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Travessia saindo do gambiarra indo pras direita virando no alta tensão",
+     "n": 12,
+     "variant": true
+    },
+    {
+     "id": "altatensao-antena-descarga-eletrica",
+     "name": "Descarga Elétrica",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai do alta tensão, e faz uma travessia pra esquerda , virando no ligação direta.",
+     "n": 13,
+     "variant": true
+    },
+    {
+     "id": "altatensao-antena-marmota",
+     "name": "Marmota",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai do alta tensão, e faz uma travessia pra esquerda e vira no gambiarra",
+     "n": 14,
+     "variant": true
+    },
+    {
+     "id": "altatensao-antena-irmaos-sardinha",
+     "name": "Irmãos Sardinha",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Pedra na direita do bloco do Alta Tensão! Sai de dois regletes óbvios mais a esquerda e dá um dinâmico pro topo!",
+     "n": 15
+    }
+   ]
+  },
+  {
+   "id": "altatensao-abaulados-do-gilberto",
+   "name": "Abaulados do gilberto",
+   "desc": "",
+   "problems": [
+    {
+     "id": "altatensao-abaulados-do-gilberto-abaolado",
+     "name": "Abaolado",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Linha reta no bloco do Abaolados do seu Gilberto, alguém sabe o nome? Mini-boulder legal.",
+     "n": 1
+    },
+    {
+     "id": "altatensao-abaulados-do-gilberto-esquerda-do-abaulados-do-s-gilberto",
+     "name": "Esquerda do Abaulados do S Gilberto",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "",
+     "n": 2
+    },
+    {
+     "id": "altatensao-abaulados-do-gilberto-abaolados-do-seu-gilberto",
+     "name": "Abaolados do Seu Gilberto",
+     "grade": "V6/7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6/7"
+      }
+     ],
+     "desc": "Sai sentado de uma pinça e um tridedo buraco e vai pela direita/aresta.",
+     "n": 3
+    },
+    {
+     "id": "altatensao-abaulados-do-gilberto-nascimento",
+     "name": "Nascimento",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Sai sentado no meio da pedra (face da frente) no mini teto e toca até o final da face direita",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": "altatensao-festa",
+   "name": "Festa",
+   "desc": "",
+   "problems": [
+    {
+     "id": "altatensao-festa-orai-por-nos",
+     "name": "Orai por nós",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "boulder highball antes do entrada vip",
+     "n": 1
+    },
+    {
+     "id": "altatensao-festa-fim-de-festa",
+     "name": "Fim de Festa",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Sai dos regletes altos na face da frente do tetinho. Na pedra dos Penetras",
+     "n": 2
+    },
+    {
+     "id": "altatensao-festa-after",
+     "name": "After",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Extensão do Fim de Festa, saindo com as mãos no reglete invertido do teto.",
+     "n": 3
+    },
+    {
+     "id": "altatensao-festa-penetras",
+     "name": "Penetras",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Saindo direita no teto e esquerda na aresta de fora. indo pro final do entrada vip.",
+     "n": 4
+    },
+    {
+     "id": "altatensao-festa-entrada-vip",
+     "name": "Entrada VIP",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Saindo já do agarrão na meiuca e virando pela esquerda (face virada pra direita)",
+     "n": 5
+    },
+    {
+     "id": "altatensao-festa-entrada-vip-sds",
+     "name": "Entrada vip Sds",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Saindo no abraço esticado. Esquerda reglete em cima da barriga, e direita la debaixo num trofeuzinho",
+     "n": 6
+    }
+   ]
+  },
+  {
+   "id": "altatensao-praca",
+   "name": "Praça",
+   "desc": "",
+   "problems": [
+    {
+     "id": "altatensao-praca-transformador",
+     "name": "Transformador",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "trabalho de calcanha com dinâmico no final",
+     "n": 1
+    },
+    {
+     "id": "altatensao-praca-ladrao-de-fa",
+     "name": "Ladrão de FA",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Boulder na pedra logo antes do bosque do Alta Tensão. Mesma pedra do Transformador, na face de quem chega da trilha. Sai de duas agarras pontudas boas na esquerda, atravessa pra direita por baixo e sobe fazendo a proa.",
+     "n": 2
+    },
+    {
+     "id": "altatensao-praca-corrente-continua",
+     "name": "Corrente contínua",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "sai a direita do ladrao de FA(depois do teto) e domina nele. / Clássico perto da casa de máquinas nas antenas.",
+     "n": 3
+    },
+    {
+     "id": "altatensao-praca-corrente-alternada",
+     "name": "Corrente alternada",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Faz o corrente contínua e acaba no \"não lombra nisso não\"",
+     "n": 4
+    },
+    {
+     "id": "altatensao-praca-lombranissonao",
+     "name": "Lombranissonão",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "sai do ladrao de FA e vai pra ESQUERDA",
+     "n": 5
+    },
+    {
+     "id": "altatensao-praca-fio-negativo",
+     "name": "Fio negativo",
+     "grade": "VB",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "VB"
+      }
+     ],
+     "desc": "Mesma pedra do boulder São Miguel, na praça. Boulder mais à esquerda",
+     "n": 6
+    },
+    {
+     "id": "altatensao-praca-sao-miguel",
+     "name": "São Miguel",
+     "grade": "V6/8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6/8"
+      }
+     ],
+     "desc": "Pedra do fio desencapado, utilizando somente a face esquerda. Sai sentado na fenda e subindo esquerda/reto. Dependendo do beta o grau muda",
+     "n": 7
+    },
+    {
+     "id": "altatensao-praca-embalagem-natural",
+     "name": "Embalagem Natural",
+     "grade": "V5/6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5/6"
+      }
+     ],
+     "desc": "na primeira pracinha, pedrão maior de frente quando chega. último, la na esquerdona.",
+     "n": 8
+    },
+    {
+     "id": "altatensao-praca-route-setter-de-competicao",
+     "name": "Route setter de competição",
+     "grade": "V5/6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5/6"
+      }
+     ],
+     "desc": "Sai no regletão mugrugo da esquerda, vai pro reglete/batente liso e depois pra aresta.",
+     "n": 9
+    },
+    {
+     "id": "altatensao-praca-batata-frita",
+     "name": "Batata Frita",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Saindo do boulder da direita e terminando na fenda do \"routesetter de competição (?)\"",
+     "n": 10
+    },
+    {
+     "id": "altatensao-praca-wireless",
+     "name": "Wireless",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "Na mesma pedra só que vai reto nos abaulados / Boulder na direita do Route setter de competição.",
+     "n": 11
+    },
+    {
+     "id": "altatensao-praca-mini-orquidea-nao-destrua",
+     "name": "Mini orquídea, não destrua",
+     "grade": "V4/5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4/5"
+      }
+     ],
+     "desc": "Diedrão levemente positivo a esquerda do farinha. saindo dos regletes proximo ao meio.",
+     "n": 12
+    },
+    {
+     "id": "altatensao-praca-farinha-de-mandioca",
+     "name": "Farinha de mandioca",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sai de baixo do positivão de mãos juntas e sobe",
+     "n": 13
+    },
+    {
+     "id": "altatensao-praca-farofa",
+     "name": "Farofa",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Saindo sentado dos agarrões da esquerda e dominada adrena exposta!",
+     "n": 14
+    },
+    {
+     "id": "altatensao-praca-feijao-tropeiro",
+     "name": "Feijão tropeiro",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "curto e enjanbrado porém muito lindo!!",
+     "n": 15
+    },
+    {
+     "id": "altatensao-praca-farinha-de-magnesio",
+     "name": "Farinha de Magnésio",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai do farinha de mandioca e vai pra direita na virada fácil",
+     "n": 16
+    },
+    {
+     "id": "altatensao-praca-farinha-de-milho",
+     "name": "Farinha de Milho",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "sai da direitona e vai pro boulder farinha de mandioca",
+     "n": 17
+    },
+    {
+     "id": "altatensao-praca-bisness",
+     "name": "Bisness",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "na pracinha no bloco empilhado precisa de uma segue boa e uns crash bem colocado.",
+     "n": 18
+    },
+    {
+     "id": "altatensao-praca-bromelinha",
+     "name": "Bromélinha",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Boulder na pracinha do lado do bisness.",
+     "n": 19
+    }
+   ]
+  },
+  {
+   "id": "altatensao-trator-e-jaguatirica",
+   "name": "Trator e jaguatirica",
+   "desc": "",
+   "problems": [
+    {
+     "id": "altatensao-trator-e-jaguatirica-v1-do-trator",
+     "name": "v1 do Trator",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "esquerda da pedra",
+     "n": 1
+    },
+    {
+     "id": "altatensao-trator-e-jaguatirica-lockdown",
+     "name": "Lockdown",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "A esquerda do patrola, subindo reto",
+     "n": 2
+    },
+    {
+     "id": "altatensao-trator-e-jaguatirica-patrola",
+     "name": "Patrola",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sai de uma pinça e sobe reto/esquerda indo num batentão na borda",
+     "n": 3
+    },
+    {
+     "id": "altatensao-trator-e-jaguatirica-trator",
+     "name": "Trator",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Mesma saída do Trator, pinça baixa e vai pra direita indo dinãmico numa garrona manncha branca",
+     "n": 4
+    },
+    {
+     "id": "altatensao-trator-e-jaguatirica-trator-de-esteira",
+     "name": "Trator de Esteira",
+     "grade": "V8/9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8/9"
+      }
+     ],
+     "desc": "Extensão do trator vindo da esquerdona.",
+     "n": 5,
+     "variant": true
+    },
+    {
+     "id": "altatensao-trator-e-jaguatirica-eterno-soldado",
+     "name": "Eterno soldado",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Boulder de travessia pra esquerda , sai do trator e toca pra esquerda.",
+     "n": 6,
+     "variant": true
+    },
+    {
+     "id": "altatensao-trator-e-jaguatirica-cisco-no-zoio",
+     "name": "Cisco no zoio",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "Boulder de encaixe na direita do bloco!",
+     "n": 7,
+     "aka": [
+      "Cisco No Zói"
+     ]
+    },
+    {
+     "id": "altatensao-trator-e-jaguatirica-zoio-no-gueto",
+     "name": "Zoio no gueto",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "sai de uma invertida de esquerda e com a mão num agarra direita , tocando pro msm final do trator.",
+     "n": 8
+    },
+    {
+     "id": "altatensao-trator-e-jaguatirica-carroca",
+     "name": "Carroça",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Sai da aresta direita e vai pro patrola.",
+     "n": 9
+    },
+    {
+     "id": "altatensao-trator-e-jaguatirica-visao-lunar",
+     "name": "Visão Lunar",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "bloco do lado esquerdo do trator",
+     "n": 10
+    },
+    {
+     "id": "altatensao-trator-e-jaguatirica-onca-parda",
+     "name": "Onça parda",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai m.d. invertida m.e. boazona, e sobe pra esquerda.",
+     "n": 11
+    },
+    {
+     "id": "altatensao-trator-e-jaguatirica-jaguatirica",
+     "name": "Jaguatirica",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Mesma saída do Onça Parda e vai pra direita",
+     "n": 12
+    },
+    {
+     "id": "altatensao-trator-e-jaguatirica-gepardo-pardo",
+     "name": "Gepardo Pardo",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Variante entre o Jaguatirica e o Onça Parda.",
+     "n": 13,
+     "variant": true
+    },
+    {
+     "id": "altatensao-trator-e-jaguatirica-teia-do-destino",
+     "name": "Teia do Destino",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Fica na proa ao lado direito do Jaguatirica e onça parda. Dominando a proa toda pelo teto",
+     "n": 14
+    },
+    {
+     "id": "altatensao-trator-e-jaguatirica-forca-do-costume",
+     "name": "Força do Costume",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Proa ao lado do Jaguatirica e onça parda, dominando pelo highball",
+     "n": 15
+    },
+    {
+     "id": "altatensao-trator-e-jaguatirica-clits",
+     "name": "Clits",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Passando o Cianita descendo, Sai de duas agarras invertidas de lado no negativo e vai pra aresta subindo reto.",
+     "n": 16
+    },
+    {
+     "id": "altatensao-trator-e-jaguatirica-clitoris",
+     "name": "Clitóris",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Extensão do Clits saindo bem a esquerda, de duas invertidas laterais, na fendona das pedras",
+     "n": 17,
+     "variant": true
+    },
+    {
+     "id": "altatensao-trator-e-jaguatirica-cianita",
+     "name": "Cianita",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Sai de dois regletes saltados no meio da pedra e vai pra aresta esquerda",
+     "n": 18
+    },
+    {
+     "id": "altatensao-trator-e-jaguatirica-resistencia-eletrica",
+     "name": "Resistência Elétrica",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Mesma saída do Cianita, tocando pra direita.",
+     "n": 19
+    },
+    {
+     "id": "altatensao-trator-e-jaguatirica-hijau",
+     "name": "Hijau",
+     "grade": "V1/2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1/2"
+      }
+     ],
+     "desc": "Pedra atrás do cianita. Sai mão junta num batente na aresta esquerda e vira no meio por uns abaulados",
+     "n": 20
+    },
+    {
+     "id": "altatensao-trator-e-jaguatirica-viva-la-vulva",
+     "name": "Viva la Vulva",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Aresta esquerda na pedra do toca da onça. Sai m.e. baixo de lado e m.d. regletão aberto.",
+     "n": 21
+    },
+    {
+     "id": "altatensao-trator-e-jaguatirica-viva-la-vulva-sds",
+     "name": "Viva la Vulva sds",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Saindo do lado esquerdo",
+     "n": 22
+    },
+    {
+     "id": "altatensao-trator-e-jaguatirica-toca-da-onca",
+     "name": "Toca da Onça",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "A direita do viva a vulva, saindo bem na aresta do teto em dois regletes, logo no \"quase diedro\"",
+     "n": 23
+    }
+   ]
+  },
+  {
+   "id": "altatensao-nave",
+   "name": "Nave",
+   "desc": "",
+   "problems": [
+    {
+     "id": "altatensao-nave-nave",
+     "name": "Nave",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sai sentado de dois buracos e faz a proa completa.",
+     "n": 1
+    },
+    {
+     "id": "altatensao-nave-nave-espacial",
+     "name": "Nave espacial",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Sai do mugrugo de agarrões no meio da pedra e faz a travessia pro nave",
+     "n": 2,
+     "variant": true
+    },
+    {
+     "id": "altatensao-nave-nave-mae",
+     "name": "Nave mãe",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Sai da direitona da pedra m.e. invertida m.d. batente rampa em cima e travessa pro Nave. mesma saída do Enterprise trav.",
+     "n": 3,
+     "variant": true
+    },
+    {
+     "id": "altatensao-nave-enterprise",
+     "name": "Enterprise",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "",
+     "n": 4
+    },
+    {
+     "id": "altatensao-nave-enterprise-sds",
+     "name": "Enterprise sds",
+     "grade": "V4/5",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4/5"
+      }
+     ],
+     "desc": "Pedra da nave. Sai sentado de 2 buracos baixos e sobre reto.",
+     "n": 5
+    },
+    {
+     "id": "altatensao-nave-enterprise-traverse",
+     "name": "Enterprise Traverse",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sai em pé de uns regletōes na direitona da pedra. Atravessa pra esquerda e termina igual o Enterprise",
+     "n": 6,
+     "variant": true
+    },
+    {
+     "id": "altatensao-nave-enterprise-upgrade",
+     "name": "Enterprise upgrade",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "",
+     "n": 7,
+     "variant": true
+    },
+    {
+     "id": "altatensao-nave-millenium-falcon",
+     "name": "Millenium Falcon",
+     "grade": "V5/6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5/6"
+      }
+     ],
+     "desc": "Mais difícil que o Enterprise sds (saída bem pior). SDS abaixo do mugrugão do meio da pedra de 2 pocketizinhos quase no chão.",
+     "n": 8
+    },
+    {
+     "id": "altatensao-nave-suave-na-nave",
+     "name": "Suave na Nave",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Highball na direita da pedra do Nave. Mesma saída do Nave Mãe e sobe reto",
+     "n": 9
+    },
+    {
+     "id": "altatensao-nave-coracao-partido",
+     "name": "Coração Partido",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "Sai do garrāo horizontal e chama pra um mugrugāo. Pedra perto do nave.",
+     "n": 10
+    },
+    {
+     "id": "altatensao-nave-veia-arteria",
+     "name": "Veia Artéria",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Sai do garrāo do coração e vai pela direita nós regletes",
+     "n": 11
+    },
+    {
+     "id": "altatensao-nave-derrame",
+     "name": "Derrame",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "boulder de 01 mov do newtim. sai de dois abaulados lisos e faz um mov de direita pra um garrão na borda",
+     "n": 12
+    },
+    {
+     "id": "altatensao-nave-sicario",
+     "name": "Sicário",
+     "grade": "V7/8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7/8"
+      }
+     ],
+     "desc": "Saindo debaixo do teto, nas pinças, e sobe pelas linhas de regletes da direita/aresta",
+     "n": 13
+    },
+    {
+     "id": "altatensao-nave-v4-pra-esquerda",
+     "name": "v4 pra esquerda",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Mesma saída do Sicário e toca na diagonal pra esquerda",
+     "n": 14,
+     "unsure": true
+    },
+    {
+     "id": "altatensao-nave-raio-x",
+     "name": "Raio-X",
+     "grade": "V4/5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4/5"
+      }
+     ],
+     "desc": "Saindo da esquerda baixo tocando pra aresta da direita. em frente ao eletrocardiograma",
+     "n": 15
+    },
+    {
+     "id": "altatensao-nave-eletrocardiograma",
+     "name": "Eletrocardiograma",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai sentado logo a direita da mancha laranja de duas agarras boas próximas",
+     "n": 16
+    },
+    {
+     "id": "altatensao-nave-biopsia",
+     "name": "Biópsia",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Saindo em pé dos regletões já na esquerda e indo td pra esquerda nos regletes.",
+     "n": 17
+    },
+    {
+     "id": "altatensao-nave-biopsia-liquida",
+     "name": "Biópsia Líquida",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "saindo sentado do Eletrocardiograma terminando no Biópsia",
+     "n": 18,
+     "variant": true
+    },
+    {
+     "id": "altatensao-nave-autopsia",
+     "name": "Autópsia",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Extensão do Biópsia saindo do buraco da esquerda nos regletes bons embaixo.",
+     "n": 19
+    }
+   ]
+  },
+  {
+   "id": "altatensao-sem-bloco-definido-na-planilha",
+   "name": "Sem bloco definido na planilha",
+   "desc": "",
+   "problems": [
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-fio-desencapado",
+     "name": "Fio desencapado",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "sai junto nas envetidas / virando pelos abaulados sem usar a pedra do lado / viradinha manhosa",
+     "n": 1
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-brocado",
+     "name": "Brocado",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "À direita do fio desencapado",
+     "n": 2
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-fio-positivo",
+     "name": "Fio positivo",
+     "grade": "VB",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "VB"
+      }
+     ],
+     "desc": "Boulder aquecimento vertical",
+     "n": 3
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-leao-do-cerrado",
+     "name": "Leão do cerrado",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Stand muito clássico o sds, e mt hard projeto mais não por muito tempo!",
+     "n": 4
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-palmito-quente",
+     "name": "Palmito quente",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "",
+     "n": 5
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-porque-foges",
+     "name": "Porque foges",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "",
+     "n": 6
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-fiado-so-amanha",
+     "name": "Fiado so amanhã",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "",
+     "n": 7
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-sem-solucao",
+     "name": "Sem Solução",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "",
+     "n": 8
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-vale-a-pena",
+     "name": "Vale a Pena",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "",
+     "n": 9
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-jaguarundi",
+     "name": "Jaguarundi",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "boulder a esquerda do Gomeira no tetinho.",
+     "n": 10
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-gomeira",
+     "name": "Gomeira",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "boulder no rumo da arvore",
+     "n": 11
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-whisky-o-esquisito",
+     "name": "Whisky, o esquisito",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "",
+     "n": 12
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-cama-de-jah",
+     "name": "Cama de Jah",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "",
+     "n": 13
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-reator",
+     "name": "Reator",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "",
+     "n": 14
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-didio",
+     "name": "Didio",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Uma mistura de travessia com abauladados encrustado",
+     "n": 15
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-gior",
+     "name": "Gior",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "",
+     "n": 16
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-flamingo",
+     "name": "Flamingo",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "",
+     "n": 17
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-acerola",
+     "name": "Acerola",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Boulder da saidinha encrostada",
+     "n": 18
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-laca-solta-2-toul",
+     "name": "Laca solta 2 toul",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "sai na laca do tetinho e vira no positivo",
+     "n": 19
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-bizz",
+     "name": "bizz",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "",
+     "n": 20
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-veneno-do-tenis",
+     "name": "veneno do tênis",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "",
+     "n": 21
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-estripador",
+     "name": "Estripador",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "Sei que esse ficou com um nome estranho mas tem uma explicação, entra la que vc vai ver o pq",
+     "n": 22
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-esquartejado",
+     "name": "Esquartejado",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "boulder mesma saido do causus e vira no sem solução!",
+     "n": 23
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-sem-seguranca",
+     "name": "Sem segurança",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "boulder muito classico nois emocionou no bloco quando achamos",
+     "n": 24
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-chule",
+     "name": "chulé",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "boulder mais pra baixo do Sem Segurança.",
+     "n": 25
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-patiamama",
+     "name": "patiamama",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "one muv",
+     "n": 26
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-aposta",
+     "name": "Aposta",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "",
+     "n": 27
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-irara",
+     "name": "Irara",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "",
+     "n": 28
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-ingresso",
+     "name": "ingresso",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "",
+     "n": 29
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-nomade",
+     "name": "nômade",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "",
+     "n": 30
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-causus-cocalinus",
+     "name": "Causus cocalinus",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "",
+     "n": 31
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-para-raio",
+     "name": "Para-raio",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "",
+     "n": 32
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-orgia",
+     "name": "Orgia",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "",
+     "n": 33
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-poker-face",
+     "name": "Poker face",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "",
+     "n": 34
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-ainda-nao-tem",
+     "name": "Ainda não tem",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "",
+     "n": 35
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-gato-do-mato",
+     "name": "Gato do mato",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "?"
+      }
+     ],
+     "desc": "sai com a mão esquerda numa investida, e com a mão num reglete de direita.",
+     "n": 36,
+     "unsure": true
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-vibe-do-gueto",
+     "name": "Vibe do gueto",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "?"
+      }
+     ],
+     "desc": "Boulder a direita do projeto exterminador de marimbondo.",
+     "n": 37,
+     "unsure": true
+    },
+    {
+     "id": "altatensao-sem-bloco-definido-na-planilha-pateta",
+     "name": "Pateta",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "?"
+      }
+     ],
+     "desc": "",
+     "n": 38,
+     "unsure": true
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "sourcesInfo": {
+  "planilha": "AltaTensao_farage.xlsx"
+ }
+}

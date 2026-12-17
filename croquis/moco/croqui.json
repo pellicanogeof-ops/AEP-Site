@@ -10,7 +10,15 @@
   "gps": [
    -15.808757,
    -48.853253
-  ]
+  ],
+  "estacionamento": {
+   "lat": -15.808757,
+   "lon": -48.853253,
+   "compartilhado": [
+    "Cine",
+    "Só Jesus Sabe"
+   ]
+  }
  },
  "blocks": [
   {

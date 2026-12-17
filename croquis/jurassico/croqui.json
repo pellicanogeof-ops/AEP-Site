@@ -41,7 +41,11 @@
     "file": "jurassic_drive_farage.xlsx",
     "note": "Planilha da comunidade: descrições, linhas novas e graus mais recentes."
    }
-  ]
+  ],
+  "estacionamento": {
+   "lat": -15.807896,
+   "lon": -48.815828
+  }
  },
  "blocks": [
   {

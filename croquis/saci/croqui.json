@@ -6,7 +6,11 @@
  },
  "sector": {
   "id": "saci",
-  "name": "Saci"
+  "name": "Saci",
+  "estacionamento": {
+   "lat": -15.803212,
+   "lon": -48.837597
+  }
  },
  "blocks": [
   {

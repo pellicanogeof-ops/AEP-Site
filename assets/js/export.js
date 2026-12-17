@@ -20,7 +20,8 @@ const dataBR = s => { const m = String(s || '').match(/^(\d{4})-(\d{2})-(\d{2})/
    Croquis que não estão nas listas entram no fim do seu grupo, na ordem de data.js. */
 const ORDEM_VIAS = ['macaco', 'trespicos', 'cidadedepedra', 'vico', 'belquior', 'fercal', 'baleia'];
 const ORDEM_BOULDERS = ['casacobra', 'saci', 'ecovila', 'jurassico', 'cine',
-  'enforcados', 'vizinhodacobra', 'salaodeguerra', 'expedicao', 'moco', 'valeencantado', 'gol', 'fyaburn', 'pista', 'bosque'];
+  'enforcados', 'vizinhodacobra', 'salaodeguerra', 'expedicao', 'moco', 'valeencantado', 'gol', 'fyaburn', 'pista', 'bosque',
+  'altatensao', 'caminhodoleite', 'bocadefumo', 'aerolitos', 'mesa', 'carrapatos', 'cidadecenografica', 'valedasmutucas', 'valedolobo', 'atlantida'];
 function posicao(sec){
   const L = sec.sport ? ORDEM_VIAS : ORDEM_BOULDERS, i = L.indexOf(sec.id);
   return (sec.sport ? 0 : 1000) + (i >= 0 ? i : 100 + D.sectors.indexOf(sec));

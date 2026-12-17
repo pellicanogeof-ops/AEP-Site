@@ -10,7 +10,14 @@
   "gps": [
    -15.803212,
    -48.837597
-  ]
+  ],
+  "estacionamento": {
+   "lat": -15.802886,
+   "lon": -48.836364,
+   "compartilhado": [
+    "Ecovila"
+   ]
+  }
  },
  "blocks": [
   {

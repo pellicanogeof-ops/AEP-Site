@@ -1,0 +1,646 @@
+{
+ "schema": 1,
+ "area": {
+  "id": "cocalcinhas",
+  "name": "Cocalcinhas"
+ },
+ "sector": {
+  "id": "caminhodoleite",
+  "name": "Caminho do Leite",
+  "gps": [
+   -15.808939,
+   -48.8122
+  ],
+  "estacionamento": {
+   "lat": -15.808939,
+   "lon": -48.8122
+  }
+ },
+ "blocks": [],
+ "groups": [
+  {
+   "id": "caminhodoleite-saigaz",
+   "name": "Saigaz",
+   "desc": "",
+   "problems": [
+    {
+     "id": "caminhodoleite-saigaz-saigaz",
+     "name": "Saigaz",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "abalaudo e depois voaaa num agarrão. / no beta antigo,",
+     "n": 1,
+     "variant": true
+    },
+    {
+     "id": "caminhodoleite-saigaz-wildcat",
+     "name": "Wildcat",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Saigaz vindo de dentro da cave da esquerda. Sai do agrarrão mais alto,",
+     "n": 2
+    },
+    {
+     "id": "caminhodoleite-saigaz-direita-do-saigaz",
+     "name": "Direita do Saigaz",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Bloco logo a direita do Saigaz. Sai sentado quase em frente a árvore, m.e. reglete diagonal alto m.d. no teto",
+     "n": 3,
+     "video": "https://www.youtube.com/shorts/mco9K7q1sGc"
+    }
+   ]
+  },
+  {
+   "id": "caminhodoleite-bloco-da-subida",
+   "name": "Bloco da subida",
+   "desc": "",
+   "problems": [
+    {
+     "id": "caminhodoleite-bloco-da-subida-v2-da-esquerda",
+     "name": "v2 da esquerda",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "?"
+      }
+     ],
+     "desc": "",
+     "n": 1,
+     "unsure": true
+    },
+    {
+     "id": "caminhodoleite-bloco-da-subida-cesta-basica",
+     "name": "Cesta Básica",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Boulder das agarras de lado",
+     "n": 2
+    },
+    {
+     "id": "caminhodoleite-bloco-da-subida-tiro-de-sal",
+     "name": "Tiro de sal",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Saída mais de cima do I Shot the sheriff, agarras diagonais lado a lado m.e. pincinha m.d. reglete diagonal",
+     "n": 3,
+     "video": "https://www.youtube.com/shorts/IiIpPbN6IG4"
+    },
+    {
+     "id": "caminhodoleite-bloco-da-subida-i-shot-the-sheriff",
+     "name": "I shot the sheriff",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Saindo sentado bem na direita da pedra",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": "caminhodoleite-caminho-do-leite",
+   "name": "Caminho do leite",
+   "desc": "",
+   "problems": [
+    {
+     "id": "caminhodoleite-caminho-do-leite-egua",
+     "name": "Égua",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Parte de tras / esquerda da pedra do Caminho do Leite. Boulder no meio da face esquerda",
+     "n": 1
+    },
+    {
+     "id": "caminhodoleite-caminho-do-leite-poney",
+     "name": "PoNey",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Saindo no agarrão no fundo do teto, atravessa reto e terminando no Égua",
+     "n": 2
+    },
+    {
+     "id": "caminhodoleite-caminho-do-leite-cavalo-sem-dono",
+     "name": "Cavalo sem dono",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "??? descrição igual do PoNey / Mesma saída do PoNey mas domina tudo pra esquerda",
+     "n": 3
+    },
+    {
+     "id": "caminhodoleite-caminho-do-leite-bom-tambem",
+     "name": "Bom também",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai do garrão no teto e vai na face virada pro morro do alta tensão.",
+     "n": 4
+    },
+    {
+     "id": "caminhodoleite-caminho-do-leite-ta-pa-nois",
+     "name": "Tá pá nóis",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "??? boulder da face da frente??",
+     "n": 5
+    },
+    {
+     "id": "caminhodoleite-caminho-do-leite-genesis",
+     "name": "Gênesis",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Sai de uma agarrona de lado a esquerda do caminho do leite",
+     "n": 6
+    },
+    {
+     "id": "caminhodoleite-caminho-do-leite-o-caminho-do-leite",
+     "name": "O caminho do leite",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Sai em pé de braços abertos, m.e. aresta diedro m.d. invertida reglete",
+     "n": 7,
+     "video": "https://www.youtube.com/shorts/lP7izhJAIoI"
+    },
+    {
+     "id": "caminhodoleite-caminho-do-leite-caminho-de-hanuman",
+     "name": "Caminho de Hanuman",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Sai sentado dentro do negativão, m.e. reglete logo abaixo da borda, m.d. dentro do \"jorge\"",
+     "n": 8,
+     "video": "https://www.youtube.com/watch?v=AoK2to8Vt0s"
+    }
+   ]
+  },
+  {
+   "id": "caminhodoleite-bairro-japones",
+   "name": "Bairro japonês",
+   "desc": "",
+   "problems": [
+    {
+     "id": "caminhodoleite-bairro-japones-katana",
+     "name": "Katana",
+     "grade": "V6/7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6/7"
+      }
+     ],
+     "desc": "Sai das invertidas do teto e sobe pela aresta direita. Sem dab na pedra de trás",
+     "n": 1,
+     "video": "https://www.youtube.com/shorts/8Ravix-FhKM"
+    },
+    {
+     "id": "caminhodoleite-bairro-japones-arigato",
+     "name": "Arigatô",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Extensão do katana, saindo da parte baixa da pedra, m.d. meia lua (onde pisa/calcanha) e m.e. tipo uma pinça",
+     "n": 2,
+     "video": "https://www.youtube.com/shorts/WNAYSY9e6X8"
+    },
+    {
+     "id": "caminhodoleite-bairro-japones-sayonara",
+     "name": "Sayonará",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Meio do caminho entre Katana e Arigatô. Saindo dos pés do Katana",
+     "n": 3,
+     "variant": true
+    },
+    {
+     "id": "caminhodoleite-bairro-japones-kenshi",
+     "name": "Kenshi",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Saída bem no meio do teto de um reglete pinça cumprido e sobe reto no meio do teto. Sem dab na pedra de trás",
+     "n": 4
+    },
+    {
+     "id": "caminhodoleite-bairro-japones-kenshi-sds",
+     "name": "Kenshi sds",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Mesma Saída do Arigatô, bem baixo no teto, m.d. meia lua e m.e. pinça terminando no Kenshi",
+     "n": 5,
+     "video": "https://www.youtube.com/watch?v=ntTBHY6yqUQ"
+    },
+    {
+     "id": "caminhodoleite-bairro-japones-shogun",
+     "name": "Shogun",
+     "grade": "V6/7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6/7"
+      }
+     ],
+     "desc": "Saída bem no meio do teto de um reglete pinça cumprido e vai pra face que \"chega na pedra\".",
+     "n": 6,
+     "video": "https://www.youtube.com/watch?v=f_RbCYjwKpQ"
+    },
+    {
+     "id": "caminhodoleite-bairro-japones-shogun-sds",
+     "name": "Shogun sds",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Mesma Saída do Arigatô, bem baixo no teto, m.d. meia lua e m.e. pinça, terminando no Shogun",
+     "n": 7,
+     "video": "https://www.youtube.com/watch?v=XfmuEsQ3p94"
+    },
+    {
+     "id": "caminhodoleite-bairro-japones-saida-baixa-indo-por-baixo",
+     "name": "Saída baixa indo por baixo",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "?"
+      }
+     ],
+     "desc": "",
+     "n": 8,
+     "variant": true,
+     "unsure": true
+    },
+    {
+     "id": "caminhodoleite-bairro-japones-casa-de-ferreiro-espeto-e-de-pau",
+     "name": "Casa de ferreiro espeto é de pau",
+     "grade": "V12",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V12"
+      }
+     ],
+     "desc": "Da borda externa (fim do Shogun)pro Katana",
+     "n": 9,
+     "variant": true
+    },
+    {
+     "id": "caminhodoleite-bairro-japones-da-borda-externa-pro-kenshi",
+     "name": "Da borda externa pro Kenshi",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "?"
+      }
+     ],
+     "desc": "",
+     "n": 10,
+     "variant": true,
+     "unsure": true
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "sourcesInfo": {
+  "planilha": "caminho do leite_farage.xlsx"
+ }
+}

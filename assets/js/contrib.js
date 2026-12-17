@@ -74,7 +74,7 @@ function juntar(d, itens){
   const L = blocos(d), autor = c => c.autor ? 'contribuição de ' + c.autor : 'contribuição de associado';
   const quando = c => c.data ? ' (' + c.data + ')' : '';
   const coords = c => c.coords ? 'Coordenadas: ' + c.coords + '.' : '';
-  /* foto da contribuição: entra como mais uma foto do bloco; a linha só existe se foi desenhada no site */
+  /* foto da contribuição: entra como mais uma foto do bloco (ou do grupo sem foto); a linha só existe se foi desenhada no site */
   const poeFoto = (b, c) => { if(!c.foto || !c.foto.url) return null; b.faces = b.faces || [];
     b.faces.push({image:c.foto.url, w:c.foto.w, h:c.foto.h, vb:[0, 0, c.foto.w, c.foto.h], note:''});
     const fi = b.faces.length - 1; return c.linha && c.linha.d ? [{face:fi, d:c.linha.d, fill:'', start:c.linha.start}] : [] };
@@ -104,7 +104,8 @@ function juntar(d, itens){
       L.forEach(x => x.b.problems.forEach(p => { if(p.id !== c.linhaId) return;
         if(c.nome) p.name = c.nome;
         if(c.grau){ p.grade = c.grau; if(p.gl != null) p.gl = c.grau }
-        if(c.tipo === 'atualizacao' && !x.grupo){ const ln = poeFoto(x.b, c); if(ln && ln.length) p.lines = ln }
+        /* foto também entra em bloco sem foto (grupo): o croqui passa a mostrar a foto desse bloco (17/12/2026) */
+        if(c.tipo === 'atualizacao'){ const ln = poeFoto(x.b, c); if(ln && ln.length) p.lines = ln }
         if(c.comentario) p.desc = [p.desc, c.comentario].filter(Boolean).join(' ');
         p.note = [p.note, 'Atualizado com ' + autor(c) + quando(c) + '.'].filter(Boolean).join(' ') }));
       return }
@@ -113,7 +114,7 @@ function juntar(d, itens){
       video:c.video || '', lines:[], sources:['contribuição']};
     if(c.tipo === 'boulder' && d.blocks){
       const x = L.find(x => x.b.id === c.bloco);
-      if(x && !x.grupo){ if(posicionar([x.b], p, c)){ p.lines = poeFoto(x.b, c) || []; return }
+      if(x){ if(posicionar([x.b], p, c)){ p.lines = poeFoto(x.b, c) || []; return }
         p.n = linhaNum(x); p.lines = poeFoto(x.b, c) || []; x.b.problems.push(p); return }
       const num = Math.max(0, ...d.blocks.map(b => +b.number || 0)) + 1, b = {id:'ct-b-' + c.id, number:num, name:c.blocoNome || (x ? x.b.name : 'Bloco novo'), note:'Bloco novo: ' + autor(c) + '.', faces:[], problems:[]};
       p.n = 1; p.lines = poeFoto(b, c) || []; b.problems.push(p); d.blocks.push(b); return }

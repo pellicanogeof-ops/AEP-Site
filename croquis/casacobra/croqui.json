@@ -6,7 +6,11 @@
  },
  "sector": {
   "id": "casa-de-cobra",
-  "name": "Casa de Cobra / Florestinha"
+  "name": "Casa de Cobra / Florestinha",
+  "estacionamento": {
+   "lat": -15.8044593,
+   "lon": -48.8752203
+  }
  },
  "blocks": [
   {

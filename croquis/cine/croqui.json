@@ -6,7 +6,15 @@
  },
  "sector": {
   "id": "cinematografico",
-  "name": "Cinematográfico"
+  "name": "Cinematográfico",
+  "estacionamento": {
+   "lat": -15.808757,
+   "lon": -48.853253,
+   "compartilhado": [
+    "Mocó",
+    "Só Jesus Sabe"
+   ]
+  }
  },
  "blocks": [
   {

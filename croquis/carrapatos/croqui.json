@@ -1,0 +1,2043 @@
+{
+ "schema": 1,
+ "area": {
+  "id": "cocalcinhas",
+  "name": "Cocalcinhas"
+ },
+ "sector": {
+  "id": "carrapatos",
+  "name": "Carrapatos",
+  "gps": [
+   -15.807044,
+   -48.845978
+  ],
+  "estacionamento": {
+   "lat": -15.807044,
+   "lon": -48.845978
+  }
+ },
+ "blocks": [],
+ "groups": [
+  {
+   "id": "carrapatos-jah-dorama",
+   "name": "Jah dorama",
+   "desc": "",
+   "problems": [
+    {
+     "id": "carrapatos-jah-dorama-jahfragaman",
+     "name": "Jahfragaman",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "saindo da invertidona e dando tapa no agarrão",
+     "n": 1,
+     "video": "https://www.youtube.com/watch?v=fR999iJ3g9s"
+    },
+    {
+     "id": "carrapatos-jah-dorama-pindorama",
+     "name": "Pindorama",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Saí do Malabêta e toca p esquerda atravessando o teto. Msm final do Jahfraga.",
+     "n": 2
+    },
+    {
+     "id": "carrapatos-jah-dorama-malabeta",
+     "name": "Malabêta",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai sentado dos regletes, mesma saída do Pindorama, tocando pros agarrões da direita.",
+     "n": 3
+    },
+    {
+     "id": "carrapatos-jah-dorama-carbon-free",
+     "name": "Carbon Free",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Saída enjambrada duma invertida no canto direito do bloco do Jahfraga",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": "carrapatos-peitos-e-bundas",
+   "name": "Peitos e bundas",
+   "desc": "",
+   "problems": [
+    {
+     "id": "carrapatos-peitos-e-bundas-pracinha",
+     "name": "Pracinha",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "La Roca de cima, saindo em pé de braços abertos m.e. agarrão vertical, m.d. reglete batente de lado",
+     "n": 1
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-la-roca",
+     "name": "La Roca",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Pracinha sds, sai sentado com as mãos juntas no agarrão na arestinha esquerda",
+     "n": 2,
+     "video": "https://youtu.be/Bz68FBwJktA?si=0STO2yOuO5faSfBR&t=189"
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-bixo-ruin",
+     "name": "Bixo Ruin",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Sai debaixo do teto do agarrão cogumelo e sobe pela aresta/frente do carrapatos",
+     "n": 3,
+     "video": "https://www.youtube.com/watch?v=LVw3N2zY8Mg"
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-micuim",
+     "name": "Micuim",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Sai igual o Peitos e Bundas e vai tudo pra esquerda por baixo, chegando na aresta",
+     "n": 4
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-micuim-sds",
+     "name": "Micuim sds",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Saindo como o PeB sds",
+     "n": 5
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-micuim-extension",
+     "name": "Micuim Extension",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Saindo do Beta do Sharma (aresta)",
+     "n": 6,
+     "video": "https://www.youtube.com/watch?v=87npBmFnAbk",
+     "variant": true
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-escabin",
+     "name": "Escabin",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Saindo do Beta do Ondra e indo pro Micuim, abrindo por baixo estilo beta do caldwell.",
+     "n": 7,
+     "variant": true
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-se-nao-guenta-pra-que-veio",
+     "name": "Se não guenta pra que veio",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Começa no Peitos e Bundas e vai pra esquerda por cima por uma linha de regletes abaulados",
+     "n": 8
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-se-nao-guenta-bebe-leite",
+     "name": "Se não guenta bebe leite",
+     "grade": "V11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V11"
+      }
+     ],
+     "desc": "Do B.Sharma pro \"se não guenta pra que veio\".",
+     "n": 9,
+     "variant": true
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-peitos-e-bundas",
+     "name": "Peitos e Bundas",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Sai em pé de uma pinçona logo acima da cabeça",
+     "n": 10,
+     "video": "https://www.youtube.com/shorts/rBZq54k_3K4"
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-peitos-e-bundas-sds",
+     "name": "Peitos e Bundas sds",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": true,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Sai agachado m.d. reglete vertical aberto, m.e. reglete abaixo da pinçona",
+     "n": 11,
+     "video": "https://www.youtube.com/shorts/mmriLmyMjq0"
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-silicone",
+     "name": "Silicone",
+     "grade": "V7/8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7/8"
+      }
+     ],
+     "desc": "Peitos e Bundas vindo da aresta, saída do Beta do Sharma",
+     "n": 12,
+     "variant": true
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-carrapatos-me-mordam",
+     "name": "Carrapatos me mordam",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Sai sentado na aresta da agarrona e sobe reto pela aresta/esquerda",
+     "n": 13,
+     "video": "https://www.youtube.com/watch?v=3Rl6YAgBpSg"
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-carrapatos-ext",
+     "name": "Carrapatos ext",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "?"
+      }
+     ],
+     "desc": "",
+     "n": 14,
+     "unsure": true
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-beta-do-sharma",
+     "name": "Beta do Sharma",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Sai sentado na aresta da agarrona e sobe para a fenda da face da direita",
+     "n": 15,
+     "video": "https://www.youtube.com/watch?v=p5pKpjMD_Ls"
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-mais-um-beta-do-sharma",
+     "name": "Mais um beta do sharma",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Do Peitos e Bundas pro Beta do Sharma",
+     "n": 16,
+     "variant": true
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-outro-beta-do-sharma",
+     "name": "Outro Beta do Sharma",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sai do Peitos SDS e vai pro Beta do Sharma",
+     "n": 17,
+     "video": "https://www.youtube.com/watch?v=76eNzYA8XIE",
+     "variant": true
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-beta-do-ondra",
+     "name": "Beta do Ondra",
+     "grade": "V10/11",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10/11"
+      }
+     ],
+     "desc": "Sai do buraco na direita da face e vai pra fenda pelos regletinhos altos",
+     "n": 18,
+     "video": "https://www.youtube.com/watch?v=DxOnMMa_zM8"
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-beta-do-caldwell",
+     "name": "Beta do Caldwell",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sai do beta do ondra e vai por baixo até beta do sharma e aí volta",
+     "n": 19,
+     "variant": true
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-beta-do-daniel-tetinho",
+     "name": "Beta do Daniel tetinho",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "?"
+      }
+     ],
+     "desc": "",
+     "n": 20,
+     "unsure": true
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-so-no-migue",
+     "name": "Só no Migué",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Bloco do lado do carrapatos, no positivo m.d. na palma da mão m.e. reglete ruim",
+     "n": 21
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-napa-e-neia",
+     "name": "Napa e néia",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "Rampa insalubre à direita do beta do ondra",
+     "n": 22
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-olho-magico",
+     "name": "Olho Mágico",
+     "grade": "V8/9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8/9"
+      }
+     ],
+     "desc": "M.e. reglete alto e m.d. invertida num reglete que parece que vai quebrar. Em pé, na face esquerda do Zaratustra.",
+     "n": 23
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-beta-do-graham",
+     "name": "Beta do Graham",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Sai dos abaolados/batente na face esquerda e toca pra aresta finalizando no 7eyes",
+     "n": 24
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-pedra-bruta",
+     "name": "Pedra Bruta",
+     "grade": "V6/7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6/7"
+      }
+     ],
+     "desc": "Saída em pé m.e. reglete no alto da fenda m.d. reglete de lado na placa debaixo do tetinho",
+     "n": 25,
+     "video": "https://www.youtube.com/watch?v=NqHU7PY9Zog"
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-zaratrusta",
+     "name": "Zaratrusta",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Pedra Bruta sds. Sai sentado com as mãos juntas numa invertida do negativo e sobe reto/direita, fazendo o Pedra Bruta",
+     "n": 26,
+     "video": "https://www.youtube.com/watch?v=xV6zR9tw2ZM"
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-seven-eyes",
+     "name": "Seven Eyes",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sai sentado com as mãos juntas numa invertida do negativo e sobe pela aresta/esquerda, voltando pra direita no final",
+     "n": 27,
+     "video": "https://www.youtube.com/shorts/INvwhpUMgzU"
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-bilu",
+     "name": "Bilu",
+     "grade": "V2/3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2/3"
+      }
+     ],
+     "desc": "sai junto e toca pra direita.",
+     "n": 28,
+     "video": "https://www.youtube.com/watch?v=s7HtBb4nHMk"
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-teteia",
+     "name": "Teteia",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "extensão do bilu, esquerda mais aberta",
+     "n": 29,
+     "video": "https://www.youtube.com/shorts/Fz7oqeBUZnE"
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-beta-da-tenia",
+     "name": "Beta da Tenia",
+     "grade": "V7/10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7/10"
+      }
+     ],
+     "desc": "Bilu/teteia saindo do meio da pedra com as duas mãos juntas nos regletes do meio.",
+     "n": 30,
+     "video": "https://www.youtube.com/watch?v=srvSV2HD7jw"
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-biluleibi",
+     "name": "Biluleibi",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "sds do bilu, saindo dos regletes de lado",
+     "n": 31
+    },
+    {
+     "id": "carrapatos-peitos-e-bundas-beta-do-webb",
+     "name": "Beta do Webb",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Pedra logo antes da pedra do beta do sharma, sai de duas invertidas e da um tapa num garrão, domina reto no vertical com uns regletes ruins.",
+     "n": 32
+    }
+   ]
+  },
+  {
+   "id": "carrapatos-lagosta",
+   "name": "Lagosta",
+   "desc": "",
+   "problems": [
+    {
+     "id": "carrapatos-lagosta-lacraia-albina",
+     "name": "Lacraia Albina",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "?"
+      }
+     ],
+     "desc": "Saindo de cima é o Lacraia Albina",
+     "n": 1,
+     "unsure": true
+    },
+    {
+     "id": "carrapatos-lagosta-lagosta-do-cerrado",
+     "name": "Lagosta do Cerrado",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "saindo m.e. reglete no teto m.d. mais baixo na pinça",
+     "n": 2
+    },
+    {
+     "id": "carrapatos-lagosta-investidas",
+     "name": "Investidas",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Sai do invertidão e sobe pela reto/esquerda / no caminho do Lagosta",
+     "n": 3
+    },
+    {
+     "id": "carrapatos-lagosta-joltik",
+     "name": "Joltik",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "Fica perto do bloco principal do carrapato, um pouco antes na trilha para a direita. O bloco faz tipo um arco que dá pra passar por baixo da pedra.",
+     "n": 4
+    },
+    {
+     "id": "carrapatos-lagosta-heracross",
+     "name": "Heracross",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Mesma saída do Joltik. Saída tec, passa o peso da direita para a esquerda e vai no abaulado, sobe o pé direito, passa o peso pra ele novamente, vai no equilíbrio pro lado direito em dois regletes, rebota a direita no copinho bom. Depois disso, regletão bom e manda um bote no chifre dominando pelo lado direito.",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "id": "carrapatos-bloco-da-chegada",
+   "name": "Bloco da chegada",
+   "desc": "",
+   "problems": [
+    {
+     "id": "carrapatos-bloco-da-chegada-v3-do-tail-do-carrapato",
+     "name": "v3 do Tail do Carrapato",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Boulder na Aresta da Esquerda",
+     "n": 1
+    },
+    {
+     "id": "carrapatos-bloco-da-chegada-tail-do-carrapato",
+     "name": "Tail do Carrapato",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "esse sai de dentro (direita) e vai pro v3 da aresta.",
+     "n": 2
+    },
+    {
+     "id": "carrapatos-bloco-da-chegada-fuga-das-abelhas",
+     "name": "Fuga das Abelhas",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "SDS até o final de uma das linhas da primeira pedra do Carrapatos",
+     "n": 3
+    },
+    {
+     "id": "carrapatos-bloco-da-chegada-beta-da-anitta",
+     "name": "Beta da Anitta",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "?"
+      }
+     ],
+     "desc": "Francês",
+     "n": 4,
+     "unsure": true
+    }
+   ]
+  },
+  {
+   "id": "carrapatos-na-pele",
+   "name": "Na pele",
+   "desc": "",
+   "problems": [
+    {
+     "id": "carrapatos-na-pele-tregua-das-3",
+     "name": "Trégua das 3",
+     "grade": "V2",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V2"
+      }
+     ],
+     "desc": "travessia",
+     "n": 1
+    },
+    {
+     "id": "carrapatos-na-pele-jorge-corner",
+     "name": "Jorge Corner",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Boulder mais esquerda do bloco do Skin Corner, saindo de uma agarra grande com uma fissura no meio.",
+     "n": 2
+    },
+    {
+     "id": "carrapatos-na-pele-so-na-pele",
+     "name": "Só na pele",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Sai dos regletes logo antes do dinâmico",
+     "n": 3,
+     "video": "https://www.youtube.com/watch?v=jd5-tsVjNSs"
+    },
+    {
+     "id": "carrapatos-na-pele-beta-da-pele",
+     "name": "Beta da Pele",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Adiciona movimentos no Sò na Pele, saindo mais baixo. saindo dos regletes mais baixos e mais fundos.",
+     "n": 4
+    },
+    {
+     "id": "carrapatos-na-pele-pe-de-ima",
+     "name": "Pé de Imã",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Saindo do teto em uma agarra buraco faz a volta do Sebo da Pele, terminando na arestona de agarrões.",
+     "n": 5
+    },
+    {
+     "id": "carrapatos-na-pele-skin-corner",
+     "name": "Skin Corner",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Sai no tetinho e vira por um abauladão branco na quina direita da pedra",
+     "n": 6,
+     "video": "https://www.youtube.com/watch?v=B4M7G5flbt4"
+    },
+    {
+     "id": "carrapatos-na-pele-sebo-da-pele",
+     "name": "Sebo da Pele",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Saindo do agarrão doído no meio da pedra, escala descendo e se apertando e vira no Skin Corner",
+     "n": 7,
+     "variant": true
+    },
+    {
+     "id": "carrapatos-na-pele-tonga-da-mironga",
+     "name": "Tonga da Mironga",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Travessia interessante no bloco de trás dos \"na pele\". Agarras desenhadas e movimentação boa",
+     "n": 8
+    },
+    {
+     "id": "carrapatos-na-pele-piele-di-calangu",
+     "name": "Piéle di calangu",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "Teto em cima do só na pele",
+     "n": 9
+    },
+    {
+     "id": "carrapatos-na-pele-pelotao-do-gueto",
+     "name": "Pelotão do Gueto",
+     "grade": "V9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V9"
+      }
+     ],
+     "desc": "Subindo a direita do bloco da pele. Saída em pé, m.e. invertida m.d. reglete abauladinho alto, 1 mov pra uma agarra boa",
+     "n": 10,
+     "video": "https://www.youtube.com/watch?v=8Vm2wrLOn1A"
+    },
+    {
+     "id": "carrapatos-na-pele-direita-do-pelotao",
+     "name": "Direita do Pelotão",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "?"
+      }
+     ],
+     "desc": "",
+     "n": 11,
+     "unsure": true
+    },
+    {
+     "id": "carrapatos-na-pele-baxuna",
+     "name": "Baxuna",
+     "grade": "V8/9",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8/9"
+      }
+     ],
+     "desc": "Face de trás do Pelotão do Gueto. M.e. regletão batente alto e m.d. reglete pequeno mais baixo, perto do pé.",
+     "n": 12,
+     "video": "https://www.youtube.com/watch?v=OCaAUeX0HDc"
+    }
+   ]
+  },
+  {
+   "id": "carrapatos-tendencias",
+   "name": "Tendências",
+   "desc": "",
+   "problems": [
+    {
+     "id": "carrapatos-tendencias-alex-kid",
+     "name": "Alex Kid",
+     "grade": "V3/4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3/4"
+      }
+     ],
+     "desc": "beta sagaz, foot no umbigo pro abaolado e reglete de ombro! tequinic! acho que é esse o nome... ou lacas de cocal?",
+     "n": 1
+    },
+    {
+     "id": "carrapatos-tendencias-tendencia-suicida",
+     "name": "Tendência Suicida",
+     "grade": "V8",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V8"
+      }
+     ],
+     "desc": "Sai alto m.e. invertida, m.d. fundo na de lado. // invertidão incrível / quase corta o pulso e estapeia no batente!",
+     "n": 2,
+     "video": "https://www.youtube.com/watch?v=PLBocy6p0lU"
+    },
+    {
+     "id": "carrapatos-tendencias-tendencia-a-invertida",
+     "name": "Tendência à invertida",
+     "grade": "V4/5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4/5"
+      }
+     ],
+     "desc": "",
+     "n": 3
+    },
+    {
+     "id": "carrapatos-tendencias-kamikaze",
+     "name": "Kamikaze",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Sai em pé braços super abertos, m.e. invertida na parte laranja m.d. lateral na aresta do tetinho",
+     "n": 4
+    },
+    {
+     "id": "carrapatos-tendencias-tocha-olimpica",
+     "name": "Tocha Olímpica",
+     "grade": "V10",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V10"
+      }
+     ],
+     "desc": "Tendencia suicida ext",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "id": "carrapatos-sem-bloco-definido-na-planilha",
+   "name": "Sem bloco definido na planilha",
+   "desc": "",
+   "problems": [
+    {
+     "id": "carrapatos-sem-bloco-definido-na-planilha-morcego-albino",
+     "name": "Morcego Albino",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "ranca ombro",
+     "n": 1
+    },
+    {
+     "id": "carrapatos-sem-bloco-definido-na-planilha-tchan",
+     "name": "TCHAN!",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "Esse fica um pouco depois da pedra do morcego em direção ao mocó. Tem uma fenda mt clássica a esquerda desse que pode ser 7/8 ou +",
+     "n": 2
+    },
+    {
+     "id": "carrapatos-sem-bloco-definido-na-planilha-recruta-4",
+     "name": "Recruta 4",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "ext do v0 classico. aqui e assim tem o boulder e upgrade",
+     "n": 3
+    },
+    {
+     "id": "carrapatos-sem-bloco-definido-na-planilha-sombra-da-napa",
+     "name": "Sombra da Napa",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "",
+     "n": 4
+    },
+    {
+     "id": "carrapatos-sem-bloco-definido-na-planilha-valison",
+     "name": "Valison",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "?"
+      }
+     ],
+     "desc": "",
+     "n": 5,
+     "unsure": true
+    },
+    {
+     "id": "carrapatos-sem-bloco-definido-na-planilha-risca-faca",
+     "name": "Risca Faca",
+     "grade": "?",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "?"
+      }
+     ],
+     "desc": "",
+     "n": 6,
+     "unsure": true
+    },
+    {
+     "id": "carrapatos-sem-bloco-definido-na-planilha-suvaco-de-cobra",
+     "name": "Suvaco de Cobra",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "teto hard, tem q segurar o pendulo / Achei q esse se chamava marco palmeira.",
+     "n": 7
+    },
+    {
+     "id": "carrapatos-sem-bloco-definido-na-planilha-verde-verdadeiro",
+     "name": "Verde Verdadeiro",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Irado,abaulado",
+     "n": 8
+    },
+    {
+     "id": "carrapatos-sem-bloco-definido-na-planilha-marcos-palmeira",
+     "name": "Marcos Palmeira",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "irado !!! teto com projeto incrível !!",
+     "n": 9
+    },
+    {
+     "id": "carrapatos-sem-bloco-definido-na-planilha-curiola",
+     "name": "Curiola",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "graças ao beta da Mara, pega na pincinha de invertida ...",
+     "n": 10
+    },
+    {
+     "id": "carrapatos-sem-bloco-definido-na-planilha-olho-de-gato",
+     "name": "Olho de Gato",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "Parediano no final incrivel!!! adrenalina",
+     "n": 11
+    },
+    {
+     "id": "carrapatos-sem-bloco-definido-na-planilha-o-u-gaio",
+     "name": "Ó u gaio",
+     "grade": "V1",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V1"
+      }
+     ],
+     "desc": "cuidado com o galho no domínio ...",
+     "n": 12
+    },
+    {
+     "id": "carrapatos-sem-bloco-definido-na-planilha-concavo",
+     "name": "Côncavo",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "na pedra do wolverarian ..",
+     "n": 13
+    },
+    {
+     "id": "carrapatos-sem-bloco-definido-na-planilha-wolverarian",
+     "name": "Wolverarian",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "",
+     "n": 14
+    },
+    {
+     "id": "carrapatos-sem-bloco-definido-na-planilha-vida-de-cao",
+     "name": "Vida de Cão",
+     "grade": "V3",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V3"
+      }
+     ],
+     "desc": "perto do carrapatos, pedra maneira muv de aggarrões e regletes macios muito irado",
+     "n": 15
+    },
+    {
+     "id": "carrapatos-sem-bloco-definido-na-planilha-achados-e-perdidos",
+     "name": "Achados e Perdidos",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "boulder perto do carrapatos",
+     "n": 16
+    },
+    {
+     "id": "carrapatos-sem-bloco-definido-na-planilha-menino-lobo",
+     "name": "Menino lobo",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "na mesma pedra do achados e perdidos",
+     "n": 17
+    },
+    {
+     "id": "carrapatos-sem-bloco-definido-na-planilha-garoto-da-cidade",
+     "name": "Garoto da Cidade",
+     "grade": "V0",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V0"
+      }
+     ],
+     "desc": "na mesma pedra do achados e perdidos, muitos boulder novos",
+     "n": 18
+    },
+    {
+     "id": "carrapatos-sem-bloco-definido-na-planilha-ponta-de-lanca",
+     "name": "Ponta de Lança",
+     "grade": "V7",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V7"
+      }
+     ],
+     "desc": "Projeto SDS \"Lírios do gueto\"",
+     "n": 19
+    },
+    {
+     "id": "carrapatos-sem-bloco-definido-na-planilha-a-praca-e-nossa",
+     "name": "A praça é nossa",
+     "grade": "V6",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V6"
+      }
+     ],
+     "desc": "saindo da esquerda pra direita",
+     "n": 20
+    },
+    {
+     "id": "carrapatos-sem-bloco-definido-na-planilha-pele-nativa",
+     "name": "Pele Nativa",
+     "grade": "V4",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V4"
+      }
+     ],
+     "desc": "segura a blocada!",
+     "n": 21
+    },
+    {
+     "id": "carrapatos-sem-bloco-definido-na-planilha-cana-braba",
+     "name": "Cana Braba",
+     "grade": "V5",
+     "line": null,
+     "face": 0,
+     "sds": false,
+     "note": "",
+     "lines": [],
+     "sources": [
+      "planilha"
+     ],
+     "label": "",
+     "onPhoto": false,
+     "gradeSrc": [
+      {
+       "src": "planilha",
+       "g": "V5"
+      }
+     ],
+     "desc": "Muito clássico de baixo projeto possível.",
+     "n": 22
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "sourcesInfo": {
+  "planilha": "carrapatos_farage.xlsx"
+ }
+}
