@@ -77,7 +77,7 @@ main{flex:1}
 .hero p{font-size:20px;max-width:640px;opacity:.95}
 .hero svg.ridge{position:absolute;left:0;right:0;bottom:-2px;width:100%;height:92px;display:block}
 .kicker{font:700 13px Archivo,sans-serif;text-transform:uppercase;letter-spacing:.12em;opacity:.85;margin-bottom:10px}
-.page-h{background:var(--earth);border-bottom:1px solid var(--line)}
+.page-h{background:url(../img/montanhas.svg) right bottom/auto 100% no-repeat,var(--brand-50);border-bottom:1px solid var(--line)}
 .page-h .wrap{padding-top:36px;padding-bottom:28px}
 .crumbs{font-size:14px;color:var(--mute);margin-bottom:10px}
 .crumbs a{color:var(--mute)}
@@ -239,6 +239,7 @@ img.avatar{object-fit:cover;padding:0}
   .hero p{font-size:17px}
   .hero svg.ridge{height:46px}
   .page-h .wrap{padding-top:22px;padding-bottom:18px}
+  .page-h{background-size:auto 70%}
   .page-h.photo .wrap{padding-top:64px;padding-bottom:20px}
   .card{padding:16px}
   .grid{gap:14px}
