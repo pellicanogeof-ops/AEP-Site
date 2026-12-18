@@ -24,7 +24,7 @@
       <div><div class="stat" id="n2">0</div><div class="stat-l"><span class="sw" style="background:#c0392b"></span>Vencidos</div></div>
       <div><div class="stat" id="n3">0</div><div class="stat-l"><span class="sw" style="background:#9aa59e"></span>Não associados</div></div></div>
     <div class="bar" id="uBar" style="height:22px;margin-top:22px"></div>
-    <p class="small mute" style="margin:10px 0 0">Ativos, perto de expirar e vencidos vêm da planilha de controle de associados da AEP. Perto de expirar = anuidade vence nos próximos 30 dias. Não associados = pessoas que se cadastraram no site e não estão na planilha.</p></div>
+    <p class="small mute" style="margin:10px 0 0">Os números vêm das planilhas de associados da AEP (pasta Associados): Ativos, Próximo ao Vencimento e Inativos de Associados Anual, Anual CBEscalada e Mensais. Perto de expirar = vence nos próximos 15 dias (mensal: 5 dias). Não associados = planilha Não-Associados Mensais.</p></div>
   <h3 style="margin-top:28px">Cadastrados <span class="mute small" id="nCad" style="font-weight:600"></span></h3>
   <div class="grid two" style="margin-top:10px">
     <div class="card"><h3>Cidade / país</h3><table class="t an-t"><thead><tr><th>Cidade / país</th><th class="n">Assoc.</th><th class="n">Não assoc.</th><th class="n">Total</th></tr></thead><tbody id="tCid"></tbody></table></div>
@@ -55,7 +55,7 @@
 <script src="../../assets/js/marcas.js"></script>
 <script>
 /* Dados reais (14/12/2026; gráfico Por grau 15/12/2026): o Google Apps Script (config.acessoUrl, ?analises=1) devolve
-   - usuarios: associados ativos / perto de expirar / vencidos (planilha Controle de Associados),
+   - usuarios: associados ativos / perto de expirar / vencidos / não associados (planilhas da pasta 1-WEBSITE/Associados),
      não associados, cidade e idade de quem se cadastrou (site e app);
    - marcas: cadenas e pegões de todos os associados, {croqui(lk): [[linha, 1 cadena|2 pegão, escalador]]}.
    Cada toque no croqui digital é enviado por assets/js/marcas.js. A última leitura fica guardada no aparelho. */

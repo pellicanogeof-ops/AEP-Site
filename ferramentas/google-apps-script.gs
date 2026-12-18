@@ -14,12 +14,14 @@
  *   5. devolve a situação ao site (só associado em dia abre os croquis digitais; os demais baixam os PDFs).
  * silencioso = true: o site só está conferindo uma sessão já aberta (sem e-mail e sem nova linha na planilha).
  */
-const PLANILHA_ASSOCIADOS = '1JL9HHG6QtGEpCQbom9zNy9Qs4WiFTyiC';  // Controle de Associados
+const PASTA_ASSOCIADOS_ID = '18xBenrBTmf_3JQCVS7SfXch8eljGOGp7';   // 1-WEBSITE / Associados (planilhas do script Gestão Associados AEP)
+const PLANILHAS_ASSOCIADOS = [['Associados Anual', 'anual'], ['Associados Anual CBEscalada', 'cbescalada'], ['Associados Mensais', 'mensal'], ['Não-Associados Mensais', 'nao-associado']];
 const PASTA_ANTIGA = '1-SITE_ACCESS';   // até 15/12/2026; organizarPastas() leva tudo para 1-WEBSITE
 const ARQUIVO = 'AEP - Acesso ao site';
 const LINK_RENOVAR = 'https://docs.google.com/forms/d/e/1FAIpQLSd4h1lokAIYbH77uzdewSRfDnBc67HDL4qIfmXUzHtwbqYYGQ/viewform';
 const SITE_URL = 'https://aepescalada.org.br/';   // endereço do site (botões dos e-mails)
-const DIAS_AVISO = 30;             // "vencendo" = faltam até 30 dias
+const DIAS_AVISO = 15;             // "vencendo" = faltam até 15 dias (anual e CBEscalada), igual às planilhas de associados
+const DIAS_AVISO_MENSAL = 5;       // mensal: faltam até 5 dias
 const LIMITE_EMAILS_POR_DIA = 80;  // a conta Gmail gratuita envia até 100 por dia
 const PRIMEIRO_NUMERO = 124;       // AEP-0123 é o usuário de demonstração do site
 const FUSO = 'America/Sao_Paulo';
@@ -117,13 +119,13 @@ function situacao(email) {
   return situacaoAssociado(p);
 }
 function situacaoAssociado(p) {
-  if (p.plano === 'mensal') return p.ativo ? { status: 'ok', plano: 'mensal', nome: p.nome } : { status: 'vencido', plano: 'mensal', nome: p.nome };
-  if (!p.venc) return { status: 'sem-data', plano: 'anual', nome: p.nome };
+  const plano = p.plano || 'anual';
+  if (!p.venc) return { status: 'sem-data', plano, nome: p.nome };
   const hoje = new Date(); hoje.setHours(0, 0, 0, 0);
   const [y, m, dd] = p.venc.split('-').map(Number);
   const dias = Math.round((new Date(y, m - 1, dd) - hoje) / 864e5);
-  const status = dias < 0 ? 'vencido' : dias <= DIAS_AVISO ? 'vencendo' : 'ok';
-  return { status, plano: 'anual', venc: p.venc, dias, nome: p.nome };
+  const status = dias < 0 ? 'vencido' : dias <= (plano === 'mensal' ? DIAS_AVISO_MENSAL : DIAS_AVISO) ? 'vencendo' : 'ok';
+  return { status, plano, venc: p.venc, dias, nome: p.nome };
 }
 /* lê a planilha (é um .xlsx no Drive: baixa e lê as abas Anual e Mensal). Guarda 10 minutos em cache. */
 function associados() {
@@ -139,53 +141,48 @@ function resumoAssociados() {
   const c = CacheService.getScriptCache().get('assoc-resumo');
   return c ? JSON.parse(c) : lerAssociados().resumo;
 }
+/* (18/12/2026) lê as 4 planilhas novas da pasta 1-WEBSITE / Associados (criadas pelo script "Gestão Associados AEP"):
+     Associados Anual, Associados Anual CBEscalada, Associados Mensais → abas Ativos | Próximo ao Vencimento | Inativos
+     Não-Associados Mensais → abas Ativos | Inativos
+   Colunas: A Nome | B Email | C Data pagamento | D Vencimento | ...
+   A contagem da página Análises é o número de linhas de cada aba (bate com as planilhas).
+   O acesso ao site usa a data de Vencimento (coluna D). Quem está só em Não-Associados Mensais conta como não associado. */
+function pastaAssociadosNova() {
+  let f = null;
+  try { f = DriveApp.getFolderById(PASTA_ASSOCIADOS_ID); } catch (e) { console.error('Pasta ' + PASTA_ASSOCIADOS_ID + ': ' + e); }
+  if (!f) { const it = pastaDe('raiz').getFoldersByName('Associados'); if (it.hasNext()) f = it.next(); }
+  if (!f) throw new Error('Não achei a pasta 1-WEBSITE / Associados.');
+  const sub = f.getFoldersByName('Associados');   // se o ID for o da 1-WEBSITE, desce para Associados
+  return sub.hasNext() ? sub.next() : f;
+}
 function lerAssociados() {
   const cache = CacheService.getScriptCache();
-  const url = 'https://docs.google.com/spreadsheets/d/' + PLANILHA_ASSOCIADOS + '/export?format=xlsx';
-  const blob = UrlFetchApp.fetch(url, { headers: { Authorization: 'Bearer ' + ScriptApp.getOAuthToken() } }).getBlob();
-  blob.setContentType('application/zip');
-  const files = {}; Utilities.unzip(blob).forEach(f => files[f.getName()] = f);
-  const xml = n => XmlService.parse(files[n].getDataAsString('UTF-8')).getRootElement();
-  const ns = XmlService.getNamespace('http://schemas.openxmlformats.org/spreadsheetml/2006/main');
-  const nsr = XmlService.getNamespace('http://schemas.openxmlformats.org/officeDocument/2006/relationships');
-  const textOf = el => { const t = el.getChild('t', ns); return t ? t.getText() : el.getChildren('r', ns).map(r => r.getChild('t', ns).getText()).join(''); };
-  const S = files['xl/sharedStrings.xml'] ? xml('xl/sharedStrings.xml').getChildren('si', ns).map(textOf) : [];
-  const rels = {}; xml('xl/_rels/workbook.xml.rels').getChildren().forEach(r => rels[r.getAttribute('Id').getValue()] = r.getAttribute('Target').getValue().replace(/^\/?xl\//, ''));
-  const abas = xml('xl/workbook.xml').getChild('sheets', ns).getChildren('sheet', ns);
-  function lerAba(nome) {
-    const sh = abas.find(s => s.getAttribute('name').getValue().toLowerCase().indexOf(nome.toLowerCase()) >= 0); if (!sh) return [];
-    const alvo = rels[sh.getAttribute('id', nsr).getValue()];
-    return xml('xl/' + alvo).getChild('sheetData', ns).getChildren('row', ns).filter(r => Number(r.getAttribute('r').getValue()) >= 2).map(r => {
-      const a = [];
-      r.getChildren('c', ns).forEach(c => {
-        const col = c.getAttribute('r').getValue().replace(/\d/g, ''); let i = 0; for (const ch of col) i = i * 26 + ch.charCodeAt(0) - 64; i--;
-        const t = c.getAttribute('t') && c.getAttribute('t').getValue(), v = c.getChild('v', ns);
-        a[i] = String(t === 's' ? S[Number(v.getText())] : t === 'inlineStr' ? textOf(c.getChild('is', ns)) : v ? v.getText() : '').trim();
-      });
-      return a;
-    });
-  }
-  const data = v => {
-    v = String(v || '').trim(); let m;
-    if (/^\d+(\.\d+)?$/.test(v)) { const d = new Date(Date.UTC(1899, 11, 30) + Math.floor(Number(v)) * 864e5); return d.toISOString().slice(0, 10); }
-    if ((m = v.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/))) return m[3] + '-' + ('0' + m[2]).slice(-2) + '-' + ('0' + m[1]).slice(-2);
-    return '';
-  };
-  const hoje = Utilities.formatDate(new Date(), FUSO, 'yyyy-MM-dd'), L = {}, N = {};
-  const por = (email, p) => {
+  const pasta = pastaAssociadosNova();
+  const abrir = nome => { const it = pasta.getFilesByName(nome); return it.hasNext() ? SpreadsheetApp.openById(it.next().getId()) : null; };
+  const iso = v => v instanceof Date ? Utilities.formatDate(v, FUSO, 'yyyy-MM-dd') : '';
+  const L = {}, N = {}, resumo = { ativos: 0, vencendo: 0, vencidos: 0, naoAssociados: 0 };
+  const ABA_RESUMO = { 'Ativos': 'ativos', 'Próximo ao Vencimento': 'vencendo', 'Inativos': 'vencidos' };
+  const ativo = p => !!p.venc && p.venc >= Utilities.formatDate(new Date(), FUSO, 'yyyy-MM-dd');
+  const guardar = (email, p) => {
     if (!email) {   // sem e-mail na planilha: guardado pelo nome completo, para o cadastro achar a pessoa pelo nome
       const k = chaveNome(p.nome); if (k.split(' ').length < 2) return;
       const o = N[k]; if (!o || (ativo(p) && !ativo(o))) N[k] = p; return;
     }
-    const o = L[email]; if (!o || (ativo(p) && !ativo(o))) L[email] = p; };
-  const ativo = p => p.plano === 'mensal' ? p.ativo : !!p.venc && p.venc >= hoje;
-  const P = {};   // todas as pessoas (também as sem e-mail), para a contagem
-  const pessoa = (email, p) => { const k = email || 'nome:' + String(p.nome).toLowerCase().replace(/\s+/g, ' '); const o = P[k]; if (!o || (ativo(p) && !ativo(o))) P[k] = p; };
-  lerAba('Anual').forEach(a => { if (a[1]) { const e = String(a[2] || '').toLowerCase(), p = { nome: a[1], plano: 'anual', venc: data(a[0]) }; por(e, p); pessoa(e, p); } });
-  lerAba('Mensal').forEach(a => { if (a[0]) { const e = String(a[1] || '').toLowerCase(), p = { nome: a[0], plano: 'mensal', ativo: /^ativo$/i.test(a[10] || '') }; por(e, p); pessoa(e, p); } });
-  const resumo = { ativos: 0, vencendo: 0, vencidos: 0 };
-  Object.keys(P).forEach(k => { const s = situacaoAssociado(P[k]).status;
-    if (s === 'ok') resumo.ativos++; else if (s === 'vencendo') resumo.vencendo++; else if (s === 'vencido') resumo.vencidos++; });
+    const o = L[email]; if (!o || (ativo(p) && !ativo(o))) L[email] = p;
+  };
+  PLANILHAS_ASSOCIADOS.forEach(([nome, plano]) => {
+    const ss = abrir(nome); if (!ss) { console.warn('Planilha não encontrada: ' + nome); return; }
+    ss.getSheets().forEach(sh => {
+      const aba = sh.getName(); if (sh.getLastRow() < 2) return;
+      sh.getRange(2, 1, sh.getLastRow() - 1, 4).getValues().forEach(r => {
+        const pessoa = String(r[0] || '').trim(), email = String(r[1] || '').trim().toLowerCase();
+        if (!pessoa && !email) return;
+        if (plano === 'nao-associado') { resumo.naoAssociados++; return; }
+        if (ABA_RESUMO[aba]) resumo[ABA_RESUMO[aba]]++;
+        guardar(email, { nome: pessoa || email, plano: plano, venc: iso(r[3]) });
+      });
+    });
+  });
   try { cache.put('assoc', JSON.stringify(L), 600); } catch (e) {}
   try { cache.put('assoc-resumo', JSON.stringify(resumo), 600); } catch (e) {}
   try { cache.put('assoc-nome', JSON.stringify(N), 600); } catch (e) {}
@@ -819,7 +816,7 @@ function usuariosAnalise() {
   let cidades = Object.keys(cid).map(k => [rotulo(k), cid[k][0], cid[k][1]]).sort((a, b) => (b[1] + b[2]) - (a[1] + a[2]));
   if (cidades.length > 15) { const resto = cidades.slice(15).reduce((t, c) => [t[0] + c[1], t[1] + c[2]], [0, 0]); cidades = cidades.slice(0, 15).concat([['Outras', resto[0], resto[1]]]); }
   const idades = Object.keys(ida).map(k => [k, ida[k][0], ida[k][1]]).filter(x => x[0] !== 'Não informado' || x[1] + x[2]);
-  const out = { ativos: r.ativos, vencendo: r.vencendo, vencidos: r.vencidos, naoAssociados: nao, cadastros: Object.keys(pessoa).length, cidades, idades };
+  const out = { ativos: r.ativos, vencendo: r.vencendo, vencidos: r.vencidos, naoAssociados: r.naoAssociados != null ? r.naoAssociados : nao, cadastros: Object.keys(pessoa).length, cidades, idades };
   try { CacheService.getScriptCache().put('an-usuarios', JSON.stringify(out), 600); } catch (e) {}
   return out;
 }
