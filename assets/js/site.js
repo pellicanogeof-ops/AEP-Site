@@ -239,7 +239,7 @@ const secsOf = a => D.sectors.filter(s => a.setores ? a.setores.includes(s.id) :
 /* uma página por pico: Orientações e Acesso e, logo abaixo, os Croquis (Marcelo, 11/12/2026) */
 const areaHref = id => 'picos/acesso/'+id+'.html';
 window.AEP_AREAS = { list:AREAS, secsOf };
-/* ordem do menu (Marcelo, 12/12/2026): Início, Notícias, Picos, AEP, Área do Associado. Análises: um item só, no menu AEP (Marcelo, 12/12/2026). */
+/* ordem do menu (Marcelo, 12/12/2026): Início, Notícias, Picos, AEP, Área do Associado. Análises: um item só, no menu AEP (Marcelo, 12/12/2026). Censo Escalada 2026 logo abaixo (Marcelo, 18/12/2026). */
 const NAV = [
   /* Picos por região; cada pico é um link direto para a sua página */
   { t:'Picos', id:'picos', mega:
@@ -250,7 +250,7 @@ const NAV = [
     ['Indoor','escalada/indoor.html'], ['Competição','escalada/competicao.html'] ]},
   { t:'AEP', id:'aep', items:[
     ['Conheça a AEP','aep/index.html'], ['Estatuto','aep/estatuto.html'],
-    ['Código de Ética','aep/codigo-de-etica.html'], ['Análises','picos/analises/index.html'],
+    ['Código de Ética','aep/codigo-de-etica.html'], ['Análises','picos/analises/index.html'], ['Censo Escalada 2026','picos/analises/censo-2026.html'],
     ['Perguntas Frequentes (FAQ)','aep/faq.html'] ]},
   { t:'Área do Associado', id:'associado', items:[
     ['Como ser Associado','associado/index.html'], ['Taxas','associado/taxas.html'],

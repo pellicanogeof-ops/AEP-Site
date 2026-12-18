@@ -1,0 +1,809 @@
+{
+ "titulo": "Censo Escalada 2026",
+ "n": 226,
+ "periodo": [
+  "2026-09",
+  "2026-11"
+ ],
+ "minimo_categoria": 3,
+ "idade": {
+  "resumo": {
+   "n": 226,
+   "media": 34.2,
+   "mediana": 34.0,
+   "q1": 29.0,
+   "q3": 40.0,
+   "dp": 8.0
+  },
+  "hist": [
+   [
+    "até 19",
+    7
+   ],
+   [
+    "20–24",
+    17
+   ],
+   [
+    "25–29",
+    34
+   ],
+   [
+    "30–34",
+    65
+   ],
+   [
+    "35–39",
+    41
+   ],
+   [
+    "40–44",
+    41
+   ],
+   [
+    "45+",
+    21
+   ]
+  ]
+ },
+ "anos": {
+  "resumo": {
+   "n": 221,
+   "media": 8.6,
+   "mediana": 7.0,
+   "q1": 3.0,
+   "q3": 12.0,
+   "dp": 6.9
+  },
+  "hist": [
+   [
+    "< 1 ano",
+    6
+   ],
+   [
+    "1–2",
+    32
+   ],
+   [
+    "3–4",
+    43
+   ],
+   [
+    "5–9",
+    54
+   ],
+   [
+    "10–14",
+    49
+   ],
+   [
+    "15–19",
+    17
+   ],
+   [
+    "20+",
+    20
+   ]
+  ]
+ },
+ "genero": [
+  [
+   "Homem cis",
+   141
+  ],
+  [
+   "Mulher cis",
+   77
+  ],
+  [
+   "Outras / não respondeu",
+   8
+  ]
+ ],
+ "raca": [
+  [
+   "Branca",
+   157
+  ],
+  [
+   "Parda",
+   53
+  ],
+  [
+   "Preta",
+   8
+  ],
+  [
+   "Amarela e outras",
+   8
+  ]
+ ],
+ "renda": [
+  [
+   "Até 1 salário mínimo",
+   6
+  ],
+  [
+   "Entre 1 e 2 salários mínimos",
+   12
+  ],
+  [
+   "Entre 2 e 3 salários mínimos",
+   19
+  ],
+  [
+   "Entre 3 e 5 salários mínimos",
+   39
+  ],
+  [
+   "Mais de 5 salários mínimos",
+   150
+  ]
+ ],
+ "conheceu": [
+  [
+   "Amigos",
+   158
+  ],
+  [
+   "Ginásio",
+   23
+  ],
+  [
+   "Redes sociais, TV e internet",
+   11
+  ],
+  [
+   "Família",
+   8
+  ],
+  [
+   "Eventos e festivais",
+   8
+  ],
+  [
+   "Outros",
+   18
+  ]
+ ],
+ "motivos": [
+  [
+   "Saúde mental",
+   191
+  ],
+  [
+   "Recreação",
+   190
+  ],
+  [
+   "Condicionamento Físico",
+   168
+  ],
+  [
+   "Socialização",
+   122
+  ],
+  [
+   "Contato com a natureza",
+   8
+  ],
+  [
+   "Complemento para outro esporte",
+   7
+  ],
+  [
+   "Paixão pelo esporte",
+   6
+  ],
+  [
+   "Recomendação médica",
+   4
+  ],
+  [
+   "Competição",
+   3
+  ]
+ ],
+ "servicos": [
+  [
+   "Cursos e aulas",
+   86
+  ],
+  [
+   "Nenhum",
+   82
+  ],
+  [
+   "Planilhas de treino",
+   53
+  ],
+  [
+   "Vivências",
+   34
+  ],
+  [
+   "Ginásio",
+   21
+  ],
+  [
+   "Personal / treinador",
+   20
+  ]
+ ],
+ "equip": [
+  [
+   "Sapatilha",
+   224
+  ],
+  [
+   "Cadeirinha",
+   187
+  ],
+  [
+   "Crash",
+   117
+  ],
+  [
+   "Corda",
+   138
+  ],
+  [
+   "Capacete",
+   151
+  ],
+  [
+   "Costuras",
+   142
+  ],
+  [
+   "Freios",
+   148
+  ],
+  [
+   "Proteções móveis",
+   12
+  ]
+ ],
+ "ginasio": 166,
+ "gins": [
+  [
+   "UBT",
+   91
+  ],
+  [
+   "Eleva",
+   48
+  ],
+  [
+   "Vértice",
+   20
+  ],
+  [
+   "Omni",
+   12
+  ]
+ ],
+ "curso": 136,
+ "trabalha": 45,
+ "trabs": [
+  [
+   "Venda de serviços",
+   25
+  ],
+  [
+   "Monitor de escalada",
+   17
+  ],
+  [
+   "Professor",
+   12
+  ],
+  [
+   "Venda de produtos",
+   10
+  ],
+  [
+   "Turismo",
+   9
+  ],
+  [
+   "Educação infantil",
+   8
+  ],
+  [
+   "Setagem",
+   5
+  ]
+ ],
+ "rocha": 211,
+ "freq": [
+  [
+   "1 fim de semana por mês",
+   100
+  ],
+  [
+   "Mais de 1 fim de semana por mês",
+   56
+  ],
+  [
+   "Todo fim de semana",
+   27
+  ],
+  [
+   "Fins de semana e dias úteis",
+   16
+  ]
+ ],
+ "picos": [
+  [
+   "Cocalzinho",
+   195
+  ],
+  [
+   "Belchior",
+   173
+  ],
+  [
+   "Macaco",
+   145
+  ],
+  [
+   "Fercal",
+   113
+  ],
+  [
+   "Vico",
+   86
+  ],
+  [
+   "Pouso Alto",
+   51
+  ],
+  [
+   "Morro da Baleia",
+   44
+  ],
+  [
+   "Outros picos",
+   13
+  ]
+ ],
+ "mods": [
+  [
+   "Boulder indoor",
+   185
+  ],
+  [
+   "Esportiva",
+   179
+  ],
+  [
+   "Boulder na rocha",
+   171
+  ],
+  [
+   "Guiada indoor",
+   97
+  ],
+  [
+   "Tradicional",
+   66
+  ]
+ ],
+ "atleta": 6,
+ "filiado": 93,
+ "aep": 85,
+ "assocs": [
+  [
+   "AEP",
+   85
+  ],
+  [
+   "AECV",
+   5
+  ],
+  [
+   "Clubes de outros estados",
+   3
+  ],
+  [
+   "CBEE",
+   3
+  ]
+ ],
+ "projeto": [
+  [
+   "Não conhece / não respondeu",
+   146
+  ],
+  [
+   "Gueto Lab",
+   64
+  ],
+  [
+   "Outro projeto ou não citou qual",
+   16
+  ]
+ ],
+ "respostas_mes": [
+  [
+   "2026-09",
+   202
+  ],
+  [
+   "2026-10",
+   22
+  ],
+  [
+   "2026-11",
+   2
+  ]
+ ],
+ "modelos": {
+  "idade_anos": {
+   "n": 221,
+   "rho": 0.49,
+   "p": 1.1371514282141709e-14,
+   "inclinacao": 0.49,
+   "r2": 0.32,
+   "linhas": [
+    "até 19",
+    "20–24",
+    "25–29",
+    "30–34",
+    "35–39",
+    "40–44",
+    "45+"
+   ],
+   "colunas": [
+    "< 1 ano",
+    "1–2",
+    "3–4",
+    "5–9",
+    "10–14",
+    "15–19",
+    "20+"
+   ],
+   "grade": [
+    [
+     -1,
+     0,
+     3,
+     0,
+     -1,
+     0,
+     0
+    ],
+    [
+     -1,
+     8,
+     6,
+     -1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     6,
+     15,
+     9,
+     3,
+     -1,
+     0
+    ],
+    [
+     -1,
+     9,
+     8,
+     19,
+     21,
+     4,
+     -1
+    ],
+    [
+     -1,
+     5,
+     7,
+     7,
+     13,
+     7,
+     -1
+    ],
+    [
+     -1,
+     3,
+     3,
+     14,
+     6,
+     4,
+     9
+    ],
+    [
+     0,
+     -1,
+     -1,
+     4,
+     4,
+     -1,
+     9
+    ]
+   ]
+  },
+  "genero_anos": {
+   "a": "Homem cis",
+   "b": "Mulher cis",
+   "na": 139,
+   "nb": 77,
+   "med_a": 8.0,
+   "med_b": 5.0,
+   "p": 0.0570844316310307
+  },
+  "genero_idade": {
+   "a": "Homem cis",
+   "b": "Mulher cis",
+   "na": 141,
+   "nb": 77,
+   "med_a": 34.0,
+   "med_b": 34.0,
+   "p": 0.3612444244419306
+  },
+  "testes": [
+   {
+    "nome": "Filiação à AEP × frequência na rocha",
+    "linhas": [
+     "True",
+     "False"
+    ],
+    "colunas": [
+     "1 fim de semana por mês",
+     "Mais de 1 fim de semana por mês",
+     "Todo fim de semana",
+     "Fins de semana e dias úteis"
+    ],
+    "tabela": [
+     [
+      36,
+      27,
+      11,
+      4
+     ],
+     [
+      64,
+      29,
+      16,
+      12
+     ]
+    ],
+    "chi2": 3.7,
+    "gl": 3,
+    "p": 0.293381533048082,
+    "v": 0.14
+   },
+   {
+    "nome": "Curso de escalada × filiação à AEP",
+    "linhas": [
+     "True",
+     "False"
+    ],
+    "colunas": [
+     "True",
+     "False"
+    ],
+    "tabela": [
+     [
+      67,
+      69
+     ],
+     [
+      18,
+      72
+     ]
+    ],
+    "chi2": 18.5,
+    "gl": 1,
+    "p": 1.66421063164216e-05,
+    "v": 0.29
+   },
+   {
+    "nome": "Renda × equipamento de corda completo",
+    "linhas": [
+     "Até 3 SM",
+     "3 a 5 SM",
+     "Mais de 5 SM"
+    ],
+    "colunas": [
+     "True",
+     "False"
+    ],
+    "tabela": [
+     [
+      16,
+      21
+     ],
+     [
+      24,
+      15
+     ],
+     [
+      91,
+      59
+     ]
+    ],
+    "chi2": 3.9,
+    "gl": 2,
+    "p": 0.13911918428532064,
+    "v": 0.13
+   },
+   {
+    "nome": "Gênero × escalada tradicional",
+    "linhas": [
+     "Homem cis",
+     "Mulher cis"
+    ],
+    "colunas": [
+     "True",
+     "False"
+    ],
+    "tabela": [
+     [
+      42,
+      99
+     ],
+     [
+      19,
+      58
+     ]
+    ],
+    "chi2": 0.4,
+    "gl": 1,
+    "p": 0.5184133163310172,
+    "v": 0.04
+   },
+   {
+    "nome": "Gênero × boulder na rocha",
+    "linhas": [
+     "Homem cis",
+     "Mulher cis"
+    ],
+    "colunas": [
+     "True",
+     "False"
+    ],
+    "tabela": [
+     [
+      107,
+      34
+     ],
+     [
+      59,
+      18
+     ]
+    ],
+    "chi2": 0.0,
+    "gl": 1,
+    "p": 1.0,
+    "v": 0.0
+   },
+   {
+    "nome": "Treina em ginásio × frequência na rocha",
+    "linhas": [
+     "True",
+     "False"
+    ],
+    "colunas": [
+     "1 fim de semana por mês",
+     "Mais de 1 fim de semana por mês",
+     "Todo fim de semana",
+     "Fins de semana e dias úteis"
+    ],
+    "tabela": [
+     [
+      78,
+      43,
+      17,
+      7
+     ],
+     [
+      22,
+      13,
+      10,
+      9
+     ]
+    ],
+    "chi2": 10.0,
+    "gl": 3,
+    "p": 0.01884452788500112,
+    "v": 0.22
+   }
+  ],
+  "logistica": {
+   "n": 216,
+   "eventos": 82,
+   "pseudo_r2": 0.09,
+   "auc": 0.7,
+   "termos": [
+    {
+     "nome": "Cada 10 anos de escalada",
+     "or_": 1.03,
+     "lo": 0.61,
+     "hi": 1.75,
+     "p": 0.9033516974832855
+    },
+    {
+     "nome": "Rocha mais de 1 fim de semana por mês",
+     "or_": 1.28,
+     "lo": 0.7,
+     "hi": 2.33,
+     "p": 0.42684957320169037
+    },
+    {
+     "nome": "Fez curso de escalada",
+     "or_": 3.64,
+     "lo": 1.86,
+     "hi": 7.1,
+     "p": 0.0001573993341333389
+    },
+    {
+     "nome": "Trabalha com escalada",
+     "or_": 1.56,
+     "lo": 0.73,
+     "hi": 3.31,
+     "p": 0.2508199192951177
+    },
+    {
+     "nome": "Treina em ginásio",
+     "or_": 1.42,
+     "lo": 0.71,
+     "hi": 2.85,
+     "p": 0.32070766976580023
+    },
+    {
+     "nome": "Mulher cis (vs. homem cis)",
+     "or_": 0.96,
+     "lo": 0.52,
+     "hi": 1.79,
+     "p": 0.9090933891470397
+    },
+    {
+     "nome": "Cada 10 anos de idade",
+     "or_": 1.15,
+     "lo": 0.72,
+     "hi": 1.84,
+     "p": 0.5558553415907888
+    }
+   ]
+  },
+  "equip_renda": {
+   "linhas": [
+    [
+     "Até 1 salário mínimo",
+     6,
+     1.3
+    ],
+    [
+     "Entre 1 e 2 salários mínimos",
+     12,
+     5.1
+    ],
+    [
+     "Entre 2 e 3 salários mínimos",
+     19,
+     4.7
+    ],
+    [
+     "Entre 3 e 5 salários mínimos",
+     39,
+     5.1
+    ],
+    [
+     "Mais de 5 salários mínimos",
+     150,
+     5.0
+    ]
+   ],
+   "h": 11.8,
+   "p": 0.018971020711487905
+  }
+ }
+}

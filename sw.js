@@ -6,7 +6,7 @@
      (assets/js/offline.js), com as fotos em ~2000 px comprimidas. "Remover offline" apaga o cache do setor.
    - Página sem cópia e sem rede → Minha conta › Offline (conta/offline.html).
    Ao mudar a lista abaixo, suba o número de VERSAO. */
-const VERSAO = 'v36';
+const VERSAO = 'v37';
 const SHELL = 'aep-shell-' + VERSAO, CDN = 'aep-cdn';
 const BASE = new URL('./', self.location).href;
 const TEMPO = 4000;
@@ -16,12 +16,12 @@ const LISTA = [
   'associado/index.html', 'associado/taxas.html', 'associado/faq.html',
   'escalada/indoor.html', 'escalada/competicao.html',
   'conta/login.html', 'conta/perfil.html', 'conta/analises.html', 'conta/offline.html',
-  'noticias/index.html', 'picos/index.html', 'picos/analises/index.html',
+  'noticias/index.html', 'picos/index.html', 'picos/analises/index.html', 'picos/analises/censo-2026.html',
   ...['pep-boulders', 'pep-trespicos', 'macaco', 'cidadedepedra', 'belquior', 'baleia', 'pousoalto', 'fercal', 'vico'].flatMap(a => ['picos/acesso/' + a + '.html', 'picos/croquis/' + a + '.html']),
   'assets/css/style.css', 'assets/css/picos.css',
   ...['data', 'site', 'charts', 'contrib', 'croqui-guard', 'export', 'picos-mapa', 'setores-mapa', 'offline', 'marcas', 'grau-grafico'].map(n => 'assets/js/' + n + '.js'),
   'assets/img/logo.png', 'assets/img/app/icon-192.png', 'assets/img/app/apple-touch-icon.png',
-  'dados/associados-resumo.json', 'dados/contagem.json'
+  'dados/associados-resumo.json', 'dados/contagem.json', 'dados/censo-2026.json'
 ];
 
 self.addEventListener('install', e => {
