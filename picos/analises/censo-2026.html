@@ -61,18 +61,6 @@
     <div class="card"><h3>Conhece projeto social de escalada</h3><div id="gProj"></div></div>
   </div>
 
-  <h2 id="modelos" style="margin-top:48px">Modelos estatísticos</h2>
-  <p class="mute" style="margin:6px 0 0;max-width:760px">Testes feitos sobre as respostas, para ver o que anda junto com o quê. Associação não é causa: os modelos mostram padrões, não explicam o motivo.</p>
-  <div class="card" style="margin-top:14px"><h3>O que está ligado a ser associado da AEP</h3>
-    <p class="mute" style="margin:4px 0 14px" id="tLog"></p>
-    <div id="gForest"></div>
-    <p class="small mute cs-n" id="nLog"></p></div>
-  <div class="card" style="margin-top:20px"><h3>Principais achados</h3><ul class="cs-ach" id="achados"></ul></div>
-  <div class="card" style="margin-top:20px"><h3>Testes de associação</h3>
-    <div style="overflow-x:auto"><table class="t cs-t"><thead><tr><th>Cruzamento</th><th>Teste</th><th class="n">Resultado</th><th class="n">Força</th><th class="n">p</th><th>Leitura</th></tr></thead><tbody id="tTestes"></tbody></table></div>
-    <p class="small mute cs-n">Força: V de Cramér (0 = nenhuma, 0,1 = fraca, 0,3 = moderada, 0,5 = forte). p &lt; 0,05 = diferença improvável de ser acaso.</p></div>
-
-  <div class="notice" style="margin-top:40px"><b>Privacidade.</b> Esta página usa só números agregados. Nomes, e-mails, Instagram, colocações em competições e comentários abertos ficaram fora do site. Categorias com menos de 3 pessoas foram juntadas em “Outros”. <span id="nMet"></span></div>
 </div></div>
 </main>
 <style>
@@ -171,53 +159,6 @@ bars('gAssoc', [['Filiado a alguma associação',S.filiado], ...S.assocs]);
 $('nAssoc').textContent=`${pc(S.filiado,N)}% são filiados a pelo menos uma associação ou clube. A AEP reúne ${pc(S.aep,S.filiado)}% deles.`;
 bars('gProj', S.projeto);
 
-/* Regressão logística: gráfico de floresta (razão de chances, escala log, IC 95%) */
-const L=S.modelos.logistica, T=L.termos, W=720, rowH=40, top=30, left=290, right=W-90, lo=0.25, hi=8;
-const xs=v=>left+(Math.log(v)-Math.log(lo))/(Math.log(hi)-Math.log(lo))*(right-left);
-const ticks=[0.25,0.5,1,2,4,8], hgt=top+T.length*rowH+10;
-$('gForest').innerHTML=`<div class="fp"><svg viewBox="0 0 ${W} ${hgt}" role="img" aria-label="Razão de chances de ser associado da AEP por fator">
-  ${ticks.map(t=>`<line x1="${xs(t)}" x2="${xs(t)}" y1="${top-8}" y2="${hgt-10}" stroke="${t===1?'#9aa59e':'#ecece6'}" stroke-width="${t===1?1.5:1}" ${t===1?'stroke-dasharray="4 4"':''}/>
-    <text class="ax" x="${xs(t)}" y="${top-14}" text-anchor="middle">${pt(t,t<1?2:0)}×</text>`).join('')}
-  ${T.map((t,i)=>{ const y=top+i*rowH+rowH/2, sig=t.p<0.05, c=sig?'var(--brand)':'#8a948d';
-    return `<g><rect class="hit" x="0" y="${y-rowH/2}" width="${W}" height="${rowH}" data-tip="${esc(t.nome)}: ${pt(t.or_,2)}× (IC 95% ${pt(t.lo,2)}–${pt(t.hi,2)}), p ${pv(t.p)}"/>
-      <text x="0" y="${y+5}"${sig?' font-weight="700"':''}>${esc(t.nome)}</text>
-      <line x1="${xs(Math.max(lo,t.lo))}" x2="${xs(Math.min(hi,t.hi))}" y1="${y}" y2="${y}" stroke="${c}" stroke-width="2" stroke-linecap="round" pointer-events="none"/>
-      <circle cx="${xs(t.or_)}" cy="${y}" r="${sig?7:5.5}" fill="${sig?c:'#fff'}" stroke="${c}" stroke-width="2" pointer-events="none"/>
-      <text x="${W}" y="${y+5}" text-anchor="end"${sig?' font-weight="700"':''}>${pt(t.or_,2)}×</text></g>` }).join('')}
-</svg></div>`;
-const cur=T.find(t=>/curso/i.test(t.nome));
-$('tLog').innerHTML=`Regressão logística com sete fatores ao mesmo tempo. Cada linha mostra quantas vezes as chances de ser associado mudam com o fator, mantendo os outros iguais. A linha tracejada (1×) é “sem efeito”; o traço é o intervalo de confiança de 95%. <b>Só o curso de escalada se destaca: quem fez curso tem ${pt(cur.or_,1)} vezes mais chances</b> de ser associado (IC ${pt(cur.lo,1)}–${pt(cur.hi,1)}).`;
-$('nLog').textContent=`n = ${L.n} pessoas (homens e mulheres cis com idade e tempo de escalada legíveis), ${L.eventos} associadas da AEP. Pseudo-R² de McFadden = ${pt(L.pseudo_r2,2)}; AUC = ${pt(L.auc,2)} (o modelo separa associados de não associados de forma moderada). Círculo cheio = p < 0,05.`;
-
-/* testes */
-const sn=v=>v==='True'?'Sim':v==='False'?'Não':v;
-const LEIT={
- 'Filiação à AEP × frequência na rocha':'Associados e não associados vão à rocha com frequência parecida.',
- 'Curso de escalada × filiação à AEP':'Quem fez curso é associado com muito mais frequência.',
- 'Renda × equipamento de corda completo':'Ter corda, costuras, freio e cadeirinha não depende muito da renda.',
- 'Gênero × escalada tradicional':'Homens e mulheres praticam tradicional na mesma proporção.',
- 'Gênero × boulder na rocha':'Homens e mulheres fazem boulder na rocha na mesma proporção.',
- 'Treina em ginásio × frequência na rocha':'Quem não treina em ginásio vai mais à rocha.'};
-const g=S.modelos.genero_anos, er=S.modelos.equip_renda;
-const linhas=S.modelos.testes.map(t=>[t.nome,'Qui-quadrado',`χ² = ${pt(t.chi2,1)} (gl ${t.gl})`,pt(t.v,2),t.p,LEIT[t.nome]||'']);
-linhas.push(['Gênero × tempo de escalada','Mann-Whitney',`medianas ${pt(g.med_a)} × ${pt(g.med_b)} anos`,'–',g.p,'Homens escalam há um pouco mais de tempo, no limite da significância.']);
-linhas.push(['Renda × nº de itens de equipamento','Kruskal-Wallis',`H = ${pt(er.h,1)}`,'–',er.p,'Diferença puxada pela faixa até 1 SM (poucas pessoas, quase só sapatilha).']);
-$('tTestes').innerHTML=linhas.map(([n,te,r,v,p,l])=>`<tr><td>${esc(n)}</td><td>${te}</td><td class="n">${r}</td><td class="n">${v}</td><td class="n"><span class="pill${p<0.05?'':' no'}">${pv(p)}</span></td><td>${esc(l)}</td></tr>`).join('');
-
-/* achados em linguagem simples */
-const tst=n=>S.modelos.testes.find(t=>t.nome===n);
-const cA=tst('Curso de escalada × filiação à AEP').tabela, gA=tst('Treina em ginásio × frequência na rocha').tabela;
-const fds=r=>pc(r[1]+r[2]+r[3], r.reduce((a,b)=>a+b,0));
-$('achados').innerHTML=[
- `<b>Curso e associação andam juntos.</b> ${pc(cA[0][0],cA[0][0]+cA[0][1])}% de quem fez curso é associado da AEP, contra ${pc(cA[1][0],cA[1][0]+cA[1][1])}% de quem não fez. Cursos são uma boa porta de entrada para novos associados.`,
- `<b>Quem não treina em ginásio vai mais à rocha.</b> ${fds(gA[1])}% deles vão mais de um fim de semana por mês, contra ${fds(gA[0])}% de quem treina em ginásio.`,
- `<b>A escalada local é de quem tem renda mais alta.</b> ${pc(S.renda.find(r=>/Mais de 5/.test(r[0]))[1],N)}% das residências ganham mais de 5 salários mínimos.`,
- `<b>Saúde mental e recreação</b> são os motivos mais citados (${pc(S.motivos[0][1],N)}% e ${pc(S.motivos[1][1],N)}%), à frente do condicionamento físico.`,
- `<b>Amigos trazem a maioria para a escalada</b> (${pc(S.conheceu[0][1],N)}%).`,
- `<b>Cocalzinho é o pico mais conhecido</b> (${pc(S.picos[0][1],N)}%), seguido por ${esc(S.picos[1][0])} (${pc(S.picos[1][1],N)}%).`,
- `<b>Mulheres e homens fazem tradicional e boulder na rocha na mesma proporção</b>, mas as mulheres são só ${pc(S.genero.find(r=>r[0]==='Mulher cis')[1],N)}% das respostas.`
-].map(x=>`<li>${x}</li>`).join('');
-$('nMet').textContent=`Tempo de escalada e idade escritos à mão foram convertidos em anos (ex.: “1 ano e 5 meses” = 1,4). Respostas abertas (motivos, serviços, como conheceu) foram agrupadas por tema.`;
 })();</script>
 </body>
 </html>
