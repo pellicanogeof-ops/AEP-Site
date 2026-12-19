@@ -469,3 +469,6 @@ textarea.i{font:inherit;padding:10px 14px;border-radius:10px;border:1px solid #c
 .app-ok b{display:block;font:800 20px Archivo,sans-serif;color:#1e7b34}
 .app-ok span{color:var(--mute)}
 @media (max-width:860px){ .app-box{grid-template-columns:1fr;padding:26px 18px} .app-lista{grid-template-columns:1fr} }
+/* capa do Macaco: o escalador fica à esquerda da foto, então o corte puxa para a esquerda (Marcelo, 19/12/2026) */
+[style*="picos/macaco.jpg"]{background-position:18% 50%!important}
+img[src*="picos/macaco.jpg"]{object-position:18% 50%}
