@@ -6,7 +6,7 @@
      (assets/js/offline.js), com as fotos em ~2000 px comprimidas. "Remover offline" apaga o cache do setor.
    - Página sem cópia e sem rede → Minha conta › Offline (conta/offline.html).
    Ao mudar a lista abaixo, suba o número de VERSAO. */
-const VERSAO = 'v39';
+const VERSAO = 'v40';
 const SHELL = 'aep-shell-' + VERSAO, CDN = 'aep-cdn';
 const BASE = new URL('./', self.location).href;
 const TEMPO = 4000;
@@ -15,7 +15,7 @@ const LISTA = [
   'aep/index.html', 'aep/estatuto.html', 'aep/codigo-de-etica.html', 'aep/faq.html',
   'associado/index.html', 'associado/taxas.html', 'associado/faq.html',
   'escalada/indoor.html', 'escalada/competicao.html',
-  'conta/login.html', 'conta/perfil.html', 'conta/analises.html', 'conta/offline.html',
+  'conta/login.html', 'conta/perfil.html', 'conta/analises.html', 'conta/contribuicoes.html', 'conta/offline.html',
   'noticias/index.html', 'picos/index.html', 'picos/analises/index.html', 'picos/analises/censo-2026.html',
   ...['pep-boulders', 'pep-trespicos', 'macaco', 'cidadedepedra', 'belquior', 'baleia', 'pousoalto', 'fercal', 'vico'].flatMap(a => ['picos/acesso/' + a + '.html', 'picos/croquis/' + a + '.html']),
   'assets/css/style.css', 'assets/css/picos.css',

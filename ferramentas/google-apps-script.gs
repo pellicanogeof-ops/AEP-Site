@@ -34,13 +34,21 @@ function doPost(e) {
   if (d.acao === 'minhas') {
     try { return json(minhasMarcas(d)); } catch (err) { console.error(err); return json({ ok: false, erro: String(err) }); }
   }
+  /* velocidade (19/12/2026): contribuição não espera na fila inteira. Conferir o associado e gravar as fotos no Drive
+     (a parte lenta) acontece fora da fila; só o limite do dia e a linha nova na planilha entram nela (receberContribuicao). */
+  if (d.acao === 'contrib') {
+    try {
+      const email = String(d.email || '').trim().toLowerCase();
+      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return json({ status: 'erro', erro: 'email' });
+      return json(receberContribuicao(d, email));
+    } catch (err) { console.error(err); return json({ ok: false, erro: String(err) }); }
+  }
   const lock = LockService.getScriptLock(); lock.waitLock(20000);
   try {
     if (d.acao === 'entrar') return json(entrarNumero(d));
     if (d.acao === 'marcas') return json(receberMarcas(d));
     const email = String(d.email || '').trim().toLowerCase();
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return json({ status: 'erro', erro: 'email' });
-    if (d.acao === 'contrib') return json(receberContribuicao(d, email));
     if (d.acao === 'pix') return json(pedidoPix(d, email));
     const nome = String(d.nome || '').trim().slice(0, 120);
     if (nome) try { vincularPorNome(email, nome); } catch (e) { console.error(e); }   // associado sem e-mail na planilha: acha pelo nome completo
@@ -482,7 +490,7 @@ function instalar() {
   console.log('Planilha de acessos: ' + ss.getUrl() + ' · associados lidos: ' + n + ' · e-mails restantes hoje: ' + MailApp.getRemainingDailyQuota());
 }
 
-/* ---------------- Contribuições aos croquis (Perfil › Contribuir com croquis e "Sugerir atualização") ----------------
+/* ---------------- Contribuições aos croquis (Perfil › Contribuições ao croqui e "Sugerir atualização") ----------------
    Só associado em dia envia. Tipos: Boulder (novo boulder, PEP Boulders e Serra do Pouso Alto), Via (via esportiva nova)
    e Atualização (nova graduação, nome, foto com a linha ou comentário de uma linha que já existe).
    Cada envio vira uma linha na planilha "AEP – Contribuições aos croquis" (pasta 1-SITE_ACCESS), com Status "Pendente".
@@ -511,9 +519,13 @@ function receberContribuicao(d, email) {
   const coords = /^-?\d{1,2}(\.\d+)?,\s*-?\d{1,3}(\.\d+)?$/.test(String(d.coords || '').trim()) ? String(d.coords).trim() : '';
   /* limite por pessoa e por dia */
   const props = PropertiesService.getScriptProperties(), hoje = Utilities.formatDate(new Date(), FUSO, 'yyyy-MM-dd'), ch = 'ct:' + email;
-  const reg = JSON.parse(props.getProperty(ch) || '{}'), n = reg.d === hoje ? reg.n : 0;
-  if (n >= LIMITE_CONTRIB_DIA) return { ok: false, erro: 'limite' };
-  props.setProperty(ch, JSON.stringify({ d: hoje, n: n + 1 }));
+  const lock = LockService.getScriptLock();
+  lock.waitLock(20000);
+  try {
+    const reg = JSON.parse(props.getProperty(ch) || '{}'), n = reg.d === hoje ? reg.n : 0;
+    if (n >= LIMITE_CONTRIB_DIA) return { ok: false, erro: 'limite' };
+    props.setProperty(ch, JSON.stringify({ d: hoje, n: n + 1 }));
+  } finally { lock.releaseLock(); }
 
   const id = 'C' + Utilities.formatDate(new Date(), FUSO, 'yyMMdd-HHmmss') + '-' + Math.floor(Math.random() * 900 + 100);
   const tec = { setor: setor, bloco: String(d.bloco || ''), linhaId: String(d.linhaId || '') };
@@ -544,8 +556,11 @@ function receberContribuicao(d, email) {
     if (/^[1-9]$/.test(String(d.parte || '').trim())) L[C['Parte nº']] = Number(d.parte);
   }
   const sh = planilhaContrib().getSheetByName('Contribuições');
-  sh.appendRow(L);
-  if (link) sh.getRange(sh.getLastRow(), C['Foto'] + 1).setRichTextValue(SpreadsheetApp.newRichTextValue().setText('Ver foto').setLinkUrl(link).build());
+  lock.waitLock(20000);
+  try {
+    sh.appendRow(L);
+    if (link) sh.getRange(sh.getLastRow(), C['Foto'] + 1).setRichTextValue(SpreadsheetApp.newRichTextValue().setText('Ver foto').setLinkUrl(link).build());
+  } finally { lock.releaseLock(); }
   return { ok: true, id: id };
 }
 

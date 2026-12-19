@@ -277,7 +277,7 @@ function header(){
   const acct = u
     ? `<li class="acct"><button class="top" aria-expanded="false">${avatarHtml(u)}${esc(u.nome.split(' ')[0])} <span class="car" aria-hidden="true"></span></button>
         <div class="dd"><div class="small mute" style="padding:6px 12px">${Auth.isMember(u)?'Associado AEP em dia':(u.status==='vencido'?'Anuidade vencida (só PDFs)':u.status==='vencendo'?'Anuidade vencendo (só PDFs)':'Acesso aos PDFs')}</div>
-        <a href="${ROOT}conta/offline.html" data-offline-link${navigator.onLine?' hidden':''}>Offline</a><a href="${ROOT}conta/perfil.html">Perfil</a><a href="${ROOT}conta/analises.html">Minhas análises</a><a href="#" data-logout>Sair</a></div></li>`
+        <a href="${ROOT}conta/offline.html" data-offline-link${navigator.onLine?' hidden':''}>Offline</a><a href="${ROOT}conta/perfil.html">Perfil</a><a href="${ROOT}conta/analises.html">Minhas análises</a>${Auth.isMember(u)?`<a href="${ROOT}conta/contribuicoes.html">Contribuições ao croqui</a>`:''}<a href="#" data-logout>Sair</a></div></li>`
     : `<li class="acct"><a class="top" href="${ROOT}conta/login.html">Entrar</a></li>`;
   const h = document.createElement('header'); h.className='site-h';
   h.innerHTML = `<div class="wrap"><a class="brand" href="${ROOT}index.html"><img src="${ROOT}assets/img/logo.png" alt=""><div><b>AEP</b><span>Associação de Escalada do Planalto Central</span></div></a>

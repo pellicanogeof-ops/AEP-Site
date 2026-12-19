@@ -306,7 +306,7 @@ function drawView(){
   const s=sec(cur),l=visible(s);if(face>=s.faces.length)face=0;
   const list=`<div><div class="sech"><h2>${esc(s.label)}</h2><span class="mute">${s.routes.length} ${UNIT()}</span></div>${s.note?`<p class="secnote">${esc(s.note)}</p>`:'<div style="height:12px"></div>'}
     ${l.length?`<ul class="pr">${l.map(p=>row(s,p)).join('')}</ul>`:'<div class="empty">Nada deste '+(KIND==='b'?'bloco':'setor')+' com esse filtro.</div>'}</div>`;
-  if(!s.faces.length){v.innerHTML=`<div>${list}${s.group?`<div class="semfoto"><b>Este bloco ainda não tem foto.</b> Tem uma foto com a linha? Mande pelo botão <i>Sugerir atualização</i> da linha ou em ${window.AEP_DATA?'<a href="../../conta/perfil.html#contrib">Perfil › Contribuir com croquis</a>':'<b>Perfil › Contribuir com croquis</b>'} (associados em dia). A AEP confere e a foto entra no croqui para todo mundo. Já dá para marcar cadena e pegão nestas linhas.</div>`:''}</div>`;return}
+  if(!s.faces.length){v.innerHTML=`<div>${list}${s.group?`<div class="semfoto"><b>Este bloco ainda não tem foto.</b> Tem uma foto com a linha? Mande pelo botão <i>Sugerir atualização</i> da linha ou em ${window.AEP_DATA?'<a href="../../conta/contribuicoes.html">Perfil › Contribuições ao croqui</a>':'<b>Perfil › Contribuições ao croqui</b>'} (associados em dia). A AEP confere e a foto entra no croqui para todo mundo. Já dá para marcar cadena e pegão nestas linhas.</div>`:''}</div>`;return}
   v.innerHTML=`<div class="split"><div class="mapcol"><div class="ftabs" id="ftabs"></div><div class="mapbox" id="mbox"></div><p class="maphint" id="fcap"></p>
     ${KIND==='b'&&CFG.ov&&s.pos?`<div class="where"><h3>Onde fica</h3>${ovSvg(s.id)}</div>`:''}</div>${list}</div>`;
   drawFace();

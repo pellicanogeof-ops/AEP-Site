@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contribuições ao croqui · AEP</title>
+<link rel="icon" href="../assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-root="../" data-page="conta">
+<!-- Perfil › Contribuições ao croqui (Marcelo, 19/12/2026): antes ficava no fim do Perfil, agora é uma página própria.
+     O formulário é o de assets/js/contrib.js (Novo Boulder, Nova Via e Atualização). -->
+<main id="main"></main>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/site.js"></script>
+<script src="../assets/js/contrib.js"></script>
+<script>
+(function(){
+const A=AEP_AUTH, {esc}=AEP_UTIL, m=document.getElementById('main');
+const u=A.current();
+if(!u){ location.replace('login.html?next=conta/contribuicoes.html'); return }
+const head=`<section class="page-h"><div class="wrap"><div class="crumbs"><a href="perfil.html">Perfil</a> › Contribuições ao croqui</div><h1>Contribuições ao croqui</h1>
+  <p class="mute" style="margin:0">${esc(u.nome)}${A.isMember(u)?' · Associado AEP':''}</p></div></section>`;
+if(!A.isMember(u)){ m.innerHTML=head+`<div class="section"><div class="wrap"><div class="notice">As contribuições ao croqui são exclusivas de associados AEP com a anuidade em dia. <a href="perfil.html">Ver minha anuidade</a> ou <a href="../associado/index.html">veja como se associar</a>.</div></div></div>`; return }
+m.innerHTML=head+`<div class="section"><div class="wrap" id="contrib"></div></div>`;
+AEP_CONTRIB.perfil(document.getElementById('contrib'));
+})();
+</script>
+</body>
+</html>

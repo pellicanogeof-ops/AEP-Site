@@ -1,5 +1,5 @@
 /* Contribuições aos croquis (só associados com a anuidade em dia). Pedido do Marcelo, 12/12/2026.
-   - Perfil › Contribuir com croquis: Novo boulder (foto com a linha desenhada no próprio site), Adicionar linha e Correção.
+   - Perfil › Contribuições ao croqui (página própria, conta/contribuicoes.html, 19/12/2026): Novo Boulder, Nova Via e Atualização.
    - Croqui digital: botão "Sugerir atualização" em cada linha.
    - Tudo vai para a planilha "AEP – Contribuições aos croquis" (pasta 1-SITE_ACCESS do Drive de aepescalada@gmail.com).
      Nada aparece no site antes de a AEP mudar o Status da linha para "Aprovado".
@@ -36,6 +36,28 @@ async function aprovadas(setor){
     try{ sessionStorage.setItem(k, JSON.stringify({t:Date.now(), itens})); localStorage.setItem('aep:contrib-ok:' + setor, JSON.stringify(itens)) }catch(x){}
     return itens;
   }catch(x){ return guardada() }
+}
+/* Velocidade (19/12/2026): a página Contribuições ao croqui precisa das aprovadas de TODOS os croquis (busca da Atualização).
+   Antes eram 33 chamadas ao Google Apps Script (1 a 6 s cada); agora é uma só (?contrib=1&setor= vazio devolve todas). */
+let TODAS = null;
+function todasAprovadas(){
+  if(TODAS) return TODAS;
+  return TODAS = (async () => {
+    if(!API) return [];
+    try{ const c = JSON.parse(sessionStorage.getItem('aep:contrib:*') || 'null'); if(c && Date.now() - c.t < 5*60e3) return c.itens }catch(x){}
+    if(!navigator.onLine) return null;
+    try{
+      const r = await comTempo(fetch(API + '?contrib=1&setor='), 8000);
+      const j = await r.json(); const itens = Array.isArray(j.itens) ? j.itens : [];
+      try{ sessionStorage.setItem('aep:contrib:*', JSON.stringify({t:Date.now(), itens})) }catch(x){}
+      return itens;
+    }catch(x){ TODAS = null; return null }
+  })();
+}
+async function aprovadasDe(setor){
+  const t = await todasAprovadas();
+  if(!t) return aprovadas(setor);   // sem resposta: usa a lista guardada do setor
+  return t.filter(c => c.setor === setor);
 }
 /* sem sinal (ou sem resposta), a contribuição vai para a fila do celular (assets/js/offline.js) e sai sozinha quando a internet voltar.
    Devolve {ok:true, naFila:true} nesse caso. */
@@ -130,8 +152,11 @@ function juntar(d, itens){
   }catch(e){ console.warn('Contribuição ' + c.id + ' não aplicada', e) } });
   return d;
 }
+/* croqui.json: usa a cópia guardada no aparelho (AEP_SENDS, cache "aep-vias") quando existe; abre na hora da 2ª vez em diante */
 async function croqui(setor){
-  const [d, itens] = await Promise.all([fetch(ROOT + 'croquis/' + setor + '/croqui.json').then(r => r.json()), aprovadas(setor)]);
+  const S = window.AEP_SENDS, sec = (D.sectors || []).find(s => s.id === setor);
+  const base = S && sec ? S.croqui(sec).then(x => JSON.parse(JSON.stringify(x.data))) : fetch(ROOT + 'croquis/' + setor + '/croqui.json').then(r => r.json());
+  const [d, itens] = await Promise.all([base, aprovadasDe(setor)]);
   return juntar(d, itens);
 }
 
@@ -240,8 +265,9 @@ function editorFoto(box, aoMudar, opcional){
     let p = pts; const max = 400; if(p.length > max){ const s = p.length / max; p = Array.from({length:max}, (_, i) => pts[Math.floor(i*s)]).concat([pts[pts.length - 1]]) }
     return p.map(([x, y], i) => (i ? 'L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1)).join(' ');
   }
-  function jpeg(comLinha){ const c = document.createElement('canvas'); c.width = W; c.height = H; const g = c.getContext('2d'); g.drawImage(img, 0, 0, W, H);
-    if(comLinha) g.drawImage(cv, 0, 0); return c.toDataURL('image/jpeg', .84).split(',')[1] }
+  /* velocidade (19/12/2026): a foto com a linha só serve para a AEP revisar, então vai menor (900 px), e o envio fica mais leve */
+  function jpeg(comLinha){ const s = comLinha ? Math.min(1, 900 / Math.max(W, H)) : 1, c = document.createElement('canvas'); c.width = Math.round(W*s); c.height = Math.round(H*s); const g = c.getContext('2d'); g.drawImage(img, 0, 0, c.width, c.height);
+    if(comLinha) g.drawImage(cv, 0, 0, c.width, c.height); return c.toDataURL('image/jpeg', comLinha ? .75 : .82).split(',')[1] }
   vazio();
   return {
     tem: () => !!img, pronta: () => !!img && (modo === 'pronta' || pts.length > 2),
@@ -253,16 +279,19 @@ function editorFoto(box, aoMudar, opcional){
   };
 }
 
-/* ---------- Perfil › Contribuir com croquis: Boulder, Via e Atualização (Marcelo, 12/12/2026) ---------- */
+/* ---------- Perfil › Contribuições ao croqui: Novo Boulder, Nova Via e Atualização (Marcelo, 12/12/2026; página própria 19/12/2026) ---------- */
 const pepB = (((D.picos || []).find(p => p.id === 'pep') || {}).subs || []).find(s => s.id === 'boulders');
 const EH_BOULDER = new Set([...(pepB ? pepB.setores : []), 'pousoalto', ...(D.sectors || []).filter(s => s.pico === 'pousoalto').map(s => s.id)]);
 const nomeSetor = id => { const s = (D.sectors || []).find(s => s.id === id), p = s && (D.picos || []).find(p => p.id === s.pico); const g = p && (p.sigla || p.nome); return s ? s.nome + (g && g !== s.nome ? ' · ' + g : '') : id };
 const coordFmt = v => { const m = String(v || '').replace(/\s+/g, ' ').trim().match(/^(-?\d{1,2}(?:[.,]\d+)?)[,; ]+\s*(-?\d{1,3}(?:[.,]\d+)?)$/); return m ? m[1].replace(',', '.') + ', ' + m[2].replace(',', '.') : '' };
 const coordOk = v => { if(!v) return true; const m = v.replace(/\s+/g, ' ').match(/^(-?\d{1,2}(?:[.,]\d+)?)[,; ]+\s*(-?\d{1,3}(?:[.,]\d+)?)$/); if(!m) return false;
   const a = +m[1].replace(',', '.'), b = +m[2].replace(',', '.'); return Math.abs(a) <= 90 && Math.abs(b) <= 180 };
-let INDICE = null;   // busca da Atualização: todas as linhas de todos os croquis
-async function indice(){
-  if(INDICE) return INDICE;
+let INDICE = null, INDICE_P = null;   // busca da Atualização: todas as linhas de todos os croquis (carregada uma vez só)
+function indice(){
+  if(INDICE) return Promise.resolve(INDICE);
+  return INDICE_P || (INDICE_P = montarIndice().catch(e => { INDICE_P = null; throw e }));
+}
+async function montarIndice(){
   const ids = (D.sectors || []).map(s => s.id);
   const todos = await Promise.all(ids.map(id => croqui(id).then(d => [id, d], () => null)));
   INDICE = todos.filter(Boolean).flatMap(([id, d]) => blocos(d).flatMap(x => x.b.problems.map(p => ({setor:id, boulder:!!d.blocks, x, p,
@@ -273,11 +302,11 @@ async function indice(){
 function perfil(alvo, tipo0, msg0){
   const u = sessao(); if(!u) return;
   const lista = f => '<option value="">Escolha</option>' + (D.sectors || []).filter(s => f(EH_BOULDER.has(s.id))).map(s => `<option value="${esc(s.id)}">${esc(nomeSetor(s.id))}</option>`).join('');
-  alvo.innerHTML = `<div class="card ct-card"><h3 style="margin-top:0">Contribuir com croquis</h3>
-    <p class="small mute" style="margin-top:0">Viu um boulder ou uma via que não está no croqui, ou um grau errado? Envie aqui. A AEP revisa tudo antes de publicar e, depois de aprovado, aparece sozinho no croqui digital. Os campos com * são obrigatórios.</p>
+  todasAprovadas();   // já começa a buscar as aprovadas enquanto a pessoa preenche
+  alvo.innerHTML = `<div class="card ct-card">
     <div class="guia-tabs" role="tablist">
-      <button role="tab" data-t="boulder" aria-selected="true">Boulder</button>
-      <button role="tab" data-t="via" aria-selected="false">Via</button>
+      <button role="tab" data-t="boulder" aria-selected="true">Novo Boulder</button>
+      <button role="tab" data-t="via" aria-selected="false">Nova Via</button>
       <button role="tab" data-t="atualizacao" aria-selected="false">Atualização</button></div>
     <form class="ct-f" id="ct-form" novalidate>
       <p class="ct-hint" id="ct-sobre" style="margin:0"></p>
@@ -374,6 +403,7 @@ function perfil(alvo, tipo0, msg0){
     ['ct-nome', 'ct-bnome', 'ct-com', 'ct-video', 'ct-coord', 'ct-prot', 'ct-top', 'ct-busca', 'ct-num', 'ct-parte'].forEach(id => $(id).value = '');
     $('ct-com').dispatchEvent(new Event('input')); $('ct-res').innerHTML = ''; $('ct-sel').innerHTML = ''; $('ct-aviso').innerHTML = ''; $('ct-msg').innerHTML = '';
     novaFoto(); graus(); mostrar();
+    if(t === 'atualizacao') indice().catch(() => {});   // carrega a busca por trás, antes de a pessoa digitar
   }
   alvo.querySelector('.guia-tabs').onclick = e => { const b = e.target.closest('[data-t]'); if(b && b.dataset.t !== st.tipo) aba(b.dataset.t) };
   $('ct-setor').onchange = async e => {
@@ -461,7 +491,7 @@ if(guarda && guarda.dataset.mode !== 'static'){
       <label><span>Nome correto</span><input type="text" id="cn" maxlength="80" value="${esc(p.name)}"></label>
       <div><span class="lab">Graduação correta</span><div class="ct-graus" id="cg"></div></div>
       <label><span>Comentário</span><textarea id="cc" maxlength="150" placeholder="Opcional (até 150 caracteres)"></textarea><div class="ct-cnt" id="ck"></div></label>
-      <div class="ct-hint">Para enviar também uma foto com a linha, use Perfil › Contribuir com croquis › Atualização.</div><div id="cm"></div>
+      <div class="ct-hint">Para enviar também uma foto com a linha, use Perfil › Contribuições ao croqui › Atualização.</div><div id="cm"></div>
       <div class="ct-acts"><button type="button" class="ct-btn gh" id="cx">Cancelar</button><button type="submit" class="ct-btn" id="ce" disabled>Enviar para revisão</button></div></form>`;
     document.body.appendChild(dl);
     const q = s => dl.querySelector(s), ok = () => q('#ce').disabled = q('#cn').value.trim() === p.name && grau === atual || !q('#cn').value.trim();

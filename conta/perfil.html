@@ -14,7 +14,7 @@
 <script src="../assets/js/data.js"></script>
 <script src="../assets/js/site.js"></script>
 <script src="../assets/js/charts.js"></script>
-<script src="../assets/js/contrib.js"></script><script>
+<script>
 (async function(){
 const A=AEP_AUTH, {esc}=AEP_UTIL, C=AEP_CHARTS, K=AEP_CONTA, m=document.getElementById('main');
 const u=A.current();
@@ -53,8 +53,7 @@ m.innerHTML=`<section class="page-h"><div class="wrap"><div class="crumbs">Conta
       <div style="margin-top:20px">${C.gradeBars(st.faixa,{of:st.total, max:Math.max(1,...st.faixa.map(f=>f.a+f.b))})}</div>
       <div class="row" style="margin-top:20px"><a class="btn" href="analises.html">Ver minhas análises</a><a class="btn ghost" href="../picos/index.html">Abrir croquis</a></div>`
     :`<p>As análises pessoais são exclusivas de associados, porque são alimentadas pelas marcações no croqui digital.</p><div class="row"><a class="btn" href="../associado/index.html">Como ser associado</a><a class="btn ghost" href="../picos/index.html">Croquis em PDF</a></div>`}</div>
-</div>${mem?'<div class="wrap" id="contrib" style="margin-top:22px"></div>':''}</div>`;
-if(mem) AEP_CONTRIB.perfil(document.getElementById('contrib'));
+</div>${mem?`<div class="wrap" style="margin-top:22px"><div class="card row" style="align-items:center;gap:14px"><h3 style="margin:0">Contribuições ao croqui</h3><a class="btn" href="contribuicoes.html" style="margin-left:auto">Abrir</a></div></div>`:''}</div>`;
 const pen=document.getElementById('pen'), penm=document.getElementById('penm');
 pen.onclick=e=>{e.stopPropagation(); penm.hidden=!penm.hidden; pen.setAttribute('aria-expanded',!penm.hidden)};
 document.addEventListener('click',e=>{ if(!e.target.closest('.foto-ed')){ penm.hidden=true; pen.setAttribute('aria-expanded','false') } });
