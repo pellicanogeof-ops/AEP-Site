@@ -272,7 +272,7 @@ function header(){
     const dd = n.mega
       ? `<div class="dd mega" role="menu">${n.mega.map(col).join('')}</div>`
       : `<div class="dd" role="menu">${n.items.map(link).join('')}</div>`;
-    return `<li><button class="top" aria-expanded="false"${active?' aria-current="page"':''}>${esc(n.t)} <span class="car" aria-hidden="true"></span></button>${dd}</li>`;
+    return `<li><button class="top" aria-expanded="false"${active?' aria-current="page"':''}>${esc(n.t)}${n.id==='picos'?'':' <span class="car" aria-hidden="true"></span>'}</button>${dd}</li>`; /* Picos sem a setinha (Marcelo, 19/12/2026) */
   };
   const acct = u
     ? `<li class="acct"><button class="top" aria-expanded="false">${avatarHtml(u)}${esc(u.nome.split(' ')[0])} <span class="car" aria-hidden="true"></span></button>
