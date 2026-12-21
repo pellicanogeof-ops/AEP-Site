@@ -41,15 +41,17 @@ const Auth = {
   /* visitante: só nome + e-mail, sem conta e sem registro; vê o site e baixa os croquis em PDF */
   visitante(){ try{ const v=JSON.parse(localStorage.getItem('aep:visitante')||'null'); return v&&v.email ? {...v, aep:'', visitante:true} : null }catch(e){ return null } },
   entrarVisitante({nome, email}){ localStorage.removeItem('aep:session'); localStorage.setItem('aep:visitante', JSON.stringify({nome:String(nome||'').trim(), email:String(email||'').trim().toLowerCase()})) },
+  /* em dia ou vencendo (alerta amarelo nos últimos dias): acesso completo; vencida: só PDFs (Marcelo, 21/12/2026) */
+  temAcesso(st){ return st==='ok' || st==='vencendo' },
   isMember(u){ u = u===undefined ? this.current() : u; return !!(u && u.aep) },
   /* tipo: 'entrar' (nome + nº AEP) ou 'cadastro' (nome, e-mail, cidade/país, nascimento): vai para o registro de acessos */
   login({nome, email, aep, venc, plano, cidade, nascimento, status, tipo}){
     email = String(email||'').trim().toLowerCase();
     const us = this.users();
     const novo = !us[email], prev = us[email] || {};
-    us[email] = { ...prev, email, nome: (nome||prev.nome||email.split('@')[0]).trim(), aep: status ? (status==='ok' ? String(aep||'').trim() : '') : ((aep||'').trim() || prev.aep || ''),
+    us[email] = { ...prev, email, nome: (nome||prev.nome||email.split('@')[0]).trim(), aep: status ? (this.temAcesso(status) ? String(aep||'').trim() : '') : ((aep||'').trim() || prev.aep || ''),
                   venc: venc!==undefined ? venc : (prev.venc||''), plano: plano || prev.plano || '', cidade: cidade || prev.cidade || '', nascimento: nascimento || prev.nascimento || '', status: status || prev.status || '', desde: prev.desde || new Date().toISOString().slice(0,10),
-                  checado: status==='ok' ? new Date().toISOString().slice(0,10) : (prev.checado||'') };
+                  checado: this.temAcesso(status) ? new Date().toISOString().slice(0,10) : (prev.checado||'') };
     this.saveUsers(us); localStorage.setItem('aep:session', email); localStorage.removeItem('aep:visitante');
     /* registro só no Cadastro (Marcelo, 13/12/2026): quem entra com nome + nº AEP não gera linha */
     if(tipo!=='entrar') Registro.enviar(tipo || (novo ? 'cadastro' : 'login'), us[email]);
@@ -91,15 +93,10 @@ const Auth = {
       for(let k=0;k<2;k++){ try{ const r = await fetch(url,{method:'POST',body:JSON.stringify(d),headers:{'Content-Type':'text/plain;charset=utf-8'}}); if(r.ok){ res = await r.json(); break } }catch(e){} }
       /* Entrar com nº AEP e o servidor ainda não conhece esse pedido (Apps Script antigo) ou não achou o número:
          se este navegador já guardou esse número para alguém com o mesmo nome, confere a anuidade pelo e-mail dessa pessoa */
-      if(d.acao==='entrar' && (res.erro==='email' || res.status==='numero-nao-encontrado')){
-        const a=this.normAep(d.aep), us=this.users(), e=Object.keys(us).find(k=>us[k].aep===a && this.mesmoNome(d.nome, us[k].nome));
-        if(e){ const r=await this.verificar({nome:us[e].nome, email:e, silencioso:true});
-          if(r && r.status && r.status!=='erro' && r.status!=='nao-associado') return { ...r, aep: r.status==='ok' ? (r.aep||a) : '', email:e, nome:us[e].nome } }
-      }
       return res;
     }
     const a=this.normAep(d.aep);
-    if(d.acao==='entrar') return a && this.validAep(a) ? { status:'ok', aep:a, email:a.toLowerCase()+'@aep.local', nome:d.nome } : { status:'numero-nao-encontrado' };
+    if(d.acao==='entrar') return a && this.validAep(a) ? { status:'ok', aep:a, email:String(d.email||'').toLowerCase(), nome:String(d.email||'').split('@')[0] } : { status:'nao-confere' };
     return a && this.validAep(a) ? { status:'ok', aep:a } : { status:'nao-associado', semEnvio:true };
   },
   /* sessão aberta sem número AEP ou sem vencimento (ex.: a lista estava inacessível na hora do login):
@@ -113,8 +110,8 @@ const Auth = {
     const r=await this.verificar({nome:u.nome, email:u.email, silencioso:true});
     if(!r || r.status==='erro'){ sessionStorage.removeItem('aep:refresh'); return }
     /* data da última conferência com internet: o acesso offline do plano mensal vale 35 dias a partir dela */
-    if(r.status==='ok') this.update({checado:new Date().toISOString().slice(0,10)});
-    const aep = r.status==='ok' ? (r.aep||u.aep) : '';
+    if(this.temAcesso(r.status)) this.update({checado:new Date().toISOString().slice(0,10)});
+    const aep = this.temAcesso(r.status) ? (r.aep||u.aep) : '';
     if(aep!==(u.aep||'') || (r.venc||'')!==(u.venc||'') || r.status!==u.status){
       this.update({aep, venc:r.venc||'', plano:r.plano||'', status:r.status});
       if(!!aep !== !!u.aep) location.reload();
@@ -276,7 +273,7 @@ function header(){
   };
   const acct = u
     ? `<li class="acct"><button class="top" aria-expanded="false">${avatarHtml(u)}${esc(u.nome.split(' ')[0])} <span class="car" aria-hidden="true"></span></button>
-        <div class="dd"><div class="small mute" style="padding:6px 12px">${Auth.isMember(u)?'Associado AEP em dia':(u.status==='vencido'?'Anuidade vencida (só PDFs)':u.status==='vencendo'?'Anuidade vencendo (só PDFs)':'Acesso aos PDFs')}</div>
+        <div class="dd"><div class="small mute" style="padding:6px 12px">${Auth.isMember(u)?(u.status==='vencendo'?'<span style="color:#9a6b00;font-weight:700">⚠ Vence em '+esc((u.venc||'').split('-').reverse().join('/'))+': renove</span>':'Acesso completo'):(u.status==='vencido'?'Anuidade vencida (só PDFs)':'Acesso aos PDFs')}</div>
         <a href="${ROOT}conta/offline.html" data-offline-link${navigator.onLine?' hidden':''}>Offline</a><a href="${ROOT}conta/perfil.html">Perfil</a><a href="${ROOT}conta/analises.html">Minhas análises</a>${Auth.isMember(u)?`<a href="${ROOT}conta/contribuicoes.html">Contribuições ao croqui</a>`:''}<a href="#" data-logout>Sair</a></div></li>`
     : `<li class="acct"><a class="top" href="${ROOT}conta/login.html">Entrar</a></li>`;
   const h = document.createElement('header'); h.className='site-h';
@@ -373,8 +370,9 @@ function croquisBody(p){
   const next = encodeURIComponent(location.pathname.split('/').slice(-3).join('/'));
   let gate='';
   if(!u) gate = `<div class="notice"><b>Entre para abrir os croquis.</b> Basta nome, e-mail, cidade/país e data de nascimento: todos baixam os croquis originais em PDF, e o associado com a anuidade em dia também abre o croqui digital de cada setor, onde marca cadenas e pegões e acompanha suas análises.<div class="row" style="margin-top:12px"><a class="btn" href="${ROOT}conta/login.html?next=${next}">Entrar</a></div></div>`;
-  else if(!mem) gate = `<div class="notice">${u.status==='vencido'||u.status==='vencendo'?`Sua anuidade ${u.status==='vencido'?'está vencida':'está vencendo'}: os croquis em PDF estão liberados; o croqui digital volta com a renovação. <a href="${ROOT}conta/perfil.html">Ver anuidade</a>`:`Os croquis em PDF estão liberados para baixar. O croqui digital (marcar cadenas e ver análises) é exclusivo para associados com a anuidade em dia. <a href="${ROOT}associado/index.html">Como se associar</a>`}</div>`;
-  else gate = `<div class="notice">Associado AEP em dia: croquis digitais e PDFs liberados. Suas marcações aparecem em <a href="${ROOT}conta/analises.html">Minhas análises</a>.</div>`;
+  else if(!mem) gate = `<div class="notice">${u.status==='vencido'?`Sua anuidade está vencida: os croquis em PDF estão liberados; o croqui digital volta com a renovação. <a href="${ROOT}conta/perfil.html">Ver anuidade</a>`:`Os croquis em PDF estão liberados para baixar. O croqui digital (marcar cadenas e ver análises) é exclusivo para associados com a anuidade em dia. <a href="${ROOT}associado/index.html">Como se associar</a>`}</div>`;
+  else if(u.status==='vencendo') gate = `<div class="notice warn"><b>Seu acesso vence em ${esc((u.venc||'').split('-').reverse().join('/'))}.</b> Até lá, croquis digitais e PDFs continuam liberados. <a class="btn" style="margin-left:8px" href="https://docs.google.com/forms/d/e/1FAIpQLSd4h1lokAIYbH77uzdewSRfDnBc67HDL4qIfmXUzHtwbqYYGQ/viewform" target="_blank" rel="noopener">Renovar</a></div>`;
+  else gate = `<div class="notice">Acesso completo: croquis digitais e PDFs liberados. Suas marcações aparecem em <a href="${ROOT}conta/analises.html">Minhas análises</a>.</div>`;
   const pdfUrl = f => ROOT+'croquis/pdf/'+encodeURIComponent(f);
   /* caixa 'Croquis originais (PDF)' removida a pedido do Marcelo (09/12/2026); cada setor mantém o botão Baixar PDF */
   const pdfs = '' && (p.pdfs||[]).length ? `<div class="card" style="margin-top:22px"><h3 style="margin-top:0">Croquis originais (PDF)</h3><p class="small mute">Os arquivos originais, sem alteração, para baixar, ler e imprimir.</p><ul class="clean">${p.pdfs.map(([t,f])=>`<li>${u?`<a href="${pdfUrl(f)}" download>⬇ ${esc(t)}</a>`:`<span class="mute">🔒 ${esc(t)}</span>`}</li>`).join('')}</ul>${u?'':`<a class="btn" href="${ROOT}conta/login.html?next=${next}">Entrar para baixar</a>`}</div>` : '';

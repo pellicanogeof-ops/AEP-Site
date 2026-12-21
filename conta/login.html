@@ -21,9 +21,11 @@
     </div>
     <!-- Entrar: associado que já tem o número AEP -->
     <form class="f" id="fe" autocomplete="on" novalidate>
-      <p class="small mute" style="margin:0">Já tem o número AEP? Entre com o seu nome e o número.</p>
-      <label class="l">Nome<input class="i" name="nome" autocomplete="name" required placeholder="Seu nome completo"></label>
-      <label class="l">Nº AEP<small>Está no e-mail que a AEP enviou (ex.: AEP-0124).</small><input class="i" name="aep" id="aep" autocomplete="off" autocapitalize="characters" required placeholder="AEP-0000" maxlength="12"></label>
+      <p class="small mute" style="margin:0">Já tem o número AEP? Entre com o seu e-mail e o número, que funciona como senha.</p>
+      <label class="l">E-mail<input class="i" name="email" type="email" autocomplete="username" required placeholder="voce@exemplo.com"></label>
+      <label class="l">Nº AEP<small>Está no e-mail que a AEP enviou (ex.: AEP-0124).</small>
+        <span style="display:flex;gap:8px"><input class="i" name="aep" id="aep" type="password" autocomplete="current-password" autocapitalize="characters" required placeholder="AEP-0000" maxlength="12" style="flex:1">
+        <button class="btn ghost" type="button" id="verAep" aria-pressed="false" aria-label="Mostrar o número">Mostrar</button></span></label>
       <div class="err" id="erre" role="alert"></div>
       <div class="row"><button class="btn" type="submit" id="oke">Entrar</button></div>
       <p class="small mute" style="margin:0">Não sabe o seu número ou ainda não tem? Use a aba <a href="#" data-ir="cadastro">Cadastro</a>.</p>
@@ -53,15 +55,15 @@
           <select class="i" id="tsel"><option value="">Escolha um associado…</option></select></label></div></div>
   </div>
   <div class="card"><h3>Como funciona</h3>
-    <p class="small" style="margin:0 0 6px"><b>Entrar</b> (nome + nº AEP)</p>
+    <p class="small" style="margin:0 0 6px"><b>Entrar</b> (e-mail + nº AEP como senha)</p>
     <ul class="small" style="padding-left:18px;line-height:1.6;margin:0 0 14px">
-      <li>Conferimos o número na lista de associados da AEP.</li>
-      <li><b>Anuidade em dia</b> (ou acesso de 30 dias válido): croquis digitais, análises e PDFs liberados.</li>
-      <li><b>Vencendo (até 30 dias) ou vencida:</b> você entra e baixa os croquis em PDF até renovar.</li>
+      <li><b>Associado Anual ou CBEscalada</b> (365 dias), <b>mensal</b> ou <b>acesso de 30 dias</b>: croquis digitais, análises e PDFs liberados.</li>
+      <li><b>Faltando 15 dias ou menos:</b> aviso amarelo, com acesso completo até a data.</li>
+      <li><b>Vencida:</b> você entra e baixa os croquis em PDF até renovar.</li>
     </ul>
     <p class="small" style="margin:0 0 6px"><b>Cadastro</b> (nome, e-mail, cidade/país, nascimento)</p>
     <ul class="small" style="padding-left:18px;line-height:1.6;margin:0 0 14px">
-      <li><b>E-mail na lista de associados:</b> você recebe o número AEP por e-mail (ou o link para renovar, se a anuidade estiver vencendo ou vencida).</li>
+      <li><b>E-mail na lista de associados e em dia:</b> você recebe o número AEP por e-mail. Se estiver vencida, a situação aparece logo abaixo do cadastro, com o botão para renovar.</li>
       <li><b>Ainda não é associado:</b> você pode baixar os croquis em PDF. Veja <a href="../associado/index.html">como se associar</a> ou o <a href="../associado/taxas.html">acesso de 30 dias</a>.</li>
     </ul>
     <p class="small mute" style="margin:0">Você continua conectado neste navegador até clicar em Sair. E-mails enviados por aepescalada@gmail.com.</p>
@@ -78,7 +80,9 @@ const next=new URLSearchParams(location.search).get('next');
 const go=()=>{location.href = next && /^[\w\-\/.]+\.html$/.test(next) ? '../'+next : 'perfil.html'};
 const show=(cls,html)=>{msg.innerHTML=`<div class="venc ${cls}">${html}</div>`; msg.hidden=false};
 const fmt=s=>{const m=String(s||'').match(/^(\d{4})-(\d{2})-(\d{2})$/); return m?`${m[3]}/${m[2]}/${m[1]}`:''};
-const renovar='<a href="https://docs.google.com/forms/d/e/1FAIpQLSd4h1lokAIYbH77uzdewSRfDnBc67HDL4qIfmXUzHtwbqYYGQ/viewform" target="_blank" rel="noopener">Renovar a anuidade</a>';
+const LINK_RENOVAR='https://docs.google.com/forms/d/e/1FAIpQLSd4h1lokAIYbH77uzdewSRfDnBc67HDL4qIfmXUzHtwbqYYGQ/viewform';
+const renovar=`<div class="row" style="margin-top:10px"><a class="btn" href="${LINK_RENOVAR}" target="_blank" rel="noopener">Renovar a anuidade</a></div>`;
+const associar=`<div class="row" style="margin-top:10px"><a class="btn" href="${LINK_RENOVAR}" target="_blank" rel="noopener">Associar-se / renovar</a><a class="btn ghost" href="../associado/taxas.html">Ver taxas</a></div>`;
 const continuar='<div class="row" style="margin-top:12px"><button class="btn" type="button" data-go>Continuar</button></div>';
 const semServidor=()=>show('late', local || location.protocol==='file:'
     ? '<div><b>Não foi possível conferir agora: o servidor local está desligado.</b><div class="small">Abra o site pelo atalho <b>Abrir site AEP</b> (na pasta do site), que liga o servidor, e tente de novo.</div></div>'
@@ -100,34 +104,35 @@ const dataOk=v=>{const m=String(v).match(/^(\d{2})\/(\d{2})\/(\d{4})$/); if(!m) 
 
 /* resultado comum às duas abas: todo mundo que foi conferido entra; só "ok" abre os croquis digitais */
 function resultado(r, d, form, viaNumero){
-  if(r.status==='ok' && A.donoAep(r.aep,d.email)) return show('late','<div><b>Este número AEP já está em uso neste navegador.</b><div class="small">Saia da outra conta e tente de novo.</div></div>');
+  if(A.temAcesso(r.status) && A.donoAep(r.aep,d.email)) return show('late','<div><b>Este número AEP já está em uso neste navegador.</b><div class="small">Saia da outra conta e tente de novo.</div></div>');
   A.login({nome:d.nome, email:d.email, cidade:d.cidade, nascimento:d.nascimento, aep:r.aep||'', venc:r.venc||'', plano:r.plano||'', status:r.status, tipo:viaNumero?'entrar':'cadastro'});
   form.hidden=true; document.querySelector('.tabs').hidden=true;
   const mail = viaNumero || r.email===false ? '' : local ? ` E-mail salvo no PC (teste) para <b>${esc(d.email)}</b>.` : ` Enviamos um e-mail para <b>${esc(d.email)}</b>.`;
   const temp = r.plano==='30 dias';
   if(r.status==='ok') show('ok',`<span class="d">✓</span><div><b>${temp?'Acesso de 30 dias ativo':'Anuidade em dia'}: croquis digitais liberados</b><div class="small">${r.venc?'Válido até '+fmt(r.venc)+'.':'Plano mensal ativo.'}${mail?mail+' Nele está o seu número AEP.':''}</div>${continuar}</div>`);
-  else if(r.status==='vencendo') show('soon',`<span class="d">${r.dias}</span><div><b>Sua anuidade vence em ${r.dias} dia${r.dias===1?'':'s'} (${fmt(r.venc)})</b><div class="small">Por enquanto você pode baixar os croquis em PDF; os croquis digitais voltam quando a anuidade for renovada.${mail?mail+' Nele está o link para renovar.':''} ${renovar}</div>${continuar}</div>`);
-  else if(r.status==='vencido') show('late',`<span class="d">!</span><div><b>${temp?'Seu acesso de 30 dias terminou':'Sua anuidade está vencida'}${r.venc?(temp?' em ':' desde ')+fmt(r.venc):''}</b><div class="small">Por enquanto você pode baixar os croquis em PDF. ${temp?'Para voltar aos croquis digitais, <a href="../associado/taxas.html">renove o acesso de 30 dias</a> ou associe-se.':'Renove para voltar a usar os croquis digitais.'+(mail?mail+' Nele está o link para renovar.':'')+' '+renovar}</div>${continuar}</div>`);
-  else if(r.status==='sem-data') show('soon',`<span class="d">?</span><div><b>Não encontramos a data de vencimento da sua anuidade</b><div class="small">Você pode baixar os croquis em PDF. Fale com a secretaria da AEP para conferir o seu cadastro.</div>${continuar}</div>`);
-  else show('soon',`<span class="d">i</span><div><b>Cadastro feito: você pode baixar os croquis em PDF</b><div class="small">Este e-mail não está na lista de associados. Os croquis digitais e as análises são para associados: <a href="../associado/index.html">veja como se associar</a> ou o <a href="../associado/taxas.html">acesso de 30 dias por R$ 60,00</a>. Se é associado com outro e-mail, <a href="#" data-sair>cadastre-se com ele</a>.</div>${continuar}</div>`);
+  else if(r.status==='vencendo') show('soon',`<span class="d">${r.dias}</span><div><b>Croquis digitais liberados, mas a sua ${r.plano==='mensal'?'mensalidade':'anuidade'} vence em ${r.dias} dia${r.dias===1?'':'s'} (${fmt(r.venc)})</b><div class="small">Depois dessa data o acesso fica só com os PDFs.${mail?mail+' Nele está o seu número AEP.':''}</div>${renovar}${continuar}</div>`);
+  else if(r.status==='vencido') show('late',`<span class="d">!</span><div><b>${temp?'Seu acesso de 30 dias terminou':'Sua anuidade está vencida'}${r.venc?(temp?' em ':' desde ')+fmt(r.venc):''}</b><div class="small">Por enquanto você pode baixar os croquis em PDF. ${temp?'Para voltar aos croquis digitais, <a href="../associado/taxas.html">renove o acesso de 30 dias</a> ou associe-se.':'Renove para voltar a usar os croquis digitais.'+(mail?mail+' Nele está o link para renovar.':'')}</div>${temp?'':renovar}${continuar}</div>`);
+  else if(r.status==='sem-data') show('soon',`<span class="d">?</span><div><b>Não encontramos a data de vencimento da sua anuidade</b><div class="small">Você pode baixar os croquis em PDF. Fale com a secretaria da AEP para conferir o seu cadastro.</div>${renovar}${continuar}</div>`);
+  else show('soon',`<span class="d">i</span><div><b>Cadastro feito: você pode baixar os croquis em PDF</b><div class="small">Este e-mail não está na lista de associados. Os croquis digitais e as análises são para associados: <a href="../associado/index.html">veja como se associar</a> ou o <a href="../associado/taxas.html">acesso de 30 dias por R$ 60,00</a>. Se é associado com outro e-mail, <a href="#" data-sair>cadastre-se com ele</a>.</div>${associar}${continuar}</div>`);
 }
 
 /* ENTRAR: nome + nº AEP */
 fe.addEventListener('submit',async e=>{e.preventDefault(); const err=document.getElementById('erre'), ok=document.getElementById('oke'); err.textContent=''; msg.hidden=true;
-  const nome=fe.nome.value.trim(), aep=A.normAep(fe.aep.value);
-  if(!nome){err.textContent='Informe o seu nome.'; fe.nome.focus(); return}
+  const email=fe.email.value.trim().toLowerCase(), aep=A.normAep(fe.aep.value);
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){err.textContent='Informe um e-mail válido.'; fe.email.focus(); return}
   if(!aep){err.textContent='Informe o número AEP (ex.: AEP-0124).'; fe.aep.focus(); return}
   ok.disabled=true; ok.textContent='Conferindo…';
   /* a primeira conferência do dia no Google pode levar até ~1 minuto (a lista de associados é lida de novo) */
   const lento=setTimeout(()=>{err.textContent='Conferindo a lista de associados… na primeira vez do dia pode levar até 1 minuto.'},6000);
-  const r=await A.verificar({acao:'entrar', nome, aep});
+  const r=await A.verificar({acao:'entrar', email, aep});
   clearTimeout(lento); err.textContent='';
   ok.disabled=false; ok.textContent='Entrar';
-  if(r && r.status==='numero-nao-encontrado') { err.textContent='Não encontramos este número AEP. Confira o número no e-mail da AEP ou use a aba Cadastro.'; fe.aep.focus(); return }
-  if(r && r.status==='nome-nao-confere') { err.textContent='O nome não confere com o deste número AEP. Use o nome do seu cadastro na AEP.'; fe.nome.focus(); return }
+  if(r && ['nao-confere','numero-nao-encontrado','nome-nao-confere'].includes(r.status)) { err.textContent='E-mail ou número AEP não conferem. Confira o número no e-mail da AEP ou use a aba Cadastro.'; fe.aep.focus(); return }
   if(!r || !['ok','vencendo','vencido','sem-data'].includes(r.status) || !r.email) return semServidor();
-  resultado(r, {nome:r.nome||nome, email:r.email}, fe, true);
+  resultado(r, {nome:r.nome||email.split('@')[0], email:r.email}, fe, true);
 });
+/* mostrar / esconder o número AEP (campo de senha) */
+document.getElementById('verAep').onclick=e=>{const i=fe.aep, ver=i.type==='password'; i.type=ver?'text':'password'; e.target.textContent=ver?'Esconder':'Mostrar'; e.target.setAttribute('aria-pressed',ver)};
 
 /* CADASTRO: nome, e-mail, cidade/país, nascimento. Cidade/País: lista com as cidades mais comuns + Outros (texto opcional) (Marcelo, 15/12/2026) */
 const cidSel=document.getElementById('cidSel'), cidOutraL=document.getElementById('cidOutraL');
@@ -158,11 +163,11 @@ msg.addEventListener('click',e=>{
 /* teste no PC: lista da planilha vinda do servidor local (não existe no site online) */
 if(local){ document.getElementById('pc').hidden=false;
   fetch('../api/teste-associados').then(r=>r.ok?r.json():[]).then(L=>{ if(!L.length) return;
-  const sel=document.getElementById('tsel'), rot={ok:'em dia',vencendo:'vence em até 30 dias',vencido:'vencida','sem-data':'sem data'};
+  const sel=document.getElementById('tsel'), rot={ok:'em dia',vencendo:'vencendo',vencido:'vencida','sem-data':'sem data'};
   sel.innerHTML+=L.map(a=>`<option value="${esc(a.email)}" data-nome="${esc(a.nome)}" data-aep="${esc(a.aep||'')}">${esc(a.nome)} · ${esc(a.plano)} · ${esc(rot[a.status]||a.status)}</option>`).join('');
   document.getElementById('teste').hidden=false;
   sel.onchange=()=>{const o=sel.selectedOptions[0]; if(!o.value) return; A.logout(); document.querySelector('.tabs').hidden=false;
-    if(modo==='entrar'){ fe.hidden=false; fe.nome.value=o.dataset.nome; fe.aep.value=o.dataset.aep } else { fc.hidden=false; fc.nome.value=o.dataset.nome; fc.email.value=o.value } msg.hidden=true } }).catch(()=>{});
+    if(modo==='entrar'){ fe.hidden=false; fe.email.value=o.value; fe.aep.value=o.dataset.aep } else { fc.hidden=false; fc.nome.value=o.dataset.nome; fc.email.value=o.value } msg.hidden=true } }).catch(()=>{});
   document.getElementById('demoA').onclick=()=>{A.login({nome:'Associado Demo',email:'associado.demo@aep.local',aep:'AEP-0123',venc:'2027-03-31',plano:'anual',status:'ok',tipo:'entrar'}); go()};
 }
 }

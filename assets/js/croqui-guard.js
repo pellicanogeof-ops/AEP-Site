@@ -49,6 +49,14 @@
     '.ov figure canvas{display:block;width:100%;height:auto;max-height:calc(100vh - var(--top) - 80px);object-fit:contain;background:#fff}.ovx canvas{max-height:none!important}'+
     '.extra canvas{display:block;width:100%;height:auto}#dlgi canvas.aep-img{max-width:96vw;max-height:88vh;width:auto;height:auto;display:block;margin:auto;background:#fff}';
   document.head.appendChild(css);
+  /* o croqui digital não pode virar PDF (Marcelo, 21/12/2026): imprimir / "salvar como PDF" sai em branco, só com um aviso.
+     Os PDFs para baixar são só os croquis originais (croquis/pdf/). */
+  var semPdf = document.createElement('style');
+  semPdf.textContent = '@media print{html,body{background:#fff!important}body>*{display:none!important}'+
+    'body::before{content:"O croqui digital da AEP não pode ser impresso nem salvo em PDF. Baixe o croqui original em PDF na página de croquis do pico.";'+
+    'display:block!important;font:16px/1.5 Arial,sans-serif;color:#000;padding:40px}}';
+  (document.body || document.head).appendChild(semPdf);
+  addEventListener('keydown', function(ev){ if((ev.ctrlKey||ev.metaKey) && (ev.key==='p'||ev.key==='P')){ ev.preventDefault(); ev.stopPropagation(); } }, true);
   var pdf = INFO[1] ? '<a href="'+ROOT+'croquis/pdf/'+encodeURIComponent(INFO[1])+'" download>⬇ Baixar PDF original</a>' : '';
   var bar = document.createElement('div'); bar.className='aep-bar';
   bar.innerHTML = '<a href="'+ROOT+'index.html"><img src="'+ROOT+'assets/img/logo.png" alt="">AEP</a>'+

@@ -4,18 +4,21 @@
  *
  * O site envia (POST, texto JSON):
  *   Cadastro: { acao:'cadastro', nome, email, cidade, nascimento: 'dd/mm/aaaa', silencioso }
- *   Entrar:   { acao:'entrar', nome, aep }  → confere o número na aba "Números AEP" (ver entrarNumero)
+ *   Entrar:   { acao:'entrar', email, aep }  → confere o número + e-mail na aba "Números AEP" (ver entrarNumero)
  *   Pix:      { acao:'pix', nome, email, cidade, nascimento, comprovante (base64), tipo } → acesso de 30 dias (ver pedidoPix)
  * O script:
- *   1. confere o e-mail na planilha "Controle de Associados" (abas Anual e Mensal);
- *   2. decide a situação: em dia (vence em mais de 30 dias, ou Mensal ATIVO) / vencendo (0 a 30 dias) / vencida / não associado;
- *   3. envia o e-mail de aepescalada@gmail.com: em dia → número AEP; vencendo ou vencida → link para renovar;
- *   4. grava o que a pessoa preencheu na planilha "AEP – Acessos ao site", na pasta 1-SITE_ACCESS do Drive;
- *   5. devolve a situação ao site (só associado em dia abre os croquis digitais; os demais baixam os PDFs).
+ *   1. confere o e-mail nas 4 planilhas da pasta 1-WEBSITE / Associados (ver lerAssociados);
+ *   2. decide a situação (revisão do login, Marcelo 21/12/2026):
+ *        Associados Anual e CBEscalada: acesso completo por 365 dias; "vencendo" (alerta amarelo) nos últimos 15 dias, ainda com acesso;
+ *        Associados Mensais: acesso completo no mês; "vencendo" nos últimos 5 dias, ainda com acesso;
+ *        Não-Associados Mensais: acesso completo por 30 dias;  só cadastro (fora das planilhas): só PDFs;  vencida: só PDFs;
+ *   3. envia o e-mail de aepescalada@gmail.com: com acesso (em dia ou vencendo) → número AEP; vencida → link para renovar;
+ *   4. grava o que a pessoa preencheu na planilha "AEP – Acessos ao site";
+ *   5. devolve a situação ao site (com acesso abre os croquis digitais; os demais baixam os PDFs).
  * silencioso = true: o site só está conferindo uma sessão já aberta (sem e-mail e sem nova linha na planilha).
  */
 const PASTA_ASSOCIADOS_ID = '18xBenrBTmf_3JQCVS7SfXch8eljGOGp7';   // 1-WEBSITE / Associados (planilhas do script Gestão Associados AEP)
-const PLANILHAS_ASSOCIADOS = [['Associados Anual', 'anual'], ['Associados Anual CBEscalada', 'cbescalada'], ['Associados Mensais', 'mensal'], ['Não-Associados Mensais', 'nao-associado']];
+const PLANILHAS_ASSOCIADOS = [['Associados Anual', 'anual'], ['Associados Anual CBEscalada', 'cbescalada'], ['Associados Mensais', 'mensal'], ['Não-Associados Mensais', '30 dias']];   // Não-Associados Mensais = acesso completo ao site e app por 30 dias (Marcelo, 21/12/2026)
 const PASTA_ANTIGA = '1-SITE_ACCESS';   // até 15/12/2026; organizarPastas() leva tudo para 1-WEBSITE
 const ARQUIVO = 'AEP - Acesso ao site';
 const LINK_RENOVAR = 'https://docs.google.com/forms/d/e/1FAIpQLSd4h1lokAIYbH77uzdewSRfDnBc67HDL4qIfmXUzHtwbqYYGQ/viewform';
@@ -25,6 +28,8 @@ const DIAS_AVISO_MENSAL = 5;       // mensal: faltam até 5 dias
 const LIMITE_EMAILS_POR_DIA = 80;  // a conta Gmail gratuita envia até 100 por dia
 const PRIMEIRO_NUMERO = 124;       // AEP-0123 é o usuário de demonstração do site
 const FUSO = 'America/Sao_Paulo';
+/* situações com acesso completo (croquis digitais, marcações, contribuições): em dia e vencendo (alerta amarelo) */
+const temAcesso = s => s === 'ok' || s === 'vencendo';
 
 function doPost(e) {
   /* velocidade (16/12/2026): "minhas" (puxar as marcações do associado, a cada página aberta) só LÊ a planilha,
@@ -54,7 +59,7 @@ function doPost(e) {
     if (nome) try { vincularPorNome(email, nome); } catch (e) { console.error(e); }   // associado sem e-mail na planilha: acha pelo nome completo
     const r = situacao(email);
     const out = { status: r.status, plano: r.plano || '', venc: r.venc || '', dias: r.dias };
-    if (r.status === 'ok') out.aep = numeroAep(email, r.nome || nome);
+    if (temAcesso(r.status)) out.aep = numeroAep(email, r.nome || nome);
     if (out.aep) registrarAparelho(out.aep, d.dispositivo);
     if (d.silencioso) return json(out);
 
@@ -129,6 +134,7 @@ function situacao(email) {
 function situacaoAssociado(p) {
   const plano = p.plano || 'anual';
   if (!p.venc) return { status: 'sem-data', plano, nome: p.nome };
+  if (plano === '30 dias') return acessoAte_(p.venc, p.nome);   // Não-Associados Mensais: acesso completo até o Vencimento (sem fase "vencendo")
   const hoje = new Date(); hoje.setHours(0, 0, 0, 0);
   const [y, m, dd] = p.venc.split('-').map(Number);
   const dias = Math.round((new Date(y, m - 1, dd) - hoje) / 864e5);
@@ -154,7 +160,8 @@ function resumoAssociados() {
      Não-Associados Mensais → abas Ativos | Inativos
    Colunas: A Nome | B Email | C Data pagamento | D Vencimento | ...
    A contagem da página Análises é o número de linhas de cada aba (bate com as planilhas).
-   O acesso ao site usa a data de Vencimento (coluna D). Quem está só em Não-Associados Mensais conta como não associado. */
+   O acesso ao site usa a data de Vencimento (coluna D). Não-Associados Mensais (21/12/2026): acesso completo ao site e app
+   (croquis digitais, marcações, análises) até o Vencimento, como o acesso de 30 dias; na página Análises contam como não associados. */
 function pastaAssociadosNova() {
   let f = null;
   try { f = DriveApp.getFolderById(PASTA_ASSOCIADOS_ID); } catch (e) { console.error('Pasta ' + PASTA_ASSOCIADOS_ID + ': ' + e); }
@@ -185,8 +192,8 @@ function lerAssociados() {
       sh.getRange(2, 1, sh.getLastRow() - 1, 4).getValues().forEach(r => {
         const pessoa = String(r[0] || '').trim(), email = String(r[1] || '').trim().toLowerCase();
         if (!pessoa && !email) return;
-        if (plano === 'nao-associado') { resumo.naoAssociados++; return; }
-        if (ABA_RESUMO[aba]) resumo[ABA_RESUMO[aba]]++;
+        if (plano === '30 dias') resumo.naoAssociados++;
+        else if (ABA_RESUMO[aba]) resumo[ABA_RESUMO[aba]]++;
         guardar(email, { nome: pessoa || email, plano: plano, venc: iso(r[3]) });
       });
     });
@@ -238,7 +245,7 @@ function revisarNaoAssociados() {
       if (String(v[i][5]) !== 'Não associado' || !email || !vincularPorNome(email, nome)) continue;
       const r = situacao(email);
       if (r.status === 'nao-associado') continue;
-      const aep = r.status === 'ok' ? numeroAep(email, r.nome || nome) : '';
+      const aep = temAcesso(r.status) ? numeroAep(email, r.nome || nome) : '';
       let enviado = String(v[i][9] || 'não');
       if ((r.plano !== '30 dias' || r.status === 'ok') && podeEnviar(email, r.status)) { enviarEmail(email, r.nome || nome, r, aep); enviado = 'sim'; }
       sh.getRange(i + 1, 6, 1, 5).setValues([[ST[r.status] || r.status, r.plano || '', r.venc ? r.venc.split('-').reverse().join('/') : '', aep, enviado]]);
@@ -301,12 +308,14 @@ function enviarEmail(email, nome, r, aep) {
   const p = t => '<p style="margin:0 0 12px;font-size:16px;line-height:1.5">' + t + '</p>';
   const botao = (t, h) => '<p style="margin:18px 0"><a href="' + h + '" style="background:#22481a;color:#fff;text-decoration:none;padding:12px 20px;border-radius:10px;font-weight:bold;display:inline-block">' + t + '</a></p>';
   let assunto, corpo;
-  if (r.status === 'ok') {
+  if (temAcesso(r.status) && aep) {
     assunto = 'Seu número AEP: ' + aep;
     corpo = p(r.plano === '30 dias' ? 'Seu <b>acesso de 30 dias</b> está ativo (válido até ' + fmt(r.venc) + ').' :
+        r.status === 'vencendo' ? 'Sua ' + (r.plano === 'mensal' ? 'mensalidade' : 'anuidade') + ' <b>vence em ' + r.dias + ' dia' + (r.dias === 1 ? '' : 's') + '</b> (' + fmt(r.venc) + '). Até lá o acesso continua completo.' :
         'Sua anuidade está <b>em dia</b>' + (r.venc ? ' (válida até ' + fmt(r.venc) + ')' : ' (plano mensal ativo)') + '.') +
       '<div style="font-size:28px;font-weight:bold;color:#22481a;margin:10px 0 16px;letter-spacing:1px">' + esc(aep) + '</div>' +
       p('Com o seu número AEP você abre os <b>croquis digitais</b> de todos os picos, marca cadenas e pegões e acompanha suas análises. Os croquis originais em PDF também estão liberados.') +
+      (r.status === 'vencendo' ? botao('Renovar', LINK_RENOVAR) : '') +
       (SITE_URL ? botao('Abrir o site da AEP', SITE_URL) : '');
   } else if (r.status === 'vencendo') {
     assunto = 'Sua anuidade AEP vence em ' + r.dias + ' dia' + (r.dias === 1 ? '' : 's');
@@ -342,20 +351,21 @@ function podeEnviar(email, status) {
 function entrarNumero(d) {
   const m = String(d.aep || '').trim().match(/^(?:AEP[-\s]?)?(\d{3,6})$/i);
   if (!m) return { status: 'numero-nao-encontrado' };
-  const n = 'AEP-' + ('000' + Number(m[1])).slice(-4), nome = String(d.nome || '').trim().slice(0, 120);
+  /* Entrar = e-mail + nº AEP (o número funciona como senha; Marcelo, 21/12/2026) */
+  const n = 'AEP-' + ('000' + Number(m[1])).slice(-4), dado = String(d.email || '').trim().toLowerCase();
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(dado)) return { status: 'erro', erro: 'email' };
   const v = planilhaAcessos().getSheetByName('Números AEP').getDataRange().getValues();
   let email = '', nomeLista = '';
   for (let i = 1; i < v.length; i++) if (String(v[i][0]).toUpperCase() === n) { email = String(v[i][1]).toLowerCase(); nomeLista = String(v[i][2]); break; }
-  if (!email) return { status: 'numero-nao-encontrado' };
+  if (!email || email !== dado) return { status: 'nao-confere' };   // mesma resposta para número inexistente ou de outro e-mail
   const p = associados()[email];
-  if (!mesmoNome(nome, [nomeLista, p && p.nome])) return { status: 'nome-nao-confere' };
   const r = situacao(email);
-  const out = { status: r.status, plano: r.plano || '', venc: r.venc || '', dias: r.dias, email: email, nome: (p && p.nome) || nomeLista || nome };
-  if (r.status === 'ok') { out.aep = n; registrarAparelho(n, d.dispositivo); }
+  const out = { status: r.status, plano: r.plano || '', venc: r.venc || '', dias: r.dias, email: email, nome: (p && p.nome) || nomeLista || email };
+  if (temAcesso(r.status)) { out.aep = n; registrarAparelho(n, d.dispositivo); }
   if (d.origem === 'app') try { registrarNoApp([new Date(), limpar(out.nome), email, '', '', { ok: 'Em dia', vencendo: 'Vencendo', vencido: 'Vencida', 'sem-data': 'Sem data', 'nao-associado': 'Vencida' }[out.status] || out.status, out.plano || '', out.venc ? out.venc.split('-').reverse().join('/') : '', out.aep || '', 'não', 'Entrar'], d); } catch (e) { console.error(e); }   // login pelo app
   else if (r.status === 'nao-associado') out.status = 'vencido';   // tem número mas saiu da lista
   // Entrar não grava na aba "Acessos" (Marcelo, 13/12/2026: registro só no Cadastro)
-  if ((out.status === 'vencendo' || out.status === 'vencido') && r.plano !== '30 dias' && podeEnviar(email, out.status)) enviarEmail(email, out.nome, r, '');
+  if (out.status === 'vencido' && r.plano !== '30 dias' && podeEnviar(email, out.status)) enviarEmail(email, out.nome, r, '');
   return out;
 }
 /* ---------------- Aparelhos por número AEP (app/offline, 14/12/2026; implantado por Marcelo em 14/12/2026) ----------------
@@ -440,7 +450,11 @@ function acesso30(email) {
     const f = v[i][K['Válido até']]; if (f instanceof Date && (!fim || f > fim)) { fim = f; nome = String(v[i][K['Nome']]); }
   }
   if (!fim) return null;
-  const venc = Utilities.formatDate(fim, FUSO, 'yyyy-MM-dd'), [y, m, dd] = venc.split('-').map(Number);
+  return acessoAte_(Utilities.formatDate(fim, FUSO, 'yyyy-MM-dd'), nome);
+}
+/* acesso de 30 dias (Pix aprovado ou planilha Não-Associados Mensais): em dia até o último dia, depois vencido */
+function acessoAte_(venc, nome) {
+  const [y, m, dd] = venc.split('-').map(Number);
   const hoje = new Date(); hoje.setHours(0, 0, 0, 0);
   const dias = Math.round((new Date(y, m - 1, dd) - hoje) / 864e5);
   return { status: dias < 0 ? 'vencido' : 'ok', plano: '30 dias', venc: venc, dias: dias, nome: nome };
@@ -506,7 +520,7 @@ const C = {}; COLS.forEach((n, i) => C[n] = i);   // índice de cada coluna (bas
 const TIPOS = { boulder: 'Boulder', via: 'Via', atualizacao: 'Atualização' };
 
 function receberContribuicao(d, email) {
-  if (situacao(email).status !== 'ok') return { ok: false, erro: 'nao-associado' };
+  if (!temAcesso(situacao(email).status)) return { ok: false, erro: 'nao-associado' };
   const tipo = String(d.tipo || ''), setor = String(d.setor || '').replace(/[^\w-]/g, '');
   const nomeL = limpar(d.nomeLinha).slice(0, 80), grau = limpar(d.grau).slice(0, 12), novoB = !d.bloco;
   const temFoto = !!d.foto, desenhada = d.modoFoto === 'desenhar';
@@ -820,7 +834,7 @@ function usuariosAnalise() {
   let nao = 0;
   Object.keys(pessoa).forEach(e => {
     const x = pessoa[e], p = L[e], st = p ? situacaoAssociado(p).status : 'nao-associado';
-    const assoc = st === 'ok' || st === 'vencendo' ? 0 : 1;
+    const assoc = p && p.plano !== '30 dias' && (st === 'ok' || st === 'vencendo') ? 0 : 1;   // acesso de 30 dias conta como não associado
     if (!p) nao++;
     const lg = lugar(x[3]), c = lg ? lg.k : 'Não informado';   // mesma cidade escrita de jeitos diferentes conta uma vez só
     if (lg) (nomes[c] = nomes[c] || {})[lg.nome] = (nomes[c][lg.nome] || 0) + 1;

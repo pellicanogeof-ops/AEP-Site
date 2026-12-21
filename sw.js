@@ -6,7 +6,7 @@
      (assets/js/offline.js), com as fotos em ~2000 px comprimidas. "Remover offline" apaga o cache do setor.
    - Página sem cópia e sem rede → Minha conta › Offline (conta/offline.html).
    Ao mudar a lista abaixo, suba o número de VERSAO. */
-const VERSAO = 'v45';
+const VERSAO = 'v46';
 const SHELL = 'aep-shell-' + VERSAO, CDN = 'aep-cdn';
 const BASE = new URL('./', self.location).href;
 const TEMPO = 4000;

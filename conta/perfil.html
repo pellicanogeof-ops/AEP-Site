@@ -22,6 +22,7 @@ if(!u){ location.replace('login.html?next=conta/perfil.html'); return }
 const mem=A.isMember(u);
 const st = mem ? await C.userStats(u) : null;
 const an = mem ? await K.anuidade(u.aep, u) : null;
+const renov='<a href="https://docs.google.com/forms/d/e/1FAIpQLSd4h1lokAIYbH77uzdewSRfDnBc67HDL4qIfmXUzHtwbqYYGQ/viewform" target="_blank" rel="noopener">Renovar a anuidade</a>';
 const fmtD = d => d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit',year:'numeric'});
 const venc = !mem ? '' : !an
   ? `<div class="venc"><div><b>Vencimento da anuidade</b><div class="small mute">Data de vencimento não encontrada. Fale com a secretaria.</div></div></div>`
@@ -29,9 +30,8 @@ const venc = !mem ? '' : !an
   ? `<div class="venc ok"><span class="d">✓</span><div><b>Plano mensal ativo</b><div class="small">A cobrança é renovada todo mês.</div></div></div>`
   : an.dias < 0
   ? `<div class="venc late"><span class="d">${-an.dias}</span><div><b>Anuidade vencida há ${-an.dias} dia${an.dias===-1?'':'s'}</b><div class="small">Venceu em ${fmtD(an.data)}. <a href="../associado/taxas.html">Renovar</a></div></div></div>`
-  : `<div class="venc ${an.dias<=30?'soon':'ok'}"><span class="d">${an.dias}</span><div><b>${an.dias===0?'Vence hoje':'dia'+(an.dias===1?'':'s')+' para o vencimento'}</b><div class="small">Vencimento da anuidade: ${fmtD(an.data)}${an.dias<=30?' · <a href="../associado/taxas.html">Renovar</a>':''}</div></div></div>`;
+  : `<div class="venc ${an.dias<=15?'soon':'ok'}"><span class="d">${an.dias}</span><div><b>${an.dias===0?'Vence hoje':'dia'+(an.dias===1?'':'s')+' para o vencimento'}</b><div class="small">${u.plano==='30 dias'?'Acesso de 30 dias até':'Vencimento da anuidade:'} ${fmtD(an.data)}${an.dias<=15?' · acesso completo até essa data. '+renov:''}</div></div></div>`;
 /* quem não está em dia entra só com os PDFs: mostra a situação da anuidade e o link para renovar */
-const renov='<a href="https://docs.google.com/forms/d/e/1FAIpQLSd4h1lokAIYbH77uzdewSRfDnBc67HDL4qIfmXUzHtwbqYYGQ/viewform" target="_blank" rel="noopener">Renovar a anuidade</a>';
 const fv=s=>{const x=String(s||'').match(/^(\d{4})-(\d{2})-(\d{2})$/); return x?x[3]+'/'+x[2]+'/'+x[1]:''};
 const naoMem = u.status==='vencendo'
   ? `<div class="venc soon"><span class="d">!</span><div><b>Anuidade vencendo${u.venc?' em '+fv(u.venc):''}</b><div class="small">Por enquanto você baixa os croquis em PDF; os croquis digitais voltam com a renovação. ${renov}</div></div></div>`
