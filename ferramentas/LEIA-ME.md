@@ -55,7 +55,7 @@ O script busca o feed no máximo a cada 3 horas e guarda a última leitura boa, 
 ## Contribuições aos croquis (associados em dia)
 
 Associados com a anuidade em dia mandam sugestões pelo site:
-- **Perfil › Contribuições ao croqui** (página própria, `conta/contribuicoes.html`): *Novo Boulder* (só PEP Boulders e Serra do Pouso Alto; bloco da lista ou novo, coordenadas opcionais), *Nova Via* (croquis de esportiva; setor da lista ou novo, costuras + chapas no top) e *Atualização* (busca qualquer via ou boulder e envia graduação, nome, foto ou comentário). A foto pode ter a linha desenhada no site ou já vir desenhada de outro aplicativo.
+- **Perfil › Contribuições ao croqui** (página própria, `conta/contribuicoes.html`): *Adicionar Boulder* (só PEP Boulders e Serra do Pouso Alto; bloco da lista ou novo, coordenadas opcionais), *Adicionar Via* (croquis de esportiva; setor da lista ou novo, costuras + chapas no top) e *Atualização* (busca qualquer via ou boulder e envia graduação, nome, foto ou comentário). A foto pode ter a linha desenhada no site ou já vir desenhada de outro aplicativo.
 - **Croqui digital**: botão *Sugerir atualização* em cada linha (graduação, nome e comentário).
 
 Cada envio vira uma linha na planilha **AEP – Contribuições aos croquis** (pasta 1-SITE_ACCESS do Drive de aepescalada@gmail.com), com Status **Pendente**. As fotos ficam na subpasta *Contribuições – fotos*. Limite: 10 envios por pessoa por dia.

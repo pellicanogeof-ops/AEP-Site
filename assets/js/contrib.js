@@ -174,7 +174,7 @@ css.textContent = `
 .ct-f{display:grid;gap:14px}
 .ct-f label>span,.ct-f .lab{display:block;font-weight:700;font-size:15px;margin-bottom:5px}
 .ct-f .req::after{content:" *";color:#c0392b}
-.ct-f input[type=text],.ct-f input[type=url],.ct-f select,.ct-f textarea{box-sizing:border-box;width:100%;font:inherit;min-height:46px;padding:10px 12px;border-radius:10px;border:1px solid #cfd2ca;background:#fff;color:#141814}
+.ct-f input[type=text],.ct-f input[type=search],.ct-f input[type=url],.ct-f select,.ct-f textarea{box-sizing:border-box;width:100%;font:inherit;min-height:46px;padding:10px 12px;border-radius:10px;border:1px solid #cfd2ca;background:#fff;color:#141814}
 .ct-f textarea{min-height:76px;resize:vertical}
 .ct-f input:focus,.ct-f select:focus,.ct-f textarea:focus{outline:2px solid #6aa63a;border-color:#3f7f2a}
 .ct-cnt{font-size:13px;color:#5b6660;text-align:right;margin-top:2px}
@@ -199,9 +199,32 @@ css.textContent = `
 .ct-f .ct-modo button{min-height:40px;padding:0 14px;border-radius:20px;border:2px solid #cfd2ca;background:#fff;color:#22481a;font:600 15px "Source Sans 3",sans-serif;cursor:pointer}
 .ct-f .ct-modo button[aria-pressed=true]{border-color:#3f7f2a;background:#eef5e8}
 .ct-draw.pronta canvas{cursor:default}
-.ct-res{display:grid;gap:4px;margin-top:6px;max-height:320px;overflow:auto}
-.ct-f .ct-res button{display:block;text-align:left;padding:8px 10px;border-radius:10px;border:1px solid #e1e4dc;background:#fff;font:15px "Source Sans 3",sans-serif;color:#141814;cursor:pointer}
-.ct-f .ct-res button:hover{background:#f3f6ef}
+.ct-fl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.ct-seg{display:inline-flex;border:1px solid #cfd2ca;border-radius:20px;overflow:hidden}
+.ct-f .ct-seg button{min-height:38px;padding:0 14px;border:0;background:#fff;color:#22481a;font:600 15px "Source Sans 3",sans-serif;cursor:pointer}
+.ct-f .ct-seg button+button{border-left:1px solid #cfd2ca}
+.ct-f .ct-seg button[aria-pressed=true]{background:#3f7f2a;color:#fff}
+.ct-f select.ct-psel{width:auto;flex:1 1 180px;min-height:40px;padding:6px 10px}
+.ct-faixas{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.ct-f .ct-faixas button{min-height:32px;padding:0 10px;border-radius:16px;border:2px solid var(--c);background:#fff;color:#141814;font:700 13px Archivo,sans-serif;cursor:pointer}
+.ct-f .ct-faixas button[aria-pressed=true]{background:var(--c);color:var(--fg)}
+.ct-f .ct-faixas .ct-limpa{border:0;background:none;color:#3f7f2a;text-decoration:underline;font:600 14px "Source Sans 3",sans-serif;padding:0 4px}
+.ct-tree{margin-top:10px;border:1px solid #e1e4dc;border-radius:12px;padding:6px;max-height:440px;overflow:auto}
+.ct-tree-h{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:2px 6px 6px;font-size:14px;color:#5b6660}
+.ct-f .ct-tree-h button{border:0;background:none;padding:0;color:#3f7f2a;font:600 14px "Source Sans 3",sans-serif;cursor:pointer;text-decoration:underline}
+.ct-f .ct-tr{display:flex;align-items:center;gap:6px;width:100%;min-height:38px;padding:4px 6px;border:0;border-radius:8px;background:none;color:#141814;font:600 15px "Source Sans 3",sans-serif;text-align:left;cursor:pointer}
+.ct-f .ct-tr:hover,.ct-f .ct-lf:hover{background:#f3f6ef}
+.ct-f .ct-tr.n1{font:700 16px Archivo,sans-serif}
+.ct-f .ct-tr.n3{font-weight:400}
+.ct-ar{display:inline-block;width:18px;flex:none;font-size:18px;line-height:1;color:#5b6660;transition:transform .15s}
+.ct-tr[aria-expanded=true] .ct-ar{transform:rotate(90deg)}
+.ct-nm{flex:1;min-width:0}
+.ct-n{font:700 13px Archivo,sans-serif;color:#7a817c}
+.ct-fi{padding-left:18px;border-left:1px solid #e1e4dc;margin-left:14px}
+.ct-f .ct-lf{display:flex;align-items:center;gap:8px;width:100%;min-height:36px;padding:4px 8px;border:0;border-radius:8px;background:none;color:#141814;font:15px "Source Sans 3",sans-serif;text-align:left;cursor:pointer}
+.ct-mais{padding:4px 8px;font-size:14px;color:#5b6660}
+.ct-f .ct-tick{display:flex;gap:10px;align-items:flex-start;font-size:15px;cursor:pointer;line-height:1.35}
+.ct-f .ct-tick input{width:20px;height:20px;flex:none;margin:1px 0 0;accent-color:#3f7f2a}
 .ct-chip{display:inline-block;padding:0 8px;border-radius:10px;font:700 13px Archivo,sans-serif}
 @media (max-width:640px){ .ct-acts .ct-btn{flex:1 1 auto} }`;
 document.head.appendChild(css);
@@ -296,6 +319,7 @@ async function montarIndice(){
   const todos = await Promise.all(ids.map(id => croqui(id).then(d => [id, d], () => null)));
   INDICE = todos.filter(Boolean).flatMap(([id, d]) => blocos(d).flatMap(x => x.b.problems.map(p => ({setor:id, boulder:!!d.blocks, x, p,
     txt:[p.name, p.gl || p.grade, x.label, nomeSetor(id)].join(' ').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()}))));
+  INDICE.forEach((x, i) => x.i = i);
   return INDICE;
 }
 
@@ -305,13 +329,14 @@ function perfil(alvo, tipo0, msg0){
   todasAprovadas();   // já começa a buscar as aprovadas enquanto a pessoa preenche
   alvo.innerHTML = `<div class="card ct-card">
     <div class="guia-tabs" role="tablist">
-      <button role="tab" data-t="boulder" aria-selected="true">Novo Boulder</button>
-      <button role="tab" data-t="via" aria-selected="false">Nova Via</button>
+      <button role="tab" data-t="boulder" aria-selected="true">Adicionar Boulder</button>
+      <button role="tab" data-t="via" aria-selected="false">Adicionar Via</button>
       <button role="tab" data-t="atualizacao" aria-selected="false">Atualização</button></div>
     <form class="ct-f" id="ct-form" novalidate>
       <p class="ct-hint" id="ct-sobre" style="margin:0"></p>
       <div data-em="boulder via"><label><span class="req" id="ct-setor-t">Setor</span><select id="ct-setor"></select></label></div>
-      <div data-em="atualizacao"><label><span class="req">Buscar via ou boulder</span><input type="text" id="ct-busca" autocomplete="off" placeholder="Digite o nome, o grau ou o setor"></label><div class="ct-res" id="ct-res"></div><div id="ct-sel"></div></div>
+      <div data-em="atualizacao"><div id="ct-escolha"><label><span class="req">Buscar via ou boulder</span><input type="search" id="ct-busca" autocomplete="off" placeholder="Digite o nome, o grau ou o setor"></label>
+        <div id="ct-filt"></div><div class="ct-tree" id="ct-tree"></div></div><div id="ct-sel"></div></div>
       <div id="ct-aviso"></div>
       <div data-em="boulder via" id="ct-w-bloco" hidden><label><span class="req" id="ct-bloco-t">Bloco</span><select id="ct-bloco"></select></label>
         <label id="ct-w-bnome" hidden style="margin-top:10px;display:block"><span class="req" id="ct-bnome-t">Nome do bloco</span><input type="text" id="ct-bnome" maxlength="80"></label></div>
@@ -319,12 +344,19 @@ function perfil(alvo, tipo0, msg0){
       <div id="ct-w-grau"><span class="lab req" id="ct-grau-t">Graduação</span><div class="ct-graus" id="ct-graus"></div></div>
       <div data-em="via"><span class="lab req">Proteções</span><div class="ct-dois">
         <label><span class="ct-sub">Nº de costuras</span><input type="number" id="ct-prot" min="0" max="99" inputmode="numeric"></label>
-        <label><span class="ct-sub">Chapas no top</span><input type="number" id="ct-top" min="0" max="9" inputmode="numeric"></label></div></div>
-      <div data-em="via"><span class="lab">Posição no croqui <span class="ct-sub">(opcional)</span></span><div class="ct-dois">
-        <label><span class="ct-sub">Nº no croqui</span><input type="text" id="ct-num" maxlength="4" inputmode="numeric" placeholder="ex.: 11"></label>
-        <label><span class="ct-sub">Parte nº (se for parte da via com esse nº)</span><input type="number" id="ct-parte" min="1" max="9" inputmode="numeric" placeholder="ex.: 1"></label></div>
-        <span class="ct-hint">Ex.: Sagatinha é a primeira parte de Sagat (nº 11): Nº 11, Parte 1. Vazio: a via entra no fim da lista.</span></div>
+        <label><span class="ct-sub">Topo</span><input type="text" id="ct-top" maxlength="40" placeholder="ex.: 2 ou 2 chapas + corrente"></label></div></div>
+      <div data-em="via"><span class="lab">Posição no croqui</span>
+        <label class="ct-tick"><input type="checkbox" id="ct-tem-parte"> Já existe alguma parte desta via no croqui (Parte 1, Parte 2…)?</label>
+        <span class="ct-hint" id="ct-parte-h">Sem marcar: é uma via nova e entra no fim da lista do setor.</span>
+        <div id="ct-w-parte" hidden><div class="ct-dois" style="margin-top:8px">
+          <label><span class="ct-sub req">Nº da via no croqui</span><input type="text" id="ct-num" maxlength="4" inputmode="numeric" placeholder="ex.: 11"></label>
+          <label><span class="ct-sub req">Esta é a parte nº</span><input type="number" id="ct-parte" min="1" max="9" inputmode="numeric" placeholder="ex.: 1"></label></div>
+          <span class="ct-hint">Ex.: Sagatinha é a primeira parte de Sagat (nº 11): Nº 11, Parte 1.</span></div></div>
       <div id="ct-w-foto"><span class="lab" id="ct-foto-t">Foto com a linha</span><div id="ct-foto"></div></div>
+      <div data-em="atualizacao" id="ct-w-dup"><span class="lab">Linha duplicada</span>
+        <label class="ct-tick"><input type="checkbox" id="ct-dup"> Esta linha aparece duas vezes no croqui (com o mesmo nome ou com outro)</label>
+        <div id="ct-w-dupsel" hidden style="margin-top:8px"><label><span class="ct-sub req">Qual é a outra linha?</span><select id="ct-dupsel"></select></label>
+          <span class="ct-hint">A AEP confere e deixa só uma no croqui.</span></div></div>
       <div data-em="boulder via"><label><span>Localização (coordenadas)</span><input type="text" id="ct-coord" maxlength="60" placeholder="-15.8001, -48.8137"></label>
         <div class="ct-drawbar"><button type="button" class="ct-btn gh" id="ct-gps">Usar minha localização</button><a class="ct-hint" id="ct-mapa" target="_blank" rel="noopener" hidden>Ver no mapa ↗</a></div></div>
       <label><span>Comentário</span><textarea id="ct-com" maxlength="150" placeholder="Saída, dicas, onde fica (até 150 caracteres)"></textarea><div class="ct-cnt" id="ct-cnt"></div></label>
@@ -358,12 +390,14 @@ function perfil(alvo, tipo0, msg0){
     $('ct-w-bloco').hidden = t === 'atualizacao' || !st.d;
     $('ct-w-bnome').hidden = !ehNovo();
     $('ct-nome-t').className = t === 'atualizacao' ? '' : 'req';
-    $('ct-nome-t').textContent = t === 'atualizacao' ? 'Nome correto (se estiver errado)' : 'Nome';
+    $('ct-nome-t').textContent = t === 'atualizacao' ? 'Corrigir o nome' + (st.sel ? ' (hoje: ' + st.sel.p.name + ')' : '') : 'Nome';
+    $('ct-w-parte').hidden = !$('ct-tem-parte').checked; $('ct-parte-h').hidden = $('ct-tem-parte').checked;
+    $('ct-w-dupsel').hidden = !$('ct-dup').checked;
     $('ct-grau-t').className = 'lab' + (t === 'atualizacao' ? '' : ' req');
     $('ct-grau-t').textContent = t === 'atualizacao' ? 'Graduação correta' : 'Graduação';
     $('ct-foto-t').className = 'lab' + (t === 'atualizacao' ? '' : ' req');
     const semSel = t === 'atualizacao' && !st.sel;
-    $('ct-w-nome').hidden = semSel; $('ct-w-grau').hidden = semSel; $('ct-w-foto').hidden = semSel;
+    $('ct-w-nome').hidden = semSel; $('ct-w-grau').hidden = semSel; $('ct-w-foto').hidden = semSel; if(semSel) $('ct-w-dup').hidden = true;
     if(st.d && t !== 'atualizacao'){
       const L = t === 'via' ? (st.d.sectors || []).map(s => ({id:s.id, label:s.name})) : blocos(st.d).map(x => ({id:x.b.id, label:x.label}));
       $('ct-bloco').innerHTML = '<option value="">Escolha</option>' + L.map(x => `<option value="${esc(x.id)}"${x.id === st.bloco ? ' selected' : ''}>${esc(x.label)}</option>`).join('') +
@@ -375,8 +409,9 @@ function perfil(alvo, tipo0, msg0){
     const t = st.tipo, f = [];
     if(t === 'atualizacao'){
       if(!st.sel) return ['escolher a via ou o boulder'];
-      const p = st.sel.p, mudou = (v('ct-nome') && v('ct-nome') !== p.name) || (st.grau && st.grau !== String(p.gl || p.grade)) || foto.tem() || v('ct-com');
-      if(!mudou) f.push('alguma mudança (graduação, nome, foto ou comentário)');
+      const dup = $('ct-dup').checked, p = st.sel.p, mudou = (v('ct-nome') && v('ct-nome') !== p.name) || (st.grau && st.grau !== String(p.gl || p.grade)) || foto.tem() || v('ct-com') || dup;
+      if(!mudou) f.push('alguma mudança (nome, graduação, foto, duplicada ou comentário)');
+      if(dup && !$('ct-dupsel').value) f.push('a outra linha (duplicada)');
       if(foto.tem() && foto.falta()) f.push(foto.falta());
       if(!v('ct-nome')) f.push('nome');
       return f;
@@ -387,8 +422,9 @@ function perfil(alvo, tipo0, msg0){
     if(!v('ct-nome')) f.push('nome');
     if(!st.grau) f.push('graduação');
     if(t === 'via' && (v('ct-prot') === '' || v('ct-top') === '')) f.push('proteções e top');
-    if(t === 'via' && v('ct-num') && !/^\d{1,3}[a-z]?$/i.test(v('ct-num'))) f.push('nº no croqui válido (ex.: 11 ou 11a)');
-    if(t === 'via' && v('ct-parte') && (!v('ct-num') || !/^[1-9]$/.test(v('ct-parte')))) f.push(v('ct-num') ? 'parte nº de 1 a 9' : 'nº no croqui da via da qual ela é parte');
+    if(t === 'via' && $('ct-tem-parte').checked){
+      if(!/^\d{1,3}[a-z]?$/i.test(v('ct-num'))) f.push('nº da via no croqui (ex.: 11 ou 11a)');
+      if(!/^[1-9]$/.test(v('ct-parte'))) f.push('parte nº de 1 a 9') }
     if(foto.falta()) f.push(foto.falta());
     if((t === 'boulder' || t === 'via') && !coordOk(v('ct-coord'))) f.push('coordenadas válidas (ex.: -15.8001, -48.8137)');
     if(t === 'boulder' && !videoOk(v('ct-video'))) f.push('link do vídeo válido (começa com https://)');
@@ -401,9 +437,11 @@ function perfil(alvo, tipo0, msg0){
     alvo.querySelectorAll('.guia-tabs [data-t]').forEach(x => x.setAttribute('aria-selected', x.dataset.t === t));
     $('ct-setor').innerHTML = t === 'via' ? lista(b => !b) : lista(b => b);
     ['ct-nome', 'ct-bnome', 'ct-com', 'ct-video', 'ct-coord', 'ct-prot', 'ct-top', 'ct-busca', 'ct-num', 'ct-parte'].forEach(id => $(id).value = '');
-    $('ct-com').dispatchEvent(new Event('input')); $('ct-res').innerHTML = ''; $('ct-sel').innerHTML = ''; $('ct-aviso').innerHTML = ''; $('ct-msg').innerHTML = '';
+    $('ct-tem-parte').checked = false; $('ct-dup').checked = false; $('ct-dupsel').innerHTML = '';
+    $('ct-com').dispatchEvent(new Event('input')); $('ct-sel').innerHTML = ''; $('ct-escolha').hidden = false; $('ct-aviso').innerHTML = ''; $('ct-msg').innerHTML = '';
     novaFoto(); graus(); mostrar();
-    if(t === 'atualizacao') indice().catch(() => {});   // carrega a busca por trás, antes de a pessoa digitar
+    if(t === 'atualizacao'){ filtros(); arvoreAt();
+      indice().then(() => { if(st.tipo === 'atualizacao' && !st.sel) arvoreAt() }, () => { $('ct-tree').innerHTML = '<div class="ct-err">Não foi possível carregar os croquis. Confira a internet e abra a aba de novo.</div>' }) }
   }
   alvo.querySelector('.guia-tabs').onclick = e => { const b = e.target.closest('[data-t]'); if(b && b.dataset.t !== st.tipo) aba(b.dataset.t) };
   $('ct-setor').onchange = async e => {
@@ -413,27 +451,80 @@ function perfil(alvo, tipo0, msg0){
       catch(x){ $('ct-aviso').innerHTML = '<div class="ct-err">Não foi possível carregar o croqui deste setor.' + (navigator.onLine ? '' : ' Sem sinal, só os croquis baixados para uso offline aparecem aqui.') + '</div>' } }
     mostrar() };
   $('ct-bloco').onchange = e => { st.bloco = e.target.value; mostrar() };
-  /* busca da Atualização */
+  /* Atualização em árvore (Marcelo, 21/12/2026): Pico › Croqui › Bloco ou setor › linhas, com setas para abrir
+     (como a árvore de Minhas análises), a busca no topo e filtros de modalidade, faixa de grau e pico. */
+  const at = {mod:'', faixas:new Set(), pico:'', aberto:new Set()};
+  const RS = ['até 6+', '7a–7c', '8a–8c', '9a–9c', '10a+'];
+  const picoDe = id => { const s = (D.sectors || []).find(s => s.id === id), p = s && (D.picos || []).find(p => p.id === s.pico); return p ? {id:p.id, nome:p.nome} : {id:'outros', nome:'Outros'} };
+  const nomeCroqui = id => ((D.sectors || []).find(s => s.id === id) || {}).nome || id;
+  const faixaDe = x => { const B = cor(x.p.gl || x.p.grade, x.boulder); return x.boulder ? BOULD.indexOf(B) : SPORT.indexOf(B) };
+  const norm = t => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
+  const filtrando = () => !!(v('ct-busca') || at.mod || at.pico || at.faixas.size);
+  function filtros(){
+    const picos = [...new Map((D.sectors || []).map(s => { const p = picoDe(s.id); return [p.id, p] })).values()];
+    $('ct-filt').innerHTML = `<div class="ct-fl"><div class="ct-seg" role="group" aria-label="Modalidade">${[['', 'Todos'], ['b', 'Boulders'], ['v', 'Vias']].map(([k, l]) => `<button type="button" data-mod="${k}" aria-pressed="${at.mod === k}">${l}</button>`).join('')}</div>
+      <select class="ct-psel" id="ct-pico" aria-label="Pico"><option value="">Todos os picos</option>${picos.map(p => `<option value="${esc(p.id)}"${p.id === at.pico ? ' selected' : ''}>${esc(p.nome)}</option>`).join('')}</select></div>
+      <div class="ct-faixas" role="group" aria-label="Faixa de grau">${BOULD.map((b, i) => `<button type="button" data-fx="${i}" aria-pressed="${at.faixas.has(i)}" style="--c:${b.hex};--fg:${b.fg}">${at.mod === 'v' ? RS[i] : at.mod === 'b' ? b.l : b.l + ' · ' + RS[i]}</button>`).join('')}${filtrando() ? '<button type="button" class="ct-limpa" data-limpa="1">Limpar filtros</button>' : ''}</div>`;
+  }
+  function filtrados(){
+    const ws = norm(v('ct-busca')).split(/\s+/).filter(Boolean);
+    return INDICE.filter(x => (!at.mod || (at.mod === 'b') === x.boulder) && (!at.pico || picoDe(x.setor).id === at.pico)
+      && (!at.faixas.size || at.faixas.has(faixaDe(x))) && ws.every(w => x.txt.includes(w)));
+  }
+  function arvoreAt(abrir){
+    const box = $('ct-tree');
+    if(!INDICE){ box.innerHTML = '<span class="ct-hint">Carregando os croquis…</span>'; return }
+    const L = filtrados();
+    if(!L.length){ box.innerHTML = '<p class="ct-hint" style="margin:6px">Nada encontrado. Mude a busca ou os filtros.</p>'; return }
+    /* Pico › Croqui › Bloco (boulder) ou setor (via) › linhas */
+    const T = new Map();
+    L.forEach(x => { const P = picoDe(x.setor); let p = T.get(P.id); if(!p) T.set(P.id, p = {k:P.id, nome:P.nome, f:new Map(), n:0}); p.n++;
+      let c = p.f.get(x.setor); if(!c) p.f.set(x.setor, c = {k:P.id + '/' + x.setor, nome:nomeCroqui(x.setor), f:new Map(), n:0}); c.n++;
+      const bk = x.x.b.id || x.x.label; let b = c.f.get(bk); if(!b) c.f.set(bk, b = {k:c.k + '/' + bk, nome:x.x.label, linhas:[], n:0}); b.n++; b.linhas.push(x) });
+    /* com busca ou filtro e poucas linhas, já abre tudo */
+    if(abrir && filtrando() && L.length <= 60) T.forEach(p => { at.aberto.add(p.k); p.f.forEach(c => { at.aberto.add(c.k); c.f.forEach(b => at.aberto.add(b.k)) }) });
+    const ab = k => at.aberto.has(k);
+    const no = (k, nome, n, nv, dentro) => `<div><button type="button" class="ct-tr n${nv}" data-ab="${esc(k)}" aria-expanded="${ab(k)}"><span class="ct-ar" aria-hidden="true">›</span><span class="ct-nm">${esc(nome)}</span><span class="ct-n">${n}</span></button>${ab(k) ? `<div class="ct-fi">${dentro()}</div>` : ''}</div>`;
+    const MAX = 200;
+    const linhas = b => b.linhas.slice(0, MAX).map(x => { const g = x.p.gl || x.p.grade, B = cor(g, x.boulder);
+      return `<button type="button" class="ct-lf" data-i="${x.i}"><span class="ct-chip" style="background:${B.hex};color:${B.fg}">${esc(g)}</span><span>${x.p.n != null ? esc(x.p.n) + '. ' : ''}${esc(x.p.name)}</span></button>` }).join('')
+      + (b.linhas.length > MAX ? `<div class="ct-mais">e mais ${b.linhas.length - MAX}. Use a busca para achar.</div>` : '');
+    const blocosDe = c => [...c.f.values()].map(b => no(b.k, b.nome, b.n, 3, () => linhas(b))).join('');
+    const croquisDe = p => { const cs = [...p.f.values()];
+      return cs.length === 1 && cs[0].nome === p.nome ? blocosDe(cs[0]) : cs.map(c => no(c.k, c.nome, c.n, 2, () => blocosDe(c))).join('') };
+    box.innerHTML = `<div class="ct-tree-h"><span>${L.length.toLocaleString('pt-BR')} ${L.length === 1 ? 'linha' : 'linhas'}${filtrando() ? (L.length === 1 ? ' encontrada' : ' encontradas') : ''}</span>${at.aberto.size ? '<button type="button" data-fecha="1">Fechar tudo</button>' : ''}</div>`
+      + [...T.values()].map(p => no(p.k, p.nome, p.n, 1, () => croquisDe(p))).join('');
+  }
   let tb = 0;
-  $('ct-busca').addEventListener('input', () => { clearTimeout(tb); tb = setTimeout(async () => {
-    const q = v('ct-busca').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
-    if(q.length < 2){ $('ct-res').innerHTML = ''; return }
-    if(!INDICE) $('ct-res').innerHTML = '<span class="ct-hint">Carregando os croquis…</span>';
-    const I = await indice(), ws = q.split(/\s+/), r = I.filter(x => ws.every(w => x.txt.includes(w))).slice(0, 30);
-    $('ct-res').innerHTML = r.length ? r.map((x, i) => { const B = cor(x.p.gl || x.p.grade, x.boulder);
-      return `<button type="button" data-i="${I.indexOf(x)}"><span class="ct-chip" style="background:${B.hex};color:${B.fg}">${esc(x.p.gl || x.p.grade)}</span> <b>${esc(x.p.name)}</b> <span class="ct-hint">${esc(nomeSetor(x.setor))} › ${esc(x.x.label)}</span></button>` }).join('')
-      : '<span class="ct-hint">Nada encontrado.</span>';
-  }, 200) });
-  $('ct-res').onclick = e => { const b = e.target.closest('[data-i]'); if(!b) return; const x = INDICE[+b.dataset.i];
-    st.sel = x; st.grau = String(x.p.gl || x.p.grade); $('ct-res').innerHTML = ''; $('ct-busca').value = '';
+  $('ct-busca').addEventListener('input', () => { clearTimeout(tb); tb = setTimeout(() => { filtros(); arvoreAt(true) }, 180) });
+  $('ct-filt').onclick = e => { const b = e.target.closest('button'); if(!b) return;
+    if(b.dataset.mod != null) at.mod = b.dataset.mod;
+    else if(b.dataset.fx != null){ const i = +b.dataset.fx; at.faixas.has(i) ? at.faixas.delete(i) : at.faixas.add(i) }
+    else if(b.dataset.limpa){ at.mod = ''; at.pico = ''; at.faixas.clear(); $('ct-busca').value = '' }
+    filtros(); arvoreAt(true) };
+  $('ct-filt').onchange = e => { if(e.target.id === 'ct-pico'){ at.pico = e.target.value; filtros(); arvoreAt(true) } };
+  $('ct-tree').onclick = e => {
+    const t = e.target.closest('[data-ab]');
+    if(t){ const k = t.dataset.ab; at.aberto.has(k) ? at.aberto.delete(k) : at.aberto.add(k); arvoreAt(); return }
+    if(e.target.closest('[data-fecha]')){ at.aberto.clear(); arvoreAt(); return }
+    const b = e.target.closest('[data-i]'); if(!b) return; const x = INDICE[+b.dataset.i];
+    st.sel = x; st.grau = String(x.p.gl || x.p.grade); $('ct-escolha').hidden = true;
     const B = cor(st.grau, x.boulder);
-    $('ct-sel').innerHTML = `<div class="ct-ok" style="margin-top:8px">Selecionado: <b>${esc(x.p.name)}</b> <span class="ct-chip" style="background:${B.hex};color:${B.fg}">${esc(st.grau)}</span><br><span class="ct-hint">${esc(nomeSetor(x.setor))} › ${esc(x.x.label)}</span></div>`;
+    $('ct-sel').innerHTML = `<div class="ct-ok" style="margin-top:8px;display:flex;gap:10px;align-items:center"><div style="flex:1">Selecionado: <b>${esc(x.p.name)}</b> <span class="ct-chip" style="background:${B.hex};color:${B.fg}">${esc(st.grau)}</span><br><span class="ct-hint">${esc(nomeSetor(x.setor))} › ${esc(x.x.label)}</span></div><button type="button" class="ct-btn gh" id="ct-troca">Trocar</button></div>`;
+    /* duplicada: as outras linhas do mesmo croqui, por bloco ou setor */
+    const grupos = new Map();
+    INDICE.forEach(y => { if(y.setor !== x.setor || y === x) return; const k = y.x.label; if(!grupos.has(k)) grupos.set(k, []); grupos.get(k).push(y) });
+    $('ct-dup').checked = false;
+    $('ct-dupsel').innerHTML = '<option value="">Escolha</option>' + [...grupos].map(([k, ys]) => `<optgroup label="${esc(k)}">${ys.map(y => `<option value="${y.i}">${y.p.n != null ? esc(y.p.n) + '. ' : ''}${esc(y.p.name)} (${esc(y.p.gl || y.p.grade)})</option>`).join('')}</optgroup>`).join('');
     $('ct-nome').value = x.p.name; novaFoto(); graus(); mostrar() };
+  $('ct-sel').onclick = e => { if(!e.target.closest('#ct-troca')) return;
+    st.sel = null; st.grau = ''; $('ct-sel').innerHTML = ''; $('ct-nome').value = ''; $('ct-escolha').hidden = false; novaFoto(); graus(); mostrar(); arvoreAt() };
   $('ct-gps').onclick = () => { if(!navigator.geolocation) return alert('Este aparelho não informa a localização.');
     $('ct-gps').textContent = 'Buscando…';
     navigator.geolocation.getCurrentPosition(p => { $('ct-coord').value = p.coords.latitude.toFixed(6) + ', ' + p.coords.longitude.toFixed(6); $('ct-gps').textContent = 'Usar minha localização'; checar() },
       () => { $('ct-gps').textContent = 'Usar minha localização'; alert('Não foi possível pegar a localização. Confira se o site tem permissão.') }, {enableHighAccuracy:true, timeout:15000}) };
   ['ct-nome', 'ct-bnome', 'ct-video', 'ct-coord', 'ct-prot', 'ct-top', 'ct-com', 'ct-num', 'ct-parte'].forEach(id => $(id).addEventListener('input', checar));
+  $('ct-tem-parte').onchange = mostrar; $('ct-dup').onchange = mostrar; $('ct-dupsel').onchange = checar;
   $('ct-form').onsubmit = async e => {
     e.preventDefault(); if(faltas().length) return;
     const b = $('ct-env'), t = st.tipo;
@@ -442,11 +533,14 @@ function perfil(alvo, tipo0, msg0){
       const x = st.sel, p = x.p, atual = String(p.gl || p.grade);
       Object.assign(dados, {setor:x.setor, setorNome:nomeSetor(x.setor), bloco:x.x.b.id, blocoNome:x.x.label, linhaId:p.id, nomeAtual:p.name, grauAtual:atual,
         nomeLinha:v('ct-nome') === p.name ? '' : v('ct-nome'), grau:st.grau === atual ? '' : st.grau});
+      if($('ct-dup').checked && $('ct-dupsel').value){ const y = INDICE[+$('ct-dupsel').value];
+        dados.duplicadaId = y.p.id; dados.duplicadaNome = (y.p.n != null ? y.p.n + '. ' : '') + y.p.name + ' (' + y.x.label + ')' }
     } else {
       const L = t === 'via' ? (st.d.sectors || []).map(s => ({id:s.id, label:s.name})) : blocos(st.d).map(x => ({id:x.b.id, label:x.label}));
       Object.assign(dados, {setor:st.setor, setorNome:nomeSetor(st.setor), bloco:ehNovo() ? '' : st.bloco,
         blocoNome:ehNovo() ? v('ct-bnome') : ((L.find(x => x.id === st.bloco) || {}).label || ''), nomeLinha:v('ct-nome'), grau:st.grau});
-      if(t === 'via'){ dados.protecoes = (+v('ct-prot')) + '+' + (+v('ct-top')); dados.coords = coordFmt(v('ct-coord')); dados.numero = v('ct-num'); dados.parte = v('ct-parte') }
+      if(t === 'via'){ dados.protecoes = (+v('ct-prot')) + '+' + v('ct-top'); dados.coords = coordFmt(v('ct-coord'));
+        if($('ct-tem-parte').checked){ dados.numero = v('ct-num'); dados.parte = v('ct-parte') } }
       if(t === 'boulder'){ dados.video = v('ct-video'); dados.coords = coordFmt(v('ct-coord')) }
     }
     Object.assign(dados, foto.dados());

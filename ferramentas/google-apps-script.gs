@@ -515,7 +515,8 @@ const PASTA_FOTOS = 'Contribuições – fotos';
 const LIMITE_CONTRIB_DIA = 10;     // por e-mail
 const COLS = ['ID', 'Recebida em', 'Status', 'Tipo', 'Croqui', 'Bloco / setor', 'Nome', 'Graduação', 'Nome atual', 'Graduação atual',
   'Proteções (costuras+top)', 'Coordenadas', 'Comentário', 'Vídeo', 'Foto', 'Enviado por', 'E-mail', 'Nº AEP', 'Observação da revisão', 'Publicada em', 'Dados técnicos (não editar)',
-  'Nº no croqui', 'Parte nº'];   // as duas últimas: posição escolhida pela AEP na revisão (15/12/2026)
+  'Nº no croqui', 'Parte nº',   // posição escolhida pela AEP na revisão (15/12/2026)
+  'Duplicada de'];               // Atualização: a pessoa aponta outra linha igual do mesmo croqui (21/12/2026)
 const C = {}; COLS.forEach((n, i) => C[n] = i);   // índice de cada coluna (base 0)
 const TIPOS = { boulder: 'Boulder', via: 'Via', atualizacao: 'Atualização' };
 
@@ -527,8 +528,10 @@ function receberContribuicao(d, email) {
   if (!TIPOS[tipo] || !setor) return { ok: false, erro: 'dados' };
   if (temFoto && desenhada && (!d.fotoLinha || !d.linha || !d.linha.d)) return { ok: false, erro: 'dados' };
   if (tipo !== 'atualizacao' && (!grau || !nomeL || !temFoto || (novoB && !d.blocoNome))) return { ok: false, erro: 'dados' };
-  if (tipo === 'via' && !/^\d{1,2}\+\d$/.test(String(d.protecoes || ''))) return { ok: false, erro: 'dados' };
-  if (tipo === 'atualizacao' && (!d.linhaId || (!nomeL && !grau && !temFoto && !d.comentario))) return { ok: false, erro: 'dados' };
+  /* Topo (21/12/2026): número ou texto, ex.: "2" ou "2 chapas + corrente" */
+  if (tipo === 'via' && !/^\d{1,2}\+\S.{0,39}$/.test(String(d.protecoes || '').trim())) return { ok: false, erro: 'dados' };
+  const dupId = String(d.duplicadaId || '').slice(0, 80), dupNome = limpar(d.duplicadaNome).slice(0, 150);
+  if (tipo === 'atualizacao' && (!d.linhaId || (!nomeL && !grau && !temFoto && !d.comentario && !dupId))) return { ok: false, erro: 'dados' };
   const video = /^https?:\/\/\S+$/.test(String(d.video || '')) ? String(d.video).slice(0, 300) : '';
   const coords = /^-?\d{1,2}(\.\d+)?,\s*-?\d{1,3}(\.\d+)?$/.test(String(d.coords || '').trim()) ? String(d.coords).trim() : '';
   /* limite por pessoa e por dia */
@@ -543,6 +546,7 @@ function receberContribuicao(d, email) {
 
   const id = 'C' + Utilities.formatDate(new Date(), FUSO, 'yyMMdd-HHmmss') + '-' + Math.floor(Math.random() * 900 + 100);
   const tec = { setor: setor, bloco: String(d.bloco || ''), linhaId: String(d.linhaId || '') };
+  if (dupId) tec.duplicadaId = dupId;
   let link = '';
   if (temFoto) {
     /* foto "desenhada no site": guarda a foto limpa (vai para o croqui, com a linha por cima) e a com a linha (para revisar);
@@ -561,7 +565,8 @@ function receberContribuicao(d, email) {
   L[C['Croqui']] = limpar(d.setorNome || setor);
   L[C['Bloco / setor']] = limpar(d.blocoNome || d.bloco || '') + (tipo !== 'atualizacao' && novoB ? (tipo === 'via' ? ' (setor novo)' : ' (bloco novo)') : '');
   L[C['Nome']] = nomeL; L[C['Graduação']] = grau; L[C['Nome atual']] = limpar(d.nomeAtual); L[C['Graduação atual']] = limpar(d.grauAtual);
-  L[C['Proteções (costuras+top)']] = tipo === 'via' ? String(d.protecoes) : ''; L[C['Coordenadas']] = coords;
+  L[C['Proteções (costuras+top)']] = tipo === 'via' ? limpar(String(d.protecoes).trim()).slice(0, 45) : '';
+  if (dupId) L[C['Duplicada de']] = dupNome || dupId; L[C['Coordenadas']] = coords;
   L[C['Comentário']] = limpar(d.comentario).slice(0, 150); L[C['Vídeo']] = video;
   L[C['Enviado por']] = limpar(d.nome); L[C['E-mail']] = email; L[C['Nº AEP']] = limpar(d.aep);
   L[C['Dados técnicos (não editar)']] = JSON.stringify(tec);
@@ -636,6 +641,12 @@ function planilhaContrib() {
     shC.getRange(1, cn, 1, 2).setValues([['Nº no croqui', 'Parte nº']]).setFontWeight('bold');
     shC.getRange(1, cn).setNote('Opcional. Número da via no croqui (ex.: 11 ou 11a). Sozinho: a via nova entra com esse número, antes da primeira via de número maior. Vazio = no fim da lista.');
     shC.getRange(1, cn + 1).setNote('Opcional, junto com o Nº no croqui. Qual parte (1, 2, 3…) da via que tem esse número. Ex.: Sagatinha é a primeira parte de Sagat (nº 11): Nº no croqui 11, Parte nº 1. Ela entra logo antes de Sagat, como \u0022Primeira parte de Sagat\u0022.');
+  }
+  /* coluna "Duplicada de" (21/12/2026): criada também na planilha que já existe */
+  const cd = C['Duplicada de'] + 1;
+  if (shC.getRange(1, cd).getValue() !== 'Duplicada de') {
+    shC.getRange(1, cd).setValue('Duplicada de').setFontWeight('bold');
+    shC.getRange(1, cd).setNote('Atualização: a pessoa diz que esta linha aparece duas vezes no croqui e aponta a outra. Confira e deixe só uma no croqui (o arquivo croqui.json).');
   }
   return ss;
 }
